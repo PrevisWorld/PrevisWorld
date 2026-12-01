@@ -1,0 +1,273 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_004",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP04",
+        "CP06"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.458,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查开片已离地、约0.125秒近最高后下降的短事件及0.333–0.458秒首次回地边界，仅检查H01整体高度与左移。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 0.0,
+            "end": 2.25,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.4166666666666667,
+            "end": 0.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补查源帧11（0.458333秒）及首次回地前后邻态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.333,
+          1.75
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_004_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP14"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 1.4,
+            "end": 2.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.9,
+            "end": 2.167,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H03短暂整体离地、起落及回地边界，仅检查固定体高度变化。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 2.15,
+            "end": 2.45,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H02迟后小跳及2.350–2.450秒整体回地缓冲，并与H03起落比较先后。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          1.9,
+          2.1,
+          2.15,
+          2.45
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_004_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP19"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 2.875,
+            "end": 5.125,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          3.375,
+          4.625
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_004_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP25",
+        "CP27",
+        "CP29",
+        "CP50"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 7.5,
+            "end": 10.33,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.0,
+            "end": 8.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查首次登踏接重与随后整体升高的起始衔接；不检查足掌接触几何。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.75,
+            "end": 10.833,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.25,
+            "end": 9.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查到达较高踏位与接重后整体继续上移的衔接；不检查实际足面。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.583333333333334,
+            "end": 9.67,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps补充较高踏位接重前后邻态，检查整体升高在接重阶段的连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.833,
+            "end": 12.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.333,
+            "end": 10.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查转双掌承托语义阶段与整体升高的连续衔接；不检查掌缘、手指或真实掌足接口。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.916,
+            "end": 11.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查肩侧支撑渐卸语义阶段中H03整体继续升高的相邻状态；不检查局部足面或最后触点。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.333,
+            "end": 11.417,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H03到达脱离肩背高位的短事件及升高连续性；不检查双足交叠或膝形。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.833,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.2,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.333,
+          7.7,
+          8.0,
+          8.5,
+          9.25,
+          9.83,
+          10.333,
+          12.25,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_004_TG004"
+    }
+  ]
+}

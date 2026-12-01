@@ -1,0 +1,172 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_012",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP06",
+        "CP19"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 5.25,
+            "end": 9.167,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.125,
+            "end": 8.333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查原短高位裁切窗口及同组出框、回入边界，以固定粗体取景可读性为对象。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.25,
+            "end": 6.708,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          5.75,
+          6.208,
+          8.667
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_012_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP08"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.25
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_012_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP16"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 1.333,
+            "end": 3.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          1.833,
+          2.5
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_012_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP36"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 14.042,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.542,
+            "end": 15.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验不足0.5秒的固定粗体中心持续下降及359/24秒末帧的未完趋势；15.000秒仅为动作终点锚点，不增加独立采样帧。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          14.542,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_012_TG004"
+    }
+  ]
+}

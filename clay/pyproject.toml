@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clay-eval-rewardkit"
+version = "0.1.2"
+description = "Native T2C, V2C and I2C white-clay video evaluation with RewardKit and Harbor adapters"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["Pillow>=10", "httpx>=0.24"]
+
+[project.optional-dependencies]
+rewardkit = ["reward-kit>=0.4.1,<0.5", "mcp>=1.9.2,<2"]
+dev = ["build>=1"]
+
+[project.scripts]
+clay-eval = "clay_eval.cli:main"
+clay-harbor-verify = "clay_eval.harbor:main"
+
+[tool.setuptools.packages.find]
+include = ["clay_eval*"]
+
+[tool.setuptools.package-data]
+"clay_eval.native.t2c" = ["*.md"]
+"clay_eval.native.v2c" = ["standards/*.json"]
+clay_eval = ["native_sources.json"]

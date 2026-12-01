@@ -1,0 +1,501 @@
+[
+ {
+  "id": "CP01",
+  "title": "Layered woodland occlusion volumes",
+  "dimension": "Environment layout and depth",
+  "criterion": "Represent the necessary foreground, middle-distance, and background woodland layers with coarse closed volumes that preserve depth and key occlusion. Merge non-key vegetation into overall bands rather than reconstructing individual branching trees or decorative grave markers.",
+  "time_scope": "Cemetery environment visible, including opening and later wide views",
+  "query_quotes": [
+   "For plants, use a small number of coherent, closed canopy volumes without regular repetition, providing only necessary close foreground passes, occlusion, and background massing; do not build leaf or branch arrays.",
+   "For non-key vegetation and background buildings, retain only overall occlusion bands, without reconstructing individual trees, windows, houses, or decoration."
+  ],
+  "rubric_id": "RB01",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP02",
+  "title": "Continuous supporting cemetery ground",
+  "dimension": "Environment ground and support",
+  "criterion": "Provide a continuous cemetery ground surface supporting the reference routes and grounded states. Mild terrain undulations are not a required geometric feature at L1.",
+  "time_scope": "Exposed ground, especially 14.73–17.00 s and the later cemetery action",
+  "query_quotes": [
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB01",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "CP04",
+  "title": "Mourner-block counts and casket working space",
+  "dimension": "Entity count and layout",
+  "criterion": "Approximately two dozen mourners, including occluded identities, gather densely around and behind the casket while leaving working space immediately beside it. Each independently represented mourner uses one upright block; genuinely distant crowds may use aggregate crowd bands, with the identified count retained in the director plan.",
+  "time_scope": "Opening funeral gathering",
+  "query_quotes": [
+   "Use one main body for each independent person.",
+   "Distant crowds are combined into crowd-band volumes.",
+   "Do not delete people because they move out of frame or become occluded, and do not add seated background patrons to the protagonist group."
+  ],
+  "rubric_id": "RB02",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP07",
+  "title": "Elongated casket block and elevated support",
+  "dimension": "Prop volume and support",
+  "criterion": "Represent the casket with one coarse elongated block that preserves its placement and major occluding volume. Keep it elevated on a minimal rigid support block during the visible casket views, including the later wide views; do not reconstruct exterior fittings, stepped profiles, tiered lid detail, or the draped covering.",
+  "time_scope": "Casket exterior visible; elevated support particularly visible in later wide views",
+  "query_quotes": [
+   "Other functional entities default to one primitive",
+   "For furniture, use support surfaces, bases, or necessary occluding surfaces, and omit slats, seams, and decoration.",
+   "Do not model clothes, towels, curtains, sheets, bedding, fabric folds, hair, straps, or flexible deformation, nor build a simulated cloth sheet as a substitute."
+  ],
+  "rubric_id": "RB03",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP09",
+  "title": "Persistent principal block identity",
+  "dimension": "Entity identity continuity",
+  "criterion": "The principal man remains the same identifiable person block from the opening through the final action, retaining one fixed identity, mesh, and dimensions. Continuity is judged through position, dimensions, silhouette, and trajectory rather than facial or accessory detail.",
+  "time_scope": "Principal visibility from opening through final action",
+  "query_quotes": [
+   "Each identity has a fixed `entity_id`, `entity_role='person'`, and `representation_level='L1'`.",
+   "Fix the mesh and dimensions at creation and apply scale. Maintain scale=(1,1,1) throughout the video.",
+   "identities distinguished only by position, dimensions, silhouette, and gray-white tones with slight brightness differences."
+  ],
+  "rubric_id": "RB04",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "CP12",
+  "title": "Single elongated bottle primitive",
+  "dimension": "Functional prop geometry",
+  "criterion": "The opening bottle remains a distinct elongated primitive associated with its handling events. No narrowed neck, separate mouth, shaped contour, or label-carrier division is required.",
+  "time_scope": "Opening bottle visible",
+  "query_quotes": [
+   "Other functional entities default to one primitive",
+   "A specific key prop currently being operated still receives one block; objects with explicit counts that determine an event must not be deleted."
+  ],
+  "rubric_id": "RB06",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP15",
+  "title": "Raised bottle, changing presentation, and low carrying position",
+  "dimension": "Principal block and prop motion",
+  "criterion": "At the opening, the bottle block is elevated above the principal block toward screen right. Preserve the principal's change from rear-quarter toward frontal presentation under the original cinematography. Before the bottle leaves the prominent action, it becomes downward-oriented beside the lower portion of the principal block.",
+  "time_scope": "Opening instant through approximately 7.93 s",
+  "query_quotes": [
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies.",
+   "Normally, rotation.x/y=0, with only location and yaw around the world's vertical axis changing",
+   "Retain the established camera viewpoint."
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP16",
+  "title": "Timed bottle lowering and bouquet-block lift",
+  "dimension": "Opening prop-motion sequence",
+  "criterion": "After the raised-bottle action, lower the bottle block to approximately the middle height of the principal block by the frontal opening state. Subsequently lift the bouquet block from its lower carrying position toward the upper portion of the principal block during the casket approach, preserving the reference sequence and timing.",
+  "time_scope": "Approximately 3.40–4.53 s, following the raised-bottle action",
+  "query_quotes": [
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies.",
+   "Only the parts of bodily/flexible performance that this representation cannot support are recorded as `SEMANTIC_ONLY`, while retaining action goals, participants, objects, phases, key ordering, and consequences from what the reference video shows in the director plan."
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP21",
+  "title": "Near-side casket route and timed leftward departure",
+  "dimension": "Principal route and action timing",
+  "criterion": "The principal block travels toward screen right along the near casket side and presents its back to the camera. It occupies the casket-action location through the bend and recovery interval, then leaves the immediate casket view toward screen left around 10.20–11.33 s. The deep bend and rim-bracing contacts remain unsupported semantics, not demonstrated geometry.",
+  "time_scope": "Approximately 4.53–12.47 s, including the required departure interval",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "crouching, sitting, kneeling, and bending forward still retain an upright body and must be recorded in `REPRESENTATION_LIMITS`.",
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP23",
+  "title": "Low-shot cut with principal block and right casket foreground",
+  "dimension": "Shot transition and framing",
+  "criterion": "The crowd view cuts at 14.20 s to low framing of the lower portion of the same principal block. A large casket corner occupies the right foreground beside it. Clothing, separated legs, boots, and bent-knee stance are not represented.",
+  "time_scope": "Cut at 14.20 s; low view approximately 14.73–17.00 s",
+  "query_quotes": [
+   "The nearest 30 fps sample to 14.19 seconds falls on the 14.2-second cut frame; the time of the first segment's last frame is 14.1667 seconds.",
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP27",
+  "title": "Readable armed-woman block close-up",
+  "dimension": "Shot transition and composition",
+  "criterion": "Between the 17.00-second and 18.13-second states, the low view cuts to the armed woman's medium close-up. The upper portion of her person block and the weapon area dominate the shot, with a substantial coarse tree-trunk occluder on the left and dispersed mourners behind her at the permitted individual-block or distant-group level. Foreground occluders leave the subject and weapon area readable.",
+  "time_scope": "Cut at 17.00–18.13 s; close-up at 18.13–21.53 s",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "only entities genuinely required by person counts, main spatial connectivity, camera trajectories/reveals, key occlusion, or key events may enter the visible-geometry whitelist.",
+   "Distant crowds are combined into crowd-band volumes."
+  ],
+  "rubric_id": "RB11",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP28",
+  "title": "Officiant's elevated image-right book block",
+  "dimension": "Late prop placement and ownership",
+  "criterion": "The closed book is a single coarse block associated with the foreground officiant and held at the reference's elevated position on the right side of the image. Its ownership and placement are retained; raised-arm anatomy and left-hand grasp are semantic only.",
+  "time_scope": "Elevated-book foreground state, approximately 36.27–37.40 s",
+  "query_quotes": [
+   "A specific key prop currently being operated still receives one block; objects with explicit counts that determine an event must not be deleted.",
+   "Record support states and actual body contact separately.",
+   "Only the parts of bodily/flexible performance that this representation cannot support are recorded as `SEMANTIC_ONLY`, while retaining action goals, participants, objects, phases, key ordering, and consequences from what the reference video shows in the director plan."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP29",
+  "title": "Principal block's initial wide-action approach",
+  "dimension": "Principal ground-action route",
+  "criterion": "At the start of the later wide view, the principal block occupies the reference ground-action starting location and advances toward the camera along the original route and timing. The proxy remains upright during the low lunge and scramble phases; unsupported low-body occupancy and alternating limb support are disclosed rather than claimed as geometrically reproduced.",
+  "time_scope": "Start of later wide action, approximately 22.67–26.07 s",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "crouching, sitting, kneeling, and bending forward still retain an upright body and must be recorded in `REPRESENTATION_LIMITS`.",
+   "Important hand-object contact, passage between legs, precise footwork, or full-body poses shown in the reference video and fixed in the director plan cannot be guaranteed merely by limbless columns."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP30",
+  "title": "Lower-left foreground mourner-block fall",
+  "dimension": "Secondary falling event",
+  "criterion": "An independent mourner block falls across the lower-left foreground ahead of the principal block during the reference interval. Represent the fall through rigid whole-block tipping with a supported grounded result, not anatomical deformation.",
+  "time_scope": "Approximately 22.67–23.80 s",
+  "query_quotes": [
+   "Use one main body for each independent person.",
+   "when a person falls or lies down in the reference video, as fixed in the director plan, the same block may be rigidly tipped over as a whole to lie flat on the ground or a support surface",
+   "rotating around a horizontal axis, with transition duration following the action shown in the reference video and fixed in the director plan and without penetrating the ground"
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP34",
+  "title": "Foreground crossing with a carried hat block",
+  "dimension": "Secondary route and prop handling",
+  "criterion": "An independent mourner block enters from screen right and crosses in front of the principal block. During the later crossing interval, a single carried hat primitive remains held away from the mourner block at the reference-relative location. Do not require spread arms, hair, or coat geometry.",
+  "time_scope": "Entry/crossing at 27.20–28.33 s; offset hat placement at 29.47–30.60 s",
+  "query_quotes": [
+   "Use one main body for each independent person.",
+   "only an item individually picked up, put down, or serving as an event subject receives its own block",
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies."
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP35",
+  "title": "Direct rear mourner-block approach",
+  "dimension": "Secondary approach layout",
+  "criterion": "Another independent mourner block advances directly behind the principal block during the specified interval, preserving its approach route and rear relationship. Extended arms and coat appearance are not represented.",
+  "time_scope": "Approximately 30.60–31.73 s",
+  "query_quotes": [
+   "Use one main body for each independent person.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP36",
+  "title": "Rear approach endpoint just to the principal's right",
+  "dimension": "Secondary endpoint and relative position",
+  "criterion": "During 31.73–32.87 s, the approaching rear mourner's block occupies the reference endpoint just to the principal block's right. The kneeling or low-descent performance is semantic only, with the proxy remaining upright rather than shrinking or sinking into the ground.",
+  "time_scope": "Approximately 31.73–32.87 s",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "crouching, sitting, kneeling, and bending forward still retain an upright body and must be recorded in `REPRESENTATION_LIMITS`.",
+   "It must not stretch, compress, fold, change shape, or have cyclic gait/breathing jitter added"
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP37",
+  "title": "Timed principal pause and advance toward the officiant",
+  "dimension": "Principal movement sequence",
+  "criterion": "The principal block briefly pauses at the reference location around 27.20–28.33 s, then continues the recovery-phase route and advances toward the foreground officiant around 31.73–35.13 s. Preserve the timing and destination; low poses, hand support, and bodily rising remain semantic only while the proxy stays upright.",
+  "time_scope": "Pause around 27.20–28.33 s; recovery-phase route and advance around 31.73–35.13 s",
+  "query_quotes": [
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies.",
+   "crouching, sitting, kneeling, and bending forward still retain an upright body and must be recorded in `REPRESENTATION_LIMITS`.",
+   "Only the parts of bodily/flexible performance that this representation cannot support are recorded as `SEMANTIC_ONLY`, while retaining action goals, participants, objects, phases, key ordering, and consequences from what the reference video shows in the director plan."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP38",
+  "title": "Officiant-block foreground occlusion and forward collapse",
+  "dimension": "Foreground choreography and occlusion",
+  "criterion": "The officiant block becomes the dominant foreground volume while the principal block passes immediately behind it and remains partly concealed. The officiant then collapses forward toward the camera through rigid whole-block motion, preserving the event timing and occlusion sequence.",
+  "time_scope": "Approximately 36.27–38.53 s",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "when a person falls or lies down in the reference video, as fixed in the director plan, the same block may be rigidly tipped over as a whole to lie flat on the ground or a support surface",
+   "rotating around a horizontal axis, with transition duration following the action shown in the reference video and fixed in the director plan and without penetrating the ground"
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP39",
+  "title": "Officiant's downward exit and reveal",
+  "dimension": "Occlusion transition",
+  "criterion": "The officiant descends below the lower frame edge, revealing the principal man behind him.",
+  "time_scope": "After the foreground collapse, approximately 38.53–39.67 s",
+  "query_quotes": [
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP40",
+  "title": "Final near-camera surge with screen-left occupancy",
+  "dimension": "Final principal movement and composition",
+  "criterion": "Around 44.20 s, the principal block surges very close to the camera with its close foreground occupancy biased toward screen left. Preserve the approach timing and projected placement; brow, arm, knee, and upper-body gestures are not required from the block geometry.",
+  "time_scope": "Final surge around 44.20 s",
+  "query_quotes": [
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state.",
+   "Normally, rotation.x/y=0, with only location and yaw around the world's vertical axis changing",
+   "Only the parts of bodily/flexible performance that this representation cannot support are recorded as `SEMANTIC_ONLY`, while retaining action goals, participants, objects, phases, key ordering, and consequences from what the reference video shows in the director plan."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP42",
+  "title": "Leftward extreme-close block passage",
+  "dimension": "Final movement and composition",
+  "criterion": "The principal block makes the reference-timed extreme close passage and exits toward screen left, producing dominant left and upper foreground occlusion while cemetery space remains visible on the right. Coat-specific deformation is excluded; any close-frame occupancy that the fixed proxy cannot preserve must be disclosed as a representation limit rather than claimed as a match.",
+  "time_scope": "Final passage, approximately 44.20–45.37 s",
+  "query_quotes": [
+   "Retain the established camera viewpoint.",
+   "Fix the mesh and dimensions at creation and apply scale. Maintain scale=(1,1,1) throughout the video.",
+   "If the same fixed proxy cannot preserve key frame occupancy/occlusion across these states, record `REPRESENTATION_LIMITS`, determine that the event is unsuitable for constraint by L1 geometry alone, and hand it over to a downstream action-reference approach or a higher representation level; you must not claim that it passes geometry validation."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP44",
+  "title": "Opening crowd-level lateral camera move",
+  "dimension": "Camera path and composition",
+  "criterion": "The opening camera begins close within the crowd at approximately shoulder height, showing the principal man from behind and the side. It moves laterally around the gathering toward the right, changes his presentation toward frontal, and follows the casket action as the framing opens to a casket across the lower foreground with umbrella-bearing mourners behind.",
+  "time_scope": "Opening moving shot before the lower-body cut",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "Retain the established camera viewpoint."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP45",
+  "title": "Temporary opening foreground occluders",
+  "dimension": "Camera occlusion",
+  "criterion": "Nearby people and umbrella canopies pass close enough to temporarily obscure portions of the moving opening view.",
+  "time_scope": "Opening passage, particularly 10.20–12.47 s",
+  "query_quotes": [
+   "only entities genuinely required by person counts, main spatial connectivity, camera trajectories/reveals, key occlusion, or key events may enter the visible-geometry whitelist.",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP46",
+  "title": "Wide-action cut and continuous leading tracking",
+  "dimension": "Shot pacing and camera movement",
+  "criterion": "Between the 21.53-second and 22.67-second states, the woman's close-up cuts to a wide cemetery view of the principal block's ground-action route. The later action remains in one continuously moving view that retreats ahead of his advance and keeps block movement and ground relationships readable.",
+  "time_scope": "Cut at 21.53–22.67 s; later continuous view through the final action",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "Trajectories must be continuous within shots, without interpolation across hard-cut boundaries; do not remove original events lasting less than one second."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP06",
+  "title": "Functional umbrella blocks and owner-relative placement",
+  "dimension": "Prop placement, motion, and occlusion",
+  "criterion": "Represent each independently retained umbrella needed for key occlusion or events with one coarse rigid primitive. Preserve its elevated owner-relative placement, movement, tilt, and temporary foreground occlusion. Do not add separate shafts, ribs, canopy segments, rim detail, or anatomical grips.",
+  "time_scope": "Functional umbrellas visible in the gathering and later action, including 0.00–6.27 s",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "only entities genuinely required by person counts, main spatial connectivity, camera trajectories/reveals, key occlusion, or key events may enter the visible-geometry whitelist."
+  ],
+  "rubric_id": "RB02",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP13",
+  "title": "Single bouquet block with retained ownership",
+  "dimension": "Prop identity and placement",
+  "criterion": "Represent the handled bouquet as one coarse primitive associated with the principal block. Preserve its identity and reference-relative placement during carrying and handling. Do not subdivide it into flowers, stems, or leaves; anatomical grip remains semantic only.",
+  "time_scope": "Early casket approach and bouquet handling, including around 5.96 s",
+  "query_quotes": [
+   "A specific key prop currently being operated still receives one block; objects with explicit counts that determine an event must not be deleted.",
+   "Only the parts of bodily/flexible performance that this representation cannot support are recorded as `SEMANTIC_ONLY`, while retaining action goals, participants, objects, phases, key ordering, and consequences from what the reference video shows in the director plan."
+  ],
+  "rubric_id": "RB06",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP17",
+  "title": "Reference-timed tilted-bottle pouring state",
+  "dimension": "Rigid-prop state and event timing",
+  "criterion": "At approximately 2.27 s, preserve the bottle primitive's raised position on the right side of the opening action and its outward-and-downward pouring orientation. Execute the required rigid orientation change at the reference timing. Record the pouring action semantically without constructing liquid flow or a detailed bottle mouth.",
+  "time_scope": "Required pouring state at approximately 2.27 s",
+  "query_quotes": [
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies.",
+   "Ground markings, wall markings, light strips, text, residue, debris, stains, water marks, liquid flows, and smoke receive zero geometry."
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP26",
+  "title": "Single weapon block with screen-left aim",
+  "dimension": "Weapon placement and orientation",
+  "criterion": "Represent the operated weapon as one coarse primitive associated with the armed woman's block. Preserve its reference-relative placement and aim toward screen left and out of the close-up. Do not assemble separate revolver components or hand geometry; the two-handed grasp remains semantic only.",
+  "time_scope": "Whenever the aiming weapon is visible, particularly the reference close-up at approximately 18.13–21.53 s",
+  "query_quotes": [
+   "A specific key prop currently being operated still receives one block; objects with explicit counts that determine an event must not be deleted.",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "Only the parts of bodily/flexible performance that this representation cannot support are recorded as `SEMANTIC_ONLY`, while retaining action goals, participants, objects, phases, key ordering, and consequences from what the reference video shows in the director plan."
+  ],
+  "rubric_id": "RB11",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP33",
+  "title": "Block grounding and persistent fallen distribution",
+  "dimension": "Ground support and settled layout",
+  "criterion": "At grounded states, person blocks meet their supporting surfaces without hovering or penetrating them. During the principal's low scramble, retain an upright ground-supported block and disclose anatomical support and low-body occupancy as semantic-only performance or representation limits. Fallen mourner blocks accumulate across the foreground and right side through whole-block tipping. The crossing runner reaches a supported lower-left grounded endpoint by the next wide state, and fallen blocks persist behind the principal's final movements.",
+  "time_scope": "Grounded states throughout; especially the low scramble at approximately 22.67–28.33 s and falling and settled states through approximately 45.37 s",
+  "query_quotes": [
+   "the same block may be rigidly tipped over as a whole to lie flat on the ground or a support surface",
+   "without penetrating the ground",
+   "crouching, sitting, kneeling, and bending forward still retain an upright body and must be recorded in `REPRESENTATION_LIMITS`.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB16",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP47",
+  "title": "Intact fixed-shape animated blocks",
+  "dimension": "Rigid-block integrity",
+  "criterion": "Each person remains one closed, intact block with fixed mesh, dimensions, and shape. Animated person and prop blocks must not develop unintended gaps, detached or duplicate fragments, spikes, stretching, or bridges between separate entities. The officiant's turn and forward fall move the same whole block without deformation or collapse.",
+  "time_scope": "Throughout the animation, including opening prop actions, casket approach, crowd reactions, falls, the later principal route, and the officiant's forward fall",
+  "query_quotes": [
+   "For each complete person requiring a visible placeholder, use only one closed, broad, blunt solid with unequal width and depth and different front and rear bevels, with local -Y as forward.",
+   "Fix the mesh and dimensions at creation and apply scale. Maintain scale=(1,1,1) throughout the video.",
+   "It must not stretch, compress, fold, change shape, or have cyclic gait/breathing jitter added",
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP50",
+  "title": "Stable block shading and plain surfaces",
+  "dimension": "Rendering stability and spatial readability",
+  "criterion": "Visible block shading and surface boundaries remain stable across shots, including during opening bottle handling, without abrupt changes that obscure entity continuity. Ground contact and front-to-back occlusion remain readable. Do not add rendered words, labels, decorative surface subdivisions, or cemetery marking carriers solely for lettering.",
+  "time_scope": "Throughout all shots, including the opening bottle action",
+  "query_quotes": [
+   "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layering",
+   "No text, ID, arrows, trajectories, coordinates, grid lines, or debugging UI may appear in the image.",
+   "Do not build components that have none of the above functions and only provide material detail or decorative segmentation."
+  ],
+  "rubric_id": "RB20",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "H01",
+  "title": "Noninterpenetrating independent person blocks",
+  "dimension": "Interpersonal collision integrity",
+  "criterion": "Independently represented person blocks may touch or occlude one another, but their solid interiors must not visibly merge or pass through one another. Preserve this clearance during the armed-woman close-up and when the hat-carrying mourner crosses in front of the principal block.",
+  "time_scope": "Visible overlaps between people throughout, especially the armed-woman close-up at 18.13–21.53 s and the foreground crossing at approximately 27.20–30.60 s",
+  "query_quotes": [
+   "Use one main body for each independent person.",
+   "Before creation, check the space available to accommodate that identity throughout the video.",
+   "For every key event, specify: participants and objects → preconditions → reachable positions/support or contact conditions → initiator and sequence → necessary transition → resulting state → hold window."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "H02",
+  "title": "Person-block clearance from retained tree occluders",
+  "dimension": "Block-environment collision integrity",
+  "criterion": "Person blocks standing or moving beside a retained solid tree-trunk occluder remain outside its solid volume without visible penetration. Apply this check only to functional occluders retained at L1; do not add individual background trunks or fine tree structure for the test.",
+  "time_scope": "Whenever people pass or stand beside retained tree occluders, especially the wide scramble around 32.51 s",
+  "query_quotes": [
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "Before creation, check the space available to accommodate that identity throughout the video.",
+   "For every key event, specify: participants and objects → preconditions → reachable positions/support or contact conditions → initiator and sequence → necessary transition → resulting state → hold window."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": true
+ }
+]

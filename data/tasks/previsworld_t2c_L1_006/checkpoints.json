@@ -1,0 +1,621 @@
+[
+  {
+    "id": "CP05",
+    "title": "Skating pair’s opening composition and lift-following camera",
+    "criterion": "The continuous tracking shot, during 0.000–6.000 s, shows both skating-partner proxy bodies at roughly one-half to two-thirds of frame height. the continuous camera, during 6.370–9.000 s from departure around 6.370–6.430 s through the standing-height phase at 7.067–7.500 s, follows the smaller partner’s actual upward trajectory. The camera, around 8.800 s within 6.370–9.000 s, pulls back from the preceding tighter view.",
+    "dimension": "Tracked shot and visible scope",
+    "time_scope": "0.000–6.000 s: Opening composition. 6.370–9.000 s: Lift-following and pullback. 6.370–6.430 s: Departure around this interval, beginning lift-following. 7.067–7.500 s: Standing-height phase through which lift-following continues. Around 8.800 s: Pullback and restoration of the taller proxy’s lower region, compared with the preceding tighter view. Continuous camera tracking applies to both main intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.245,
+          "end": 6.555,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约6.370–6.430秒较小代理体实际离冰起升前后及镜头开始跟随的短边界。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 6.942,
+          "end": 7.192,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约7.067秒站立高度阶段上升前后镜头对较小代理体实际上升的跟随；不检查无几何的腿部、靴子或冰刀裁切。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.675,
+          "end": 8.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约8.800秒从较紧构图拉远的短边界及代理体构图前后变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        6.0,
+        6.37,
+        9.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person is one fixed headless, limbless body with unequal width and depth and front-back asymmetry, with location/yaw only; H01 is taller and broad-shouldered, H02 is smaller and slender. Use the source-permitted scale choice: H01 is 1.8m tall, and H02's height is 0.85 of that; the implementation width/depth starting values are 0.48/0.34 and 0.39/0.27m respectively, frozen after creation. No armature, hands/feet, skates, blade holders, skirt panels, thin mesh, hair, or hidden control human body; do not scale, topple, compress, or lay H02 flat as a board to simulate the lift pose.",
+      "One continuous moving shot, with no hard cuts, inserts, or repeats; a slightly elevated chest-to-waist-level camera looking slightly downward, with a rinkside medium-telephoto feel. Continuous lateral tracking with appropriate changes in pitch/shot size; at 0–6 seconds the two full bodies occupy about 1/2–2/3 of frame height; during the lift the camera follows the female partner as she rises, and at 7.07–8.77 seconds the bottom edge crops off H01's skates and even lower legs; at 8.8 seconds the camera pulls back and both feet re-enter, at 10 seconds the group is smaller, at 11–15 seconds it follows closer. Skates/legs lack geometry, so partial cropping cannot be marked as observation-passed; camera viewpoint changes are kept separate from the actual skating displacement, with no teleporting to chase the center.",
+      "S01 and B01 provide a real gliding surface and rinkside reference; the ice surface is large enough to accommodate long arcing travel, and the gliding must not be reduced to an in-place spin. The two people's independent trajectories are choreographed together; H02 rises off the ice as a whole starting at about 6.37–6.43 seconds and stays high until 15 seconds; H01 continues traveling, and the rise at 7.07–7.5 brings the macroscopic change of a higher occupied position. This represents only identity height/relative relationship; contact between the bottom face of the fixed body and the top of the H01 body must not be treated as a hand supporting the hip. If the fixed bodies are incompatible with the real close distance/frame occupancy/clearance, keep the original camera position and report fail/unobservable with diagnostics; do not move the people apart or add supports as embellishment.",
+      "**Geometry execution:** H02 follows a controlled overall rising trajectory beside H01 from the chest-shoulder region to above the head; H01 continues gliding and does not take the standing-height position early; no ropes/platforms.",
+      "**Geometry execution:** During 7.07–7.5, the overall height relationship of H01 rising carries H02 further upward, but the fixed bodies do not lengthen; the camera rises, and the lower edge begins to crop the H01 region.",
+      "**Geometry execution:** The two continue along a long arc to the right, H01's orientation tending toward frontal and H02's high position maintained; the camera goes from cropping the feet at 7.5–8.77 to pulling out at 8.8, without shrinking the figures to accommodate it."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "Skating pair’s low early position",
+    "criterion": "Both fixed partner bodies, during 0.000–6.430 s up to the smaller proxy’s departure around 6.370–6.430 s, remain low along the ice.",
+    "dimension": "Ice contact and early gliding support",
+    "time_scope": "0.000–6.430 s: Both partner bodies remain low along the ice up to the smaller proxy’s departure around 6.370–6.430 s. 6.370–6.430 s: Departure around this interval marks the end of the pre-departure low-position requirement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.93,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.133,
+          "end": 6.555,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查最后准备阶段至约6.370–6.430秒较小代理体实际离冰前后的低位滑行连续性与适用终点；只看固定代理体位置和行进，不检查膝、冰刀或掌部接触。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        6.43
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person is one fixed headless, limbless body with unequal width and depth and front-back asymmetry, with location/yaw only; H01 is taller and broad-shouldered, H02 is smaller and slender. Use the source-permitted scale choice: H01 is 1.8m tall, and H02's height is 0.85 of that; the implementation width/depth starting values are 0.48/0.34 and 0.39/0.27m respectively, frozen after creation. No armature, hands/feet, skates, blade holders, skirt panels, thin mesh, hair, or hidden control human body; do not scale, topple, compress, or lay H02 flat as a board to simulate the lift pose.",
+      "S01 and B01 provide a real gliding surface and rinkside reference; the ice surface is large enough to accommodate long arcing travel, and the gliding must not be reduced to an in-place spin. The two people's independent trajectories are choreographed together; H02 rises off the ice as a whole starting at about 6.37–6.43 seconds and stays high until 15 seconds; H01 continues traveling, and the rise at 7.07–7.5 brings the macroscopic change of a higher occupied position. This represents only identity height/relative relationship; contact between the bottom face of the fixed body and the top of the H01 body must not be treated as a hand supporting the hip. If the fixed bodies are incompatible with the real close distance/frame occupancy/clearance, keep the original camera position and report fail/unobservable with diagnostics; do not move the people apart or add supports as embellishment.",
+      "Both skaters are already gliding in the first frame, with H01 to the left-rear of H02 and H02 at the front-right; initially the group travels overall along the rink barrier toward screen right. At 0.8–2.3 seconds, H02 passes from the right side, through close-body occlusion by H01, to the left side; at about 3–5 seconds they turn along an arc toward the vicinity of the camera, with H02 in front with back to the camera and H01 behind, facing her. At 6 seconds travel continues during the low-posture lift entry, after which the whole group moves toward screen right and farther away; at 8–10 seconds the facing goes from right profile through frontal and left profile to back view, at 10–11.3 seconds the back-facing orientation is stable, after 11.4 there are two main rotations in the same direction, and then they continue gliding toward screen left. Rink coordinates/radius are not given; design a smooth long arc according to these view anchors and record the implementation choices, without adding abrupt stops.",
+      "**Geometric execution:** The two are already gliding toward the right-front direction; H01 at left-rear and H02 at right-front gradually separate from close range; location is continuous, and around 0.3 the semantic distance of a low-hand lead is formed, with no new running start.",
+      "**Geometric execution:** Travel smoothly along the same arc, keeping the two partners' relative spacing; the small foot return and high arm are semantic, with no whole-body jump/periodic bobbing.",
+      "**Geometry execution:** Continue turning along the same arc toward a spot near the camera, H02 with back to the camera and H01 facing the camera; the body's lean toward the inside of the arc is semantic only, and roll is forbidden.",
+      "**Geometry execution:** The two continue moving toward the near side of the camera and screen right, gradually approaching the positional relationship for the lift entry; the low outward legs on the left and right must not be replaced by splitting blocks apart or pulling the bodies apart."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "Skating pair’s already-gliding opening positions",
+    "criterion": "The taller partner is behind and screen-left of the smaller partner.",
+    "dimension": "Close opening and hand guidance",
+    "time_scope": "0.000–0.000 s: Already-gliding starting positions in the start frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person is one fixed headless, limbless body with unequal width and depth and front-back asymmetry, with location/yaw only; H01 is taller and broad-shouldered, H02 is smaller and slender. Use the source-permitted scale choice: H01 is 1.8m tall, and H02's height is 0.85 of that; the implementation width/depth starting values are 0.48/0.34 and 0.39/0.27m respectively, frozen after creation. No armature, hands/feet, skates, blade holders, skirt panels, thin mesh, hair, or hidden control human body; do not scale, topple, compress, or lay H02 flat as a board to simulate the lift pose.",
+      "Both skaters are already gliding in the first frame, with H01 to the left-rear of H02 and H02 at the front-right; initially the group travels overall along the rink barrier toward screen right. At 0.8–2.3 seconds, H02 passes from the right side, through close-body occlusion by H01, to the left side; at about 3–5 seconds they turn along an arc toward the vicinity of the camera, with H02 in front with back to the camera and H01 behind, facing her. At 6 seconds travel continues during the low-posture lift entry, after which the whole group moves toward screen right and farther away; at 8–10 seconds the facing goes from right profile through frontal and left profile to back view, at 10–11.3 seconds the back-facing orientation is stable, after 11.4 there are two main rotations in the same direction, and then they continue gliding toward screen left. Rink coordinates/radius are not given; design a smooth long arc according to these view anchors and record the implementation choices, without adding abrupt stops.",
+      "**Geometric execution:** The two are already gliding toward the right-front direction; H01 at left-rear and H02 at right-front gradually separate from close range; location is continuous, and around 0.3 the semantic distance of a low-hand lead is formed, with no new running start.",
+      "At the start frame the two are already gliding, not starting from standstill. H01 is at H02's left rear, chest/back in three-quarter profile, knees and hips bent, the two skates very close; H02 is at his right front, torso leaning diagonally toward H01, left elbow bent, left hand near his left forearm/elbow side, right arm also starting from a low position near the chest. The interior of the contact is hidden by the arms at the start frame; fill it in following the left-hand connection that appears subsequently, without making a palm penetrate the upper arm."
+    ],
+    "query_ref": "frozen_query.md",
+    "scope_revision": {
+      "revision": "query_scope_apply_20261027",
+      "finding_ids": [
+        "F333"
+      ]
+    },
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "Skating pair’s initial guide spacing",
+    "criterion": "The two partner bodies, during 0.000–0.300 s within 0.000–0.800 s, draw apart from their close starting spacing to the initial guide separation, reaching the initial separation around 0.300 s, with continuous spacing into 0.300–0.800 s.",
+    "dimension": "Close opening and hand guidance",
+    "time_scope": "0.000–0.800 s: Initial guide opening and subsequent continuous spacing. 0.000–0.300 s: Initial guide opening, reaching the initial separation around 0.300 s. 0.300–0.800 s: Continuous spacing after the initial guide opening.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.175,
+          "end": 0.425,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约0.300秒两固定代理体由贴近起始间距拉开至初始引导分离间距的短事件，比较建立前后的身体间距；不检查掌部连接或腕部姿态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person is one fixed headless, limbless body with unequal width and depth and front-back asymmetry, with location/yaw only; H01 is taller and broad-shouldered, H02 is smaller and slender. Use the source-permitted scale choice: H01 is 1.8m tall, and H02's height is 0.85 of that; the implementation width/depth starting values are 0.48/0.34 and 0.39/0.27m respectively, frozen after creation. No armature, hands/feet, skates, blade holders, skirt panels, thin mesh, hair, or hidden control human body; do not scale, topple, compress, or lay H02 flat as a board to simulate the lift pose.",
+      "**Geometric execution:** The two are already gliding toward the right-front direction; H01 at left-rear and H02 at right-front gradually separate from close range; location is continuous, and around 0.3 the semantic distance of a low-hand lead is formed, with no new running start.",
+      "H01's left blade carries the main glide, while the right blade makes a short push behind and then unweights; the pelvis moves toward the right-front along the path and rises slightly, the shoulders and chest gradually turning toward H02. H02's left blade glides under the body, and the right skate draws lightly from the near-together position toward the vicinity of the left ankle, without raising the knee; both extend from a slight knee bend. By about 0.3 seconds, H01's left hand and H02's left hand connect at waist to lower-chest height and pull apart to a gap of about half an arm to one arm; H01's right arm bends at the elbow and sweeps up toward the front of the chest and the side of the face, H02's right arm opens toward the upper right, head turning toward H01. The skirt hem begins to flip toward the rear of the glide.",
+      "**Geometric execution:** Travel smoothly along the same arc, keeping the two partners' relative spacing; the small foot return and high arm are semantic, with no whole-body jump/periodic bobbing."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "Female skating partner’s near-side passage and continuous identity",
+    "criterion": "The smaller partner body travels from the taller partner’s screen-right across his projected near/front side and re-emerges screen-left. Through that near-side passage, the smaller partner’s identity and screen-position path remain continuous.",
+    "dimension": "Long extensions and female passage",
+    "time_scope": "0.800–2.300 s: Early near/front passage and left-side re-emergence, with location, yaw and identity continuity across close-body occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.3,
+          "end": 2.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.1,
+          "end": 2.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短暂的遮挡退出及左侧重新显露边界，核对身份、位置路径连续和面向伙伴。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.8,
+        2.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person is one fixed headless, limbless body with unequal width and depth and front-back asymmetry, with location/yaw only; H01 is taller and broad-shouldered, H02 is smaller and slender. Use the source-permitted scale choice: H01 is 1.8m tall, and H02's height is 0.85 of that; the implementation width/depth starting values are 0.48/0.34 and 0.39/0.27m respectively, frozen after creation. No armature, hands/feet, skates, blade holders, skirt panels, thin mesh, hair, or hidden control human body; do not scale, topple, compress, or lay H02 flat as a board to simulate the lift pose.",
+      "Both skaters are already gliding in the first frame, with H01 to the left-rear of H02 and H02 at the front-right; initially the group travels overall along the rink barrier toward screen right. At 0.8–2.3 seconds, H02 passes from the right side, through close-body occlusion by H01, to the left side; at about 3–5 seconds they turn along an arc toward the vicinity of the camera, with H02 in front with back to the camera and H01 behind, facing her. At 6 seconds travel continues during the low-posture lift entry, after which the whole group moves toward screen right and farther away; at 8–10 seconds the facing goes from right profile through frontal and left profile to back view, at 10–11.3 seconds the back-facing orientation is stable, after 11.4 there are two main rotations in the same direction, and then they continue gliding toward screen left. Rink coordinates/radius are not given; design a smooth long arc according to these view anchors and record the implementation choices, without adding abrupt stops.",
+      "**Geometric execution:** H01 continues toward screen right and turns his back, H02 approaches and turns her chest, keeping the real occlusion trend; do not use the leg back extension to speed up the root path.",
+      "**Geometric execution:** H02 actually passes through the projected overlap zone on H01's near side from screen right to screen left and is revealed at 2.1–2.3, with continuous identity; the hand-hold side change happens only semantically within the close-body window, with no added new turn."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "Skating pair’s coordinated standing-phase carried ascent",
+    "criterion": "During the standing phase, the taller partner’s overall height relation rises gradually with the carried group. In that same standing phase, the smaller partner’s continued upward trajectory follows the taller partner’s rise as one carried ascent. Both fixed proxy shapes retain their creation-time dimensions; anatomical kneeling and standing pose are semantic only.",
+    "dimension": "Prepared departure and knee-first lift",
+    "time_scope": "7.067–7.500 s: Standing-height phase of the coordinated carried ascent.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.567,
+          "end": 8.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.067,
+          "end": 7.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查不足半秒的共同承载上升，比较较高伙伴渐进上升与较小伙伴随之继续上行的连续关系。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.067,
+        7.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person is one fixed headless, limbless body with unequal width and depth and front-back asymmetry, with location/yaw only; H01 is taller and broad-shouldered, H02 is smaller and slender. Use the source-permitted scale choice: H01 is 1.8m tall, and H02's height is 0.85 of that; the implementation width/depth starting values are 0.48/0.34 and 0.39/0.27m respectively, frozen after creation. No armature, hands/feet, skates, blade holders, skirt panels, thin mesh, hair, or hidden control human body; do not scale, topple, compress, or lay H02 flat as a board to simulate the lift pose.",
+      "S01 and B01 provide a real gliding surface and rinkside reference; the ice surface is large enough to accommodate long arcing travel, and the gliding must not be reduced to an in-place spin. The two people's independent trajectories are choreographed together; H02 rises off the ice as a whole starting at about 6.37–6.43 seconds and stays high until 15 seconds; H01 continues traveling, and the rise at 7.07–7.5 brings the macroscopic change of a higher occupied position. This represents only identity height/relative relationship; contact between the bottom face of the fixed body and the top of the H01 body must not be treated as a hand supporting the hip. If the fixed bodies are incompatible with the real close distance/frame occupancy/clearance, keep the original camera position and report fail/unobservable with diagnostics; do not move the people apart or add supports as embellishment.",
+      "**Geometry execution:** During 7.07–7.5, the overall height relationship of H01 rising carries H02 further upward, but the fixed bodies do not lengthen; the camera rises, and the lower edge begins to crop the H01 region."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Male skating partner’s carry-facing landmarks",
+    "criterion": "The taller partner body, around 8.000–10.000 s within 8.000–11.367 s, passes through screen-right profile, frontal, screen-left profile and back, then around 10.000–11.367 s holds the back-facing glide. During the two main late carry revolutions around 11.400–13.900 s, the taller partner traverses own-left side, front, opposite side and back facing landmarks. During the final glide around 14.100–15.000 s, the taller partner body progresses from back-facing toward a screen-left side-back view.",
+    "dimension": "Facing path and gross turn rhythm",
+    "time_scope": "8.000–11.367 s: Carry-facing arc followed by settled back-facing glide. 8.000–10.000 s: Carry-facing arc from screen-right profile through frontal and screen-left profile to back. 10.000–11.367 s: Settled back-facing glide. 11.400–13.900 s: Ordered facing landmarks across the two main late revolutions; the own-left side, front, opposite side and back sequence applies within each revolution. 14.100–15.000 s: Final back-to-screen-left-side-back progression.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.5,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.5,
+          "end": 12.57,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第一圈短暂背向里程碑，保持自身左侧—正面—相反侧—背面的完整朝向顺序。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.5,
+          "end": 13.63,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第二圈短暂相反侧至背面开始的朝向里程碑，仅检查固定身体yaw。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.0,
+        11.367,
+        11.4,
+        13.9,
+        14.1,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person is one fixed headless, limbless body with unequal width and depth and front-back asymmetry, with location/yaw only; H01 is taller and broad-shouldered, H02 is smaller and slender. Use the source-permitted scale choice: H01 is 1.8m tall, and H02's height is 0.85 of that; the implementation width/depth starting values are 0.48/0.34 and 0.39/0.27m respectively, frozen after creation. No armature, hands/feet, skates, blade holders, skirt panels, thin mesh, hair, or hidden control human body; do not scale, topple, compress, or lay H02 flat as a board to simulate the lift pose.",
+      "From 8–10 seconds, the actual overall yaw goes in sequence from side, to front, to the other side, to back; from 11.4 to about 13.9 seconds, the two main revolutions in the same direction, toward the body's own left, retain their cumulative angle; do not normalize the angle into zero rotation, and do not replace forward travel with in-place spinning. H02 keeps identity and relative orientation along with the carry; its horizontal-body/bent-right-leg pose must not be implemented with pitch/roll.",
+      "Both skaters are already gliding in the first frame, with H01 to the left-rear of H02 and H02 at the front-right; initially the group travels overall along the rink barrier toward screen right. At 0.8–2.3 seconds, H02 passes from the right side, through close-body occlusion by H01, to the left side; at about 3–5 seconds they turn along an arc toward the vicinity of the camera, with H02 in front with back to the camera and H01 behind, facing her. At 6 seconds travel continues during the low-posture lift entry, after which the whole group moves toward screen right and farther away; at 8–10 seconds the facing goes from right profile through frontal and left profile to back view, at 10–11.3 seconds the back-facing orientation is stable, after 11.4 there are two main rotations in the same direction, and then they continue gliding toward screen left. Rink coordinates/radius are not given; design a smooth long arc according to these view anchors and record the implementation choices, without adding abrupt stops.",
+      "**Geometry execution:** The two continue along a long arc to the right, H01's orientation tending toward frontal and H02's high position maintained; the camera goes from cropping the feet at 7.5–8.77 to pulling out at 8.8, without shrinking the figures to accommodate it.",
+      "**Geometric execution:** The group's actual yaw goes from a fairly frontal view to the screen-left side profile and then continues traveling; H02's relative pose direction rotates together with the group; do not use scaling to represent the foreshortening of the leg projection.",
+      "**Geometric execution:** Continue until the back faces the camera; after 9.9 the yaw slows but the glide does not stop; H02's height/supported position is maintained; the lowering of 9.95's high right leg is pose semantics only.",
+      "**Geometric execution:** The two keep facing away, keep the lift height, and keep traveling; H02's change from A to B is semantic only; never flip the entire body block horizontal or suddenly swap proxies.",
+      "**Geometric execution:** Glide stably, facing away, along a long arc toward the farther distance, with no periodic up-and-down bouncing; the release preparation at 11.1–11.367 is semantic only, and the support height is uninterrupted.",
+      "**Geometric execution:** Actually complete the first revolution of the carry: about 11.8 left side, 12.0 front, 12.3 right side, 12.5–12.57 back, with continuous cumulative yaw and the root moving along the ice surface; the skate-holding C is semantic.",
+      "**Geometric execution:** A slightly slower second revolution in the same direction: 12.8–13.0 left side, 13.2–13.3 front, 13.5–13.63 right side/back beginning, continuing the long-arc position; do not copy the first revolution at uniform speed.",
+      "**Geometric execution:** At about 13.9, facing away, complete the main rotation of the second revolution, decelerating noticeably but without stopping; the re-clasp at 13.85–14.1 is semantic and is not re-catching a falling person; H02's height is continuous.",
+      "**Geometric execution:** Continue gliding toward screen left, with the back view gradually turning into a side-back view; the semantics of the low right push at 14.5–14.7 followed by drawing in at 14.9–15 are retained; the high position does not drop, there is no ice contact, and there is no complete finish.",
+      "The ring-shaped relationship of the two partners' high clasped left hand–right hand is maintained; H01's right hand continues supporting the hip, and H02's left palm still rests on the right shoulder. H01 slowly turns from the back to a side-back direction toward screen left; the left knee deepens again, the left blade glides out in the direction of travel, and the right leg extends backward for one low push; at about 14.5–14.7 seconds the right skate is fairly far behind and the right knee fairly extended; then the right skate draws back along a low arc, and by about 14.9–15 seconds the two blades continue gliding fairly close together. Under the lift, the chest stays vertical to slightly forward-leaning, and the pelvis travels steadily to the left, with no sudden squatting drop added."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "Skating pair’s two same-direction revolutions and slowing rhythm",
+    "criterion": "The pair, during 11.367–15.000 s, completes two main revolutions in the same direction; the first (around 11.400–12.570 s) runs without held pauses at face/profile landmarks. The second main revolution (around 12.570–13.900 s) lasts longer and is slightly slower than the first, followed by visibly reduced whole orientation change from about 13.900 s through the final frame and T=15.000 s continuation anchor, relative to the main revolutions, toward the ending.",
+    "dimension": "Facing path and gross turn rhythm",
+    "time_scope": "11.367–15.000 s: Two main same-direction revolutions and slowing exit. 11.400–12.570 s: First main revolution around this interval, without held pauses at face/profile landmarks. 12.570–13.900 s: Second main revolution around this interval, longer and slightly slower than the first. From about 13.900 s through the final frame and T=15.000 s continuation anchor: Slowing exit with reduced orientation change relative to the main revolutions. The same turning direction applies to both main revolutions.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.867,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.367,
+          "end": 14.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两圈快速连续转向及第二圈完成、减速起始，以24fps检查相邻朝向、正侧背地标不停顿、同向累计转角及首圈与较慢第二圈的节奏比较。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.367,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person is one fixed headless, limbless body with unequal width and depth and front-back asymmetry, with location/yaw only; H01 is taller and broad-shouldered, H02 is smaller and slender. Use the source-permitted scale choice: H01 is 1.8m tall, and H02's height is 0.85 of that; the implementation width/depth starting values are 0.48/0.34 and 0.39/0.27m respectively, frozen after creation. No armature, hands/feet, skates, blade holders, skirt panels, thin mesh, hair, or hidden control human body; do not scale, topple, compress, or lay H02 flat as a board to simulate the lift pose.",
+      "From 8–10 seconds, the actual overall yaw goes in sequence from side, to front, to the other side, to back; from 11.4 to about 13.9 seconds, the two main revolutions in the same direction, toward the body's own left, retain their cumulative angle; do not normalize the angle into zero rotation, and do not replace forward travel with in-place spinning. H02 keeps identity and relative orientation along with the carry; its horizontal-body/bent-right-leg pose must not be implemented with pitch/roll.",
+      "**Geometric execution:** Starting at about 11.4, a continuous whole-group yaw toward their own left, from facing away to the left side; H02 remains high and supported. After H01's left hand is released, the right hand finding the right skate is semantic; no free flight is set up.",
+      "**Geometric execution:** Actually complete the first revolution of the carry: about 11.8 left side, 12.0 front, 12.3 right side, 12.5–12.57 back, with continuous cumulative yaw and the root moving along the ice surface; the skate-holding C is semantic.",
+      "The turning speed first increases and then steadies; the first revolution takes about 1.2 seconds, with no stop at each of the front, side, and back. The short hair and skirt panels lag behind the turn of the chest, and the physical orientation of the blade edges and blade holders changes continuously.",
+      "**Geometric execution:** A slightly slower second revolution in the same direction: 12.8–13.0 left side, 13.2–13.3 front, 13.5–13.63 right side/back beginning, continuing the long-arc position; do not copy the first revolution at uniform speed.",
+      "**Geometric execution:** At about 13.9, facing away, complete the main rotation of the second revolution, decelerating noticeably but without stopping; the re-clasp at 13.85–14.1 is semantic and is not re-catching a falling person; H02's height is continuous.",
+      "**Geometric execution:** Continue gliding toward screen left, with the back view gradually turning into a side-back view; the semantics of the low right push at 14.5–14.7 followed by drawing in at 14.9–15 are retained; the high position does not drop, there is no ice contact, and there is no complete finish."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Female skating partner’s overall heading continuity during carry turns",
+    "criterion": "The smaller partner body’s overall heading follows connected transitions across adjacent frames throughout 11.100–15.000 s, including around 11.400–13.900 s.",
+    "dimension": "Character and attached-layer time transitions",
+    "time_scope": "11.100–15.000 s: Connected heading during late overhead carry, including the two main turns and the slowing exit to the T=15.000 s continuation anchor. 11.400–13.900 s: Two main turns with the same connected-heading requirement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.6,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.1,
+          "end": 15.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验11.100–15.000 s较小伙伴整体朝向的相邻源帧连接，覆盖转向前稳定朝向、两圈累计转向、减速滑出及T=15.000 s边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.1,
+        11.4,
+        13.9,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person is one fixed headless, limbless body with unequal width and depth and front-back asymmetry, with location/yaw only; H01 is taller and broad-shouldered, H02 is smaller and slender. Use the source-permitted scale choice: H01 is 1.8m tall, and H02's height is 0.85 of that; the implementation width/depth starting values are 0.48/0.34 and 0.39/0.27m respectively, frozen after creation. No armature, hands/feet, skates, blade holders, skirt panels, thin mesh, hair, or hidden control human body; do not scale, topple, compress, or lay H02 flat as a board to simulate the lift pose.",
+      "From 8–10 seconds, the actual overall yaw goes in sequence from side, to front, to the other side, to back; from 11.4 to about 13.9 seconds, the two main revolutions in the same direction, toward the body's own left, retain their cumulative angle; do not normalize the angle into zero rotation, and do not replace forward travel with in-place spinning. H02 keeps identity and relative orientation along with the carry; its horizontal-body/bent-right-leg pose must not be implemented with pitch/roll.",
+      "**Geometric execution:** The group's actual yaw goes from a fairly frontal view to the screen-left side profile and then continues traveling; H02's relative pose direction rotates together with the group; do not use scaling to represent the foreshortening of the leg projection.",
+      "**Geometric execution:** Starting at about 11.4, a continuous whole-group yaw toward their own left, from facing away to the left side; H02 remains high and supported. After H01's left hand is released, the right hand finding the right skate is semantic; no free flight is set up.",
+      "**Geometric execution:** Actually complete the first revolution of the carry: about 11.8 left side, 12.0 front, 12.3 right side, 12.5–12.57 back, with continuous cumulative yaw and the root moving along the ice surface; the skate-holding C is semantic.",
+      "**Geometric execution:** A slightly slower second revolution in the same direction: 12.8–13.0 left side, 13.2–13.3 front, 13.5–13.63 right side/back beginning, continuing the long-arc position; do not copy the first revolution at uniform speed.",
+      "Distinguish passing points from arrival/waiting/reversal points: passing points share continuous tangential velocity, while arrival points ease according to the beat. Controlled Bezier/Hermite and other continuous curves may be used, but do not apply an independent zero-end-velocity smoothstep to each adjacent pair of points; build a coherent trajectory first and then bake it, and do not substitute added frames, added keyframes, or global filtering for choreography. Rigid-body avoidance paths retain their intermediate arcs and front/back depth. Full-turn yaw keeps its cumulative angle and reverse rotation keeps its real reversal; do not let shortest-path or normalization alter the action; human hand and foot detours remain semantic, not proxy appendages."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP46",
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "Skating pair’s continuous high carried trajectory and unfinished ending",
+    "criterion": "Her body follows a continuous controlled carried ascent beginning around 6.370–6.430 s and subsequent high trajectory within 6.370–15.000 s relative to the taller partner. The smaller partner, following the carried ascent within 6.370–15.000 s, remains in the high carried position and the lift remains in progress.",
+    "dimension": "Late low steps and sustained unfinished carry",
+    "time_scope": "6.370–15.000 s: Carried ascent followed by a continuous high trajectory through the carry, pose-change and hand-change semantic windows to the final sampled frame and T=15.000 s continuation anchor, with the high carry still in progress. 6.370–6.430 s: Carried ascent begins around this interval; the subsequent high trajectory remains within the enclosing 6.370–15.000 s interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.87,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.37,
+          "end": 6.767,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查6.370–6.430秒整体离冰起升边界及6.400–6.767秒短促受控升高，相邻帧仅判断较小身体相对较大身体的整体位置与高度连续性。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.067,
+          "end": 7.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查站起阶段带来的短时整体占据位置继续升高，仅比较两身体的宏观高度关系及连续上升。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.275,
+          "end": 11.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查11.400秒伙伴握持释放语义边界前后的高位轨迹连续性，不检查手臂或接触几何。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.5,
+          "end": 13.63,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查释放靴的短语义窗口内较小身体仍保持连续高位轨迹，不检查靴、手指或腿部细节。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.85,
+          "end": 14.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查重新握持语义窗口前后的高位连续性，不能出现降落后重新接起的整体位置变化；不检查握持接触几何。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.37,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person is one fixed headless, limbless body with unequal width and depth and front-back asymmetry, with location/yaw only; H01 is taller and broad-shouldered, H02 is smaller and slender. Use the source-permitted scale choice: H01 is 1.8m tall, and H02's height is 0.85 of that; the implementation width/depth starting values are 0.48/0.34 and 0.39/0.27m respectively, frozen after creation. No armature, hands/feet, skates, blade holders, skirt panels, thin mesh, hair, or hidden control human body; do not scale, topple, compress, or lay H02 flat as a board to simulate the lift pose.",
+      "S01 and B01 provide a real gliding surface and rinkside reference; the ice surface is large enough to accommodate long arcing travel, and the gliding must not be reduced to an in-place spin. The two people's independent trajectories are choreographed together; H02 rises off the ice as a whole starting at about 6.37–6.43 seconds and stays high until 15 seconds; H01 continues traveling, and the rise at 7.07–7.5 brings the macroscopic change of a higher occupied position. This represents only identity height/relative relationship; contact between the bottom face of the fixed body and the top of the H01 body must not be treated as a hand supporting the hip. If the fixed bodies are incompatible with the real close distance/frame occupancy/clearance, keep the original camera position and report fail/unobservable with diagnostics; do not move the people apart or add supports as embellishment.",
+      "**Geometry execution:** H01 is still traveling; the causal semantics of 6.133's right knee touching the ice before H02 leaves the ice are preserved; H02 begins its actual location rise off the ice at about 6.37–6.43; the absence of the supporting palm/hand-on-shoulder contact is disclosed.",
+      "**Geometry execution:** H02 follows a controlled overall rising trajectory beside H01 from the chest-shoulder region to above the head; H01 continues gliding and does not take the standing-height position early; no ropes/platforms.",
+      "**Geometry execution:** During 7.07–7.5, the overall height relationship of H01 rising carries H02 further upward, but the fixed bodies do not lengthen; the camera rises, and the lower edge begins to crop the H01 region.",
+      "**Geometric execution:** The two keep facing away, keep the lift height, and keep traveling; H02's change from A to B is semantic only; never flip the entire body block horizontal or suddenly swap proxies.",
+      "**Geometric execution:** Glide stably, facing away, along a long arc toward the farther distance, with no periodic up-and-down bouncing; the release preparation at 11.1–11.367 is semantic only, and the support height is uninterrupted.",
+      "**Geometric execution:** At about 13.9, facing away, complete the main rotation of the second revolution, decelerating noticeably but without stopping; the re-clasp at 13.85–14.1 is semantic and is not re-catching a falling person; H02's height is continuous.",
+      "Content duration T=15 seconds. The original video track is 30/1 fps with 450 frames; the first-frame time is 0, and the last source frame starts at 449/30 seconds. Official N=max(1,round(T×24))=360 frames, range 1–360, with time zero corresponding to frame 1; frame f takes the original action time (f−1)/24 seconds. The final-render duration is N/24=15 seconds, with a duration quantization difference from T of 0 seconds; the official last frame starts at 359/24 seconds, i.e. 14.958333… seconds, which is 1/120 seconds earlier than the start of the last source frame. T differs from the official last-frame start by 1/24 seconds; T serves only as a continuation anchor for the ending pose, no additional official sample frames are added, and the whole segment is not compressed to end at the last-frame start.",
+      "**Geometric execution:** Continue gliding toward screen left, with the back view gradually turning into a side-back view; the semantics of the low right push at 14.5–14.7 followed by drawing in at 14.9–15 are retained; the high position does not drop, there is no ice contact, and there is no complete finish.",
+      "H02 remains in B throughout: the torso lies horizontal and slightly face-down, the left leg is long and straight, extending opposite the head, and the right knee is highly bent with the right skate still above the upper back; the right hand clasps H01's left hand, and the left palm rests on the shoulder. The head is slightly downward and outward, the ends of the hair trail out behind in the direction of travel, and the skirt panels gradually settle back against the body as the turning slows, with small swings. The final frame and the T anchor retain the high lift, the two-person contacts, and the tendency to keep gliding; the female partner does not land on the ice, the male partner does not lower his arm, and there is no complete finish."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  }
+]

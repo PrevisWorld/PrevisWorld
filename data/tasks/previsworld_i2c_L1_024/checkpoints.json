@@ -1,0 +1,107 @@
+{
+  "case": "case0043",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0043_CP001",
+      "title": "Uniform neutral matte L1 surfaces",
+      "criterion": "Every visible geometric entity has an opaque, visibly untextured neutral white or light-gray matte appearance. Forest blocks, equipment, mountains, clouds, and the skier share this family; skier_orange is not orange. Slight gray-white brightness differences are allowed, while colored identities, glossy reflections, metallic appearance, translucent regions, and self-luminous highlights are absent.",
+      "time_scope": "All visible geometric surfaces throughout the video.",
+      "query_quotes": [
+        "All geometry throughout the video must use the same family of neutral white / light gray matte materials (pure plain clay model): do not use colors, texture maps, textures, text, emission, transparency, glass, or metal materials;",
+        "The entity name `skier_orange` does not impose an appearance color requirement."
+      ],
+      "rubric_id": "L1_C0043_RB001"
+    },
+    {
+      "id": "L1_C0043_CP002",
+      "title": "Continuous corresponding-side pole carrying",
+      "criterion": "The poles start and remain in corresponding left and right, slightly rearward carrying positions relative to the person. In visible projections they move continuously with that identity, preserve side assignments, and maintain carrying without pickup, set-down, swapping, detachment, falling, or sudden disappearance.",
+      "time_scope": "The continuous 0–16-second carrying window wherever projected, including any natural exit or reappearance.",
+      "query_quotes": [
+        "Both poles maintain corresponding slightly rearward positions on the person's left and right sides and a continuous carrying state.",
+        "At 0 seconds they are already in their respective corresponding-side, rearward-offset carrying states, with no added picking up or setting down.",
+        "Throughout the video, both poles move continuously with the person, their left/right assignments do not swap, and they do not suddenly detach, fall to the ground, or disappear."
+      ],
+      "rubric_id": "L1_C0043_RB002"
+    },
+    {
+      "id": "L1_C0043_CP003",
+      "title": "Observable volumetric reconstruction from the opening onward",
+      "criterion": "From the first frame onward, the key snow, forest, mountain, and cloud structures read as spatially coherent clay volumes, with thickness where naturally exposed and consistent front-to-back occlusion. Moving views exhibit coherent perspective and depth-dependent changes rather than a frozen photograph, view-locked image replacement, or flat imagery substituting for key structures. The opening uses the reference's composition and layout at the required primitive level.",
+      "time_scope": "Entire video; reference image 1 constrains only the opening at 0 seconds.",
+      "query_quotes": [
+        "Independently produce a first-person sliding scene on an alpine snow slope with real three-dimensional volume, occlusion, and near/far parallax",
+        "The first frame uses the sole input image `/workspace/reference/input.png` as the composition and layout constraint at 0 seconds and must be actually rendered from the reconstructed three-dimensional scene.",
+        "The input image is for observation and modeling only. It must not be used as the first frame, background, texture, projection, or compositing input of the final video, nor packaged into the project;"
+      ],
+      "rubric_id": "L1_C0043_RB003"
+    },
+    {
+      "id": "L1_C0043_CP004",
+      "title": "Initial right-side forest-group blocks",
+      "criterion": "At time zero, two primitive group segments occupy the higher right slope, preserving the major snow gap and separation from the central forest rather than depicting individual trees.",
+      "time_scope": "First frame at 0 seconds.",
+      "query_quotes": [
+        "two primitive group segments, consolidating similar tree groups on the higher right slope and separated by the major snow gap in the image.",
+        "The two segments are an implementation choice for image layout, not two trees. Preserve the gap containing the skier and the open snow surface that will be revealed during turns; do not reconstruct scattered trees individually."
+      ],
+      "rubric_id": "L1_C0043_RB004"
+    },
+    {
+      "id": "L1_C0043_CP005",
+      "title": "Initial skier block in the forest-side snow gap",
+      "criterion": "At time zero, the skier block is right of center in the middle distance, occupying the open snow gap beside the central forest volume rather than overlapping it or being moved to the image center for emphasis.",
+      "time_scope": "First frame at 0 seconds.",
+      "query_quotes": [
+        "The sole visible skier is `skier_orange`, located in the midground right of center at 0 seconds.",
+        "Leave the major snow gaps visible in the image between the forest groups on the right, especially the midground gap right of center where the sole visible skier is located.",
+        "Verify this against the actual input image and first-frame render, rather than enlarging the person or moving them to the center of the image to emphasize them."
+      ],
+      "rubric_id": "L1_C0043_RB005"
+    },
+    {
+      "id": "L1_C0043_CP006",
+      "title": "Initial valley, mountain layers, and cloud bands",
+      "criterion": "At time zero, the left-to-center background contains the valley and two primitive mountain depth layers, with rectangular cloud bands providing broad summit occlusion and separate local mountainside occlusion. Detailed ridges and cloud contours are not required.",
+      "time_scope": "First frame at 0 seconds.",
+      "query_quotes": [
+        "The distant valley and mountains extend from the left toward the center, forming at least two front-to-back occlusion layers. The main upper cloud band obscures part of the summits, with additional local occlusion at the mountainside. Use only primitives to express these large volumes and visible regions; do not sculpt peak ridges, snow gullies, forest/snow divisions, or cloud mass contours.",
+        "two minimal rectangular occlusion bands, respectively providing broad occlusion of the upper summits and local occlusion of the mountainside."
+      ],
+      "rubric_id": "L1_C0043_RB006"
+    },
+    {
+      "id": "L1_C0043_CP007",
+      "title": "Open spacing of right-side forest blocks",
+      "criterion": "Whenever the higher right slope is visible, its two forest-group segments preserve the major open snow gap and remain spatially distinct from the central forest rather than forming a continuous opaque wall across the gap.",
+      "time_scope": "Whenever right-side forest blocks are in view throughout the shot.",
+      "query_quotes": [
+        "two primitive group segments, consolidating similar tree groups on the higher right slope and separated by the major snow gap in the image.",
+        "Preserve the gap containing the skier and the open snow surface that will be revealed during turns; do not reconstruct scattered trees individually."
+      ],
+      "rubric_id": "L1_C0043_RB007"
+    },
+    {
+      "id": "L1_C0043_CP008",
+      "title": "Cloud-band partial occlusion of mountains",
+      "criterion": "The upper rectangular cloud band obscures part of the distant summits, while the separate local band provides mountainside occlusion with exposed mountain regions remaining readable; dispersed wisps are not required.",
+      "time_scope": "Whenever the relevant cloud-covered mountain regions are visible.",
+      "query_quotes": [
+        "The main upper cloud band obscures part of the summits, with additional local occlusion at the mountainside.",
+        "two minimal rectangular occlusion bands, respectively providing broad occlusion of the upper summits and local occlusion of the mountainside."
+      ],
+      "rubric_id": "L1_C0043_RB008"
+    },
+    {
+      "id": "L1_C0043_CP009",
+      "title": "Fourth-phase forest and slope opening",
+      "criterion": "During the second rightward traverse, nearby forest-edge segments, right-side forest blocks, and the main slope open into view through actual viewpoint-driven parallax.",
+      "time_scope": "9.6–12.8 seconds.",
+      "query_quotes": [
+        "Nearby forest-edge segments, right-side forest blocks, and the main slope open into view through real parallax;"
+      ],
+      "rubric_id": "L1_C0043_RB009"
+    }
+  ]
+}

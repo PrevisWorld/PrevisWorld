@@ -1,0 +1,102 @@
+{
+  "case": "case0077",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0077_CP001",
+      "title": "Outlet approach, clearance, and lift-away",
+      "criterion": "The outlet face end of the bag cuboid approaches from a hover before active filling, remains close to the target support surface without the cuboid penetrating the cookie or tray, and lifts away after stopping before moving to another target. Completed icing remains attached. No rendered nozzle or debug anchor substitutes for this motion.",
+      "time_scope": "Approach, dispensing, and completion of each operation",
+      "query_quotes": [
+        "Define the face center at one end of this block as a non-rendering `outlet_anchor`",
+        "Before dispensing, the bag outlet anchor continuously approaches from a hovering position",
+        "after stopping flow it lifts away by at least 0.003 m before repositioning.",
+        "Check that the entire B01 does not penetrate the cookie or tray.",
+        "do not create a conical surface, thin shell, rolled folds, bag tail, or nozzle."
+      ],
+      "rubric_id": "L1_C0077_RB001"
+    },
+    {
+      "id": "L1_C0077_CP002",
+      "title": "All-operation pre-fill tracing and local growth",
+      "criterion": "For every E01-E20 cycle, the bag boundary's outlet face-end follows the current target before and during local filling. Before growth begins, it makes an outward tracing movement around the target's outer end and returns toward the inner end, followed by a brief interval without new filling occupancy; target substrate remains exposed wherever it is not occluded. This is a check of outlet motion and delayed solid growth, not rendered thin-line icing or a certified hollow outline. Only the current first-ring cuboid or assigned merged sector then develops new visible occupancy during its filling window. Growth is gradual and local at the outlet's target, remains supported on the cookie, and stops before lift-away. The occupied region extends locally rather than merely proportionally enlarging an intact finished petal; uniform fading, remote emergence, and a full-surface covering layer do not substitute. Previously completed regions remain stable and attached, without shrinking back, sliding off the cookie, or thickening together during another region's filling.",
+      "time_scope": "Pre-fill tracing, brief unfilled interval, filling, and completion of all twenty main operations",
+      "query_quotes": [
+        "Preserve the complete sequence for each petal in event data and outlet anchor paths: first trace a closed thin-line outline, briefly leave the interior substrate exposed, then fill it.",
+        "Each operation proceeds in order through anchor approach, outlining from the inner end outward, tracing around the outer end back to the inner end, briefly exposing the interior substrate, filling growth, flow stop, and lift-away.",
+        "There is no icing thin-line geometry during outlining; the corresponding primitive forms or expands gradually only during filling.",
+        "Group blocks update their actual primitive occupancy extents only during the filling windows of their assigned operations; already formed regions must not shrink back or move off the cookie.",
+        "do not scale complete petals, fade everything in uniformly, use texture switching, or use liquid-flow geometry.",
+        "Preserve E01-E20's order, target gaps, approach, outlining windows, filling windows, flow stop and lift-away, and postconditions; closed thin-line outlines, briefly hollow interiors, continuous paste dispensing, and teardrop forms are not modeled."
+      ],
+      "rubric_id": "L1_C0077_RB001"
+    },
+    {
+      "id": "L1_C0077_CP003",
+      "title": "First two sequential upper blocks",
+      "criterion": "Between 1.100 and 2.733 seconds, E01 targets the upper left first and E02 the adjacent upper area second. For each, the outlet end approaches, traces outward and back around the target while substrate remains unfilled, then the assigned cuboid grows during filling, stops, and is followed by lift-away. F01 and F02 do not appear simultaneously; a clear exposed gap remains and H01 follows the bag. The missing thin-line hollow form is assessed separately.",
+      "time_scope": "First and second petals",
+      "query_quotes": [
+        "Execute E01 at the upper left of the image first, then E02 in the adjacent upper area.",
+        "Each operation proceeds in order through anchor approach, outlining from the inner end outward, tracing around the outer end back to the inner end, briefly exposing the interior substrate, filling growth, flow stop, and lift-away.",
+        "F01 and F02 form gradually only in their own filling windows and must not pop in simultaneously; once formed, they remain attached.",
+        "Preserve clearly exposed substrate between the two blocks.",
+        "H01 follows the bag"
+      ],
+      "rubric_id": "L1_C0077_RB002"
+    },
+    {
+      "id": "L1_C0077_CP004",
+      "title": "Third-block repositioning and partial fan",
+      "criterion": "The outlet end lifts before H01 approaches an un-iced edge and the tray and cookie briefly rotate together and shift slightly screen-right, carrying F01 and F02. E03 then forms F03 in the accessible upper-left empty area. The three completed cuboids form a local fan with most cookie surface still bare. The bag moves aside and H01 briefly enters near the lower edge for the next adjustment without intersecting icing.",
+      "time_scope": "Third-petal segment",
+      "query_quotes": [
+        "B01's outlet end first lifts away, H01 approaches an edge without icing, then the tray and cookie rotate briefly together and move slightly toward screen right, with F01 and F02 moving with the cookie.",
+        "After repositioning, execute E03 in the accessible empty area at the upper left, forming F03.",
+        "the three blocks form a local fan, while most of the surface remains bare",
+        "H01 briefly enters near the lower edge for the next edge adjustment, without pressing into existing icing."
+      ],
+      "rubric_id": "L1_C0077_RB002"
+    },
+    {
+      "id": "L1_C0077_CP005",
+      "title": "Early gap filling and left/lower-left progression",
+      "criterion": "H01 and B01 re-enter from the upper right. E10 targets an original gap toward the left of the upper side, followed by E11 after repositioning. Each has a tracing and unfilled-target window before local filling, stopping, and lift-away. G01 grows only during those filling stages while the nine original blocks retain their shapes. Shared repositioning brings newly filled regions into view at the left and lower-left without sealing the center.",
+      "time_scope": "Beginning of second-shot infill",
+      "query_quotes": [
+        "H01 and B01 re-enter from the upper right, first executing E10 in an original petal gap toward the left of the upper side, then E11 in the next gap after repositioning.",
+        "Each operation first outlines and preserves a brief interior-exposure window, then fills, stops flow, and lifts away.",
+        "G01 grows only during its assigned filling stages; the nine existing blocks do not all thicken.",
+        "newly filled regions gradually become visible at the left and lower left, without sealing the center."
+      ],
+      "rubric_id": "L1_C0077_RB003"
+    },
+    {
+      "id": "L1_C0077_CP006",
+      "title": "Remaining-sector rotation and near-complete reveal",
+      "criterion": "After lift-away, shared repositioning turns the dense region toward bottom and right and brings the sparser region to the top. E16, E17, and E18 then target gaps sequentially; G02 and G03 expand only in their assigned filling windows. The exposed center shrinks but remains, and some substrate gaps persist. The bag lifts and briefly moves aside at the segment end to reveal the nearly complete ring.",
+      "time_scope": "Remaining sparse-sector infill",
+      "query_quotes": [
+        "First lift away and reposition, turning the already dense region toward the bottom and right and bringing the sparser region to the top, then execute E16, E17, and E18 sequentially.",
+        "G02 and G03 grow only in their assigned filling windows",
+        "the exposed center becomes smaller but always remains, while some exposed substrate between petals is preserved.",
+        "At the end of the segment, B01 lifts away and briefly moves aside to display the nearly complete ring."
+      ],
+      "rubric_id": "L1_C0077_RB004"
+    },
+    {
+      "id": "L1_C0077_CP007",
+      "title": "Mid-infill reference-3 scale, occlusion, and regional state",
+      "criterion": "E12, E13, E14, and E15 occur consecutively with local filling and intervening stop, lift-away, and slight shared repositioning. Occupancy becomes denser in the lower half and left side before the upper and right regions, which retain wider exposed substrate. At 15.533 seconds, the second shot preserves reference 3's relative cookie/tray screen scale and rightward placement, together with the coarse frame occupancy and relative placement of the operator and bag cuboids at the upper right. Upper and left tray edges remain exposed, and the outlet face-end lies near the upper-left edge of the exposed center. These comparisons concern primitive occupancy, not anatomical hand contours or flexible bag details. E15 is underway at this moment, completes filling and lifts afterward within the segment, and existing icing hidden behind the bag remains present.",
+      "time_scope": "Mid-infill from 13.367 to 16.633 seconds, with reference-3 calibration at 15.533 seconds",
+      "query_quotes": [
+        "Each image constrains solid occupancy, subject scale, layout, viewing angle, and occlusion at this level; restoring the omitted anatomy, food contours, flexible details, or surface markings is not required.",
+        "Constrains the subject positioned toward the right, the regional state with a denser lower half and left side while the upper and right areas remain sparser, exposed upper and left tray edges, occlusion by the operator occupancy and bag boundary at the upper right, and the outlet anchor located near the upper-left edge of the exposed central substrate.",
+        "Execute E12, E13, E14, and E15 consecutively; assign them to G01 and G02 according to their numbers.",
+        "E15 completes filling and lifts away after this reference moment.",
+        "existing icing behind the bag must not disappear"
+      ],
+      "rubric_id": "L1_C0077_RB003"
+    }
+  ]
+}

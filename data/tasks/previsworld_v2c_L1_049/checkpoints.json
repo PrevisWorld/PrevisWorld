@@ -1,0 +1,518 @@
+[
+ {
+  "id": "CP13",
+  "title": "Coarse transport support and axial shell travel",
+  "dimension": "Transport geometry and support",
+  "criterion": "Represent the central transport structure as a coarse longitudinal support volume. The shell block remains carried by it during clearance, work and travel, and moves along the transport axis. Separate rails and their detailed gap are not required.",
+  "time_scope": "Central transport route during clearance, work and vehicle travel",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)"
+  ],
+  "rubric_id": "RB06",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP14",
+  "title": "Foreground transfer-carriage volume",
+  "dimension": "Transport structure and composition",
+  "criterion": "In the 3.00-second wide view, a distinct coarse transfer-carriage volume extends along the image's central axis from the foreground toward the nearest shell block. Merge the repeated transverse bars into the overall carriage volume.",
+  "time_scope": "3.00-second wide line view",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "Similar objects in stacks, rows, piles, or columns (including rows of columns / light fixtures / steps / roadside buildings, expanses of woodland, and a group of objects moving synchronously) are combined into one overall volume"
+  ],
+  "rubric_id": "RB06",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP15",
+  "title": "Wide-line depth and merged shell queue",
+  "dimension": "Line layout and shot timing",
+  "criterion": "By 3.00 seconds, cut to the much wider elevated production-corridor view. A merged shell-queue volume extends rearward along the central axis, with a prominent elevated robot proxy at the far end; any shell serving as an individual event subject remains independent. At 7.00 seconds, the farther queued-shell mass remains visible beyond the rear platform span.",
+  "time_scope": "3.00-second wide view and 7.00-second rear-route visibility",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "Similar objects in stacks, rows, piles, or columns (including rows of columns / light fixtures / steps / roadside buildings, expanses of woodland, and a group of objects moving synchronously) are combined into one overall volume",
+   "only an item individually picked up, put down, or serving as an event subject receives its own block"
+  ],
+  "rubric_id": "RB06",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP16",
+  "title": "Opposing fixture-bank blocks and working perimeter",
+  "dimension": "Fixture geometry and layout",
+  "criterion": "Represent the two opposing fixture banks as separate substantial blocks occupying the lower-left and lower-right regions of the wide shot. Preserve the open central working area and their relatively closed surrounding arrangement at 5.00 seconds, without separate beams, crossmembers or internal framing.",
+  "time_scope": "Wide view and visible fixture states, especially 3.00 and 5.00 seconds",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)"
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP19",
+  "title": "Timed lateral fixture opening and closing",
+  "dimension": "Fixture motion and timing",
+  "criterion": "Opposing fixture halves translate laterally outward between 5.00 and 6.00 seconds, remain separated during 6.00–7.00 seconds, and return inward toward the vehicle perimeter during 7.00–8.00 seconds. They are still relatively close at 13.00 seconds before moving laterally apart during 13.00–13.77 seconds.",
+  "time_scope": "5.00–8.00 seconds and 13.00–13.77 seconds",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies."
+  ],
+  "rubric_id": "RB08",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP20",
+  "title": "Coarse closed-state shell locating contact",
+  "dimension": "Fixture contact",
+  "criterion": "During the closed working phase, the inward faces of the fixture-bank blocks meet the shell block's perimeter and maintain the coarse holding or locating relationship. Individual fingers, clamp heads and discrete contact-site precision are not required.",
+  "time_scope": "Closed working phase, especially 8.00–10.00 seconds",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)"
+  ],
+  "rubric_id": "RB08",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP21",
+  "title": "Bilateral safety-zone boundaries and raised platforms",
+  "dimension": "Safety structure and layout",
+  "criterion": "Preserve the equipment-zone and raised pedestrian-platform layout along both sides of the central line using major platform volumes and only necessary rigid boundary occluders. Merge repetitive enclosure sections and omit fine mesh; where partial visibility is essential, use only sparse occluding structure rather than an opaque filled fence.",
+  "time_scope": "Visible factory safety zones and wide-line side layout",
+  "query_quotes": [
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "For architecture, use the ground, main enclosing volumes, thick walls, major elevation changes, and actual doorways/passages.",
+   "if the reference video shows that a grille forms an occlusion or perforation, as fixed in the director plan, retain only the relevant sparse structure and aperture size."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP24",
+  "title": "Coarse equipment platforms and rear route span",
+  "dimension": "Factory support structure",
+  "criterion": "Raised platform volumes support equipment beside and behind the route. Retain the substantial transverse rear span above the transport route and the minimum rigid support volumes needed to support it without filling the route beneath. Omit the access cover and underside light fittings.",
+  "time_scope": "Visible side platforms and rear span",
+  "query_quotes": [
+   "For architecture, use the ground, main enclosing volumes, thick walls, major elevation changes, and actual doorways/passages.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP25",
+  "title": "Major overhead factory depth masses",
+  "dimension": "Factory geometry and depth",
+  "criterion": "In wider factory views, retain only overhead structural masses that serve the main enclosure or important occlusion, preserving their large-scale depth ordering as merged rigid volumes. Do not reconstruct individual suspended rails, pipes or repeated service supports.",
+  "time_scope": "Wider factory views",
+  "query_quotes": [
+   "For architecture, use the ground, main enclosing volumes, thick walls, major elevation changes, and actual doorways/passages.",
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "Similar objects in stacks, rows, piles, or columns (including rows of columns / light fixtures / steps / roadside buildings, expanses of woodland, and a group of objects moving synchronously) are combined into one overall volume"
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP28",
+  "title": "Opening side-view robot-block framing",
+  "dimension": "Opening composition",
+  "criterion": "The opening remains a tight side view dominated by the opening robot proxy. Preserve its overall right-to-upper-left screen occupancy and its relationship to the lower-left work zone, with additional robot proxies and major factory volumes layered behind it. A bent articulated link chain is not required.",
+  "time_scope": "Opening at 0.00 seconds",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "without grasp-and-release events, the whole arm is one block",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP31",
+  "title": "Timed upright panel-block shot",
+  "dimension": "Panel-shot composition and geometry",
+  "criterion": "By 1.00 seconds, cut to a view dominated by one large panel block held nearly vertical with its broad face toward the camera. It fills most of the frame height and is cropped at the upper boundary. Use a simple rigid primitive without a formed perimeter lip.",
+  "time_scope": "By and at 1.00 seconds",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "A specific key prop currently being operated still receives one block; objects with explicit counts that determine an event must not be deleted.",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)"
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP33",
+  "title": "Panel-block support beneath its lower edge",
+  "dimension": "Panel support relationship",
+  "criterion": "The upright panel block's intended support or gripping region remains associated with the handling robot proxy visible beneath its lower edge. Preserve this support relationship without a detailed mounting or tool assembly.",
+  "time_scope": "1.00-second panel view",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Retain props according to verifiable events.",
+   "When robotic arms have grasp-and-release events, each arm may have at most 2 straight rods + one pair of gripper blocks"
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP35",
+  "title": "Centered head-on vehicle-block composition",
+  "dimension": "Head-on shot composition",
+  "criterion": "By 2.00 seconds, a centered, slightly elevated head-on view shows the complete vehicle-shell proxy filling the central frame, with its forward end facing the camera. Represent the shell as one rounded cuboid rather than separate roof, cabin-opening and front-stamping components.",
+  "time_scope": "By and at 2.00 seconds",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "For vehicles, use one rounded cuboid body"
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP36",
+  "title": "Close flanking passage walls",
+  "dimension": "Head-on passage layout",
+  "criterion": "Tall rigid guard-wall volumes closely flank the vehicle block on both sides in the head-on view, preserving the narrow passage relationship. Do not require wall appearance or the non-key open railings above and behind them.",
+  "time_scope": "2.00-second head-on view",
+  "query_quotes": [
+   "For architecture, use the ground, main enclosing volumes, thick walls, major elevation changes, and actual doorways/passages.",
+   "Window grids, brick joints, decorative cornices, thin railings, and roof tiles are generally omitted"
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP37",
+  "title": "Main-cell robot-block count and topology",
+  "dimension": "Robot quantity and spatial arrangement",
+  "criterion": "Retain at least eight independent robot identities as coarse robot blocks in the main cell. Preserve the side-by-side rear-platform pair near the upper center, dominant opposing left and right foreground robots, and additional robots on lateral platforms and lower side positions behind them.",
+  "time_scope": "Main-cell overview",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "There is no global mesh-count cap; necessary entity counts take precedence over the object budget.",
+   "without grasp-and-release events, the whole arm is one block"
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP38",
+  "title": "Elevated overview entry, return and block depth layers",
+  "dimension": "Overview composition and occlusion",
+  "criterion": "By 4.00 seconds, cut to the elevated downward-looking cell overview; the 12.00-second return restores the same recognizable composition. A minimal horizontal foreground occluder crosses the lower image and hides a narrow strip. Robot blocks and their working regions, fixture blocks, shell volumes and rear platforms retain coherent front-to-back ordering.",
+  "time_scope": "Overview entry at 4.00 seconds, return at 12.00 seconds and visible overview layers",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP39",
+  "title": "Fixed framing within continuous cell overviews",
+  "dimension": "Camera stability",
+  "criterion": "Within each continuous main-cell overview, framing remains substantially fixed while the robots and fixtures move.",
+  "time_scope": "Overview intervals, particularly the 4.00–10.00-second working sequence",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "do not add handheld motion to an originally fixed shot"
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP40",
+  "title": "Early inward robot blocks, withdrawal and clearance",
+  "dimension": "Robot motion and clearance timing",
+  "criterion": "At 4.00 seconds, the dominant left and right robot proxies occupy diagonally inward positions over the fixture work area. Between 4.00 and 5.00 seconds, their working regions withdraw outward; by 5.00 seconds, the prominent robot volumes are concentrated near the upper image corners, leaving the central transport area largely free of them through 7.00 seconds.",
+  "time_scope": "4.00–7.00 seconds",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "without grasp-and-release events, the whole arm is one block",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB16",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP41",
+  "title": "Coordinated inward block motion and lowered working ends",
+  "dimension": "Work-entry block motion",
+  "criterion": "Multiple robot proxies move inward together during 7.00–8.00 seconds. At 8.00 seconds, the dominant left proxy occupies much of the left foreground and directs its working region downward toward the shell block, while the dominant right proxy reaches inward with its working region lowered beside the shell.",
+  "time_scope": "7.00–8.00 seconds, especially the 8.00-second block states",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "without grasp-and-release events, the whole arm is one block",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP42",
+  "title": "Distributed work locations and continuing block reorientation",
+  "dimension": "Working motion and orientation",
+  "criterion": "By 9.00–10.00 seconds, robot working-end regions occupy separate left-side, right-side and rear-side locations around the shell block. Robot blocks continue changing location or orientation between work positions during 8.00–10.00 seconds; independent shoulder, elbow and wrist articulation is not required.",
+  "time_scope": "8.00–10.00-second working sequence",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "without grasp-and-release events, the whole arm is one block",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP43",
+  "title": "Cropped front-center robot-block participation",
+  "dimension": "Participant layout and motion",
+  "criterion": "A partially cropped robot proxy remains visible near the lower center during crowded work and changes its inward-reaching position or orientation during that sequence, including the recognizable participant placement on the overview return.",
+  "time_scope": "Crowded work, especially 9.00–10.00 seconds and the 12.00-second return",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "without grasp-and-release events, the whole arm is one block",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP44",
+  "title": "Rear robot-pair raised, working and return cycle",
+  "dimension": "Robot participation across phases",
+  "criterion": "The rear-platform robot pair remains raised and approximately upright during early clearance, tips its working-end directions downward toward the work region during active work, and returns to approximately upright raised block orientations by 13.00 seconds. Do not require separately articulated distal links.",
+  "time_scope": "Early clearance, active work and the 13.00-second parked state",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "without grasp-and-release events, the whole arm is one block"
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP45",
+  "title": "Working-end close-up cut and coarse depth arrangement",
+  "dimension": "Close-up composition and occlusion",
+  "criterion": "By 11.00 seconds, cut to a close-up of the robot's coarse working-end region and adjacent fixture. A nearer retained robot volume overlaps the left side and partly hides machinery; a substantial horizontal fixture volume crosses the lower foreground in front of the working region's lower end. The shell block and longitudinal transport-support volume remain behind it on the right.",
+  "time_scope": "By and at 11.00 seconds",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "without grasp-and-release events, the whole arm is one block"
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP46",
+  "title": "Overview return, outward block sweep and clear ending",
+  "dimension": "Final clearance motion and timing",
+  "criterion": "By 12.00 seconds, return from the close-up to the elevated overview while the dominant robot proxies are still near the work area. During 12.00–13.00 seconds, they sweep upward and outward, parking near the upper image corners by 13.00 seconds. The ending exposes the vehicle block's upper surface between separated fixture blocks, with robot working regions clear of the central transport path.",
+  "time_scope": "12.00–13.77 seconds",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "without grasp-and-release events, the whole arm is one block",
+   "For vehicles, use one rounded cuboid body"
+  ],
+  "rubric_id": "RB16",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP48",
+  "title": "Foreground vehicle-block exposure during clearances",
+  "dimension": "Transport motion and timed framing",
+  "criterion": "At 6.00 seconds, the vehicle block's broad upper surface is prominently exposed in the lower-center transport lane. During the final 13.00–13.77-second fixture-opening interval, a vehicle block advances along the central transport axis into the lower-center foreground.",
+  "time_scope": "6.00 seconds and 13.00–13.77 seconds",
+  "query_quotes": [
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors",
+   "For vehicles, use one rounded cuboid body",
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies."
+  ],
+  "rubric_id": "RB16",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP29",
+  "title": "Opening foreground guarding and partial robot-block occlusion",
+  "dimension": "Opening occlusion and layout",
+  "criterion": "At the opening, retain the minimum rigid foreground guarding needed to overlap the robot proxy and partially hide its lower working region. Preserve the foreground-to-robot depth ordering and partial visibility using only necessary sparse occluding structure, without reconstructing handrail loops or fine mesh. Omit the warning-panel carrier and warning details.",
+  "time_scope": "Opening at 0.00 seconds",
+  "query_quotes": [
+   "Window grids, brick joints, decorative cornices, thin railings, and roof tiles are generally omitted; if the reference video shows that a grille forms an occlusion or perforation, as fixed in the director plan, retain only the relevant sparse structure and aperture size.",
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors; you must not change the cut points, action anchors, frame rate, or total duration."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP49",
+  "title": "Rigid, connected and supported mechanical blocks",
+  "dimension": "Mechanical continuity and support",
+  "criterion": "Retained mechanical blocks maintain fixed dimensions, necessary coarse connections and their intended support on the floor, platforms, pedestals or carriers throughout motion. Preserve fixed mounting locations where required by the reference. Represent motion through block translation or reorientation without requiring separately modeled robot links, tool mechanisms or visible revolute-joint axes.",
+  "time_scope": "Throughout visible machine and vehicle motion",
+  "query_quotes": [
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Reopen the saved project to verify meshes, person channels/dimensions, identity counts, actual output branches for each scene, passage clearance, support, and key states."
+  ],
+  "rubric_id": "RB20",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "H01",
+  "title": "Opening-view solid-part clearance",
+  "dimension": "Physical clearance",
+  "criterion": "At the initial opening pose, visible solid parts do not interpenetrate unrelated solids; overlaps are confined to intended joint, mounting or support interfaces.",
+  "time_scope": "Opening at 0.00 seconds",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Reopen the saved project to verify meshes, person channels/dimensions, identity counts, actual output branches for each scene, passage clearance, support, and key states.",
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors; you must not change the cut points, action anchors, frame rate, or total duration."
+  ],
+  "rubric_id": "RB20",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "H02",
+  "title": "Handled panel-block clearance from guarding and robot proxies",
+  "dimension": "Physical clearance",
+  "criterion": "The handled panel block remains clear of unrelated robot-proxy solids and foreground guard volumes retained for key occlusion. Contact is confined to its intended coarse supporting or gripping region on the handling robot proxy. Do not require detailed handrails, arm housings or a separate tool assembly.",
+  "time_scope": "Opening panel-handling sequence, especially 0.20–0.70 seconds",
+  "query_quotes": [
+   "Retain props according to verifiable events.",
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts.",
+   "For every key event, specify: participants and objects → preconditions → reachable positions/support or contact conditions → initiator and sequence → necessary transition → resulting state → hold window.",
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors; you must not change the cut points, action anchors, frame rate, or total duration."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "H03",
+  "title": "Lower robot-block clearance from fixture-bank solids",
+  "dimension": "Physical clearance",
+  "criterion": "Lower-position robot blocks remain outside the solid volumes of the opposing fixture-bank blocks throughout their overview position and orientation changes. Judge clearance between retained overall volumes, not between omitted links, tool bodies and individual structural beams.",
+  "time_scope": "Elevated cell overviews, especially 3.91–4.41, 7.78–8.28 and 11.44–11.94 seconds",
+  "query_quotes": [
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts.",
+   "Reopen the saved project to verify meshes, person channels/dimensions, identity counts, actual output branches for each scene, passage clearance, support, and key states.",
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors; you must not change the cut points, action anchors, frame rate, or total duration."
+  ],
+  "rubric_id": "RB20",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "H04",
+  "title": "Right foreground robot-block working clearance",
+  "dimension": "Physical clearance",
+  "criterion": "The bulk of the right foreground robot proxy clears the vehicle-shell and fixture-block solids. Any shell contact is confined to the proxy's intended coarse working-end region. Do not require projecting contact tips or assess distinctions between omitted tool-body and jaw components.",
+  "time_scope": "Late working overview, especially around 10.12 seconds",
+  "query_quotes": [
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts.",
+   "For vehicles, use one rounded cuboid body (different front and rear bevels indicate the vehicle's forward direction, at the same level of abstraction as person proxies), without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components.",
+   "For every key event, specify: participants and objects → preconditions → reachable positions/support or contact conditions → initiator and sequence → necessary transition → resulting state → hold window."
+  ],
+  "rubric_id": "RB20",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "H05",
+  "title": "Horizontal panel-block alignment during placement",
+  "dimension": "Roof-placement motion",
+  "criterion": "During the head-on placement sequence, the separately held panel block stays approximately horizontal and aligned with the vehicle-shell block. Judge its coarse rigid-body orientation and alignment rather than a formed roof surface or cabin contour.",
+  "time_scope": "Head-on roof-placement sequence, especially around 1.74 seconds",
+  "query_quotes": [
+   "Retain props according to verifiable events.",
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies.",
+   "For vehicles, use one rounded cuboid body (different front and rear bevels indicate the vehicle's forward direction, at the same level of abstraction as person proxies), without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components.",
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors; you must not change the cut points, action anchors, frame rate, or total duration."
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "H06",
+  "title": "Lower foreground robot-block clearance from retained guarding",
+  "dimension": "Physical clearance",
+  "criterion": "During withdrawal and work, lower foreground robot blocks move without interpenetrating nearby guard-boundary volumes retained for essential occlusion. Do not require individual tubular rails or assess clearance from guard details omitted at L1.",
+  "time_scope": "Main-cell withdrawal and work, especially 4.53–5.03 and 8.43–8.93 seconds",
+  "query_quotes": [
+   "Window grids, brick joints, decorative cornices, thin railings, and roof tiles are generally omitted; if the reference video shows that a grille forms an occlusion or perforation, as fixed in the director plan, retain only the relevant sparse structure and aperture size.",
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts.",
+   "Reopen the saved project to verify meshes, person channels/dimensions, identity counts, actual output branches for each scene, passage clearance, support, and key states."
+  ],
+  "rubric_id": "RB20",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "H07",
+  "title": "Close-up working-region clearance from fixture blocks",
+  "dimension": "Physical clearance",
+  "criterion": "During the close-up, the retained robot proxy's coarse working-end region remains clear of adjacent fixture-block solids. Judge clearance of the retained volumes without requiring separate welding-tool bodies, open jaws or structural beams.",
+  "time_scope": "Tool close-up, especially 10.61–11.11 seconds",
+  "query_quotes": [
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts.",
+   "Reopen the saved project to verify meshes, person channels/dimensions, identity counts, actual output branches for each scene, passage clearance, support, and key states.",
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors; you must not change the cut points, action anchors, frame rate, or total duration."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "H08",
+  "title": "No abrupt robot-block spin in the working-end close-up",
+  "dimension": "Tool motion",
+  "criterion": "During the close-up, the retained robot block representing the working-end region reorients continuously without a sudden rapid whole-block spin. Preserve the reference motion timing without requiring a separately detailed welding-tool body.",
+  "time_scope": "Tool close-up, especially 10.61–11.11 seconds",
+  "query_quotes": [
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts.",
+   "Trajectories must be continuous within shots, without interpolation across hard-cut boundaries; do not remove original events lasting less than one second.",
+   "Use the reference video `/workspace/reference/reference.mp4` as the source of the scene content, cut points, and action anchors; you must not change the cut points, action anchors, frame rate, or total duration."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ }
+]

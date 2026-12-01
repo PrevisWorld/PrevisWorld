@@ -1,0 +1,338 @@
+{
+  "case": "case0027",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0027_CP001",
+      "title": "Physical approach, lowering, upward tilt, and right-edge projection",
+      "criterion": "Maintain relatively wide, fixed-field perspective while the camera physically advances, lowers, and moves slightly toward image left. Near/far parallax and changing projection arise from the camera trajectory rather than zooming, cargo scaling, or relocation of static entities. As the camera lowers, tilt slightly upward toward the bed while retaining readable relationships among ground landing locations, the discharge opening, lower overall block, and forming pile. During 4.5–6.9 seconds, actual projection brings the stationary main tractor progressively closer to the right image edge, allowing the prescribed cropping; merely keeping it somewhere on the right is insufficient. Temporary cargo occlusion and permitted upper-gate cropping remain allowed.",
+      "time_scope": "Physical approach and lowering into the final stage; concurrent upward tilt during lowering; main-tractor right-edge projection progression during 4.5–6.9 seconds.",
+      "query_quotes": [
+        "Use relatively wide-field perspective with a fixed focal length; do not substitute zooming, cargo scaling, or scene movement for actual forward movement and lowering.",
+        "The camera physically moves slowly forward, lowers, and drifts slightly left.",
+        "As the camera lowers, tilt slightly upward toward the trailer bed, while continually retaining the ground landing locations, discharge opening, lower overall block, and main pile.",
+        "the main tractor on the right moves closer to the image edge.",
+        "The upper gate may gradually leave the frame"
+      ],
+      "rubric_id": "L1_C0027_RB001"
+    },
+    {
+      "id": "L1_C0027_CP002",
+      "title": "Phase-specific landing destinations and pile expansion",
+      "criterion": "Place C01's supported landing behind the trailer near the paving boundary. Keep C02's early deposits dispersed toward the center-left and foreground. Establish C03 beneath the trailer rear as the foundation, with C04 landing beside it to support a second layer. C05 expands into the center and left foreground; C06 lands on the existing pile and moves toward its nearer outer edge. C07 extends accumulation into the right paved area while adding central height. C08 settles along the outside after its tapering-stage impact, and C09 adds to foreground and side edges. The footprint develops through these successive arrivals rather than appearing only as an already completed broad pile.",
+      "time_scope": "Initial landing geography and successive accumulation during the specified C01–C09 windows.",
+      "query_quotes": [
+        "A single cabbage leaking through a small gap, landing behind the trailer near the paving boundary, then staying after a short bounce",
+        "The first group of intermittent drops, rolling toward the center-left and remaining dispersed",
+        "After ground contact, the cargo rotates, bounces, and rolls toward the center-left and foreground, still sparsely distributed",
+        "During the intensified opening stage, entering the pile foundation beneath the trailer's rear",
+        "Landing beside the foundation and forming support for a second layer",
+        "Expanding into the center and left foreground",
+        "Landing on the existing pile and moving toward the nearer outer edge",
+        "Continuing to raise the center and extending into the paved area on the right",
+        "During the tapering stage, disturbing the pile top on impact and settling along the outside",
+        "Sparser subsequent drops, adding to the foreground and side edges"
+      ],
+      "rubric_id": "L1_C0027_RB018"
+    },
+    {
+      "id": "L1_C0027_CP003",
+      "title": "Tapering impacts produce localized downslope settling",
+      "criterion": "During tapering, impacts at the higher pile region are followed by some exposed cargo moving down the existing pile slope toward the foreground or either side before settling. The visible transition connects a higher contact region to a lower resting region; an already completed outer-edge placement alone does not demonstrate it. Judge local rigid-section motion without requiring individual cabbage collisions.",
+      "time_scope": "Tapering discharge and its local settling transitions.",
+      "query_quotes": [
+        "The pile top receives local impacts, and some cargo moves down the slope toward the foreground or either side;",
+        "|`C08`|12|6.80-7.80 seconds|During the tapering stage, disturbing the pile top on impact and settling along the outside|"
+      ],
+      "rubric_id": "L1_C0027_RB002"
+    },
+    {
+      "id": "L1_C0027_CP004",
+      "title": "Cargo is represented as coarse mass sections",
+      "criterion": "Visible cargo uses simple primitive sections of the load and pile, not sculpted cabbage heads. Multi-cabbage groups read as portions of adjacent cargo mass rather than giant individual cabbages. There are no modeled leaf layers, stems, outer leaves, damaged cabbage details, loose fragments, or fluttering leaf geometry.",
+      "time_scope": "Loaded, falling, accumulated, and retained cargo whenever visible.",
+      "query_quotes": [
+        "The cargo identity is cabbage, but geometry uses only primitives, without spherical cabbage heads, leaf layers, cut stems, outer leaves, or damage.",
+        "A merged multi-cabbage block represents only a section of the overall mass of adjacent cargo, not one giant cabbage.",
+        "Loose leaves, fragments, and their fluttering and settling have zero geometry; record their corresponding event windows and results."
+      ],
+      "rubric_id": "L1_C0027_RB003"
+    },
+    {
+      "id": "L1_C0027_CP005",
+      "title": "Clean landscape frame without text or visual annotations",
+      "criterion": "The scene fills an unobstructed 16:9 landscape frame. No subtitles, rendered text or IDs, arrows, trajectory lines, coordinate or grid markings, debug UI, or decorative borders appear anywhere in the image.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "The final video is 1280x720",
+        "Landscape format, one shot, with no cuts, transitions, fade-out, subtitles, or decorative borders.",
+        "No text, IDs, arrows, trajectories, coordinates, grid lines, or debug UI may appear in the image."
+      ],
+      "rubric_id": "L1_C0027_RB004"
+    },
+    {
+      "id": "L1_C0027_CP006",
+      "title": "Initial three-quarter vehicle-block composition",
+      "criterion": "At time zero, place the tall trailer rear slightly right of center in the reference three-quarter view, with its substantial long side extending right toward the main tractor. Preserve the stationary lower overall block and a real under-bed gap revealing the separate background tractor.",
+      "time_scope": "Initial frame.",
+      "query_quotes": [
+        "Maintain the input image's three-quarter view: the rear gate faces the camera, and the long side of the trailer bed extends toward the right of the image; the tall trailer rear is centered right of frame center, the main tractor is on the right, and another tractor is visible through the lower background gap.",
+        "`TR01_BASE`: One stationary, ground-contacting lower overall block combining the envelopes of the chassis and static running gear; preserve a real gap beneath the trailer bed and do not close off the reveal window for `TV02`."
+      ],
+      "rubric_id": "L1_C0027_RB019"
+    },
+    {
+      "id": "L1_C0027_CP007",
+      "title": "Reference-sized empty sky at the opening",
+      "criterion": "At the opening, preserve the reference's substantial empty-sky extent around the left building and above the trailer. Keep this space open rather than filling it with additional enclosing masses or invented waterfront scenery.",
+      "time_scope": "Initial frame.",
+      "query_quotes": [
+        "Preserve the extent of empty sky in the first frame. Do not add a sea surface, beach, or waterfront facilities."
+      ],
+      "rubric_id": "L1_C0027_RB005"
+    },
+    {
+      "id": "L1_C0027_CP008",
+      "title": "Reference-aligned and fixed apartment mass",
+      "criterion": "Preserve the apartment mass's reference-constrained road-side placement and oblique alignment, with its long axis receding along the street. Keep its world-space orientation fixed as the camera moves; facade layers and balcony construction are not part of this check.",
+      "time_scope": "Initial alignment at 0 seconds; fixed building orientation throughout 0.0–10.5 seconds.",
+      "query_quotes": [
+        "Match the positions, scales, orientations, and occlusions of the image entities at the granularity described above, and actually render the first frame from the reconstructed three-dimensional scene.",
+        "`BLDG`: The apartment building along the left side of the street is one continuous large mass, with the upper part of its nearest end extending beyond the first frame and its long axis receding along the street so that perspective narrows naturally.",
+        "Fit the initial camera horizontal position, yaw, and pitch to the input image through first-frame projection and save the actual fitted values; solve the subsequent trajectory within the same real space, without moving static entities to repair composition."
+      ],
+      "rubric_id": "L1_C0027_RB006"
+    },
+    {
+      "id": "L1_C0027_CP009",
+      "title": "Two hedge occluder primitives",
+      "criterion": "Retain the two main low hedge occluders as separate primitive volumes in their reference positions, one at the front left and one beyond the spectator group. Preserve the exposed sidewalk gap between them rather than merging across it.",
+      "time_scope": "Throughout hedge visibility.",
+      "query_quotes": [
+        "`HEDGE_A`, `HEDGE_B`: The two main low occluders in the image, one at the front left and the other receding on the other side of the spectator group, each represented by one primitive. Preserve the visible exposed sidewalk area between them; do not merge across this gap."
+      ],
+      "rubric_id": "L1_C0027_RB007"
+    },
+    {
+      "id": "L1_C0027_CP010",
+      "title": "Reference-constrained rigid trailer proportions",
+      "criterion": "At the opening, preserve the reference-constrained bed length, rear width and height, and overall scale relative to person proxies. Keep a tall rectangular rear and a substantial side longer than the rear width extending toward the right-side tractor. Retain these rigid dimensions as the camera approaches, without requiring unchanged projected size.",
+      "time_scope": "Reference-constrained proportions and scale at 0 seconds; body dimensions throughout visibility.",
+      "query_quotes": [
+        "Match the positions, scales, orientations, and occlusions of the image entities at the granularity described above, and actually render the first frame from the reconstructed three-dimensional scene.",
+        "Implementation choice: trailer bed interior width 2.8 m, length 5.6 m, wall height 2.7 m, with the initial floor rear end approximately 1.35 m above the road; human height scale serves as an auxiliary constraint on image proportions.",
+        "Each block has fixed geometry at creation and uses continuous rigid-body position and rotation, without teleporting, scaling, or changing models."
+      ],
+      "rubric_id": "L1_C0027_RB008"
+    },
+    {
+      "id": "L1_C0027_CP011",
+      "title": "Main tractor primitive and right-edge framing",
+      "criterion": "Retain TV01 as one independent stationary tractor primitive on the right, matching the reference's overall mass, size, position, and orientation. Permit composition-dependent right-edge cropping as the camera approaches, without separate cab, wheel, or fender geometry.",
+      "time_scope": "Throughout main-tractor visibility, subject to the shot plan's changing framing.",
+      "query_quotes": [
+        "`TV01`: The main towing tractor on the right, which may be cropped by the right edge.",
+        "Except for the necessary state components of `TR01`, each vehicle above is one primitive. They have no rolling events, and none has separate wheels.",
+        "The upper gate may gradually leave the frame, the main tractor moves closer to the right edge, and more of the independent trailer on the left and `W01` becomes visible.",
+        "Match the positions, scales, orientations, and occlusions of the image entities at the granularity described above, and actually render the first frame from the reconstructed three-dimensional scene."
+      ],
+      "rubric_id": "L1_C0027_RB009"
+    },
+    {
+      "id": "L1_C0027_CP012",
+      "title": "Independent midground car primitive",
+      "criterion": "Retain CAR01 as one independent stationary primitive on the midground road, preserving its reference-constrained size, position, and front-facing orientation without separate windows, lights, or wheels.",
+      "time_scope": "Throughout car visibility.",
+      "query_quotes": [
+        "`CAR01`: A stationary passenger car on the midground road.",
+        "Except for the necessary state components of `TR01`, each vehicle above is one primitive. They have no rolling events, and none has separate wheels.",
+        "Match the positions, scales, orientations, and occlusions of the image entities at the granularity described above, and actually render the first frame from the reconstructed three-dimensional scene."
+      ],
+      "rubric_id": "L1_C0027_RB010"
+    },
+    {
+      "id": "L1_C0027_CP013",
+      "title": "Independent occluded background vehicle masses",
+      "criterion": "Preserve TV02 as a separate tractor primitive visible through the gap near the main trailer and towing tractor. Retain TV03 as one independent, occluded and cropped far-right agricultural-vehicle mass, continuing only the supported visible envelope rather than inventing a prominent body.",
+      "time_scope": "Throughout visibility and later reveals of the background vehicles.",
+      "query_quotes": [
+        "`TV02`: Another tractor visible through the background gap between the trailer bed and the main tractor.",
+        "`TV03`: A partial agricultural vehicle farther to the right, occluded and cropped. The implementation choice is one independent vehicle identity, continuing only the overall mass of the visible portion in the image, without inventing a prominent vehicle body.",
+        "Except for the necessary state components of `TR01`, each vehicle above is one primitive."
+      ],
+      "rubric_id": "L1_C0027_RB010"
+    },
+    {
+      "id": "L1_C0027_CP014",
+      "title": "Remaining cargo-layer block inside the raised bed",
+      "criterion": "Keep C12 as a discernible remaining cargo-layer block supported inside the open trailer during final discharge and the hold. The bed must not become completely empty.",
+      "time_scope": "8.5–10.5 seconds.",
+      "query_quotes": [
+        "`C12`|Remaining cabbage layer|Moves with support from the trailer bed throughout the video|Always remains inside the bed, discernible in the final stage; the trailer does not unload to empty",
+        "Retain `C12` inside the trailer bed, keep the gate open, and keep the bed, chassis, and all vehicles stable."
+      ],
+      "rubric_id": "L1_C0027_RB011"
+    },
+    {
+      "id": "L1_C0027_CP015",
+      "title": "Visible loaded cargo support before departure",
+      "criterion": "Before each outgoing group's discharge trajectory begins, its exposed loaded mass remains supported inside the rising trough by the bed floor or adjacent supported load. Observable contacts remain coherent as the bed tilts, rather than the load hovering independently of its support. Assess exposed relationships without requiring views through opaque walls or certifying concealed contacts.",
+      "time_scope": "Observable loaded states of C01–C11 before their respective departures, from the opening through the last release window.",
+      "query_quotes": [
+        "`TR01_FLOOR`: One trailer bed floor block that supports the initial load and remaining cabbages, rising about a pivot at the lower rear of the trailer.",
+        "All initial cargo is inside the real trailer bed, with only a small amount of overall blocks visible at the top edge and no cabbage pile on the ground.",
+        "Blocks must have real support between them; ground penetration, vehicle penetration, prolonged floating, and sudden disappearance are prohibited.",
+        "`C11`|1|9.20-9.45 seconds|The last cabbage, falling independently and stopping, with no resumption of heavy discharge"
+      ],
+      "rubric_id": "L1_C0027_RB011"
+    },
+    {
+      "id": "L1_C0027_CP016",
+      "title": "Remaining cargo layer becomes clearer during tapering",
+      "criterion": "During tapering discharge, progressively reveal a clearer portion of the retained C12 cargo-layer mass inside the bed, making the remaining interior load discernible before the isolated final-drop stage. Temporary obstruction by outgoing blocks is allowed. Judge the coarse retained layer, not individual cabbage heads or gaps between them.",
+      "time_scope": "Tapering stage during 6.9–8.5 seconds.",
+      "query_quotes": [
+        "the remaining cabbage layer `C12` inside the bed and the outlet's interior depth become progressively more discernible.",
+        "Discharge tapers from dense flow, and the overall motions of `C08` and `C09` represent subsequent cabbage drops."
+      ],
+      "rubric_id": "L1_C0027_RB011"
+    },
+    {
+      "id": "L1_C0027_CP017",
+      "title": "Remaining cargo layer stays carried inside the bed before the final stage",
+      "criterion": "Whenever an exposed portion of C12 is identifiable before 8.5 seconds, it remains inside the trough and follows the bed's rise in a coherent supported relationship with the floor or adjacent supported load. It does not join the outgoing groups, hover independently of the rising bed, or leave and subsequently return. Occlusion is allowed, and concealed support is not certified.",
+      "time_scope": "Observable C12 states before the isolated final-drop stage.",
+      "query_quotes": [
+        "Moves with support from the trailer bed throughout the video",
+        "Always remains inside the bed, discernible in the final stage; the trailer does not unload to empty"
+      ],
+      "rubric_id": "L1_C0027_RB011"
+    },
+    {
+      "id": "L1_C0027_CP018",
+      "title": "Deposited cargo has visible ground or stack support",
+      "criterion": "After each group's brief impact, bounce, or rolling transition, its exposed resting portions have coherent support from the road, paved area, or previously deposited cargo. Settled blocks do not remain suspended or visibly penetrate the ground or vehicles; upper blocks have plausible bearing on lower blocks. Judge exposed contact relationships without certifying concealed collision calculations.",
+      "time_scope": "Cargo contact and supported resting states from the first landing through the ending.",
+      "query_quotes": [
+        "Blocks must have real support between them; ground penetration, vehicle penetration, prolonged floating, and sudden disappearance are prohibited.",
+        "Before each release, check real opening clearance; after landing, check support from the ground and existing cargo."
+      ],
+      "rubric_id": "L1_C0027_RB012"
+    },
+    {
+      "id": "L1_C0027_CP019",
+      "title": "Framing reveals the existing W01 block",
+      "criterion": "Keep W01 initially outside or only partly inside the left frame boundary, then reveal more of that same stationary person block during 4.5–6.9 seconds through the camera's leftward drift. Do not substitute a new entrance or progressively lose the person through the left edge.",
+      "time_scope": "Initial interval followed by 4.5–6.9 seconds.",
+      "query_quotes": [
+        "The specific coat-wearing person at the far left of the group, initially outside the left boundary or only partially visible, is `W01`, represented by a separate block and retaining the same identity throughout.",
+        "More of this person is revealed during 4.5-6.9 seconds because of the camera's leftward drift, not because the person newly walks in from offscreen."
+      ],
+      "rubric_id": "L1_C0027_RB013"
+    },
+    {
+      "id": "L1_C0027_CP020",
+      "title": "Walker's initial block position and heading",
+      "criterion": "Start P01 on the reference middle-left road at the appropriate middle-ground scale, not enlarged in the close foreground. Its single-piece proxy faces away from the camera.",
+      "time_scope": "Initial frame.",
+      "query_quotes": [
+        "`P01`: The walker on the road facing away from the camera, represented by an independent fixed single-piece proxy.",
+        "Match the positions, scales, orientations, and occlusions of the image entities at the granularity described above, and actually render the first frame from the reconstructed three-dimensional scene."
+      ],
+      "rubric_id": "L1_C0027_RB014"
+    },
+    {
+      "id": "L1_C0027_CP021",
+      "title": "Supported rigid-block away movement and slowing",
+      "criterion": "During P01's visible away-moving interval, translate the fixed upright proxy continuously along the supported road using overall position and yaw. Preserve the prescribed slowing during 2.2–3.4 seconds without changing the block's shape or adding gait oscillation. This represents away movement, not natural articulated walking or planted-foot support.",
+      "time_scope": "Visible away movement and slowing during 0.0–3.4 seconds.",
+      "query_quotes": [
+        "During 0-2.2 seconds, move away along the road toward the left-side hedge; during 2.2-3.4 seconds, slow down, shift slightly sideways, and turn toward the trailer's rear to watch.",
+        "only overall position and yaw can be implemented; do not claim to implement a natural gait.",
+        "Do not stretch, fold, change shape, or add cyclic gait/breathing jitter"
+      ],
+      "rubric_id": "L1_C0027_RB014"
+    },
+    {
+      "id": "L1_C0027_CP022",
+      "title": "Walker-block away route and progressive unloading occlusion",
+      "criterion": "Move P01 away along the safe road toward the left hedge during 0.0–2.2 seconds. During gate lifting, progressively occlude the persistent block with the main trailer/gate and unloading cargo mass, rather than an unrelated spectator or abrupt entity removal. Its route must remain outside the discharge flow.",
+      "time_scope": "Away movement at 0.0–2.2 seconds, then gate/cargo occlusion at 3.4–4.5 seconds.",
+      "query_quotes": [
+        "During 0-2.2 seconds, move away along the road toward the left-side hedge",
+        "Afterward, remain on the safe background road, becoming progressively occluded by the main subject and unloading mass, without returning to the foreground in the final stage.",
+        "the world-space route must not enter beneath the discharge opening or cross the cabbage flow.",
+        "`P01` becomes progressively more occluded without the entity being deleted."
+      ],
+      "rubric_id": "L1_C0027_RB014"
+    },
+    {
+      "id": "L1_C0027_CP023",
+      "title": "Walker remains away and hidden in the final hold",
+      "criterion": "During the stable ending, keep the walker in the spatial state of having moved away and become occluded by the main subject or background, without returning to the foreground or remaining fully exposed beside the curb.",
+      "time_scope": "9.5–10.5 seconds.",
+      "query_quotes": [
+        "`P01` maintains the spatial state already reached after moving away and becoming occluded by the main subject or background, without returning to the foreground."
+      ],
+      "rubric_id": "L1_C0027_RB020"
+    },
+    {
+      "id": "L1_C0027_CP024",
+      "title": "P02 reveal and safely supported watching position",
+      "criterion": "During 4.5–6.9 seconds, gradually reveal the same P02 block behind and beside the discharge area through changing occlusion. Thereafter keep it upright and supported on the safe background road, with heading toward the unloading and clear separation from foreground cargo. It must not enter the flow, operate the gate, or pick up cargo.",
+      "time_scope": "Reveal at 4.5–6.9 seconds; maintained standing state at 6.9–10.5 seconds.",
+      "query_quotes": [
+        "`P02` gradually emerges from the existing occlusion, still behind and to the side of the discharge area, without mixing with foreground cargo.",
+        "Remain throughout on the safe empty road behind the cabbage landing area, facing the unloading, without operating the gate, picking up cabbages, or overlapping foreground cargo."
+      ],
+      "rubric_id": "L1_C0027_RB015"
+    },
+    {
+      "id": "L1_C0027_CP025",
+      "title": "Connected rigid-bed raising and supported gate holds",
+      "criterion": "Keep the gate supported at its top connection throughout release, outward/upward opening, and the raised hold, with its hinge axis moving with the bed. From the already tilted start, progressively raise the joined floor-and-wall bed about the rear pivot through 6.9 seconds while the lower overall block stays fixed. During 3.4–4.5 seconds, visibly lift the gate's lower edge outward and upward; keep it widely open afterward. Hold the bed's raised tilt during 8.5–10.5 seconds without lowering or closing the gate.",
+      "time_scope": "Gate support throughout 0.0–10.5 seconds; body raising at 0.0–6.9 seconds; major gate lift at 3.4–4.5 seconds; gate hold at 4.5–10.5 seconds; tilted-body hold at 8.5–10.5 seconds.",
+      "query_quotes": [
+        "The trailer bed formed by the floor and three walls is physically joined to the lower overall block through the rear pivot.",
+        "It is closed in the first frame; its lower edge subsequently separates from the lower discharge edge, and it visibly opens outward and upward during 3.4-4.5 seconds. It remains open afterward. Its rotation axis moves with the trailer bed, and the gate remains supported at its top connection throughout, without floating.",
+        "do not alter the required event order or raise the chassis along with the bed.",
+        "The bed holds its tilt and the gate remains raised open, neither lowering nor closing."
+      ],
+      "rubric_id": "L1_C0027_RB016"
+    },
+    {
+      "id": "L1_C0027_CP026",
+      "title": "Heavy-discharge leftward framing drift",
+      "criterion": "During heavy discharge, drift framing slightly left to reveal more of the independent left trailer while keeping the street and cabbage pile readable, rather than losing those left-side subjects out of frame.",
+      "time_scope": "4.5–6.9 seconds.",
+      "query_quotes": [
+        "during 4.5-6.9 seconds, make forward movement and lowering most noticeable and complete the main leftward drift",
+        "The camera's forward movement and lowering are most noticeable, and slight leftward drift reveals more of `TR02` and `W01`",
+        "while continually retaining the ground landing locations, discharge opening, lower overall block, and main pile."
+      ],
+      "rubric_id": "L1_C0027_RB017"
+    },
+    {
+      "id": "L1_C0027_CP027",
+      "title": "Main-stage gate and foreground reach the vertical frame boundaries",
+      "criterion": "During the main unloading stage, the open gate's projected upper outline gradually approaches the top frame boundary or extends into permitted cropping there. In the same stage, successive nearby cargo arrivals extend the accumulation to the lower frame edge. Evaluate these coarse projection changes without requiring a particular pixel margin, mandatory complete gate disappearance, or individual cabbage silhouettes.",
+      "time_scope": "Main unloading and strongest camera movement during 4.5–6.9 seconds.",
+      "query_quotes": [
+        "with nearby blocks reaching the lower frame edge",
+        "the gate's upper edge gradually approaches or exceeds the top edge, and the main tractor on the right moves closer to the image edge."
+      ],
+      "rubric_id": "L1_C0027_RB017"
+    },
+    {
+      "id": "L1_C0027_CP028",
+      "title": "Initial apartment-mass recession and upper cropping",
+      "dimension": "initial_composition",
+      "criterion": "Use one continuous large apartment-building mass whose long axis recedes along the street and diminishes naturally in perspective. The upper part of its nearest end extends beyond the opening frame.",
+      "time_scope": "Initial frame.",
+      "query_quotes": [
+        "`BLDG`: The apartment building along the left side of the street is one continuous large mass, with the upper part of its nearest end extending beyond the first frame and its long axis receding along the street so that perspective narrows naturally."
+      ],
+      "rubric_id": "L1_C0027_RB006"
+    }
+  ]
+}

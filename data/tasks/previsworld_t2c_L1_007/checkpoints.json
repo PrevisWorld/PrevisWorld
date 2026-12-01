@@ -1,0 +1,222 @@
+[
+  {
+    "id": "CP24",
+    "title": "Four bodies’ first own-left quarter-turn",
+    "criterion": "The four fixed person bodies turn overall toward their own left from frontal yaw into a screen-right-facing side orientation.",
+    "dimension": "Human movement",
+    "time_scope": "8.750–9.250 s: First own-left quarter-turn from frontal to screen-right-facing side orientation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.25,
+          "end": 9.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.8,
+          "end": 9.17,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短时整体四分之一左转的连续yaw及正面到屏幕右侧侧向的完成边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.75,
+        9.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person has only a single closed, headless, limbless fixed body with unequal width and depth and front-back asymmetry, with local −Y facing forward; only location/yaw is allowed; no stretching, folding, rotating/flipping, or using clothing or hair to compose the shape. The implementation choice is a uniform, near-adult height of 1.65m, width of 0.43m, and depth of 0.30m; H01 may be created once with a slightly more compact volume; all dimensions are frozen after creation; the source gives no exact centimeter figures. In the first half, the centers converge leftward following the real closing and opening steps; in the second half, the turning steps shift the figures' centers toward screen right; local head tilts, chest leaning forward, pelvis rising/lowering, and hip sway are not converted into whole-block cyclic bobbing.",
+      "The main whole-body turning consistently accumulates toward each person's own left: front → side facing screen right → back; at the end, H01/H02 continues to an oblique side view facing screen left and looks back, while H03/H04 still waits with back to camera. The four initial poses differ: H01 feet together with low open palms, H02 left palm in front of the forehead, H03 right palm near the mouth, H04 hands stacked in front of the abdomen; action order: H04 first, H03 joins at about 3.2, H02 at about 4.9, H01 at about 6.7; each person has only one chain.",
+      "**Geometry execution:** 8.8–9.17 the four people, slightly staggered in time, perform an overall yaw of about 1/4 turn toward their own left; the center moves toward screen right as the right foot shifts and lands; the fixed camera does not follow."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "Four bodies’ second own-left quarter-turn to back",
+    "criterion": "During 10.350–10.792 s: From the screen-right side orientation, the four fixed bodies complete a second quarter-turn in the same own-left direction to face away from the camera and hold that back-facing orientation during 11.292–11.450 s.",
+    "dimension": "Human movement",
+    "time_scope": "10.350–10.792 s: Second own-left quarter-turn; 11.292–11.450 s: Back-facing hold overlapping the start of the semantic left-leg draw.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.85,
+          "end": 11.95,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.35,
+          "end": 10.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖较早起转至完成背向的短时整体yaw，检查第二次四分之一转持续同向及完成时刻。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.35,
+        10.792,
+        11.292,
+        11.45
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person has only a single closed, headless, limbless fixed body with unequal width and depth and front-back asymmetry, with local −Y facing forward; only location/yaw is allowed; no stretching, folding, rotating/flipping, or using clothing or hair to compose the shape. The implementation choice is a uniform, near-adult height of 1.65m, width of 0.43m, and depth of 0.30m; H01 may be created once with a slightly more compact volume; all dimensions are frozen after creation; the source gives no exact centimeter figures. In the first half, the centers converge leftward following the real closing and opening steps; in the second half, the turning steps shift the figures' centers toward screen right; local head tilts, chest leaning forward, pelvis rising/lowering, and hip sway are not converted into whole-block cyclic bobbing.",
+      "The main whole-body turning consistently accumulates toward each person's own left: front → side facing screen right → back; at the end, H01/H02 continues to an oblique side view facing screen left and looks back, while H03/H04 still waits with back to camera. The four initial poses differ: H01 feet together with low open palms, H02 left palm in front of the forehead, H03 right palm near the mouth, H04 hands stacked in front of the abdomen; action order: H04 first, H03 joins at about 3.2, H02 at about 4.9, H01 at about 6.7; each person has only one chain.",
+      "**Geometry execution:** 10.6–10.75 as the right foot lands outward, complete a second 1/4 turn in the same direction; the four reach back-facing and the center moves right, keeping the time offsets.",
+      "**Geometry execution:** In the right-support region the center shifts slightly right; the left leg's backward draw and crossing must not be replaced by the whole person crossing through an adjacent body; there are no contact events."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "Four bodies’ single very low spring apart",
+    "criterion": "The four person bodies (during 11.750–12.042 s) perform one very low spring-apart event using a short location arc (with lift during 11.790–11.920 s and landing/settling by about 12.000 s).",
+    "dimension": "Human movement",
+    "time_scope": "11.750–12.042 s: Single very low location arc, with landing/settling by about 12.000 s; 11.790–11.920 s: Lift window within the single very low spring-apart event.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.25,
+          "end": 12.542,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.75,
+          "end": 12.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查一次很低的整体location弧，保留11.790–11.920秒抬升和11.960–12.000秒回地边界前后的邻态；不检查解剖足腿或相对鞋落地细节。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.75,
+        12.042
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person has only a single closed, headless, limbless fixed body with unequal width and depth and front-back asymmetry, with local −Y facing forward; only location/yaw is allowed; no stretching, folding, rotating/flipping, or using clothing or hair to compose the shape. The implementation choice is a uniform, near-adult height of 1.65m, width of 0.43m, and depth of 0.30m; H01 may be created once with a slightly more compact volume; all dimensions are frozen after creation; the source gives no exact centimeter figures. In the first half, the centers converge leftward following the real closing and opening steps; in the second half, the turning steps shift the figures' centers toward screen right; local head tilts, chest leaning forward, pelvis rising/lowering, and hip sway are not converted into whole-block cyclic bobbing.",
+      "Apart from the low-amplitude springing apart explicitly given in the source during 11.79–11.92 seconds, which is expressed as a short location arc, no full-body jumps are added; lateral tilting/leaning back cannot be accomplished through pitch/roll. All cardigans/fasteners, shorts/black inner layer, socks, shoes, earrings, long hair, and braids have zero geometry; no cloth pieces, hair strands, or shoe/foot parts are made.",
+      "**Geometry execution:** 11.79–11.92 the only, very low overall spring-apart uses a short location arc, 11.96–12.0 back on the ground; keep the four slightly staggered in time and the wide-stance distribution; no deep squat or high jump."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "First two bodies’ sequential final turns and waiting",
+    "criterion": "At the low-spring/front-fold finish (12.000–12.042 s) the four fixed bodies retain their back-facing orientation through the short hold (12.042–12.292 s). H01 followed by H02 (H01 during 12.292–12.750 s; H02 during 12.750–12.958 s) continues overall yaw toward her own left. H01/H02’s final yaw (in their respective 12.292–12.750 s and 12.750–12.958 s intervals) reaches the screen-left-angled oblique side view. H03/H04 retain back-facing overall orientation (during both 12.292–12.750 s and 12.750–12.958 s) while H01/H02 complete the final turns.",
+    "dimension": "Human movement",
+    "time_scope": "12.000–12.958 s: Back-facing spring finish, post-spring hold, and sequential final turns; 12.000–12.042 s: Back-facing spring-finish phase; 12.042–12.292 s: Post-spring hold; 12.292–12.750 s: H01 turns into screen-left oblique orientation; 12.750–12.958 s: H02 follows into screen-left oblique orientation. H03/H04 remain back-facing through the hold and both final-turn phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.5,
+          "end": 13.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.292,
+          "end": 12.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查H01短时继续整体左转至屏幕左侧斜侧向，同时比较H02/H03/H04尚未整体起转的等待朝向。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.75,
+          "end": 13.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查H02后续短时整体左转、与H01的先后及末姿延伸，并检查H03/H04持续背向。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.0,
+        12.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each person has only a single closed, headless, limbless fixed body with unequal width and depth and front-back asymmetry, with local −Y facing forward; only location/yaw is allowed; no stretching, folding, rotating/flipping, or using clothing or hair to compose the shape. The implementation choice is a uniform, near-adult height of 1.65m, width of 0.43m, and depth of 0.30m; H01 may be created once with a slightly more compact volume; all dimensions are frozen after creation; the source gives no exact centimeter figures. In the first half, the centers converge leftward following the real closing and opening steps; in the second half, the turning steps shift the figures' centers toward screen right; local head tilts, chest leaning forward, pelvis rising/lowering, and hip sway are not converted into whole-block cyclic bobbing.",
+      "**Geometry execution:** Brief hold in the new back-facing wide-stance region; H01 only begins semantic preparation for release at about 12.25; the other three do not turn early.",
+      "**Geometry execution:** H01 continues yawing in the same direction toward their own left to an oblique side angled toward screen left; 12.63's look-back is head/chest semantic; H02/H03/H04 still faces away.",
+      "**Geometric execution:** At about 12.75, H02 continues yawing in the same direction to an oblique side view; H01 holds; H03/H04 still faces away. Through 13 seconds, do not add look-backs by the last two people or a new cycle."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  }
+]

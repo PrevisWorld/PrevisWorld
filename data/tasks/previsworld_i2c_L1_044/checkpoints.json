@@ -1,0 +1,92 @@
+{
+  "case": "case0071",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0071_CP001",
+      "title": "Asymmetric wheel-end travel relative to the body",
+      "criterion": "V1's wheel ends visibly undergo unequal vertical displacement relative to its body rather than moving as one synchronized rigid wheel group. During the middle climb, wheel ends alternately rise and fall on the unequal left/right supports while the body shows only small roll. During 2.450–3.200 s, the right wheel's passage over the main ditch-edge height difference produces particularly noticeable asymmetric wheel-end travel. These results use fixed-shape wheels without visible suspension mechanisms.",
+      "time_scope": "Wheel-end motion throughout the climb, with specified middle and crest-entry behavior.",
+      "query_quotes": [
+        "The wheel ends must actually have different vertical displacements relative to the body, expressing the result of suspension without constructing suspension mechanisms.",
+        "Do not copy synchronized height changes to all four wheels.",
+        "The left and right wheels contact different heights on G1 and G2 respectively, the body has a small amount of roll, and the wheel ends alternately rise and fall relative to the body.",
+        "Left-right wheel-end height changes are asymmetric, with particularly noticeable travel as the right wheel passes the main height difference at the ditch edge."
+      ],
+      "rubric_id": "L1_C0071_RB001"
+    },
+    {
+      "id": "L1_C0071_CP002",
+      "title": "V3's continuous leftward reveal and departure",
+      "criterion": "The initial tiny left-edge fragment connects continuously to the same V3 body becoming clearer on the distant road left of T1 during 1.800–2.450 s. Its road-relative travel remains slowly leftward, distinct from parked V2, without a rightward route segment, turnaround, teleportation, or replacement vehicle. Increased visibility is achieved through continuous road motion and the permitted framing changes, not invented dust occlusion. V3 then continues toward or gradually exits the left edge, with visible wheel cylinders supported on the road.",
+      "time_scope": "Opening-to-reveal continuity and subsequent leftward travel.",
+      "query_quotes": [
+        "V3 becomes clearer on the distant road to the left of T1 and moves slowly left, retaining an identity distinct from the fixed V2.",
+        "The process from V3's tiny cropped appearance at the left edge in the first frame to its more complete reveal now must be evaluated through continuous road motion and the permitted slight framing changes; do not add rightward movement, an off-screen turnaround, teleportation, or a new vehicle.",
+        "The source requirement's dust-layer occlusion and subsequent reveal are SEMANTIC_ONLY and must not be used to delete or hide entities.",
+        "V3 approaches or gradually exits the left edge along its continuous route rather than disappearing without cause.",
+        "V3's wheels must actually roll during its leftward travel and reveal window"
+      ],
+      "rubric_id": "L1_C0071_RB002"
+    },
+    {
+      "id": "L1_C0071_CP003",
+      "title": "Opening main-vehicle framing and steep uphill pose",
+      "criterion": "The opening is a medium-wide ditch-side view looking slightly upward toward the slope. Within the active image, V1 occupies the lower area slightly left of center, with its apparent occupancy fitted to reference 1 at the minimum-block level. It points uphill away from the camera and is sharply pitched upward without becoming vertical. Its downhill rear wheels are partially cropped by the bottom image edge.",
+      "time_scope": "First rendered frame at 0 seconds.",
+      "query_quotes": [
+        "In the first frame, V1 is in the lower area slightly left of center, pointing uphill and away from the camera, with its body pitched sharply upward but not fully vertical; the downhill rear wheels are partially cropped by the bottom image edge.",
+        "The camera is at approximately human eye height beside the ditch, looking slightly upward at the slope. Begin with a medium-wide shot, with the main vehicle in the lower area slightly left of center and T1 in the upper area slightly left of center."
+      ],
+      "rubric_id": "L1_C0071_RB003"
+    },
+    {
+      "id": "L1_C0071_CP004",
+      "title": "Low ditch and raised main-bank blocks",
+      "criterion": "The initial ditch bottom is visibly lower than the raised main left bank and central climbing support blocks. Their main bank faces and height layers preserve the foreground ditch structure without detailed forest or ground-surface geometry.",
+      "time_scope": "Initial frame (0 s)",
+      "query_quotes": [
+        "Implementation choice: construct the terrain from seven main primitives: G0, the ditch-bottom support surface; G1, the left-wheel support section of the central climbing strip; G2, the right-wheel support section of the central climbing strip; G3, the gentler hilltop soil surface and transverse road; G4, the bottom surface of the deep ditch on the right; G5, the high bank on the right; and G6, the main slope bank on the left.",
+        "Match only the positions, scales, and occlusions in the image using functional blocks; do not reconstruct surface details."
+      ],
+      "rubric_id": "L1_C0071_RB004"
+    },
+    {
+      "id": "L1_C0071_CP005",
+      "title": "Lateral crest-road connection",
+      "criterion": "A lateral dirt road at the crest connects spatially to the slope opening and background vehicle route, with more exposed road space on the right in the initial composition.",
+      "time_scope": "Initial frame (0 s)",
+      "query_quotes": [
+        "G3 must genuinely connect the central slope opening to the background vehicle roads on both sides; do not replace vehicle-accessible space with a fake road or a cross-section made only for the camera.",
+        "Match only the positions, scales, and occlusions in the image using functional blocks; do not reconstruct surface details."
+      ],
+      "rubric_id": "L1_C0071_RB005"
+    },
+    {
+      "id": "L1_C0071_CP006",
+      "title": "Fixed upright driver block with continuous coarse support",
+      "criterion": "At 0 s, P1 occupies the central driver region of V1 with the initial placement, coarse occupied volume and broad proportions constrained by reference 1, within the tolerance of the prescribed minimum-block representation. It is one fixed short, closed, broad, front-back-asymmetric block without a head or limbs. During the climb, it visibly retains its shape and proportions, remains upright relative to world vertical rather than inheriting V1's pitch or roll, and translates continuously with the supported driver position. Where visible, its lower boundary is supported by the vehicle body's upper surface without embedding its occupied volume in the body or floating above it. This establishes coarse occupancy and support only, not anatomical seating or hand contact.",
+      "time_scope": "Reference-constrained placement at 0 s; visible driver geometry and support throughout the shot.",
+      "query_quotes": [
+        "P1 uses only one fixed, closed, front-back-asymmetric person block without a head or limbs.",
+        "Implementation choice: use a fixed short form that fits within V1's driver occupancy region, set its dimensions at creation, and apply scale; do not scale or reshape it throughout the video.",
+        "P1 remains upright in world space, only translating continuously with the vehicle's support position and changing yaw; it does not inherit the vehicle body's pitch or roll.",
+        "Evaluate the coarse support position at the bottom of P1 from the vehicle body's upper surface, and check that its occupied volume does not penetrate the body",
+        "The input image constrains the subjects, entity counts, geometric proportions, relative positions, poses, and starting composition at second 0; subsequent actions, photography, and timing are specified by Q0."
+      ],
+      "rubric_id": "L1_C0071_RB006"
+    },
+    {
+      "id": "L1_C0071_CP007",
+      "title": "Tiny extreme-left V3 silhouette fragment",
+      "criterion": "V3's primitive vehicle silhouette appears initially only as a tiny fragment cropped at the extreme left active scene edge, preserving the intended incomplete edge visibility.",
+      "time_scope": "Initial frame (0 s)",
+      "query_quotes": [
+        "The small amount of vehicle silhouette at the far left edge belongs to V3, not a fifth vehicle.",
+        "V2 remains parked behind the trees; V3 has only a tiny cropped silhouette at the far left edge; V4 remains off-screen to the right.",
+        "V3 and V4 each use one primitive vehicle body block and four plain cylindrical wheels."
+      ],
+      "rubric_id": "L1_C0071_RB007"
+    }
+  ]
+}

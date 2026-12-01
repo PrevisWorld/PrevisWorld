@@ -1,0 +1,182 @@
+{
+  "case": "case0028",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0028_CP001",
+      "title": "Upright floor support between the checked foot-event phases",
+      "criterion": "During the specified intervening intervals, the complete block remains vertically upright, with its bottom resting visibly on the floor. Permitted movement preserves this support rather than producing hovering, floor penetration, whole-block leaning or a closing bow. This checks only proxy-bottom contact, not anatomical foot support.",
+      "time_scope": "The opening and intervening standing intervals outside the already checked lift, step and landing windows, including the closing interval.",
+      "query_quotes": [
+        "Keep the robot proxy upright with its bottom on the floor;",
+        "Do not add a bow, hand lowering, turn, or exit from the frame.",
+        "The proxy's actual final state is fixed upright, with its bottom on the floor, mainly frontal, and fully in frame;"
+      ],
+      "rubric_id": "L1_C0028_RB001"
+    },
+    {
+      "id": "L1_C0028_CP002",
+      "title": "Predominantly camera-facing orientation through the middle phases",
+      "criterion": "From the completed early return through the start of the closing sequence, the block remains predominantly directed toward the current camera, with only slight, smooth departures from that orientation. Its existing front/back contour cues remain consistent with a mainly frontal presentation rather than a sustained profile, rear-facing pose or large spin. Orientation is assessed under the established photography without added direction markers.",
+      "time_scope": "9.450–26.250 seconds.",
+      "query_quotes": [
+        "Implementation choice: body yaw generally faces the current camera's horizontal position, with slight torso-orientation changes of no more than 6 degrees superimposed.",
+        "subsequently make small changes following the arm-sweep rhythm",
+        "Check proxy orientation only under the original photography; do not add arrows or noses or change camera positions to make orientation distinguishable."
+      ],
+      "rubric_id": "L1_C0028_RB001"
+    },
+    {
+      "id": "L1_C0028_CP003",
+      "title": "Complete 28-second continuous shot",
+      "criterion": "The presented video spans the required 28-second interval as one uninterrupted view. Action-phase boundaries remain continuous rather than becoming cuts, split screens, black frames or abrupt scene-position changes, and the scene remains visible through the ending rather than fading out early.",
+      "time_scope": "Entire video, including phase boundaries and the ending.",
+      "query_quotes": [
+        "The video is one continuous single shot, maintaining readable full-body framing throughout, with no cuts, split screens, black frames, or sudden position jumps.",
+        "28 seconds, totaling 840 frames",
+        "with the final state reached at frame 840 and no fade-out, cut, or subtitles."
+      ],
+      "rubric_id": "L1_C0028_RB002"
+    },
+    {
+      "id": "L1_C0028_CP004",
+      "title": "Opening long-shot occupancy and breathing room",
+      "criterion": "At second 0, the reconstructed proxy's overall bounding height is approximately six tenths of the image height. The opening retains substantial background space above and on both sides, with visible floor below the proxy's bottom, matching the reference's coarse bounding composition rather than its canceled anatomical details.",
+      "time_scope": "Opening frame at second 0.",
+      "query_quotes": [
+        "At second 0, use the sole input image `/workspace/reference/input.png` as the composition and layout constraint, and actually render it from the reconstructed three-dimensional scene.",
+        "The image shows a complete robot centered in the frame, with its overall bounding height approximately six tenths of the image height, substantial background space above and on both sides, and floor below its bottom;",
+        "The body's single primitive can correspond only to the overall bounding volume;"
+      ],
+      "rubric_id": "L1_C0028_RB002"
+    },
+    {
+      "id": "L1_C0028_CP005",
+      "title": "Nearly stationary opening camera phase",
+      "criterion": "The set-relative view is effectively stationary during the first 0.700 seconds. Through 2.450 seconds, any repositioning remains very small and smooth, preserving the opening long-shot character rather than introducing an evident early pan, rapid approach or sudden enlargement.",
+      "time_scope": "0–2.450 seconds, distinguishing the first 0.700 seconds.",
+      "query_quotes": [
+        "remain nearly stationary for the first 0.700 seconds, with only very small repositioning before 2.450 seconds, followed by slow lateral repositioning and a slight approach.",
+        "The camera makes only very small, smooth repositioning movements, without sudden enlargement."
+      ],
+      "rubric_id": "L1_C0028_RB002"
+    },
+    {
+      "id": "L1_C0028_CP006",
+      "title": "Lateral viewpoint progression with a slight approach",
+      "criterion": "After the restrained opening, perspective at the body and rear-boundary/floor junction evolves through a slow continuous sideways viewpoint change together with a modest approach. The set view progresses toward near-frontal around 17.850–20.000 seconds and slightly to the opposite side afterward, rather than remaining an unchanged view that merely enlarges. The progression is smooth, without visible reversal or overshoot.",
+      "time_scope": "2.450 seconds through the ending, including the near-frontal and opposite-side stages.",
+      "query_quotes": [
+        "The opening long shot is nearly stationary, followed by slow actual repositioning and a slight approach to create somewhat closer full-body framing.",
+        "17.850 seconds (0.07,-4.89), 20.000 seconds (0.00,-4.88), 21.700 seconds (-0.15,-4.86), 23.500 seconds (-0.32,-4.85)",
+        "Use smooth continuous interpolation, limiting tangential velocity to prevent overshoot, reversal, or sudden jumps;",
+        "The main visible evidence is the change in perspective, relative position, and frame occupancy at the body and B01 junction."
+      ],
+      "rubric_id": "L1_C0028_RB002"
+    },
+    {
+      "id": "L1_C0028_CP007",
+      "title": "Preserved low, near-horizontal perspective",
+      "criterion": "The shot maintains a natural perspective view from roughly the proxy's waist-to-chest height, looking nearly horizontally with a slight downward view of the floor. Repositioning preserves this established viewing character rather than changing into a top-down, ground-level or orthographic-looking presentation.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "The camera is roughly at the robot's waist-to-chest height, nearly horizontal and looking slightly down at the floor, using natural perspective rather than orthographic projection.",
+        "Preserve the established camera viewing angle."
+      ],
+      "rubric_id": "L1_C0028_RB002"
+    },
+    {
+      "id": "L1_C0028_CP008",
+      "title": "Reach and retain the closer seven-tenths framing",
+      "criterion": "During 11.550–13.000 seconds, the proxy's bounding height reaches approximately seven tenths of the image height. Subsequent framing remains comparably close through the ending, with gradual size changes rather than a sudden approach, late jump in magnification or return to the opening long-shot size.",
+      "time_scope": "11.550–13.000-second arrival, followed by the remainder of the shot.",
+      "query_quotes": [
+        "Between 11.550 and 13.000 seconds, reach a body bounding occupancy of approximately seven tenths of the image height, then maintain closer full-body framing without a sudden approach."
+      ],
+      "rubric_id": "L1_C0028_RB002"
+    },
+    {
+      "id": "L1_C0028_CP009",
+      "title": "Centered, complete proxy before the closing offset",
+      "criterion": "Until 26.250 seconds, the complete proxy remains visible near the horizontal center of the frame. Permitted small shifts do not become a broad screen traverse, and neither the top nor the bottom of the block is cropped. This assesses the proxy volume only, not the visibility of absent hands or feet.",
+      "time_scope": "Opening through 26.250 seconds.",
+      "query_quotes": [
+        "The camera target continuously follows the horizontal position of the body root, with a fixed target height of 1.20 meters; from 26.250 seconds onward, gradually add a screen-right aiming offset of at most 0.04 meters, moving the body from the center to slightly left of center.",
+        "Do not crop the body's bounding volume;",
+        "the body makes only small left/right changes and does not leave the central region."
+      ],
+      "rubric_id": "L1_C0028_RB002"
+    },
+    {
+      "id": "L1_C0028_CP010",
+      "title": "Gradual left-of-center closing composition",
+      "criterion": "From 26.250 seconds onward, the proxy gradually moves from the center to slightly left of center in the image. The offset stays small, the complete block remains visible, and its orientation remains mainly frontal through the actual last frame, without an added closing turn or exit.",
+      "time_scope": "26.250 seconds through the last frame.",
+      "query_quotes": [
+        "The body moves from the center to slightly left of center, while the camera maintains slow small movements and closer full-body framing.",
+        "remaining mainly frontal after 26.250 seconds.",
+        "Do not add a bow, hand lowering, turn, or exit from the frame.",
+        "The proxy's actual final state is fixed upright, with its bottom on the floor, mainly frontal, and fully in frame;"
+      ],
+      "rubric_id": "L1_C0028_RB002"
+    },
+    {
+      "id": "L1_C0028_CP011",
+      "title": "Flat floor and fixed continuous rear boundary",
+      "criterion": "A uniformly flat floor extends beneath the robot, into the foreground, and behind it. A broad continuous rear boundary stands behind the robot with a readable floor junction. These studio surfaces remain stationary and retain their spatial relationship, without steps, openings, folded backdrop forms, or reconstructed small room structures.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "a single uniformly flat floor body covering the foreground, the robot's entire root trajectory, and the space behind it",
+        "It expresses only the main spatial boundary, background occlusion, and floor junction of the studio set behind the subject in the input image; it is not a fabric backdrop model.",
+        "No person, object, or camera passes through this boundary, so do not build door openings, window openings, or hidden rooms.",
+        "the studio set remains fixed."
+      ],
+      "rubric_id": "L1_C0028_RB003"
+    },
+    {
+      "id": "L1_C0028_CP012",
+      "title": "Plain neutral matte clay surfaces",
+      "criterion": "The robot, floor and rear boundary share a plain neutral white/light-gray matte appearance, allowing slightly darker light-gray environmental layers. Surfaces remain unpatterned and nonmetallic, without colored identity regions, glass-like transparency, glow, realistic mechanical finishes, floor-line markings, or substitutes for the removed studio details.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "All geometry throughout the video must use the same family of neutral white / light gray matte materials (pure plain clay model): do not use colors, texture maps, textures, text, emission, transparency, glass, or metal materials; the ground and background enclosure may use slightly darker light gray to distinguish layers.",
+        "Fine floor lines, overhead hanging lines, backdrop folds, and faint studio structures are to be recorded only as brief scene semantics; do not generate geometry or image substitutes."
+      ],
+      "rubric_id": "L1_C0028_RB003"
+    },
+    {
+      "id": "L1_C0028_CP013",
+      "title": "Stable soft lighting preserves spatial legibility",
+      "criterion": "Broad soft illumination keeps the body, floor, rear boundary and floor-contact region distinguishable throughout. Illumination and focus remain stable, with readable contact/occlusion separation rather than disappearing highlights, crushed dark regions, strong blur, or changing exposure and color temperature.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layers.",
+        "Implementation choice: use fixed broad-area light sources and stable environmental illumination to keep the body, floor, and rear boundary distinguishable and preserve readable floor contact; do not create exposure, focus, or color-temperature changes.",
+        "do not pursue mechanical layering, faceplate highlights, source-image projection, depth of field, motion blur, volumes, glow, or realistic reflection and refraction."
+      ],
+      "rubric_id": "L1_C0028_RB003"
+    },
+    {
+      "id": "L1_C0028_CP014",
+      "title": "Clean scene-only frames",
+      "criterion": "Each frame is a clean scene-only image, without the reference watermark, captions, brands, labels, debug UI, arrows, trajectories, coordinates or grids. The reference overlay areas are not replaced by blank strips, masking patches or color blocks.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "Do not model, texture, or composite the watermark, text, or other overlays in the input image, and do not replace them with blank strips or color blocks.",
+        "No text, IDs, arrows, trajectories, coordinates, grid lines, or debug UI may appear in the image."
+      ],
+      "rubric_id": "L1_C0028_RB003"
+    },
+    {
+      "id": "L1_C0028_CP015",
+      "title": "Clean image without film grain or strong graphic outlines",
+      "criterion": "The rendered image has clean, visually smooth regions and ordinary clay-surface boundaries. It remains free of conspicuous added film grain and heavy ink-like or toon-style outlines, preserving the appearance of a plain spatial render.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "Do not bake in cinematic grading, film grain, realistic textures, strong outlines, strong depth of field, or cheap game-style highlights.",
+        "This level does not pursue cinematic lighting; rendering serves only spatial legibility."
+      ],
+      "rubric_id": "L1_C0028_RB003"
+    }
+  ]
+}

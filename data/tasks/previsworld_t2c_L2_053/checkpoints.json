@@ -1,0 +1,2234 @@
+[
+  {
+    "id": "CP01",
+    "title": "原角色辅助色稳定",
+    "criterion": "在4.040–4.840秒、7.760–9.240秒、25.200–26.840秒、26.840–27.000秒各区间均适用：M浅蓝裤块与浅色手块、W头部发占位的辅助色各保持稳定且边界不漂移；M手块仍浅色。原浅肤脸色不评分，无五官头体不用恢复脸。",
+    "time_scope": "4.040–4.840秒: 头体外转；7.760–9.240秒: 分开、转背并回到中心接缝；25.200–26.840秒: 机旁绕背互视；26.840–27.000秒: 末餐桌阶段。比较各段连续动作、转身及重新显露时的辅助色。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.54,
+          "end": 5.34,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.26,
+          "end": 9.74,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.7,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.84,
+          "end": 27.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验末餐桌短事件中M手块辅助色与边界连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.04,
+        4.84,
+        7.76,
+        9.24,
+        25.2,
+        26.84,
+        27.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "主角辅助色与末手端状态稳定",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "M粗耳线连接随动",
+    "criterion": "M各规定持绿机动作中，白粗线从耳端连续接至机底，端连接与弧线随举机/展臂/转身/起落/扫码改变并摆动；不要求细耳塞或真实纤维。",
+    "time_scope": "0.000–0.960秒: 举机；1.920–4.040秒: 折图；4.840–9.240秒: 站外及通道；9.240–14.600秒: 巷道及阶梯；20.800–26.840秒: 入口及扫码和机旁的对应持机展示阶段。原近景可裁端，必要粗线与动作弧摆不能整个规定阶段缺失。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 15.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.3,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.96,
+          "end": 6.36,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验短展臂下沉动作中的粗线端连接与弧摆。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.12,
+          "end": 23.88,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验扫码短段伸机时机底线端连接及垂线弧形随动。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.96,
+        1.92,
+        4.04,
+        4.84,
+        9.24,
+        14.6,
+        20.8,
+        26.84
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "M有线耳机连续连接与弯摆",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "折图画幅夹腰",
+    "criterion": "绿/红手机图像连画幅中腰收窄成夹腰轮廓；仅投影视图折角，实体手机平直。",
+    "time_scope": "2.575–2.825秒：折角揭示拼接阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.075,
+          "end": 3.325,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.575,
+          "end": 2.825,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验折图起始短事件的画幅与手机图像夹腰，并区分投影折角与平直实体。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.575,
+        2.825
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "图像变换与空间关系",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "站外通道粗耳线滞后",
+    "criterion": "4.840–6.360秒站外规定动作中，M耳端至绿机白粗线相对手臂/躯干有可辨独立滞后；6.360–9.240秒通道规定动作中，白粗线随动作运动；两段均保持端连接。夹克下摆/前襟及W衣摆不评分。",
+    "time_scope": "4.840–6.360秒: 站外完整动作段；6.360–9.240秒: 通道完整动作段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.34,
+          "end": 9.74,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.96,
+          "end": 6.36,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较短展臂下沉动作中粗线相对手臂/躯干的独立滞后，并核验端连接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.84,
+        6.36,
+        9.24
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "入口以前的指定衣摆随动",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "膝踝肢段连续",
+    "criterion": "在6.360–7.760秒、7.760–9.240秒、9.240–11.320秒、11.320–12.400秒、12.400–13.120秒、15.480–16.920秒、20.800–23.120秒各区间腿面可见时均适用：M/W大腿—膝—小腿及小腿—脚块踝端连续连接，肢段长度和屈曲方向一致，不要求解剖细部。",
+    "time_scope": "6.360–7.760秒: 通道起落；7.760–9.240秒: 分开、转背并回到中心接缝；9.240–11.320秒: 中心接缝展开至巷道绕M；11.320–12.400秒: 低角度跨步及镜头滚转；12.400–13.120秒: 穿腿至复制视图；15.480–16.920秒: 露台跳格后跪下伸机；20.800–23.120秒: 拼接穿门进入点单区。各段腿面可见时适用。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.86,
+          "end": 13.62,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.98,
+          "end": 17.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.3,
+          "end": 23.62,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.36,
+          "end": 7.76,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "起跳至落地屈膝时膝踝连接、肢段长度及屈曲方向连续。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.32,
+          "end": 12.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "低角度跨步起落及近镜遮挡中膝踝肢段连接连续。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.4,
+          "end": 13.12,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "穿腿近镜跳起、腿面遮挡至退出时肢段连接及屈曲方向一致。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.48,
+          "end": 16.92,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "换脚跳格至末段跪姿时膝踝连接及屈曲方向连续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.36,
+        7.76,
+        9.24,
+        11.32,
+        12.4,
+        13.12,
+        15.48,
+        16.92,
+        20.8,
+        23.12
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "M/W膝踝肢段连接",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "手块持机装配与举机轨迹",
+    "criterion": "在1.920–4.040秒、13.120–14.600秒、15.480–16.920秒、17.920–20.560秒、23.120–23.880秒各区间的对应持机展示中，粗手块包持各自机边，手块腕端与机壳/屏面尺度相容且各有独立边界。在13.120–14.600秒及17.920–18.760秒，腕端与前臂连续连接及持机相容转动；各列出区间均不要求掌拇指分指。",
+    "time_scope": "1.920–4.040秒: 折图近景（手机及本层手块边界）；13.120–14.600秒: 阶梯展示（手机及本层手块边界、腕前臂）；15.480–16.920秒: 跪姿递机末段（手机及本层手块边界）；17.920–20.560秒: 红机转正至递归近景（手机及本层手块边界）；23.120–23.880秒: 扫码阶段（手机及本层手块边界）；17.920–18.760秒: 红机转正（腕前臂）。手机及本层手块边界对应上述五个持机展示主段；腕前臂仅对应标注腕前臂的两段，后续递归仅涉及本层手块与机边。允许规定投影变形、短遮与近景裁切，但实体机壳不弯曲。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.42,
+          "end": 4.54,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.62,
+          "end": 21.06,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.62,
+          "end": 24.38,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.48,
+          "end": 16.92,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末段跪姿递机时手块包边及手块与机壳独立边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.92,
+          "end": 18.76,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "红机由侧面转正时腕前臂连接及持机相容转动。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.12,
+          "end": 23.88,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双机接近扫码窗时手块包边及手块与机壳独立边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.92,
+        4.04,
+        13.12,
+        14.6,
+        15.48,
+        16.92,
+        17.92,
+        18.76,
+        20.56,
+        23.12,
+        23.88
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "机手形体边界及红机转面稳定握持",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "头体短遮连续与机旁相向",
+    "criterion": "16.920–17.920秒，W头体短遮前后朝向连续。25.200–26.840秒，左W头体向右、右M向左相看，仍相向；上述各列出区间均不要求眼球视线。",
+    "time_scope": "16.920–17.920秒: W已站立，比较短暂遮挡前后的头体朝向连续性；25.200–26.840秒: 机旁绕背互视，检查互视延续至26.840秒段末。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.42,
+          "end": 18.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.7,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.92,
+          "end": 17.92,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "站立看机段短暂遮挡前后头体观看方向连续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.96,
+        1.92,
+        16.92,
+        17.92,
+        25.2,
+        26.84
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "主角看手机的视线方向",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "拼接头体向外转",
+    "criterion": "中央拼接近景，左M/右W在原笑容停留后各向画面外渐转头体；笑形和拼接笑嘴本身仅语义，不评分。",
+    "time_scope": "4.040–4.840秒：拼接头体近景中，原笑容停留后的向外渐转阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.54,
+          "end": 5.34,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.04,
+          "end": 4.84,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验原笑容停留后头体渐向外转的短动作先后。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.04,
+        4.84
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "指定笑形转变及先后",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "后层独立乘客层次",
+    "criterion": "The independent rear passenger in W's carriage remains distinguishable in depth from the other passengers; a shoulder strap is not required.",
+    "time_scope": "0.960–1.920 seconds: the carriage shot of W looking at her phone.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.46,
+          "end": 2.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.96,
+        1.92
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "车厢指定乘客配件层次",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "女车厢设施乘客层次",
+    "criterion": "During 0.960–1.920 seconds, W's carriage has a rear connecting cover, thick yellow poles and hanging-ring placeholders; the green-clothed person at the front left with their back turned and the distinct olive-gray phone holder on the right form foreground/background occlusions with the fixtures. Omit the right person's beard and do not require dense corrugated folds. Represent the front-left green-clothed person's raised-arm pose with limb segments, without restoring finger details or requiring an arm-raising transition.",
+    "time_scope": "0.960–1.920 seconds: fixtures and passenger layering in the medium shot of W's carriage, including the front-left person's raised-arm pose.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.46,
+          "end": 2.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.96,
+          "end": 1.92,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps观察左前绿衣人的举臂姿态及其与设施的遮挡关系。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.96,
+        1.92
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "W车厢载体与前后人物角色",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "背景手块与杆位置遮挡",
+    "criterion": "0.000–0.960秒，M后灰衣青年手块与竖杆保持相应遮挡；6.360–7.760秒、7.760–9.240秒均适用：通道绿深袖人物两手块位于横杆处，上述各列出区间均不要求掌指。",
+    "time_scope": "0.000–0.960秒: M举手机的车厢阶段，灰衣青年手块与竖杆的相应遮挡；6.360–7.760秒: 通道升起、落地阶段；7.760–9.240秒: 分离、转背、回合中缝阶段。通道绿深袖人物两手块在横杆处的位置共同适用于两个连续阶段；各段均不要求掌指。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.46,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.86,
+          "end": 9.74,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.96,
+        6.36,
+        7.76,
+        9.24
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "背景人物握杆与悬挂支撑",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "手机人物分支合成",
+    "criterion": "During 1.920–4.040 seconds, starting at about 2.700 seconds, the phone image folds into two offset, tilted views, revealing the green and then the red phone backs while the physical phones remain flat; the camera then rises past the phone backs and hand blocks to reveal M’s torso/head-body on the left and W’s on the right. During 4.040–4.840, 4.840–5.960, 5.960–6.360, 6.360–7.760, 7.760–9.240 and 20.800–23.120 seconds, the central splice in the corresponding close-shot, station, corridor and entrance phases aligns crops from two independently complete proxy views, retaining coarse clothing colors and the different backgrounds. During 4.040–4.840 seconds, the joined head-bodies turn outward and the frame separates, without requiring full-body display or rejoining in this phase. During 6.360–7.760 seconds, the two halves rise, land and swing toward the sides; during 7.760–9.240 seconds, the branches slide apart to show each full body, turn to show the back and return to the center seam. During 20.800–23.120 seconds, the branches slide apart horizontally and then rejoin. Across 6.360–7.760 and 7.760–9.240 seconds, both independent complete identities remain continuous; facial fusion is excluded, and facial features are not required.",
+    "time_scope": "1.920–4.040 seconds: phone-image folding begins at about 2.700 seconds, followed by green/red back reveals and the rise to the left/right torso and head-body views; 4.040–4.840 seconds: centrally spliced head-body close shot, outward turns and frame separation; 4.840–5.960 seconds: aligned full-body halves skip-step outside the station; 5.960–6.360 seconds: closer station shot with arms spread and lowering; 6.360–7.760 seconds: corridor rise, landing and swing toward the sides, with identity continuity but no required full-body separation/rejoining in this phase; 7.760–9.240 seconds: full-body separation, back turn and return to the center seam; 20.800–23.120 seconds: entrance splice, horizontal separation and rejoining. The main phone-to-character splicing sequence spans 1.920–9.240 seconds; the corridor identity-continuity requirement spans 6.360–9.240 seconds.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.42,
+          "end": 9.74,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.3,
+          "end": 23.62,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.575,
+          "end": 2.825,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps checks the onset of phone-image folding, offset tilted views and flat physical phones.",
+          "scope_role": ""
+        },
+        {
+          "start": 5.835,
+          "end": 6.085,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查站外更近景切换前后两独立完整代理的拼接与身份连续。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.7,
+          "end": 4.04,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps checks the green-then-red phone-back reveal and the rapid camera rise past phone backs and hand blocks to the left/right torso and head-body views.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.92,
+        2.7,
+        4.04,
+        4.84,
+        5.96,
+        6.36,
+        7.76,
+        9.24,
+        20.8,
+        23.12
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "折图揭示中央拼接并完整分离复合",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "关键切帧与末四帧",
+    "criterion": "Within 1.795–2.045 seconds, cut to the vertical-phone close-up at 1.920 seconds; within 5.835–6.085 seconds, cut to the closer station shot at 5.960 seconds; within 7.635–7.885 seconds, begin corridor separation in the same shot at 7.760 seconds, without a cut; within 16.795–17.045 seconds, cut at 16.920 seconds to W already standing in a normal-height shot, without adding a standing-up process; within 17.795–18.045 seconds, cut to the red-phone close-up at 17.920 seconds; within 20.435–20.685 seconds, begin the continuous composited block breakup at 20.560 seconds, not an additional hard cut. Within 26.715–27.000 seconds, hard-cut to the final table shot at 26.840 seconds; 26.840–27.000 seconds contains only the four normally visible final-state frames, with no extension or fade-out, ending at 27.000 seconds. In this final shot the earphones are already around the neck; do not add their removal. Event times use the query’s nearest-integer 24fps quantization.",
+    "time_scope": "1.795–2.045 seconds: compare before/after the 1.920-second vertical-phone close-up cut; 5.835–6.085 seconds: compare before/after the 5.960-second closer station cut; 7.635–7.885 seconds: inspect the 7.760-second start of corridor separation in the same shot; 16.795–17.045 seconds: compare before/after the 16.920-second cut to W already standing, with no standing-up process; 17.795–18.045 seconds: compare before/after the 17.920-second red-phone close-up cut; 20.435–20.685 seconds: inspect the 20.560-second start of continuous composited block breakup; 26.715–27.000 seconds: compare before/after the 26.840-second final-table hard cut; 26.840–27.000 seconds: the quantized last four frames, earphones already around the neck with no removal process, normal final-state visibility and no extension or fade-out. End at 27.000 seconds; all event boundaries follow the query’s nearest-integer 24fps quantization.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.295,
+          "end": 2.545,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.335,
+          "end": 6.585,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.135,
+          "end": 8.385,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.295,
+          "end": 18.545,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.935,
+          "end": 21.185,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.215,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.795,
+          "end": 2.045,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps按正式query最近采样量化检查1.920秒竖机近景切点（零基46/项目47）。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.835,
+          "end": 6.085,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps按正式query最近采样量化检查5.960秒站外更近景切点（零基143/项目144）。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.635,
+          "end": 7.885,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps按正式query最近采样量化检查7.760秒同镜开始通道分离（零基186/项目187），不得成为硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.795,
+          "end": 17.045,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps按正式query最近采样量化检查16.920秒已站立镜切点（零基406/项目407），不添加起立过程。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.795,
+          "end": 18.045,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps按正式query最近采样量化检查17.920秒红机近景切点（零基430/项目431）。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.435,
+          "end": 20.685,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps按正式query最近采样量化检查20.560秒连续合成拆块起始（零基493/项目494），非新增硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.715,
+          "end": 27.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps按正式query最近采样量化检查26.840秒末餐桌硬切及零基644–647、项目645–648四帧正常可见末态，27.000秒结束。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.795,
+        2.045,
+        5.835,
+        6.085,
+        7.635,
+        7.885,
+        16.795,
+        17.045,
+        17.795,
+        18.045,
+        20.435,
+        20.685,
+        26.715,
+        26.84,
+        27.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "关键镜头边界与末四帧时序",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "双公交独立透视",
+    "criterion": "4.840–5.960秒、5.960–6.360秒两段各自分支可见时均适用：左右各独立红黄公交粗车体，黑窗带/车体分区可辨；门窗边界、车体与建筑沿各自分支透视保持关系。",
+    "time_scope": "4.840–5.960秒: 站外全身跳步镜头；5.960–6.360秒: 切更近景、展臂下落；4.840–6.360秒: 站外公交呈现主段，依次包含上述两段。公交核验共同适用于两段各自分支可见时。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.34,
+          "end": 6.86,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.84,
+        5.96,
+        6.36
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "双公交独立透视及车门窗带",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "站外粗设施楼体布局",
+    "criterion": "4.840–6.360秒（4.840–5.960秒与5.960–6.360秒均适用）：前左停车架、站杆/灯及前右凳/盆冠保位置；左楼体与右墙窗大结构各随本侧分支透视保持位置，5.960–6.360秒切近景后关系随占幅放大延续。不要求竖格细条纹。4.840–5.960秒为主核验段，前左自行车简易粗轮杆主轮廓与轮架连接须可辨；4.840–6.360秒均适用：连接和相对位置完整，正常局部遮挡与裁切允许，不加密辐条或鞍座细分。",
+    "time_scope": "4.840–6.360秒: 站外设施、分支透视及自行车连接与相对位置的对应；4.840–5.960秒: 站外全身构图，自行车粗轮杆主核验段；5.960–6.360秒: 切近景后延续设施和楼体关系。设施、分支透视及自行车连接与相对位置的对应覆盖4.840–6.360秒，正常局部遮挡与裁切允许。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.34,
+          "end": 6.86,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.84,
+        6.36
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "站外设施与两侧建筑布局",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "背景路人纵深遮挡",
+    "criterion": "During both 4.840–5.960 seconds and 5.960–6.360 seconds, the three independent background pedestrians are behind their respective protagonists; retain the pedestrian–protagonist occlusion relationships. During 6.360–7.760 seconds, the green wheeled case accompanies the blue-suited man. During 7.760–9.240 seconds, the green wheeled case accompanies the blue-suited man.",
+    "time_scope": "4.840–5.960 seconds: outside-station skip-step, background-pedestrian positions and pedestrian–protagonist occlusion relationships; 5.960–6.360 seconds: station close shot, those relationships continue. 6.360–7.760 seconds: corridor rise and landing, green-case accompaniment. 7.760–9.240 seconds: corridor split, turn back and return to the center seam, green-case accompaniment.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.34,
+          "end": 9.74,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.84,
+        5.96,
+        6.36,
+        7.76,
+        9.24
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "背景行人的深度轨迹与遮挡",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "分节跑跳与跳格",
+    "criterion": "4.840–5.960秒，M/W向镜头迈步蹬地小跳；6.360–7.760秒，通道蹬地跃起；9.240–11.320秒，M向镜头跑跳及11.320–12.400秒低镜大步跳踏；15.480–16.920秒，W沿黄格迈跳换脚转身并手块触耳机；20.800–23.120秒，二人跳步摆臂进点餐区。上述六个区间均适用：各已选跳跃均有腾空过程。",
+    "time_scope": "4.840–5.960秒: 站外小跳；6.360–7.760秒: 通道跃起落地；9.240–11.320秒: 巷道跑跳；11.320–12.400秒: 低镜大步跳踏；15.480–16.920秒: 黄格迈跳；20.800–23.120秒: 跳步进入点餐区。六个区间的各已选跳跃均有腾空过程。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.34,
+          "end": 8.26,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.74,
+          "end": 12.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.98,
+          "end": 17.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.3,
+          "end": 23.62,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.84,
+          "end": 5.96,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "站外迈步小跳的蹬地、离地与腾空短过程。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.36,
+          "end": 7.76,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "通道跃起的蹬地、离地与腾空短过程。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.24,
+          "end": 11.32,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "巷道跑跳的离地边界与腾空短过程。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.32,
+          "end": 12.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "低镜大步跳踏的离地边界与腾空短过程。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.48,
+          "end": 16.92,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黄格迈跳的离地、腾空换脚及手块触耳机的接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.8,
+          "end": 23.12,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "入口跳步的离地边界与腾空短过程。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.84,
+        5.96,
+        6.36,
+        7.76,
+        9.24,
+        11.32,
+        12.4,
+        15.48,
+        16.92,
+        20.8,
+        23.12
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "各阶段跑跳及W跳格换脚",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "落地屈膝脚块支撑",
+    "criterion": "4.840–5.960秒与6.360–7.760秒各段内均适用：站外及通道跳跃，二人腾空后屈膝缓冲，浅脚块回本侧铺地支撑面，先后清楚。",
+    "time_scope": "4.840–5.960秒: 站外小跳的腾空至落地缓冲阶段；6.360–7.760秒: 通道跳跃的腾空至落地缓冲阶段。两段各自保持腾空、屈膝缓冲及脚块回支撑面的先后。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.34,
+          "end": 8.26,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.84,
+          "end": 5.96,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "站外腾空后脚块着地建立支撑与屈膝缓冲，覆盖接触前后状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.36,
+          "end": 7.76,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "通道腾空后脚块着地建立支撑与屈膝缓冲，覆盖接触前后状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.84,
+        5.96,
+        6.36,
+        7.76
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "站外与通道落地屈膝",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "低姿匹配切",
+    "criterion": "5.960–6.360秒，二人仍持机、分节臂向外、躯干前俯降低且屈膝，6.360–6.485秒，该低姿延续通廊切入再上升。",
+    "time_scope": "5.960–6.360秒: 站外近景低姿；6.360–6.485秒: 通廊切入后低姿延续至开始上升。切入前后姿态对应。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.46,
+          "end": 6.985,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.235,
+          "end": 6.485,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "比较通廊切入前后低姿延续及开始上升。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.96,
+        6.36,
+        6.485
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "低姿准备跨匹配切",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "通廊粗布局及车部件",
+    "criterion": "6.360–7.760秒与7.760–9.240秒各列出区间均适用：左右独立铺地大分区保持各自布局，梁柱及暖墙红毯布局保持；保留盆栽植物粗体。右拱顶粗车保杆、底台、轮，不要求顶球装饰。",
+    "time_scope": "6.360–7.760秒: 匹配切入通廊、上升落地；7.760–9.240秒: 分开、转背、回到中缝。两段的通廊布局、盆栽粗体及右拱顶粗车杆、底台、轮连续对应。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.86,
+          "end": 9.74,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.36,
+        7.76,
+        9.24
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "通道左右布景与行李车装配",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "窗界与同步粗视图",
+    "criterion": "9.240–11.320秒、11.320–12.400秒、12.400–13.120秒与13.120–14.600秒：按原运镜保留巷道长黑窗/横格栅，在可见时核验窗载体内粗阶梯植物视图与外部同时变化对应同步；12.400–13.120秒保留窗后灯杆粗占位。允许短遮与裁切。",
+    "time_scope": "9.240–11.320秒: 巷道追逐；11.320–12.400秒: 滚转；12.400–13.120秒: 穿隙/复制，保留窗后灯杆粗占位；13.120–14.600秒: 阶梯接近。各段窗内外视图在可见时按同时变化比较。允许短遮与裁切，9.240–14.600秒整体范围内必要窗面完全不呈现不能免检。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.74,
+          "end": 15.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.24,
+        11.32,
+        12.4,
+        13.12,
+        14.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "巷窗形状、内灯与同步视图",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "巷道追逐穿腿运镜",
+    "criterion": "9.240–11.320秒：窄条与两侧通廊短共存再外扩全巷，高广前推环绕M，近冠体扫镜真视差，M转向连续。11.320–12.400秒：脚块腿杆躯干近掠放大先后遮镜，相机滚转令人景暂倒置而人沿地面方向跳步。12.400–13.120秒：前景M张腿跃起留真实腿间通路、远同身份复制M奔梯；相机穿隙，前腿身短遮后退出远M渐主画面，连续解遮。各列出区间均适用：不要求鞋纹衣襟细结构。",
+    "time_scope": "9.240–11.320秒: 窄条共存至外扩全巷及前推环绕；11.320–12.400秒: 低镜近掠滚转；12.400–13.120秒: 穿腿至远景接主画面。11.320秒及12.400秒允许切镜；13.080–13.120秒解遮连续无切镜。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.74,
+          "end": 13.62,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.24,
+          "end": 9.605,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "窄条与两侧通廊短共存并在约9.480秒外扩全巷。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.195,
+          "end": 12.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "低镜切入、脚块腿杆躯干快速放大先后遮镜、相机滚转及穿腿镜切入。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.4,
+          "end": 13.12,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "张腿跃起与真实穿隙、前景短遮退出及13.080–13.120秒连续解遮。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.75,
+          "end": 10.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补近冠掠镜的连续源帧，核验9.875–10.000秒遮挡附近的真视差",
+          "scope_role": "event_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.24,
+        11.32,
+        12.4,
+        13.08,
+        13.12
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "巷追逐至穿腿的连续运镜与遮挡",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "通道外摆先于分离",
+    "criterion": "在6.360–7.760秒，通道跳跃落地后两人身体先向两侧摆，随后在7.760–9.240秒才分支横分。",
+    "time_scope": "6.360–7.760秒: 通道衔接中的跃起、落地及落地后外摆；7.760–9.240秒: 随后分支横分的先后对照，7.760秒为分支横分起点，转背及回到中央窄缝作阶段背景。两段对照落地、外摆先于分离。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.86,
+          "end": 9.74,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.208333333333333,
+          "end": 7.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "通道跳跃着地与着地后身体外摆的先后。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.635,
+          "end": 7.885,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "身体先外摆、7.760秒才开始分支横分的边界对照。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.36,
+        7.76,
+        9.24
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "通道落地后的身体外摆",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "阶梯天空小行星转场",
+    "criterion": "在13.120–14.600秒，镜头小退再急仰滚转，人梯由下缘退出，天空衔接露台；在14.600–15.480秒，地面投影凸小行星，楼影沿外缘弯曲，随旋转连续展开广角俯视。在14.600–15.480秒，黄格、两桌、场边楼车及五类角色位置和辅助色保持，遮挡随共同投影变化。",
+    "time_scope": "13.120–14.600秒: 阶梯经天空转场，14.600秒衔接露台；14.600–15.480秒: 露台小行星投影旋转展开至广角俯视，黄格、两桌、场边楼车及五类角色位置和辅助色保持，遮挡随共同投影变化。前后布局随共同投影变化对应。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.62,
+          "end": 15.98,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.12,
+          "end": 14.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "小退后急仰滚转、人梯由下缘退出及14.600秒天空衔接露台的转场边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.875,
+          "end": 15.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补源358、359核验小行星到广角俯视的连续展开",
+          "scope_role": "event_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.12,
+        14.6,
+        15.48
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "阶梯仰滚转入小行星并连续展开",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "低镜红机前伸",
+    "criterion": "W红机向低镜头前方伸出，背角粗相机块可见，不要求精细镜组。",
+    "time_scope": "15.480–16.920秒：低镜递机末段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.98,
+          "end": 17.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.48,
+        16.92
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "W跪姿红机前下伸",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "单膝接地与黄格布局",
+    "criterion": "在15.480–16.920秒末段，W一膝块接触灰地。 在14.600–18.760秒内，14.600–15.480秒、15.480–16.920秒、16.920–17.920秒及17.920–18.760秒各列出区间均适用：灰地粗黄跳格单格/水平双格/末半圆相连共面；同一布局结构对应，规定投影、短遮与裁切允许。",
+    "time_scope": "14.600–15.480秒: 投影展开；15.480–16.920秒: 跳格至低镜跪姿，末段对应一膝接地，黄格主呈现为本段高到低运镜；16.920–17.920秒: 站立中景；17.920–18.760秒: 红机转面；14.600–18.760秒: 同一共面黄格布局跨上述四段对应，允许规定投影、短遮与裁切，不要求手机近景另露整格。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.1,
+          "end": 19.26,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.75,
+          "end": 16.92,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验递机末段膝块落地与另一脚块支撑的关键接触边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.6,
+        15.48,
+        16.92,
+        17.92,
+        18.76
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "W低镜跪姿的前倾及支撑",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "W切站立及短遮",
+    "criterion": "During 16.920–17.920 seconds, cut directly from the low view to a normal-height shot with W already standing and coarse earphones on her head. Foreground passersby sweep past with brief occlusion; the red-capped paddle holder remains distinct in the background.",
+    "time_scope": "16.920–17.920 seconds: the cut at 16.920 seconds reveals W already standing; the subsequent foreground pass with brief occlusion occurs within this interval, with the red-capped paddle holder maintained in the background before and after the brief occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.42,
+          "end": 18.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.92,
+          "end": 17.045,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验低镜直接切入正常高度已站立状态的切镜边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.25,
+          "end": 17.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验前景路人快速扫过的短遮及退出边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.92,
+        17.92
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "W站立切换及前景短遮挡",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "产品页转正与递归",
+    "criterion": "Within the product-page shots at 17.920–20.560 seconds, the red phone page retains a white background, a yellow disc with a white center and asymmetric yellow blocks, coarse bar sections, navigation buttons, double triangles, and a coarse hamburger with three bun layers, two patty layers and green lettuce. These page attributes apply during the specified original-page presentation phases of the turn at 17.920–18.760 seconds and recursion at 18.760–20.560 seconds; the prescribed projection scaling is allowed.",
+    "time_scope": "17.920–18.760 seconds: main display as the red phone turns; 18.760–20.560 seconds: product-page recursion. Correspondence of the same page is assessed across the specified original-page presentation phases within 17.920–20.560 seconds, allowing the prescribed projection scaling.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.42,
+          "end": 21.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.56,
+          "end": 20.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验短拆块阶段原页粗图形及同页对应。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.92,
+        18.76,
+        20.56,
+        20.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "红机产品图、递归隧道与拆块揭餐厅",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "初始转盘与薯条页",
+    "criterion": "During the initial page display at 1.920–approximately 2.700 seconds, retain the white-gray background, yellow disc with a white center, asymmetric yellow blocks and coarse ring sections, with the coarse spinning-wheel marker rotating. During the fries-page display at 13.120–14.600 seconds, M's green phone below the stairs shows a red box with coarse yellow fries, in contrast to the initial page. Fine grooves and raised details are not required.",
+    "time_scope": "1.920–approximately 2.700 seconds: initial page display; 13.120–14.600 seconds: fries-page display below the stairs. Compare the two displayed pages; no on-screen page-switch action is required. Fine grooves and raised details are not required in either display.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.42,
+          "end": 3.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.62,
+          "end": 15.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.92,
+        2.7,
+        13.12,
+        14.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "初始手机轮页与阶梯薯条页",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "双机粗装配扫码与环绕",
+    "criterion": "During 20.800–26.840 seconds, including the scan-window close-up at 23.120–23.880 seconds and the face-by-face reveal during the orbit at 23.880–25.200 seconds, both kiosks retain coarse thick white rounded shells with rear support, black vertical screens, shallow black scan recess windows with green horizontal blocks, narrow slots and coarse angled payment units. The payment units, scan windows and screens remain awaiting operation. Fine keypad and small-screen key details are not required; occluded faces need not be fully visible in every frame.",
+    "time_scope": "20.800–26.840 seconds: kiosk presence and awaiting-operation state. 23.120–23.880 seconds: scan-window close-up. 23.880–25.200 seconds: face-by-face reveal during the orbit, beginning at 23.880 seconds and continuing to 25.200 seconds. Occluded faces need not be fully visible in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.3,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.8,
+        23.12,
+        23.88,
+        25.2,
+        26.84
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "双机扫描部件、近景接近及屏面绕行展露",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "餐厅窗与粗内景层次",
+    "criterion": "During 20.800–23.120, 23.120–23.880, 23.880–25.200 and 25.200–26.840 seconds, coarse building and umbrella views remain confined to their window carriers; distant poster carriers are coarse blocks, with no assessment of two-line text or graphics. Tables, seats, warm walls and distinct customers retain their background layering and furniture support, with the blue-clad customer facing away remaining in a coarse seated pose. Layered revelation of the interior with the orbit applies at 23.880–25.200 and 25.200–26.840 seconds; the entry view at 20.800–23.120 seconds and scan-window close-up at 23.120–23.880 seconds retain the corresponding interior relationships without requiring an orbiting reveal. Normal occlusion and framing are allowed.",
+    "time_scope": "20.800–23.120 seconds: interior presentation while entering the ordering area. 23.120–23.880 seconds: retention of corresponding interior layering in the scan-window close-up. 23.880–25.200 seconds: layered interior reveal during the orbit to the kiosk front. 25.200–26.840 seconds: layered interior reveal during the orbit to the kiosk back. Window confinement, coarse poster representation, furniture support and the seated background customer apply within these intervals, subject to normal occlusion and framing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.3,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.8,
+        23.12,
+        23.88,
+        25.2,
+        26.84
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "餐厅窗景、海报与内景层次",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "末桌杯盘盒支承",
+    "criterion": "M on the left holds a separate small white cup with a hand block; W on the right has a separate small white cup. Two red shallow trays rest side by side on the table; each contains a tipped red fries box and scattered yellow fries. The right tray also contains an opened box. The trays, boxes and fries remain supported; fine shapes of small red-and-white packets are not required.",
+    "time_scope": "26.840–27.000 seconds: the brief final table shot.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.34,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.84,
+          "end": 27.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末桌短镜头内独立持杯及盘、盒、薯条承托关系",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.84,
+        27.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "末餐桌杯手及盘盒食物承托",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "末桌另一手块小动作",
+    "criterion": "M一手块捧杯另一手块在杯口轻动；W一手块捧杯另一手块在头体前侧略上扬，不要求真嘴或细指。",
+    "time_scope": "26.840–27.000秒：末餐桌手块小动作阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.34,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.84,
+          "end": 27.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末四帧杯口轻动及口部对应区到达后略上扬的短动作需24fps核验。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.84,
+        27.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "末餐桌另一手局部动作",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "站外耳侧及持机手块",
+    "criterion": "M/W各一手块在本人头侧耳机对应区，另一手块各持本人绿/红机。",
+    "time_scope": "4.840–5.960秒：站外跳步中耳侧及持机手块的呈现阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.34,
+          "end": 6.46,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.84,
+        5.96
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "站外手靠耳的位置",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP51",
+    "title": "规定手机近景内容可读",
+    "criterion": "1.920–4.040秒的初机绿屏可见阶段适用：绿屏中下粗功能内容可读；17.920–18.760秒的红机转正近景中，手块持边配置与手—机相对运动连续稳定。",
+    "time_scope": "1.920–4.040秒: 初机绿屏可见阶段，绿屏中下粗功能内容可读；17.920–18.760秒: 红机转正近景，手块持边配置与手—机相对运动连续稳定。初机阶段不因约2.7秒折图起始提前终止。允许正常规定投影及遮挡，主展示必要内容不能全段缺失。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.42,
+          "end": 4.54,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.62,
+          "end": 15.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.42,
+          "end": 19.26,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.92,
+          "end": 18.76,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "红机转正短过程的屏下内容、手块持边配置及手—机相对运动连续稳定需24fps核验。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.92,
+        4.04,
+        13.12,
+        14.6,
+        17.92,
+        18.76
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "屏内容可读",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP51"
+    ]
+  },
+  {
+    "id": "CP52",
+    "title": "两手机初段举高与保持",
+    "criterion": "0.000–0.960秒，M本人绿机由身侧连续平顺举到胸腹前，整体方向与节奏清楚；0.960–1.920秒，W切入时红机已在胸前并保持该高度。",
+    "time_scope": "0.000–1.920秒: 两手机初段举高与保持；0.000–0.960秒: M绿机举高阶段；0.960–1.920秒: W红机胸前保持阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.96,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "绿机由身侧举至胸腹前的短过程及W切入时红机已在胸前的边界状态需24fps核验。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.96,
+        1.92
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "举机路径",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP52"
+    ]
+  },
+  {
+    "id": "CP53",
+    "title": "露台背景两桌粗结构",
+    "criterion": "At 16.920–17.920 seconds, in the background of the standing medium shot on the terrace, the two separate coarse ball tables retain readable white tabletop edges, thick edges, ground-supported legs, and the support relationship of the net barriers; dense net mesh is not required. The layout and structure of the same two tables correspond throughout 14.600–18.760 seconds.",
+    "time_scope": "14.600–18.760 seconds: terrace background and corresponding table layout and structure; 16.920–17.920 seconds: main display of the two tables. The specified projection changes, brief occlusion, and partial cropping are allowed. Complete tables need not be visible in every frame or shown again in every phone close-up; the necessary tables must be present in the main display interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.1,
+          "end": 19.26,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.6,
+        16.92,
+        17.92,
+        18.76
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "两桌结构",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP53"
+    ]
+  },
+  {
+    "id": "CP54",
+    "title": "递归隧道与拆块显餐厅",
+    "criterion": "During 18.760–20.560 seconds, screen-within-screen recursion becomes clearly visible around 19 seconds: the red phone frame, hand block, and background shrink layer by layer inside the screen, rotating and tilting around the distant page to form a tunnel. In the second half of 18.760–20.560 seconds, a white page fills the frame. During 20.560–20.800 seconds, horizontally offset rectangular blocks slide briefly, and the restaurant interior is fully revealed at 20.800 seconds. Fine icons are not scored throughout 17.920–20.800 seconds.",
+    "time_scope": "17.920–18.760 seconds: red-phone close-up; 18.760–20.560 seconds: the same close-up, with clearly visible recursion around 19 seconds and a white page filling the frame in the second half; 20.560–20.800 seconds: horizontal offset-block sliding, with the restaurant fully revealed at 20.800 seconds. The observation range is 17.920–20.800 seconds; the continuous red-phone close-up applies to 17.920–20.560 seconds, not the restaurant-reveal interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.42,
+          "end": 21.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.76,
+          "end": 20.56,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "递归逐层缩小旋转倾斜及后半快速逼近满幅白页。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.435,
+          "end": 20.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "水平错位矩形短滑、白黄页与餐厅交替及完整露室内的边界。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.92,
+        18.76,
+        19.0,
+        20.56,
+        20.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "递归合成",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP55",
+    "title": "扫码构图与连续绕机揭屏",
+    "criterion": "During 20.800–23.120 seconds, the kiosk carousel page remains visible in the entrance sequence. At 23.120 seconds, hard cut to a symmetrical close-up occupying most of the frame, with W's red phone on the left and M's green phone on the right, each approaching its own scan window; each coarse upper barcode approaches the corresponding window, and the green phone's coarse white cord hangs down during 23.120–23.880 seconds. During 23.880–25.200 seconds, the camera continuously orbits from the kiosk back side to the screen front; the nearby white shell first occludes the people, then reveals the black vertical screen and carousel page. During 25.200–26.840 seconds, the same orbit continues from the screen front to the kiosk back side. Within both 23.880–25.200 seconds and 25.200–26.840 seconds, W and M each hold the original phone; the person-to-kiosk height relationship remains, and occlusion introduces no additional cut.",
+    "time_scope": "20.800–23.120 seconds: entrance carousel page; 23.120–23.880 seconds: symmetrical scan close-up beginning with the specified hard cut at 23.120 seconds; 23.880–25.200 seconds: orbit from the kiosk back side to the screen front; 25.200–26.840 seconds: the same orbit from the screen front to the kiosk back side. Within each of the latter two intervals, retain W and M holding their original phones and the person-to-kiosk height relationship; no additional cut is introduced for occlusion. Phone-to-window spacing is checked independently by CP17.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.3,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.995,
+          "end": 23.245,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "入口轮页切至左红右绿扫码对称近景的指定硬切边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.755,
+          "end": 24.005,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "扫码接近近景结束与机背侧绕屏前阶段开始的边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.075,
+          "end": 25.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "机背侧先遮人后露黑竖屏，并在转入机器背侧前完成露屏的边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.75,
+          "end": 24.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补源595–596及25.5–25.75秒缺帧，连接后段近黑遮挡前后核验同一绕机无新增切镜",
+          "scope_role": "event_context"
+        },
+        {
+          "start": 25.5,
+          "end": 25.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补源595–596及25.5–25.75秒缺帧，连接后段近黑遮挡前后核验同一绕机无新增切镜",
+          "scope_role": "event_context"
+        },
+        {
+          "start": 26.25,
+          "end": 26.791667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补源595–596及25.5–25.75秒缺帧，连接后段近黑遮挡前后核验同一绕机无新增切镜",
+          "scope_role": "event_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.8,
+        23.12,
+        23.88,
+        25.2,
+        26.84
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "扫码与绕机",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP55"
+    ]
+  }
+]

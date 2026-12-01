@@ -1,0 +1,1103 @@
+[
+  {
+    "id": "CP01",
+    "title": "开场相机后拉与弹球板地图尺度",
+    "criterion": "相机从地图中部及右城墙上方高位斜俯并迅速后拉抬高；弹球板地图纵长，海陆大分区可辨，各固定装置相对地图的自身尺度及位置保持稳定。",
+    "time_scope": "0.000–1.042秒：检查开场后拉抬高阶段及其过渡；不要求每帧无遮挡，也不要求每个镜头重复全部要求。保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.542,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.042
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "空间与摄影",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "飞机下滑出路线与允许的代理动作",
+    "criterion": "P1 整体路线连续滑出飞机下方，飞机与台座随相机跟进退后；右臂前伸、腹贴地、腿轮廓及腿开合不属白模评分。",
+    "time_scope": "1.042–2.500秒：飞机下连续滑出阶段及其过渡；不要求每帧无遮挡，也不要求每个镜头重复全部要求。保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.542,
+          "end": 3.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.042,
+        2.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "肢体动作时序",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "冰山跑离段再发盘圈与箭头灯态",
+    "criterion": "再发圆盘外圈与原大箭头位置的简单灯区分别可辨明暗变化；不要求箭头造型或数字。",
+    "time_scope": "20.958–22.167秒：离冰山阶段内再发盘圈与原大箭头位置灯区分别按各自节奏明暗变化前后的对照及阶段过渡；不要求每帧无遮挡，也不要求每个镜头重复全部要求。保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.458,
+          "end": 22.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.958,
+          "end": 22.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "再发圆盘外圈与原大箭头位置简单灯区的短促明暗状态及切换边界按各自节奏检查，24fps。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.958,
+        22.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "事件状态变化",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "离左壁杆转古庙与适用的撑沿",
+    "criterion": "P1 从左壁杆旧位置释放后连续转向古庙；整体位置过渡不无故跳跃。",
+    "time_scope": "4.250–5.625秒：左壁杆释放至转向古庙的阶段及连续过渡；不要求每帧无遮挡，也不要求每个镜头重复全部要求。保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.75,
+          "end": 6.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.125,
+          "end": 4.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左壁杆旧位置释放与转向古庙的起始边界",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 5.125,
+          "end": 5.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐5.125–5.250秒源帧123–126，核验P1接近古庙的整体位置是否连续，包含原未提供的124、125帧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.25,
+        5.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "撑沿与关节联动",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "古庙顶阶段与离顶方向",
+    "criterion": "5.625–7.125秒内，P1约6.500秒从古庙窄顶位置离开，向地图中部偏右移动；左右从冰山近端望向飞机远端定义。",
+    "time_scope": "5.625–7.125秒：古庙窄顶至离顶移动的阶段及过渡。检查区间不要求每帧无遮挡，也不要求每个镜头重复全部要求；保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.125,
+          "end": 7.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.375,
+          "end": 6.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查从古庙窄顶位置离开的短事件及向中部偏右移动的起始方向",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.625,
+        7.125
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "支撑与路线",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "铁塔高斜俯入画与粗装置展开",
+    "criterion": "7.125秒切铁塔上方高斜俯，P1从画面下缘进入；7.125–8.750秒相机退升，展开铁塔粗上部、四外张腿及右城墙方塔墙段。",
+    "time_scope": "7.125秒切镜及P1从下缘入画；7.125–8.750秒相机退升与环境展开阶段及过渡。检查区间不要求每帧无遮挡，也不要求每个镜头重复全部要求；保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.625,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.083,
+          "end": 7.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查7.125秒切镜边界及切镜后从画面下缘进入的短事件",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.125,
+        8.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "镜头入画与展开",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "灰衣青年由塔腿至靶框的交接次序与右摆",
+    "criterion": "8.750–10.208秒内，P1由铁塔近侧外张腿端位置向右摆移；约9.500秒先解除旧位置关系，再于9.750秒到白方靶外高框，旧点解除先于新点到达；左右从近端望远端定义。",
+    "time_scope": "8.750–10.208秒：塔腿端至靶框的交接阶段及过渡；约9.500秒解除旧位置关系，9.750秒到达新位置，解除先于到达。检查区间不要求每帧无遮挡，也不要求每个镜头重复全部要求；保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.25,
+          "end": 10.708,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.375,
+          "end": 9.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查塔腿端旧位置关系解除的边界",
+          "scope_role": ""
+        },
+        {
+          "start": 9.625,
+          "end": 9.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查到达白方靶外高框的边界及先解除后到达的次序",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.75,
+        9.75,
+        10.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "操作次序与方向",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "方靶高框阶段持续前进",
+    "criterion": "约9.750秒P1到白方靶外高框位置，并在9.750–10.167秒持续沿框朝城墙背后前进；实际手抓不计视觉分。",
+    "time_scope": "9.750–10.167秒：高框到达至沿框持续前进的阶段及过渡。检查区间不要求每帧无遮挡，也不要求每个镜头重复全部要求；保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.25,
+          "end": 10.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.75,
+          "end": 9.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "到达白方靶外高框位置并开始沿框前进的短时边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.75,
+        10.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "抓扶持续性",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "绕长城塔背侧镜头中的远弹鼓",
+    "criterion": "独立远端白顶深蓝边弹鼓实际显露，以一个粗主体保持稳定轮廓和辅助色；不要求分层盖/柱/环/盘。",
+    "time_scope": "10.208–11.917秒：绕长城厚方塔后的镜头阶段，远鼓的实际显露、稳定轮廓和辅助色在此阶段评测。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.708,
+          "end": 12.417,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.208,
+        11.917
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "指定镜头显露",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "墙背到缺口路径",
+    "criterion": "12.750–13.750秒内，P1 整体沿墙背经过蓝倍率盘区域趋缺口；12.750–14.042秒内不穿封闭墙面，允许13.750–14.000秒渐被右墙遮挡。",
+    "time_scope": "12.750–14.042秒：墙背到缺口路径及墙面关系；12.750–13.750秒：沿墙背趋缺口的主阶段；13.750–14.042秒：镜末路径与墙面关系，允许13.750–14.000秒渐被右墙遮挡。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.25,
+          "end": 14.542,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.75,
+          "end": 14.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "13.750–14.042秒镜末右墙遮挡转换及路径与实体墙边缘的关系",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.75,
+        13.75,
+        14.0,
+        14.042
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作路线与通行",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "灰衣青年在墙背末段渐被右墙遮住",
+    "criterion": "P1 沿墙缺口路线移动，逐渐被右墙实体遮挡。",
+    "time_scope": "13.750–14.000秒：沿缺口路线移动的末段，检查右墙遮挡逐渐形成的过程。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.25,
+          "end": 14.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.75,
+          "end": 14.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "沿墙缺口路线移动时逐渐被右墙实体遮挡的短时过程。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.75,
+        14.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "遮挡变化方向",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "中央盘阶段位置与适用动作",
+    "criterion": "P1 离开球顶杆向冰山近端连续移动；接近中央灰模式盘，并仍位于盘区。",
+    "time_scope": "16.000–17.750秒：离杆后向冰山近端移动的阶段，包含接近中央盘至仍在盘区的前后关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.5,
+          "end": 18.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.875,
+          "end": 16.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近16.000秒离开球顶杆并开始向冰山近端移动的交接边界。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.0,
+        17.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "运动姿态与区域路线",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "趋近冰山段路线与适用动作",
+    "criterion": "P1 向近端冰山移动，到冰山蓝侧缘前。",
+    "time_scope": "18.750–19.583秒：向近端冰山的移动及蓝侧缘前到达阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.25,
+          "end": 20.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.75,
+        19.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作主线与先后",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "冰山蓝侧板面内靶的几何视图",
+    "criterion": "近端冰山蓝侧板面框内有弹球板同场靶的几何视图，视图内容受蓝面范围限制。",
+    "time_scope": "19.583–19.875秒：视图呈现阶段。检查区间不要求每帧无遮挡，也不要求每个镜头重复全部要求。保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.083,
+          "end": 20.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.583,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂蓝侧板面视图中城墙与靶的同步对应及蓝面范围限制",
+          "scope_role": ""
+        },
+        {
+          "start": 0,
+          "end": 1.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "增加0.000–1.042秒地图展开与7.125–8.750秒铁塔/城墙展开的面外参照源帧，供短蓝侧板视图中剩余靶身份及同步对照；不把参考窗口作为新呈现阶段。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 7.125,
+          "end": 8.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "增加0.000–1.042秒地图展开与7.125–8.750秒铁塔/城墙展开的面外参照源帧，供短蓝侧板视图中剩余靶身份及同步对照；不把参考窗口作为新呈现阶段。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.583,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "受限同步几何视图",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "透明面内同场装置视图",
+    "criterion": "透明面框内出现同场装置视图；真人头衣局部不作视觉证明。",
+    "time_scope": "19.875–20.958秒：装置视图呈现阶段。检查区间不要求每帧无遮挡，也不要求每个镜头重复全部要求。保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.375,
+          "end": 21.458,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.875,
+        20.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "受限同步几何视图",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "冰山装置右侧路线",
+    "criterion": "P1 的移动路线经过冰山装置右侧；左右从近端望远端定义。",
+    "time_scope": "20.958–22.167秒：支起后移动路线经过冰山装置右侧的阶段；人体局部姿态与跑步为语义。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.458,
+          "end": 22.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.958,
+        22.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "路线方向与阶段",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "趋近鼓路线与适用手块支撑",
+    "criterion": "P1 沿左楔条朝近鼓靠墙侧移动。",
+    "time_scope": "22.167–23.500秒：趋近近鼓靠墙侧的移动阶段。检查区间不要求每帧无遮挡，也不要求每个镜头重复全部要求。保留query规定的遮挡和裁切，但必要特征或动作不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.667,
+          "end": 24.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        22.167,
+        23.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "掌板支撑",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "近鼓盖下柱侧路线",
+    "criterion": "P1 绕近鼓靠墙背侧，路线确在盖下柱侧；不以鼓顶替代。",
+    "time_scope": "23.500–24.667秒：绕近鼓靠墙背侧，路线位于盖下柱侧。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.0,
+          "end": 25.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.5,
+        24.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "遮挡先后与末态",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "近鼓柱后露出与适用姿态",
+    "criterion": "P1的整体路线位于近端大弹鼓盖下柱侧，从柱后露出；倒置、腿越头及团身收膝为语义。借环或旁杆的具体接触位置未定，不新增精确抓点。",
+    "time_scope": "24.667–26.500秒：盖下柱侧阶段；约24.750秒柱后露出，倒置与随后团身为语义阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.167,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.125,
+          "end": 25.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂倒置、腿越头及其进入和离开状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.667,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "后段动作主线",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "后段镜头连续与适用翻转",
+    "criterion": "从近鼓柱侧释放后的段落保持连续镜头。",
+    "time_scope": "26.500–28.583秒：近鼓柱侧释放后的连续镜头段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.0,
+          "end": 29.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.5,
+        28.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "翻转与低位姿态",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "蓝侧面内同步视图对应",
+    "criterion": "26.750–28.583秒同步视图呈现阶段适用：冰山蓝侧面框内同场靶与球灯视图对应面外实体且受面框限制；P1 脸衣局部只语义。26.500–26.750秒为前段过渡（延伸段为26.500–28.583秒），不要求前段过渡重复同步视图呈现阶段的全部要求。",
+    "time_scope": "26.750–28.583秒: 同步视图呈现阶段；26.500–28.583秒: 延伸段，包含26.500–26.750秒前段过渡及26.750–28.583秒同步视图呈现阶段；26.500–26.750秒: 前段过渡。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.0,
+          "end": 29.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.5,
+        26.75,
+        28.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "受限同步几何视图",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "末镜相机贴地图高速前进直至结束",
+    "criterion": "相机沿蓝海高速朝飞机和雕像所在远端推进，阶梯古庙、黑蓝斜台及靶随前进改变透视；",
+    "time_scope": "29.125–30.000秒：末镜前进至结束阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.625,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.083,
+          "end": 29.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查硬切前后及贴地图前进初态。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 29.875,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查末帧仍向前与直接结束。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.125,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "摄影运动与终态",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP53",
+    "title": "铁塔主段的分层许可结构",
+    "criterion": "7.125–8.750秒：四条独立外张粗腿与上部收分粗体保留开放底部和腿端；不建密集桁架、逐层平台细分或旗布。",
+    "time_scope": "7.125–8.750秒：铁塔上方退移升高主段及过渡，含真实通孔。检查区间不要求每帧无遮挡，也不要求每个镜头重复全部要求。保留query规定的遮挡和裁切，但必要特征不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.625,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.125,
+        8.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "详细几何",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP53"
+    ]
+  },
+  {
+    "id": "CP54",
+    "title": "冰山高俯视许可结构",
+    "criterion": "20.958–22.167秒：近端冰山高俯视结构显露时，厚蓝三角台及台上三簇分立、大小不同的白粗体可辨；不要求圆角细化、三角半球或硬折面细分。",
+    "time_scope": "20.958–22.167秒：近端冰山高俯视结构显露的主段及过渡。检查区间不要求每帧无遮挡，也不要求每个镜头重复全部要求。保留query规定的遮挡和裁切，但必要特征不能在其规定阶段全段不可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.458,
+          "end": 22.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.958,
+        22.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "详细几何",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP55",
+    "title": "独立近鼓功能装配与两鼓身份",
+    "criterion": "23.500–24.667秒及24.667–26.500秒均适用：近端左侧白蓝顶红边大弹鼓以必要盖盘与盖下中央柱形成相接的独立粗组合，旁侧抓扶杆可辨，界定真实盖下柱侧绕行净空；不要求腰环或独立底盘细分。10.208–11.917秒远鼓独立视图与23.500–24.667秒及24.667–26.500秒近鼓主段跨段对照时，与远白顶深蓝边鼓分别保持独立身份，不要求同镜同时完整。检查区间不要求每帧无遮挡，也不要求每个镜头重复全部要求；保留规定的遮挡和裁切，但必要特征不能在其规定阶段全段不可辨。",
+    "time_scope": "10.208–11.917秒: 远鼓独立视图；23.500–24.667秒: 近鼓靠墙背侧绕鼓主段；24.667–26.500秒: 近鼓高斜俯主段。10.208–11.917秒远鼓独立视图与23.500–24.667秒及24.667–26.500秒近鼓主段对照两鼓身份，不要求同镜同时完整。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.708,
+          "end": 12.417,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.0,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.208,
+        11.917,
+        23.5,
+        24.667,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "装置结构与辅助色",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP55"
+    ]
+  }
+]

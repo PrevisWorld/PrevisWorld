@@ -1,0 +1,2824 @@
+[
+  {
+    "id": "CP01",
+    "title": "Structural correspondence from open frame to installed-box machine",
+    "dimension": "Body structure",
+    "criterion": "In the installed views at 8.250–9.500 s and 13.533–14.000 s, the robot retains a long, flat rectangular torso with four legs attached at its four corners. A thick box occupies the center while the frame surrounds its long and short sides and upper edges. Across all listed intervals, the same body persists across shots.",
+    "time_scope": "4.750–6.083 s: Same-body correspondence; 8.250–9.500 s and 13.533–14.000 s: Long flat body, four-corner legs and installed box surrounded by sides and upper frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.25,
+          "end": 6.583,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.75,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.033,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.75,
+        6.083,
+        8.25,
+        9.5,
+        13.533,
+        14.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The film passes in sequence through an assembly close-up, a wider workbench shot of the whole machine, walking on a railway track bed, and flipping over on a lawn. There is always only the same single quadruped robot; do not add an animal head, face, or tail. Its torso is represented as a flattish rectangular frame clearly longer than it is wide: two light gray rectangular beams, crossbeams at both ends, and narrower internal cross braces enclose a genuine open space, and early in assembly the tabletop and tools can be seen through the middle. Later a thick dark rectangular box appears in the center, with the light gray frame still surrounding its long and short sides and its upper and lower edges; the dark top plate is lower than the two long beams. The installed state of the black box changes only around the specified dissolve; do not add a continuous box-installation process. The underside exposed by flipping is represented by a dark bottom plate and two light gray cross braces spanning it, to preserve the underside orientation; do not build small fastening points, bosses, small top-surface connectors, or fine brackets."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP02",
+    "title": "Coarse box top, underside, and cross-brace correspondence",
+    "dimension": "Body structure",
+    "criterion": "During 8.250–9.500 s and 13.533–14.000 s, and in the top-visible portions of 11.367–11.667 s and 13.150–13.383 s: The central dark box top lies below the two long beams. In the underside-visible portions of 11.367–11.667 s and 13.150–13.383 s: The same body reveals a dark bottom plate crossed by two light-gray braces, with clearly distinct top and underside orientations.",
+    "time_scope": "8.250–9.500 s: installed-box workbench stage; 11.367–11.667 s: sideways roll revealing top and underside in succession; 13.150–13.383 s: end-over-end flip revealing underside and changing body orientation; 13.533–14.000 s: final lawn stance with top frame visible. After box installation and during both flips; compare the corresponding top-visible and underside-visible stages.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.75,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.867,
+          "end": 12.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.65,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.367,
+          "end": 11.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一次翻转中底板与两根撑杆显露及顶底朝向转换。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.15,
+          "end": 13.383,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次翻转中底板与两根撑杆显露及顶底朝向转换。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.25,
+        9.5,
+        11.367,
+        11.667,
+        13.15,
+        13.383,
+        13.533,
+        14.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The film passes in sequence through an assembly close-up, a wider workbench shot of the whole machine, walking on a railway track bed, and flipping over on a lawn. There is always only the same single quadruped robot; do not add an animal head, face, or tail. Its torso is represented as a flattish rectangular frame clearly longer than it is wide: two light gray rectangular beams, crossbeams at both ends, and narrower internal cross braces enclose a genuine open space, and early in assembly the tabletop and tools can be seen through the middle. Later a thick dark rectangular box appears in the center, with the light gray frame still surrounding its long and short sides and its upper and lower edges; the dark top plate is lower than the two long beams. The installed state of the black box changes only around the specified dissolve; do not add a continuous box-installation process. The underside exposed by flipping is represented by a dark bottom plate and two light gray cross braces spanning it, to preserve the underside orientation; do not build small fastening points, bosses, small top-surface connectors, or fine brackets."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "Coarse frame beams and thick end supports",
+    "dimension": "Mechanical geometry",
+    "criterion": "The frame’s light-gray rectangular long members and thick plate-block end supports retain coarse form and thickness.",
+    "time_scope": "4.750–6.083 s: open-frame inspection close-up; 7.167–8.250 s: open-frame T-handle operation close-up. Indoor frame-visible close-ups.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.25,
+          "end": 6.583,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.667,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.75,
+        6.083,
+        7.167,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The film passes in sequence through an assembly close-up, a wider workbench shot of the whole machine, walking on a railway track bed, and flipping over on a lawn. There is always only the same single quadruped robot; do not add an animal head, face, or tail. Its torso is represented as a flattish rectangular frame clearly longer than it is wide: two light gray rectangular beams, crossbeams at both ends, and narrower internal cross braces enclose a genuine open space, and early in assembly the tabletop and tools can be seen through the middle. Later a thick dark rectangular box appears in the center, with the light gray frame still surrounding its long and short sides and its upper and lower edges; the dark top plate is lower than the two long beams. The installed state of the black box changes only around the specified dissolve; do not add a continuous box-installation process. The underside exposed by flipping is represented by a dark bottom plate and two light gray cross braces spanning it, to preserve the underside orientation; do not build small fastening points, bosses, small top-surface connectors, or fine brackets.",
+      "Each of the four corners has one joint group, simply connected by a coarse disc against the end frame and a short cylinder extending sideways, preserving the respective boundaries, end faces, and rotational relationship of the two components when they are brought together during assembly; an end disc newly exposed during rotation belongs to the original joint and is not an added joint. End supports use thick plate blocks, and the tool engagement point is expressed by one coarse connecting plate and an end face that can be pressed against; do not fabricate internal mechanisms or screw holes. The upper leg segment is a flat, wide arm, attached on the body side to a large cylindrical joint and narrower at the knee side; the knee connects to the thin lower segment with a smaller cylindrical axle, and the lower segment shows its bending direction with two coarse rods bent in opposite directions. Each leg ends with only one short, small dark cylindrical foot; when standing on four feet, they support from outside the torso. Remove through-holes in the arm surfaces, concentric fine steps, ribs, socket contacts, shell seams, and tread patterns. Short cables appearing between joints at the described positions are represented by simple dark coarse arc rods, keeping the arc relationships of wrapping around the shell, sagging, and moving with the components; do not add undescribed wiring or connectors; these rods serve only as visible connection and swinging."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP04",
+    "title": "Coarse sideways cylinders and joint identity",
+    "dimension": "Mechanical geometry",
+    "criterion": "In all listed intervals, each corner joint uses a coarse short cylinder extending sideways. An exposed joint still belongs to its original joint group.",
+    "time_scope": "0.100–1.233 s; 1.500–2.633 s; 2.833–4.567 s; 11.367–11.667 s; 13.150–13.383 s: Coarse short sideward cylinder and original corner-group ownership.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.867,
+          "end": 12.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.65,
+          "end": 13.883,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.367,
+          "end": 11.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "侧翻中端部圆盘再次显露，核对原关节组身份。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.15,
+          "end": 13.383,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "端对端翻转中端部圆盘再次显露，核对原关节组身份。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.1,
+        1.233,
+        1.5,
+        2.633,
+        2.833,
+        4.567,
+        11.367,
+        11.667,
+        13.15,
+        13.383
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each of the four corners has one joint group, simply connected by a coarse disc against the end frame and a short cylinder extending sideways, preserving the respective boundaries, end faces, and rotational relationship of the two components when they are brought together during assembly; an end disc newly exposed during rotation belongs to the original joint and is not an added joint. End supports use thick plate blocks, and the tool engagement point is expressed by one coarse connecting plate and an end face that can be pressed against; do not fabricate internal mechanisms or screw holes. The upper leg segment is a flat, wide arm, attached on the body side to a large cylindrical joint and narrower at the knee side; the knee connects to the thin lower segment with a smaller cylindrical axle, and the lower segment shows its bending direction with two coarse rods bent in opposite directions. Each leg ends with only one short, small dark cylindrical foot; when standing on four feet, they support from outside the torso. Remove through-holes in the arm surfaces, concentric fine steps, ribs, socket contacts, shell seams, and tread patterns. Short cables appearing between joints at the described positions are represented by simple dark coarse arc rods, keeping the arc relationships of wrapping around the shell, sagging, and moving with the components; do not add undescribed wiring or connectors; these rods serve only as visible connection and swinging."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "Visible coarse arc-rod connections between joints",
+    "dimension": "Mechanical geometry",
+    "criterion": "During 2.833–4.567 s and 7.167–8.250 s, short cables are represented by simple dark coarse arc rods at the specified locations.",
+    "time_scope": "2.833–4.567 s: Dark coarse arc rods near the frame end; 7.167–8.250 s: Dark coarse arc rods in the along-frame operation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 5.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.667,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        2.633,
+        2.833,
+        4.567,
+        7.167,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each of the four corners has one joint group, simply connected by a coarse disc against the end frame and a short cylinder extending sideways, preserving the respective boundaries, end faces, and rotational relationship of the two components when they are brought together during assembly; an end disc newly exposed during rotation belongs to the original joint and is not an added joint. End supports use thick plate blocks, and the tool engagement point is expressed by one coarse connecting plate and an end face that can be pressed against; do not fabricate internal mechanisms or screw holes. The upper leg segment is a flat, wide arm, attached on the body side to a large cylindrical joint and narrower at the knee side; the knee connects to the thin lower segment with a smaller cylindrical axle, and the lower segment shows its bending direction with two coarse rods bent in opposite directions. Each leg ends with only one short, small dark cylindrical foot; when standing on four feet, they support from outside the torso. Remove through-holes in the arm surfaces, concentric fine steps, ribs, socket contacts, shell seams, and tread patterns. Short cables appearing between joints at the described positions are represented by simple dark coarse arc rods, keeping the arc relationships of wrapping around the shell, sagging, and moving with the components; do not add undescribed wiring or connectors; these rods serve only as visible connection and swinging.",
+      "The upper hand block holds the long beam or end support, so that the joint at that end hangs near the table edge. One hand supports behind the beam and joint, and the other hand regrasps and taps on the frame; pressing is expressed with the minimum necessary finger segments. The side-by-side joints each continuously correspond to their original end positions and do not swap identities because of simplified end caps. The frame tilts and wobbles slightly, the cable rod's arc changes accordingly, and the foot cylinder appears partially at the lower edge. The background retains the dark upper body, light gray trouser blocks, green tabletop, and light-colored floor; the whole machine is held and supported and does not walk on its own."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "Flat wide upper arms and body-side joint attachments",
+    "dimension": "Leg and foot geometry",
+    "criterion": "During 0.100–1.233 s, 11.367–11.667 s and 13.150–13.383 s, each upper leg is a coarse flat wide arm attached to a large cylindrical joint on the body side. Coarse thickness and connection direction are retained.",
+    "time_scope": "0.100–1.233 s: Upper-leg coarse form and body-joint attachment; 11.367–11.667 s and 13.150–13.383 s: Re-exposed upper-leg form, thickness and attachment direction.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.133,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.75,
+          "end": 7.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.867,
+          "end": 12.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.65,
+          "end": 13.883,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.367,
+          "end": 11.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一次快速滚转中上腿臂和大小关节连接的短暂显露。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.15,
+          "end": 13.383,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次快速翻转中上腿臂和大小关节连接的短暂显露。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.1,
+        1.233,
+        1.5,
+        2.633,
+        6.25,
+        6.933,
+        11.367,
+        11.667,
+        13.15,
+        13.383
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each of the four corners has one joint group, simply connected by a coarse disc against the end frame and a short cylinder extending sideways, preserving the respective boundaries, end faces, and rotational relationship of the two components when they are brought together during assembly; an end disc newly exposed during rotation belongs to the original joint and is not an added joint. End supports use thick plate blocks, and the tool engagement point is expressed by one coarse connecting plate and an end face that can be pressed against; do not fabricate internal mechanisms or screw holes. The upper leg segment is a flat, wide arm, attached on the body side to a large cylindrical joint and narrower at the knee side; the knee connects to the thin lower segment with a smaller cylindrical axle, and the lower segment shows its bending direction with two coarse rods bent in opposite directions. Each leg ends with only one short, small dark cylindrical foot; when standing on four feet, they support from outside the torso. Remove through-holes in the arm surfaces, concentric fine steps, ribs, socket contacts, shell seams, and tread patterns. Short cables appearing between joints at the described positions are represented by simple dark coarse arc rods, keeping the arc relationships of wrapping around the shell, sagging, and moving with the components; do not add undescribed wiring or connectors; these rods serve only as visible connection and swinging."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "Round leg-arm end connection-site stability",
+    "dimension": "Leg and foot geometry",
+    "criterion": "During 1.500–2.633 s, the large round leg-arm end remains at its connection site.",
+    "time_scope": "1.500–2.633 s: Visible round leg-arm end and local connection-site stability.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 3.133,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.75,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.25,
+          "end": 6.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短工具操作中粗圆端的可见承靠端面与连接位置。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.167,
+          "end": 8.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查工具持续抵接时粗连接部的外部承靠边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        2.633,
+        6.25,
+        6.933,
+        7.167,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each of the four corners has one joint group, simply connected by a coarse disc against the end frame and a short cylinder extending sideways, preserving the respective boundaries, end faces, and rotational relationship of the two components when they are brought together during assembly; an end disc newly exposed during rotation belongs to the original joint and is not an added joint. End supports use thick plate blocks, and the tool engagement point is expressed by one coarse connecting plate and an end face that can be pressed against; do not fabricate internal mechanisms or screw holes. The upper leg segment is a flat, wide arm, attached on the body side to a large cylindrical joint and narrower at the knee side; the knee connects to the thin lower segment with a smaller cylindrical axle, and the lower segment shows its bending direction with two coarse rods bent in opposite directions. Each leg ends with only one short, small dark cylindrical foot; when standing on four feet, they support from outside the torso. Remove through-holes in the arm surfaces, concentric fine steps, ribs, socket contacts, shell seams, and tread patterns. Short cables appearing between joints at the described positions are represented by simple dark coarse arc rods, keeping the arc relationships of wrapping around the shell, sagging, and moving with the components; do not add undescribed wiring or connectors; these rods serve only as visible connection and swinging.",
+      "A short dissolve to the large round end of the leg arm, with the thick disc and connecting plate centered; an upper hand presses on the barrel, and below, the bent leg segment and dark foot end are near the tabletop. Keep only the external contact area against which the tool later bears; do not reconstruct the fine holes, steps or stiffening ribs."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "Lower-leg knee connections and outward-spread stance",
+    "dimension": "Leg and foot geometry",
+    "criterion": "In the outdoor views at 11.050–11.367 s, 11.367–11.667 s, 11.867–13.150 s, 13.150–13.383 s and 13.383–14.000 s, a smaller knee joint connects to the thin lower segment. During established standing poses within 11.050–11.367 s, 11.867–13.150 s and 13.383–14.000 s, all four feet brace outside the torso.",
+    "time_scope": "11.050–11.367 s: Outdoor preparation and first push-off; 11.367–11.667 s: First sideways roll; 11.867–13.150 s: Stable pause and renewed preparation; 13.150–13.383 s: Second end-over-end flip; 13.383–14.000 s: Landing recovery and final standing. Knee/lower-segment connection applies in all listed outdoor intervals. Four-foot bracing outside the torso applies only during established standing poses within 11.050–11.367 s, 11.867–13.150 s and 13.383–14.000 s; the second flip transitions to landing recovery at 13.383 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 5.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.75,
+          "end": 7.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.55,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.367,
+          "end": 11.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第一次快速滚转中膝轴与反向弯曲粗下腿杆的短暂显露。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.15,
+          "end": 13.383,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第二次快速翻转中膝轴与反向弯曲粗下腿杆的短暂显露。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.383,
+          "end": 13.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查落地恢复中可见膝足弯曲方向及形成站姿后的四足外侧支撑。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        2.633,
+        2.833,
+        4.567,
+        6.25,
+        6.933,
+        11.05,
+        11.367,
+        11.667,
+        11.867,
+        13.15,
+        13.383,
+        14.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each of the four corners has one joint group, simply connected by a coarse disc against the end frame and a short cylinder extending sideways, preserving the respective boundaries, end faces, and rotational relationship of the two components when they are brought together during assembly; an end disc newly exposed during rotation belongs to the original joint and is not an added joint. End supports use thick plate blocks, and the tool engagement point is expressed by one coarse connecting plate and an end face that can be pressed against; do not fabricate internal mechanisms or screw holes. The upper leg segment is a flat, wide arm, attached on the body side to a large cylindrical joint and narrower at the knee side; the knee connects to the thin lower segment with a smaller cylindrical axle, and the lower segment shows its bending direction with two coarse rods bent in opposite directions. Each leg ends with only one short, small dark cylindrical foot; when standing on four feet, they support from outside the torso. Remove through-holes in the arm surfaces, concentric fine steps, ribs, socket contacts, shell seams, and tread patterns. Short cables appearing between joints at the described positions are represented by simple dark coarse arc rods, keeping the arc relationships of wrapping around the shell, sagging, and moving with the components; do not add undescribed wiring or connectors; these rods serve only as visible connection and swinging."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "Identity correspondence of four coarse cylindrical feet",
+    "dimension": "Leg and foot geometry",
+    "criterion": "During 9.833–14.000 s, each leg ends in one short, small dark cylindrical foot. All four feet stay connected to their respective leg segments and retain the same blunt rounded outline and ownership across outdoor full-body shots.",
+    "time_scope": "9.833–14.000 s: Outdoor dark cylindrical feet, connections, rounded outlines and ownership.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.75,
+          "end": 7.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.333,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.367,
+          "end": 11.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一次快速侧滚中逐源帧观察短暂显露的暗色圆柱足端、对应腿段连接和归属。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.15,
+          "end": 13.383,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次快速端对端翻转中逐源帧观察足端弧线上的粗圆柱轮廓及对应腿段连接和归属。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.1,
+        1.233,
+        6.25,
+        6.933,
+        9.833,
+        14.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each of the four corners has one joint group, simply connected by a coarse disc against the end frame and a short cylinder extending sideways, preserving the respective boundaries, end faces, and rotational relationship of the two components when they are brought together during assembly; an end disc newly exposed during rotation belongs to the original joint and is not an added joint. End supports use thick plate blocks, and the tool engagement point is expressed by one coarse connecting plate and an end face that can be pressed against; do not fabricate internal mechanisms or screw holes. The upper leg segment is a flat, wide arm, attached on the body side to a large cylindrical joint and narrower at the knee side; the knee connects to the thin lower segment with a smaller cylindrical axle, and the lower segment shows its bending direction with two coarse rods bent in opposite directions. Each leg ends with only one short, small dark cylindrical foot; when standing on four feet, they support from outside the torso. Remove through-holes in the arm surfaces, concentric fine steps, ribs, socket contacts, shell seams, and tread patterns. Short cables appearing between joints at the described positions are represented by simple dark coarse arc rods, keeping the arc relationships of wrapping around the shell, sagging, and moving with the components; do not add undescribed wiring or connectors; these rods serve only as visible connection and swinging."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP57",
+    "title": "Open-frame layout and connected coarse tabletop tools",
+    "dimension": "Indoor space",
+    "criterion": "During 4.750–6.083 s, the open frame lies diagonally across the green tabletop. The blue mat at the front keeps its position as a thin plate. In 0.100–1.233 s, 4.750–6.083 s, 6.250–6.933 s and 7.167–8.250 s, exposed yellow and red T-handle proxy portions retain connected crossbars and long rods during resting or manipulation. During 4.750–6.083 s, long beams, cross braces and the blue mat retain their tabletop positions and occlusion relationships.",
+    "time_scope": "0.100–1.233 s; 4.750–6.083 s; 6.250–6.933 s; 7.167–8.250 s: Exposed crossbar/long-rod attachment. 4.750–6.083 s: Diagonal open frame, front blue plate and beam/cross-brace/mat layout.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.25,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.25,
+          "end": 6.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时工具操作中可见横杆与长杆的连接保持及握持空间。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.167,
+          "end": 8.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "横杆转动及换握过程中可见短柄颈与杆身连接保持及握持空间。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.1,
+        1.233,
+        4.75,
+        6.083,
+        6.25,
+        6.933,
+        7.167,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The indoor workbench is represented by a dark green flat tabletop, dark edge strips, light-colored legs, and one lower shelf, with the robot frame lying diagonally across the tabletop; the blue mat cloth at the front edge is a thin plate, and the part draped over the front edge of the lower level can simply fold over. The yellow T-handle and red T-handle each consist of a crossbar and a long rod, and the red tool uses an opaque, stable auxiliary color; the slender operating rod must be kept, because its tip presses against the connection. Loose parts on the tabletop are merged by their respective areas into coarse discs, coarse rings, short rods, and small block groups, without individually rebuilding screws or heat-sink structures. The compartment box retains its containment relationship using a coarse outer frame, necessary dividers, and internal part groups; the blocking boundaries of the original closed walls are unchanged, and no new holes are opened to display the interior. Transparent parts need only provide a simplified view corresponding to the internal proxies; transparent material is not required. The wider view also retains an opened plier-like pair of rods, a dark power tool block, several dark blue open boxes, a light tray, and light-colored cups/cylinders. The lower level holds a thin frame plate, a coarse hollow shell, blue plier-like rods, a small dark box, and a loose parts group. The small hammer-like tool in the hand at screen right consists of a slender light gray handle and a short pale yellow-green cylindrical end, opaque, with no structural refinement.",
+      "The assembler in the dark upper garment moves close to the frame again, the near forearm lying across the foreground, the near hand making small adjustments beside the end support and the beam, while the other hand steadies the far leg arm. The helper in the light upper garment behind is also holding the assembly. The long beams, internal cross braces, blue pad board, yellow T-handle, red tool and thin rod keep their tabletop positions and occlusion. At the end the assembler slightly raises the body or head block; the helper's hand moves slightly away and then hovers above the assembly. The frame is still supported by the tabletop and the holding hands.",
+      "The yellow T-handle and red T-handle each consist of a crossbar and a long rod, and the red tool uses an opaque, stable auxiliary color; the slender operating rod must be kept, because its tip presses against the connection.",
+      "a short orange handle neck connects to the light-gray long shaft",
+      "Ordinary grasps use hand blocks contacting the shell, beams, or tool handles; add the minimum movable finger segments only when pressing, pinching, and flick-turning regrasps cannot be expressed with hand blocks alone."
+    ],
+    "observation_limits": "Check only visible coarse tool attachments, grip clearance, and tabletop layout. A neck or shaft hidden by a hand, another object, or framing is unconfirmed rather than detached. Do not add fine handle layers, extra yellow-tool neck geometry, transparent materials, or hidden mechanisms; tool paths and tip contacts remain in the existing action checkpoints.",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP52"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "Coarse compartment containment and drawer-front blocks",
+    "dimension": "Container geometry",
+    "criterion": "During 7.167–8.250 s, the compartment box retains containment through its coarse outer frame and necessary dividers, with the blocking boundaries of originally closed walls unchanged. During 0.100–1.233 s, the orange-red cabinet uses a cabinet block and light drawer-front blocks to retain its closed layering.",
+    "time_scope": "0.100–1.233 s: Orange-red cabinet block and light drawer-front blocks with closed layering. 7.167–8.250 s: Compartment-box outer frame, necessary dividers and unchanged closed-wall boundaries. Each interval applies to the container prescribed for that shot.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.667,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.1,
+        1.233,
+        7.167,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The indoor workbench is represented by a dark green flat tabletop, dark edge strips, light-colored legs, and one lower shelf, with the robot frame lying diagonally across the tabletop; the blue mat cloth at the front edge is a thin plate, and the part draped over the front edge of the lower level can simply fold over. The yellow T-handle and red T-handle each consist of a crossbar and a long rod, and the red tool uses an opaque, stable auxiliary color; the slender operating rod must be kept, because its tip presses against the connection. Loose parts on the tabletop are merged by their respective areas into coarse discs, coarse rings, short rods, and small block groups, without individually rebuilding screws or heat-sink structures. The compartment box retains its containment relationship using a coarse outer frame, necessary dividers, and internal part groups; the blocking boundaries of the original closed walls are unchanged, and no new holes are opened to display the interior. Transparent parts need only provide a simplified view corresponding to the internal proxies; transparent material is not required. The wider view also retains an opened plier-like pair of rods, a dark power tool block, several dark blue open boxes, a light tray, and light-colored cups/cylinders. The lower level holds a thin frame plate, a coarse hollow shell, blue plier-like rods, a small dark box, and a loose parts group. The small hammer-like tool in the hand at screen right consists of a slender light gray handle and a short pale yellow-green cylindrical end, opaque, with no structural refinement.",
+      "The orange-red parts cabinet behind the joint-holding close-up is represented by a cabinet block and light-colored drawer-front blocks of different sizes; small items visible inside the cabinet are merged into coarse blocks within the corresponding compartments; the cabinet top retains a dark tray, an obliquely placed device block, cable rods, and an oblique handle block. The dot grid on the device surface is removed. Further back, keep a dark frame block and a coarse group block of rows of short cylinders within it; the cabinet at right rear is represented by a frame, panels, and a few internal part groups, without reproducing reflections. The background of the wider shot retains a vertical profile rod rack, another light-colored workbench, window frames, blue storage boxes, cardboard box blocks, and the seat plate, backrest plate, and support blocks of a chair; the light gray cloth on the chair back is only a placeholder thin plate. The light cylindrical containers on the upper level remain in their original positions, and all box-surface markings and container lettering are removed. The floor is a light-colored plane. Maintain front-to-back layering, occlusion, and the space under the table, without keeping wear, mesh patterns, fine scratches, or complex cloth shapes."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "Machine on the tabletop and coarse under-table layers in the wide shot",
+    "dimension": "Indoor space",
+    "criterion": "During 8.250–9.500 s, the machine lies on the green tabletop. Dark tabletop edges and the lower shelf retain their layering. The lower coarse hollow shell and blue plier-like rods remain in their respective positions.",
+    "time_scope": "8.250–9.500 s: Wide workbench view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.75,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.25,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The indoor workbench is represented by a dark green flat tabletop, dark edge strips, light-colored legs, and one lower shelf, with the robot frame lying diagonally across the tabletop; the blue mat cloth at the front edge is a thin plate, and the part draped over the front edge of the lower level can simply fold over. The yellow T-handle and red T-handle each consist of a crossbar and a long rod, and the red tool uses an opaque, stable auxiliary color; the slender operating rod must be kept, because its tip presses against the connection. Loose parts on the tabletop are merged by their respective areas into coarse discs, coarse rings, short rods, and small block groups, without individually rebuilding screws or heat-sink structures. The compartment box retains its containment relationship using a coarse outer frame, necessary dividers, and internal part groups; the blocking boundaries of the original closed walls are unchanged, and no new holes are opened to display the interior. Transparent parts need only provide a simplified view corresponding to the internal proxies; transparent material is not required. The wider view also retains an opened plier-like pair of rods, a dark power tool block, several dark blue open boxes, a light tray, and light-colored cups/cylinders. The lower level holds a thin frame plate, a coarse hollow shell, blue plier-like rods, a small dark box, and a loose parts group. The small hammer-like tool in the hand at screen right consists of a slender light gray handle and a short pale yellow-green cylindrical end, opaque, with no structural refinement.",
+      "The near-end operation view dissolves into a wider workbench shot. In the new view, the whole machine lies on its side on the green table, the dark main body box already inside the light-gray frame, the four legs bent and spread out to the sides and front; use the transition to express the change of assembly stage, rather than having the black box grow in during continuous action. The vertically extended view gradually recedes, and the table frame, chairs and storage boxes come into a fuller background range."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "Coarse chair proxy revealed in the wide shot",
+    "dimension": "Specified shot content",
+    "criterion": "The background chair’s seat plate and backrest plate enter the frame, retaining their corresponding background positions.",
+    "time_scope": "8.250–9.500 s: Transition from the assembly close-up to the wider workbench view, followed by the wide-view stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.75,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.25,
+          "end": 8.467,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "椅子代理由近景进入宽景时的短叠化显露边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.25,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The orange-red parts cabinet behind the joint-holding close-up is represented by a cabinet block and light-colored drawer-front blocks of different sizes; small items visible inside the cabinet are merged into coarse blocks within the corresponding compartments; the cabinet top retains a dark tray, an obliquely placed device block, cable rods, and an oblique handle block. The dot grid on the device surface is removed. Further back, keep a dark frame block and a coarse group block of rows of short cylinders within it; the cabinet at right rear is represented by a frame, panels, and a few internal part groups, without reproducing reflections. The background of the wider shot retains a vertical profile rod rack, another light-colored workbench, window frames, blue storage boxes, cardboard box blocks, and the seat plate, backrest plate, and support blocks of a chair; the light gray cloth on the chair back is only a placeholder thin plate. The light cylindrical containers on the upper level remain in their original positions, and all box-surface markings and container lettering are removed. The floor is a light-colored plane. Maintain front-to-back layering, occlusion, and the space under the table, without keeping wear, mesh patterns, fine scratches, or complex cloth shapes.",
+      "The near-end operation view dissolves into a wider workbench shot. In the new view, the whole machine lies on its side on the green table, the dark main body box already inside the light-gray frame, the four legs bent and spread out to the sides and front; use the transition to express the change of assembly stage, rather than having the black box grow in during continuous action. The vertically extended view gradually recedes, and the table frame, chairs and storage boxes come into a fuller background range."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP58",
+    "title": "Coarse hand form, joint directions, and connected motion",
+    "dimension": "Human geometry and continuity",
+    "criterion": "In 1.500–2.633 s, 2.833–4.750 s, 6.250–6.933 s and 7.167–8.250 s, visible hands use hand blocks and only the minimum moving finger segments genuinely needed by the actions. Coarse hand proportions and retained gripping-segment contours remain stable and connected to the wrist and arm. Tool operation does not cause visible proxy parts to detach or disappear without reason. During 1.500–2.633 s and 2.833–4.750 s, necessary shoulder, elbow and wrist coordination and compatible bend directions are maintained during adjustment.",
+    "time_scope": "1.500–2.633 s and 2.833–4.750 s: Coarse hand form, connected contours and coordinated shoulder/elbow/wrist adjustment. 6.250–6.933 s and 7.167–8.250 s: Coarse hand form, stable connected contours and absence of unintended detachment.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 5.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.75,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.833,
+          "end": 4.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抓框阶段重握、轻敲与按压时手块、腕部及必要握持段的开合、弯曲方向和连接状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.567,
+          "end": 4.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速抓梁调整时手块、腕部及保留握持段的连接和弯曲方向。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.25,
+          "end": 6.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "工具手释放、移位及重握时保留握持段的开合与连续连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.167,
+          "end": 8.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "沿框工具反复换握时手块与腕臂连接及握持段弯曲方向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        2.633,
+        2.833,
+        4.75,
+        6.25,
+        6.933,
+        7.167,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "People are represented by featureless head-bodies, torso blocks, pelvis blocks where needed, segmented upper arms and forearms, leg segments where needed, and hand and foot blocks; only the portions in the original composition appear, without adding off-screen bodies or identities. The main assembler is distinguished by a dark upper body and light gray trouser blocks, with the near hand and forearm responsible for holding and adjusting, and the other hand supporting on the far side; the assistant behind is distinguished by a light upper body and dark trouser blocks. The operator at screen right in the wider shot retains the arm entering frame, a small grayish-green upper-body block, and the edge of a featureless head block that may be cropped by the frame; do not complete the full head, do not infer whether he is the same as or different from the first two, and do not thereby add complete people visible simultaneously. When only hands or partial shoes and trousers appear, keep them at their original positions; partial views cannot count as new people. Remove the three clothing lines, wristwatch shapes, patterns, shoelaces, clothing folds, hair strands, and all facial details. Ordinary grasps use hand blocks contacting the shell, beams, or tool handles; add the minimum movable finger segments only when pressing, pinching, and flick-turning regrasps cannot be expressed with hand blocks alone. Keep the necessary linked movement of shoulder, elbow, and wrist, supporting, pressing, releasing and regrasping, and occlusion, without restoring fully detailed hand models.",
+      "Ordinary grasps use hand blocks contacting the shell, beams, or tool handles; add the minimum movable finger segments only when pressing, pinching, and flick-turning regrasps cannot be expressed with hand blocks alone.",
+      "Keep the necessary linked movement of shoulder, elbow, and wrist, supporting, pressing, releasing and regrasping, and occlusion, without restoring fully detailed hand models.",
+      "For joints, moving parts, or deformations that the task requires to be retained, check whether their direction, range, and coordination are reasonable."
+    ],
+    "observation_limits": "Assess only actual hand blocks, wrists, and action-required gripping segments. Do not require five separate fingers, knuckle relief, anatomical thumb bases, skin detail, or off-screen anatomy. Normal occlusion and perspective shortening do not imply disappearance or changed proportions; external hand-to-machine boundaries are checked separately.",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP51"
+    ]
+  },
+  {
+    "id": "CP59",
+    "title": "Cropped human proxy contours and part correspondence",
+    "dimension": "Human geometry and continuity",
+    "criterion": "In each listed interval (0.000–0.100 s; 2.833–4.567 s; 4.750–6.083 s; 7.167–8.250 s; 8.467–9.500 s), within the prescribed indoor crops, visible torso and featureless head blocks, upper-arm and forearm segments retain stable coarse proportions and connected part correspondence. Upper arms and forearms meet coherently at the elbow. No extra person identities are introduced.",
+    "time_scope": "0.000–0.100 s; 2.833–4.567 s; 4.750–6.083 s; 7.167–8.250 s; 8.467–9.500 s: Stable coarse proportions and part correspondence of prescribed visible torso/head/arm portions, coherent elbow connections and no extra person identities.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.333,
+          "end": 6.583,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.667,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂开场及紧接硬切中可见头块、肩臂与躯干的轮廓和部件对应。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.1,
+        2.833,
+        4.567,
+        4.75,
+        6.083,
+        7.167,
+        8.25,
+        8.467,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "People are represented by featureless head-bodies, torso blocks, pelvis blocks where needed, segmented upper arms and forearms, leg segments where needed, and hand and foot blocks; only the portions in the original composition appear, without adding off-screen bodies or identities.",
+      "Keep the necessary linked movement of shoulder, elbow, and wrist, supporting, pressing, releasing and regrasping, and occlusion, without restoring fully detailed hand models.",
+      "When only hands or partial shoes and trousers appear, keep them at their original positions; partial views cannot count as new people.",
+      "Remove the three clothing lines, wristwatch shapes, patterns, shoelaces, clothing folds, hair strands, and all facial details."
+    ],
+    "observation_limits": "Only the body portions permitted in each crop are assessed. No full head, facial features, complete off-screen body, shoelaces, clothing folds, fine shoe panels, wristwatch, or inferred additional identity is required. Use the coarse proxy contours and connections; do not apply detailed anatomical shape requirements.",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP53"
+    ]
+  },
+  {
+    "id": "CP60",
+    "title": "Visible human-proxy and mechanical contact boundaries",
+    "dimension": "Human contact and spatial consistency",
+    "criterion": "In 0.000–1.233 s, 1.500–2.633 s, 2.833–4.750 s, 4.750–6.083 s, 6.250–6.933 s, 7.167–8.250 s and 8.467–9.500 s, hand blocks and necessary gripping segments remain distinguishable from shells, beams, mechanical leg arms and tool handles. Visible mechanical parts retain separate external boundaries from nearby coarse human torso, arm and trouser blocks; ordinary occlusion remains readable.",
+    "time_scope": "0.000–1.233 s; 1.500–2.633 s; 2.833–4.750 s; 4.750–6.083 s; 6.250–6.933 s; 7.167–8.250 s; 8.467–9.500 s: Distinguishable coarse human/mechanical external boundaries and ordinary occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂开场持框接触及紧接硬切的可见外部边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.5,
+          "end": 1.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "端缘接合初段手块与壳体的可见接触、分离及遮挡边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.833,
+          "end": 4.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抓梁支撑、换握及轻敲期间的手块与框架接触和分离边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.567,
+          "end": 4.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速抓梁调整及短叠化期间的手块与梁外部接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.25,
+          "end": 6.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "工具手释放、移过盘前和重握时手块与工具的接触及分离边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.167,
+          "end": 8.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "反复换握期间手块与工具柄的接触及分离边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.4,
+          "end": 9.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "工具抬离末段与附近机械部件及人体代理的可见外部边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.233,
+        1.5,
+        2.633,
+        2.833,
+        4.75,
+        6.083,
+        6.25,
+        6.933,
+        7.167,
+        8.25,
+        8.467,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Ordinary grasps use hand blocks contacting the shell, beams, or tool handles; add the minimum movable finger segments only when pressing, pinching, and flick-turning regrasps cannot be expressed with hand blocks alone.",
+      "Keep the necessary linked movement of shoulder, elbow, and wrist, supporting, pressing, releasing and regrasping, and occlusion, without restoring fully detailed hand models.",
+      "People are represented by featureless head-bodies, torso blocks, pelvis blocks where needed, segmented upper arms and forearms, leg segments where needed, and hand and foot blocks; only the portions in the original composition appear, without adding off-screen bodies or identities.",
+      "Maintain the proportions, entity boundaries, connections, containment, support, passage, and occlusion relationships required by the current representation, and avoid unintended interpenetration, self-intersection, penetration, or geometric anomalies that break these relationships.",
+      "Remove the three clothing lines, wristwatch shapes, patterns, shoelaces, clothing folds, hair strands, and all facial details."
+    ],
+    "observation_limits": "Check visible coarse contours and external contact boundaries. Normal grip overlap, contact, occlusion, and passage through existing openings are allowed; fully hidden interfaces remain unconfirmed. Do not restore wristwatch, sleeve layers, cloth folds, detailed palms, or fingers, and do not infer hidden topology from a dark patch or require extra camera views.",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "Coarse-hand support, fine adjustment, and occlusion",
+    "dimension": "Assembly support",
+    "criterion": "The other hand controls the component from above. Hand blocks and necessary gripping segments partly occlude the end-face engagement area.",
+    "time_scope": "1.500–2.633 s: Engagement close-up.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 3.133,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.5,
+          "end": 1.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：检查端面接触边界处的手块支撑、随动及局部遮挡。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        2.633
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The near main assembling hand supports the lower cylinder, and the other hand pinches the upper component from above. After the end faces of the two joints are brought together they stay in contact, making small twists, pushes, and position fine-tunings; a light gray long beam extends diagonally beside them. Use coarse end faces to preserve the engagement position, with hand blocks and necessary gripping finger segments covering part of it; do not show undescribed internal installation."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Operating-hand adjustment distinct from frame wobble",
+    "dimension": "Assembly action",
+    "criterion": "The operating hand’s adjustments remain distinct from the frame’s wobble.",
+    "time_scope": "2.833–4.567 s: Open-frame holding phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.333,
+          "end": 5.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.25,
+          "end": 3.5833333333333335,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "换握及抬起后落下轻敲的连续短事件，包含接触前后相邻状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.6666666666666665,
+          "end": 4.083333333333333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "重复的短时手部调整，区分操作手动作与框架共同晃动。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.833,
+        4.567
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The upper hand block holds the long beam or end support, so that the joint at that end hangs near the table edge. One hand supports behind the beam and joint, and the other hand regrasps and taps on the frame; pressing is expressed with the minimum necessary finger segments. The side-by-side joints each continuously correspond to their original end positions and do not swap identities because of simplified end caps. The frame tilts and wobbles slightly, the cable rod's arc changes accordingly, and the foot cylinder appears partially at the lower edge. The background retains the dark upper body, light gray trouser blocks, green tabletop, and light-colored floor; the whole machine is held and supported and does not walk on its own."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "Assistant holding the assembly and tabletop support",
+    "dimension": "Assembly action",
+    "criterion": "The assistant holds the component, and the frame remains supported by the tabletop.",
+    "time_scope": "4.750–6.083 s: Assistant holding the component and frame supported on the tabletop.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.25,
+          "end": 6.583,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.791666666666667,
+          "end": 6.083,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "助手撤手前的接触、抬离及随后悬停的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.75,
+        6.083
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The assembler in the dark upper garment moves close to the frame again, the near forearm lying across the foreground, the near hand making small adjustments beside the end support and the beam, while the other hand steadies the far leg arm. The helper in the light upper garment behind is also holding the assembly. The long beams, internal cross braces, blue pad board, yellow T-handle, red tool and thin rod keep their tabletop positions and occlusion. At the end the assembler slightly raises the body or head block; the helper's hand moves slightly away and then hovers above the assembly. The frame is still supported by the tabletop and the holding hands."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "Upper-hand joint pressure and lower-foot tabletop support",
+    "dimension": "Tool contact",
+    "criterion": "The upper hand continuously presses the joint. The lower wheel-like foot maintains supporting contact with the tabletop.",
+    "time_scope": "6.250–6.933 s: Joint-edge operation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.75,
+          "end": 7.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.25,
+          "end": 6.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短促小幅转动及其前后工具与连接处的接触状态，同时检查上手持续按压和下方脚端支撑。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.25,
+        6.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The upper hand keeps pressing on the joint. The lower-right hand holds a slender tool with a red-orange handle; the light-gray shaft extends diagonally to the connection near the lower right side of the disc, making brief, small rotations and regrips. The gripping part of the hand releases, moves across the front of the disc, and grips the tool again; preserve this order and the occlusion, achieving it with the minimum finger segments or grip blocks. The camera shakes slightly, the assembly moves only slightly, and the lower foot end stays in contact with the tabletop throughout and bears the support."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "Minimal gripping segments maintain the tool grip",
+    "dimension": "Tool grip",
+    "criterion": "The tool hand grips the handle using a hand block in both 6.250–6.933 s and 7.167–8.250 s; the minimum necessary movable finger segments are used only when the grip action cannot be expressed with hand blocks alone. During 6.250–6.933 s, the grip is re-established after the specified release and regrasp. During 7.167–8.250 s, the grip is maintained as the red T-crossbar turns, allowing the specified repeated shifts of grip position.",
+    "time_scope": "6.250–6.933 s: Joint-edge operation; 7.167–8.250 s: Along-frame T-handle operation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.75,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.25,
+          "end": 6.708333333333333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "盘缘释放、移位前后的握持状态及重新夹持接触。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.833333333333333,
+          "end": 6.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "盘缘末端再次释放前的握持状态及相邻可见接触。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.333333333333333,
+          "end": 7.708333333333333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "沿框第一组握持位置变化前后的手柄接触及转动状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.791666666666667,
+          "end": 8.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "沿框第二组握持位置变化前后的手柄接触及转动状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.25,
+          "end": 7.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补175帧及其相邻帧核验第二段握位变化。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 8.125,
+          "end": 8.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补196–197帧及末端邻帧核验第二段重握。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.25,
+        6.933,
+        7.167,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "People are represented by featureless head-bodies, torso blocks, pelvis blocks where needed, segmented upper arms and forearms, leg segments where needed, and hand and foot blocks; only the portions in the original composition appear, without adding off-screen bodies or identities. The main assembler is distinguished by a dark upper body and light gray trouser blocks, with the near hand and forearm responsible for holding and adjusting, and the other hand supporting on the far side; the assistant behind is distinguished by a light upper body and dark trouser blocks. The operator at screen right in the wider shot retains the arm entering frame, a small grayish-green upper-body block, and the edge of a featureless head block that may be cropped by the frame; do not complete the full head, do not infer whether he is the same as or different from the first two, and do not thereby add complete people visible simultaneously. When only hands or partial shoes and trousers appear, keep them at their original positions; partial views cannot count as new people. Remove the three clothing lines, wristwatch shapes, patterns, shoelaces, clothing folds, hair strands, and all facial details. Ordinary grasps use hand blocks contacting the shell, beams, or tool handles; add the minimum movable finger segments only when pressing, pinching, and flick-turning regrasps cannot be expressed with hand blocks alone. Keep the necessary linked movement of shoulder, elbow, and wrist, supporting, pressing, releasing and regrasping, and occlusion, without restoring fully detailed hand models.",
+      "The upper hand keeps pressing on the joint. The lower-right hand holds a slender tool with a red-orange handle; the light-gray shaft extends diagonally to the connection near the lower right side of the disc, making brief, small rotations and regrips. The gripping part of the hand releases, moves across the front of the disc, and grips the tool again; preserve this order and the occlusion, achieving it with the minimum finger segments or grip blocks. The camera shakes slightly, the assembly moves only slightly, and the lower foot end stays in contact with the tabletop throughout and bears the support.",
+      "The near hand continuously flicks and turns the red T-shaped crossbar handle; a short orange handle neck connects to the light-gray long shaft, whose tip stays pressed against the connection point between the two sets of joints at the near end. The gripping part of the hand repeatedly shifts position, and the crossbar rotates in the lower part of the frame; the other hand continuously steadies the long beam on the right of the frame, and the frame only sways slightly. The compartmented parts box on the left, the back of the far joints and the hanging wire rod, and the shoe block and light-colored trouser leg at the lower right occlude according to their respective positions; do not add any other body parts of the person to whom the shoe or trouser leg belongs."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "Tool regrasp and repeated T-handle grip repositioning",
+    "dimension": "Tool regrasping",
+    "criterion": "During 6.250–6.933 s, the tool hand’s gripping part grasps the tool again. During 7.167–8.250 s, the gripping part repeatedly repositions and regrips while turning the T-handle.",
+    "time_scope": "6.250–6.933 s: Joint-edge operation; 7.167–8.250 s: Along-frame T-handle operation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.75,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.25,
+          "end": 6.708333333333333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "盘缘释放、经过圆盘前方及重新夹持的短序列与前后接触状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.833333333333333,
+          "end": 6.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "盘缘末端再次释放及此前握持状态，结合相邻可见状态检查顺序。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.333333333333333,
+          "end": 7.708333333333333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "沿框第一组重复换位与重新夹持的短序列及前后接触状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.791666666666667,
+          "end": 8.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "沿框第二组重复换位与重新夹持的短序列及前后接触状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.25,
+          "end": 7.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补175源帧及邻帧核验第二段重复重握。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 8.125,
+          "end": 8.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补196–197源帧及邻帧核验操作末尾重握。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.25,
+        6.933,
+        7.167,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The upper hand keeps pressing on the joint. The lower-right hand holds a slender tool with a red-orange handle; the light-gray shaft extends diagonally to the connection near the lower right side of the disc, making brief, small rotations and regrips. The gripping part of the hand releases, moves across the front of the disc, and grips the tool again; preserve this order and the occlusion, achieving it with the minimum finger segments or grip blocks. The camera shakes slightly, the assembly moves only slightly, and the lower foot end stays in contact with the tabletop throughout and bears the support.",
+      "The near hand continuously flicks and turns the red T-shaped crossbar handle; a short orange handle neck connects to the light-gray long shaft, whose tip stays pressed against the connection point between the two sets of joints at the near end. The gripping part of the hand repeatedly shifts position, and the crossbar rotates in the lower part of the frame; the other hand continuously steadies the long beam on the right of the frame, and the frame only sways slightly. The compartmented parts box on the left, the back of the far joints and the hanging wire rod, and the shoe block and light-colored trouser leg at the lower right occlude according to their respective positions; do not add any other body parts of the person to whom the shoe or trouser leg belongs."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Handle turning along the frame with continuous rod-tip contact",
+    "dimension": "Tool operation",
+    "criterion": "The near hand continuously flicks and turns the red T-crossbar in the lower frame. An orange handle neck joins a long light-gray rod whose tip remains against the small connecting block between the two near-end joint groups. The frame sways only slightly.",
+    "time_scope": "7.167–8.250 s: Overhead along-frame operation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.667,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.167,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The near hand continuously flicks and turns the red T-shaped crossbar handle; a short orange handle neck connects to the light-gray long shaft, whose tip stays pressed against the connection point between the two sets of joints at the near end. The gripping part of the hand repeatedly shifts position, and the crossbar rotates in the lower part of the frame; the other hand continuously steadies the long beam on the right of the frame, and the frame only sways slightly. The compartmented parts box on the left, the back of the far joints and the hanging wire rod, and the shoe block and light-colored trouser leg at the lower right occlude according to their respective positions; do not add any other body parts of the person to whom the shoe or trouser leg belongs.",
+      "The joint side view briefly overlaps with a view looking down along the two long beams from one end. The new view retains the open long frame, a pair of joints side by side laterally at the near end, the symmetric end supports on both sides and the thick connecting block in the middle; the slender tool shaft reaches into the connection from the bottom of the frame."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "Supporting hand presses the upper beam in the wide shot",
+    "dimension": "Support during tool operation",
+    "criterion": "The screen-right operator’s supporting hand presses the machine’s upper beam; the contacted object and location remain explicit.",
+    "time_scope": "8.467–9.500 s: Wide workbench operation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.967,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.467,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The operator on the right of the frame presses the machine's upper beam with one hand, and with the other holds a small hammer-like tool with a light-gray long handle and a pale yellow-green round end. The round end initially stays low and close above the near-side joint at the right end of the black box, with only small swings or pressing of the wrist and tool; at about 9.4 seconds the round end begins to lift and move away. Do not invent large strikes with a specific count. The whole machine and four folded legs remain on the table; the loose parts on the tabletop, the pliers-like rod, the blue box and the lower-level parts group stay still. The camera pulls back slightly or shakes gently, centered on the whole machine and the hands."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "Connected coarse hammer-like tool end and handle",
+    "dimension": "Tool operation",
+    "criterion": "The small hammer-like tool retains a solid yellow-green round end joined to a slender light-gray handle.",
+    "time_scope": "8.467–9.500 s: Hammer round colored end, slender handle and their attachment.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.967,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.275,
+          "end": 9.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "锤头约9.4秒开始向上抬离的短动作边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.467,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The indoor workbench is represented by a dark green flat tabletop, dark edge strips, light-colored legs, and one lower shelf, with the robot frame lying diagonally across the tabletop; the blue mat cloth at the front edge is a thin plate, and the part draped over the front edge of the lower level can simply fold over. The yellow T-handle and red T-handle each consist of a crossbar and a long rod, and the red tool uses an opaque, stable auxiliary color; the slender operating rod must be kept, because its tip presses against the connection. Loose parts on the tabletop are merged by their respective areas into coarse discs, coarse rings, short rods, and small block groups, without individually rebuilding screws or heat-sink structures. The compartment box retains its containment relationship using a coarse outer frame, necessary dividers, and internal part groups; the blocking boundaries of the original closed walls are unchanged, and no new holes are opened to display the interior. Transparent parts need only provide a simplified view corresponding to the internal proxies; transparent material is not required. The wider view also retains an opened plier-like pair of rods, a dark power tool block, several dark blue open boxes, a light tray, and light-colored cups/cylinders. The lower level holds a thin frame plate, a coarse hollow shell, blue plier-like rods, a small dark box, and a loose parts group. The small hammer-like tool in the hand at screen right consists of a slender light gray handle and a short pale yellow-green cylindrical end, opaque, with no structural refinement.",
+      "The operator on the right of the frame presses the machine's upper beam with one hand, and with the other holds a small hammer-like tool with a light-gray long handle and a pale yellow-green round end. The round end initially stays low and close above the near-side joint at the right end of the black box, with only small swings or pressing of the wrist and tool; at about 9.4 seconds the round end begins to lift and move away. Do not invent large strikes with a specific count. The whole machine and four folded legs remain on the table; the loose parts on the tabletop, the pliers-like rod, the blue box and the lower-level parts group stay still. The camera pulls back slightly or shakes gently, centered on the whole machine and the hands."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "Same-scene extension views and transition to the wide workbench",
+    "dimension": "Shot composition",
+    "criterion": "Assembly close-ups in 1.500–2.633 s, 2.833–4.567 s and 7.167–8.250 s retain upper and lower extension views of the same scene. During 8.250–8.467 s, the view changes to the wider workbench.",
+    "time_scope": "1.500–2.633 s; 2.833–4.567 s; 7.167–8.250 s: Same-scene upper/lower extension views. 8.250–8.467 s: Change to the wider workbench view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 5.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.667,
+          "end": 8.967,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.208333333333334,
+          "end": 8.467,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "比较转场前延伸区状态与短叠化中逐渐退去、宽景接管的变化",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        2.633,
+        2.833,
+        4.567,
+        7.167,
+        8.25,
+        8.467
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera retains close-range perspective, the original shot sizes, slight handheld shake, and frame cropping. Assembly is mainly viewed from obliquely above at the hands and components; joints often occupy most of the frame, and people and the frame may be cropped by the edges; do not pull back to show full bodies. During the first eight seconds, the multi-view assembly display keeps a central main frame plus one low-detail extension view of the same scene above and below, with band width varying slightly with the shot; the extensions come from the colors and silhouettes of this example's proxy rendering at the same moment, are not added entities or static occluding bars, and do not require optical blur. When transitioning into the wide workbench shot, the upper and lower extensions recede according to the timeline, after which the scene fills the vertical frame. Rapid camera tilts, following, slight rising and lowering, and cuts keep the original rhythm, not replaced by subject scaling or incorrect translation. A dissolve is a brief overlap of two views and does not generate a duplicate robot; the bright white sweep is a screen transition and does not add a light source in the scene. The intervals below form a continuous timeline, and the action segments on the lawn remain one continuous shot.",
+      "The near-end operation view dissolves into a wider workbench shot. In the new view, the whole machine lies on its side on the green table, the dark main body box already inside the light-gray frame, the four legs bent and spread out to the sides and front; use the transition to express the change of assembly stage, rather than having the black box grow in during continuous action. The vertically extended view gradually recedes, and the table frame, chairs and storage boxes come into a fuller background range."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "Indoor darkening and short dissolve transitions",
+    "dimension": "Shot timing",
+    "criterion": "During 1.233–1.500 s, the central image quickly darkens to nearly black while preserving a faint outline of the previous component, and the engagement close-up immediately appears. During 4.567–4.750 s, a short dissolve returns to the leaning assembly.",
+    "time_scope": "1.233–1.500 s: Central-image darkening and immediate engagement-view appearance; 4.567–4.750 s: Short dissolve to leaning assembly.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.733,
+          "end": 2.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.067,
+          "end": 5.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.233,
+          "end": 1.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂变暗、残留轮廓与啮合近景紧接出现的转场",
+          "scope_role": ""
+        },
+        {
+          "start": 4.567,
+          "end": 4.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抓梁快速倾移及紧接俯身装配的短叠化",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.233,
+        1.5,
+        4.567,
+        4.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The whole frame quickly darkens to nearly black, still leaving a faint silhouette of the hand-held component; then a new overhead engagement close-up brightens out of the dark, without adding a prolonged fully black hold. In the new viewpoint, the short cylinder at the end of the robot frame is right next to the adjacent joint supported by the other hand.",
+      "The hand block grabs the long beam to quickly adjust the frame, preserving the brief rapid motion and tilt of the image, then very briefly overlaps into the leaning-in assembly view. Do not extend this into a smooth camera move; motion blur is not required."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "The transition expresses the central-box installation stage",
+    "dimension": "Shot and state change",
+    "criterion": "As the near-end fastening view dissolves into the wider workbench scene, the new view already has the thick central box installed inside the frame. The change from open frame to installed box is expressed through this transition.",
+    "time_scope": "8.250–8.467 s: Dissolve from near-end fastening into the wider workbench scene; compare the immediately preceding open-frame view with the already-installed state in the immediately succeeding wide view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.75,
+          "end": 8.967,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.25,
+          "end": 8.467,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近端紧固到宽景的短叠化及已装中央箱体状态的切换",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.25,
+        8.467
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The near-end operation view dissolves into a wider workbench shot. In the new view, the whole machine lies on its side on the green table, the dark main body box already inside the light-gray frame, the four legs bent and spread out to the sides and front; use the transition to express the change of assembly stage, rather than having the black box grow in during continuous action. The vertically extended view gradually recedes, and the table frame, chairs and storage boxes come into a fuller background range."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "White band expands from right and clears left into the outdoor scene",
+    "dimension": "Transition",
+    "criterion": "During 9.500–9.833 s, a bright white image band expands from screen right over most of the workbench; the railway, coarse track bed, and same robot appear out of the white. The remaining bright region sweeps screen-left and disappears. In the completed railway view, indoor people and equipment have left the shot; the band serves only to cover and reveal the image.",
+    "time_scope": "9.500–9.833 s: White-band workbench-to-railway reveal and leftward clearing; incoming railway image: completed clearance and absence of indoor people/equipment.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 10.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.5,
+          "end": 9.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短白带转场的扩展、显露及向左清除边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        9.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "A bright white image band expands from the right, briefly washing out most of the workbench, after which the railway, track bed and the same robot appear in its place out of the white; the remaining bright area sweeps to the left and disappears. At the end of the segment ordinary base lighting is restored, and the people, table and indoor equipment have all left the shot. The white flash serves only as an image transition.",
+      "The camera retains close-range perspective, the original shot sizes, slight handheld shake, and frame cropping. Assembly is mainly viewed from obliquely above at the hands and components; joints often occupy most of the frame, and people and the frame may be cropped by the edges; do not pull back to show full bodies. During the first eight seconds, the multi-view assembly display keeps a central main frame plus one low-detail extension view of the same scene above and below, with band width varying slightly with the shot; the extensions come from the colors and silhouettes of this example's proxy rendering at the same moment, are not added entities or static occluding bars, and do not require optical blur. When transitioning into the wide workbench shot, the upper and lower extensions recede according to the timeline, after which the scene fills the vertical frame. Rapid camera tilts, following, slight rising and lowering, and cuts keep the original rhythm, not replaced by subject scaling or incorrect translation. A dissolve is a brief overlap of two views and does not generate a duplicate robot; the bright white sweep is a screen transition and does not add a light source in the scene. The intervals below form a continuous timeline, and the action segments on the lawn remain one continuous shot."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "Two rails, coarse sleepers, and uneven track bed",
+    "dimension": "Outdoor environment geometry",
+    "criterion": "Two parallel long-prism rails run diagonally through the frame, the near rail below and the far rail in the upper middle. Thick block sleepers lie perpendicular to the track, and coarse block clusters between them form an uneven track bed with height variation.",
+    "time_scope": "9.833–10.817 s: Railway shot.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.333,
+          "end": 11.317,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.833,
+        10.817
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The railway uses two parallel long prisms as rails, crossing the frame diagonally, with the near rail across the lower part and the far rail across the upper-middle part; sleepers are thick blocks perpendicular to the track. The ballast between sleepers is represented by groups of coarse blocks with uneven heights, preserving the distinction between feet landing on sleepers and on the uneven track bed; the support surface must not all be flattened into a single plane, nor is it sculpted stone by stone. The robot always stays between the two rails, advancing along the inter-rail corridor, without crossing a rail. Behind are, in order, a low curb, a grass strip, tree-trunk poles, and partial canopy blocks at the upper edge; the lower parts of trunks may be distinguished with light auxiliary blocks; the staggered lawn lamps use short poles with round heads. Further back, the low posts beside a narrow walkway and their sagging chains are expressed with post blocks and continuous coarse arc rods, without making chain links. Remove rust, wood grain, cracks, fine gravel textures, and dappled light and shadow."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP61",
+    "title": "Coarse railway background layers and tree correspondence",
+    "dimension": "Outdoor environment geometry",
+    "criterion": "During 9.500–9.833 s, 9.833–10.817 s, and 10.817–11.050 s, the following requirements apply to the main railway scene and the visible railway side of the entry and exit transitions. Behind the track, the low curb, grass strip, tree-trunk poles, and partly cropped upper canopy blocks retain their specified depth order. Visible trunk and canopy portions preserve coherent tree correspondence; light auxiliary lower-trunk blocks may distinguish the lower portions. Staggered short-pole round-headed lawn lamps and the farther walkway posts with sagging coarse arc rods retain their relative locations and layering during camera following.",
+    "time_scope": "9.500–9.833 s: Visible railway side of the entry transition; 9.833–10.817 s: Main railway scene; 10.817–11.050 s: Visible railway side of the exit transition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 11.55,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        9.833,
+        10.817,
+        11.05
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Behind are, in order, a low curb, a grass strip, tree-trunk poles, and partial canopy blocks at the upper edge; the lower parts of trunks may be distinguished with light auxiliary blocks; the staggered lawn lamps use short poles with round heads.",
+      "Further back, the low posts beside a narrow walkway and their sagging chains are expressed with post blocks and continuous coarse arc rods, without making chain links.",
+      "Maintain the proportions, entity boundaries, connections, containment, support, passage, and occlusion relationships required by the current representation, and avoid unintended interpenetration, self-intersection, penetration, or geometric anomalies that break these relationships."
+    ],
+    "observation_limits": "Evaluate retained coarse boundaries, poles, canopy blocks, lamps, and arc rods only where visible. Do not require fine branches, leaves, individual grass blades, chain links, trunk texture, or off-screen canopy. Lower-trunk color separation remains optional as stated in the target query; dissolves do not make a physical connection between the railway and lawn.",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP55"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Foot forward swing during railway advance",
+    "dimension": "Railway gait",
+    "criterion": "Feet swing forward during the railway advance.",
+    "time_scope": "9.833–10.817 s: Railway locomotion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.333,
+          "end": 11.317,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.833,
+          "end": 10.817,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查有限铁路段内快速交替的抬足、前摆及两类支撑面落足接触边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.833,
+        10.817
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera shoots the complete robot in an oblique overhead view from a higher position outside the near rail. It advances toward the front right of the frame between the two rail columns, the four legs rapidly alternating flexion and extension: the upper segment rotates around the large joint, the lower segment folds and then extends, and the foot end first leaves the sleepers or ballast block clusters, swings forward, and then presses down respectively onto the wooden sleeper blocks and the uneven track bed surface. The torso stays roughly horizontal with slight bobbing, and the wire rods sway slightly along with it; do not replace foot lifting, leg swinging and foot placement with an overall glide. It never crosses the rails throughout. The camera follows slightly to the right with gentle shaking, and the sleepers, the lower parts of the light-colored tree trunks behind and the lawn lamps slowly shift laterally with perspective, preserving the rhythm of the rapid leg swings."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "Posture, travel, and following between the rails",
+    "dimension": "Railway motion and space",
+    "criterion": "The robot advances between the two rails, with its body and all four feet remaining between them throughout. The torso stays nearly horizontal with slight bobbing. The camera follows slightly right with gentle shake, while sleepers, background trunks, and lawn lamps shift slowly sideways with perspective.",
+    "time_scope": "9.833–10.817 s: Railway advance and camera-follow phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.333,
+          "end": 11.317,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.833,
+        10.817
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera shoots the complete robot in an oblique overhead view from a higher position outside the near rail. It advances toward the front right of the frame between the two rail columns, the four legs rapidly alternating flexion and extension: the upper segment rotates around the large joint, the lower segment folds and then extends, and the foot end first leaves the sleepers or ballast block clusters, swings forward, and then presses down respectively onto the wooden sleeper blocks and the uneven track bed surface. The torso stays roughly horizontal with slight bobbing, and the wire rods sway slightly along with it; do not replace foot lifting, leg swinging and foot placement with an overall glide. It never crosses the rails throughout. The camera follows slightly to the right with gentle shaking, and the sleepers, the lower parts of the light-colored tree trunks behind and the lawn lamps slowly shift laterally with perspective, preserving the rhythm of the rapid leg swings."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP62",
+    "title": "Continuous grass, coarse vegetation zones, and walkway separation",
+    "dimension": "Outdoor environment geometry",
+    "criterion": "The lawn foreground is a continuous green support surface. Both flips and every associated footfall stay within the grass area. Behind it, light surface blocks, gray-blue edge bands, and dividing strips define the walkway route and grass–path boundary. Low green hedge blocks and sparse red-purple plant-strip blocks beside the path retain their distinct zones and coarse boundaries relative to grass and paving.",
+    "time_scope": "11.050–14.000 s: Lawn scene through the final composition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.55,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.208333333333334,
+          "end": 11.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对第一次翻腾及起跳、落足边界的身体与足端均处于草地区域。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.916666666666666,
+          "end": 13.541666666666666,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对第二次翻腾及先后起跳、落足边界的身体与足端均处于草地区域。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.05,
+        14.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The lawn foreground is green ground with a continuous ground contact surface; the walkway behind expresses its route with light-colored surface blocks, grayish-blue edge bands, and dividing strips, without brick-joint grids or individual grass blades. At first the walkway enters only diagonally from the upper right, then, as the camera follows to the right, it unfolds into an intersection, with one branch extending toward the upper depths of the frame. Low green hedges and sparse red-purple plant strips beside the path are large-block placeholders; dark thin lamp poles and distant blue-and-white posts keep their corresponding positions, with no text. All of the robot's actions take place on the grass; the basic shadow changes with ground contact and airborne moments: when all four feet touch the ground it stays against the ground, and when airborne the body and the ground shadow are clearly separated.",
+      "Low green hedges and sparse red-purple plant strips beside the path are large-block placeholders; dark thin lamp poles and distant blue-and-white posts keep their corresponding positions, with no text.",
+      "The lawn foreground is green ground with a continuous ground contact surface; the walkway behind expresses its route with light-colored surface blocks, grayish-blue edge bands, and dividing strips, without brick-joint grids or individual grass blades."
+    ],
+    "observation_limits": "Assess continuous ground, large-block vegetation placeholders, and coarse path-zone boundaries only. Do not restore grass tufts, individual blades, clustered botanical detail, paver-joint grids, or realistic sunlight. Ordinary silhouette overlap is allowed when the distinct ground/path/vegetation regions remain readable; assess the final visible segment, not an added frame after 14.000 seconds.",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP56",
+      "CP39",
+      "CP40",
+      "CP42",
+      "CP44",
+      "CP45",
+      "CP46",
+      "CP47",
+      "CP48",
+      "CP49",
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Rightward camera following in the lawn view",
+    "dimension": "Changing composition",
+    "criterion": "The camera follows right.",
+    "time_scope": "10.817–14.000 s: Rightward camera following in the lawn view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.317,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.817,
+        14.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The lawn foreground is green ground with a continuous ground contact surface; the walkway behind expresses its route with light-colored surface blocks, grayish-blue edge bands, and dividing strips, without brick-joint grids or individual grass blades. At first the walkway enters only diagonally from the upper right, then, as the camera follows to the right, it unfolds into an intersection, with one branch extending toward the upper depths of the frame. Low green hedges and sparse red-purple plant strips beside the path are large-block placeholders; dark thin lamp poles and distant blue-and-white posts keep their corresponding positions, with no text. All of the robot's actions take place on the grass; the basic shadow changes with ground contact and airborne moments: when all four feet touch the ground it stays against the ground, and when airborne the body and the ground shadow are clearly separated."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "First low-posture preparation, push-off, and sideways tilt",
+    "dimension": "First takeoff",
+    "criterion": "During preparation within 11.050–11.367 s, feet spread outward, joints are bent and the torso is low and nearly horizontal with only slight center-of-gravity adjustments. During push-off within 11.050–11.367 s, the body rises and begins tilting sideways, its long edge roughly horizontal; tilt onset continues into 11.367–11.417 s.",
+    "time_scope": "11.050–11.417 s: First-jump preparation and tilt onset with adjoining continuation; 11.050–11.367 s: First-jump preparation and tilt onset; 11.367–11.417 s: Adjoining tilt-onset continuation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.55,
+          "end": 11.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.208333333333334,
+          "end": 11.416666666666666,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对起跳前相邻低姿、微降、推升、侧倾终点及其紧邻后态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.125,
+          "end": 11.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补268源帧及邻帧核验保留的起跳前微小重心调整。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.05,
+        11.367,
+        11.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The lawn shot holds continuously. The four feet are spread outside the torso, the joints slightly flexed, the torso low and nearly horizontal, with only slight adjustments of the center of gravity. The shadows hugging the feet are stable, the light-colored walkway and gray-blue edge strip behind lie in the upper part of the frame, and the camera only shakes gently.",
+      "The four legs rapidly change their fold angles; the torso first lowers slightly, then is pushed up by the legs and tilts toward the side. During the push-off phase the foot ends maintain support, then release contact in sequence. The long side of the body still lies roughly horizontally across the frame, and the legs extend outward from the low crouch, beginning the first airborne phase."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "First complete sideways roll about the long axis",
+    "dimension": "First airborne action",
+    "criterion": "The whole body rolls once sideways about its long axis with all four feet off the ground. It passes through a nearly inverted body pose with feet up, then continues in the same direction until the feet point down and descent begins. The body remains spread horizontally and the arm-end paths are continuous.",
+    "time_scope": "11.367–11.667 s: First airborne sideways roll.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.867,
+          "end": 12.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.367,
+          "end": 11.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "完整短侧滚中离地、近倒置及脚朝下下降的连续转动。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.367,
+        11.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "All four feet leave the ground, and the whole robot rolls about the long axis running from one end of the torso to the other. The dark bottom plate and two light-gray cross braces first turn toward the camera, then it becomes nearly inverted, feet up, the four legs spread on both sides of the body; then it rotates back in the same direction so the feet face down and it begins to descend. Preserve one complete sideways roll, with the body mainly spread horizontally, the side panel, underside and top frame revealed in succession; do not rotate only the legs without rotating the torso. The body separates from its ground shadow, the camera slightly follows the rise and fall, with no cut.",
+      "Within the permitted range of overall or local motion, maintain the coherence of path, orientation, speed changes, arrival, dwelling, departure, and the order of actions, so that motion is consistent with the specified events and timing. For example, unintended teleporting, jitter, sudden flips, interpolation overshoot, or errors in joining multiple motion phases are only some of the manifestations to watch for. Local coordinated motion required by the main text should be completed; gaits, pose changes, or secondary motion that the main text permits to be omitted are not added for \"lack of naturalness.\" Preserve the specified degrees of freedom of motion, shape restrictions, and intentional discontinuous changes."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "Underside is revealed before inversion in the first roll",
+    "dimension": "First flip orientation sequence",
+    "criterion": "The long-axis sideways roll turns the dark bottom plate and two light-gray cross braces toward the camera before entering the nearly inverted, feet-up phase.",
+    "time_scope": "11.367–11.667 s: First roll, from underside exposure to near-inversion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.867,
+          "end": 12.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.367,
+          "end": 11.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短侧滚中底板及横撑朝向镜头先于近倒置姿态的可见顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.367,
+        11.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "All four feet leave the ground, and the whole robot rolls about the long axis running from one end of the torso to the other. The dark bottom plate and two light-gray cross braces first turn toward the camera, then it becomes nearly inverted, feet up, the four legs spread on both sides of the body; then it rotates back in the same direction so the feet face down and it begins to descend. Preserve one complete sideways roll, with the body mainly spread horizontally, the side panel, underside and top frame revealed in succession; do not rotate only the legs without rotating the torso. The body separates from its ground shadow, the camera slightly follows the rise and fall, with no cut."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "First grass recontact and body clearance",
+    "dimension": "First landing",
+    "criterion": "The feet contact the grass again, and the body stays above the grass surface.",
+    "time_scope": "11.667–11.867 s: First landing and recovery after the first flip.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.167,
+          "end": 12.367,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.667,
+          "end": 11.867,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次脚草接触、四腿屈曲缓冲及躯干轻微回升的短落地过程。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.667,
+        11.867
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The foot ends contact the grass again, the four legs bend noticeably to absorb the descent, and the torso drops to a low position and then rises slightly. The contact of the four feet gradually stabilizes, with small residual motion in the joints and foot ends; the body does not penetrate the ground; do not add flying stones or dust clouds."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Low, level pause between the two flips",
+    "dimension": "Action pause",
+    "criterion": "The robot pauses in a low, level, wide quadruped stance, dark side panel facing the camera. The camera slowly adjusts right, placing the subject slightly left on screen and revealing more of the walkway and dark lamp post behind.",
+    "time_scope": "11.867–12.950 s: Pause between the first landing recovery and second-flip preparation, with slow rightward camera adjustment.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.367,
+          "end": 13.45,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.867,
+        12.95
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The robot holds a low, flat quadruped stance, the dark side panel facing the camera, the four feet spread fairly wide, making only very small joint and center-of-gravity corrections. The camera slowly adjusts to the right, the robot sits slightly to the left in the frame, and the walkway and a dark lamp post become more fully visible in the background. Preserve this pause of a little over one second; do not run or add jumps here."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "Second diagonal body-and-leg turn and brief tilt",
+    "dimension": "Second takeoff",
+    "criterion": "Torso and all four legs quickly turn diagonal and briefly tilt. The top frame is diagonal and the dark side panel remains visible.",
+    "time_scope": "12.950–13.150 s: Diagonal body/leg turn, brief tilt and frame/side presentation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.45,
+          "end": 13.65,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.95,
+          "end": 13.15,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次起跳前短暂倾斜、屈腿蹬地及一端先升起的连续短动作。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.95,
+        13.15
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The torso and four legs quickly reorient diagonally, the body briefly tilts, and the legs fold further and then push off. The end on the left side of the frame begins to rise, while the two legs at the other end brace forcefully against the grass; the camera begins following to the right. The top frame forms a diagonal line, the dark side panel is still visible, and the feet leave the ground one after another."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Second complete end-over-end flip",
+    "dimension": "Second airborne action",
+    "criterion": "During 13.150–13.383 s: The raised end quickly lifts higher, the rectangular torso passes through nearly upright, then rotates end over end into an inverted horizontal pose. The other end next points down during 13.150–13.383 s and during 13.383–13.533 s a full flip is completed; throughout both listed intervals, the body itself performs the rotation.",
+    "time_scope": "13.150–13.383 s: Second end-over-end flip, initial rotation; 13.383–13.533 s: Adjoining return rotation completing the flip.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.65,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.15,
+          "end": 13.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抬升、近直立、倒置及回转完成整周翻转的连续短动作。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.15,
+        13.383,
+        13.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The raised end quickly rises to the top, the rectangular torso approaching vertical; the legs at the other end complete the push-off and the whole robot becomes airborne. The body continues rotating end over end, at about 13.28 seconds becoming an inverted horizontal pose, then the other end faces down. The four legs simultaneously fold, extend and spread, the foot ends tracing arcs at the upper and lower ends of the body, and the bottom frame, dark side and large round joints turn into view in succession. Complete one full end-over-end flip while changing orientation and moving a short distance toward the right of the frame; do not perform merely a planar turn, nor change it into another sideways roll about the long axis. The camera follows the whole body to the right and slightly upward, the grass and walkway passing continuously through the background, with no cut."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Foot paths, displacement, and camera following in the second flip",
+    "dimension": "Second airborne motion and space",
+    "criterion": "Coarse foot ends trace arcs at the body’s upper and lower ends. The whole machine changes orientation and travels a short distance screen-right. The camera follows its entire body right and slightly upward while grass and walkway pass continuously behind.",
+    "time_scope": "13.150–13.383 s: Airborne phase of the second flip.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.65,
+          "end": 13.883,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.15,
+          "end": 13.383,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次空中翻转中四腿屈伸展开、足端弧线及整体位移的短动作。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.15,
+        13.383
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The raised end quickly rises to the top, the rectangular torso approaching vertical; the legs at the other end complete the push-off and the whole robot becomes airborne. The body continues rotating end over end, at about 13.28 seconds becoming an inverted horizontal pose, then the other end faces down. The four legs simultaneously fold, extend and spread, the foot ends tracing arcs at the upper and lower ends of the body, and the bottom frame, dark side and large round joints turn into view in succession. Complete one full end-over-end flip while changing orientation and moving a short distance toward the right of the frame; do not perform merely a planar turn, nor change it into another sideways roll about the long axis. The camera follows the whole body to the right and slightly upward, the grass and walkway passing continuously through the background, with no cut."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "One end lands before the other and the body rights itself",
+    "dimension": "Second landing sequence",
+    "criterion": "Feet at the end nearer the grass establish support first. The other end then rotates back and lands, retaining a continuous process between sequential footfalls and righting the body.",
+    "time_scope": "13.383–13.533 s: Second-flip landing, from first-end support through second-end landing and body righting.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.883,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.383,
+          "end": 13.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近草地端先接触支撑、另一端随后落地及机身回正的关键接触边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.383,
+        13.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The foot ends at the end closer to the grass support first, the body still standing diagonally, and the other end then flips back and comes down. At about 13.48 seconds the four feet are spread and the torso returns to near horizontal; the legs bend noticeably to cushion, then push back up, the landing point being further to the right of the frame than the takeoff position. Preserve the order of sequential touchdown followed by righting; do not compress it into an instantaneous pose switch."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "Leveling and landing location after the second flip",
+    "dimension": "Second landing outcome",
+    "criterion": "During 13.383–13.533 s, the four feet have spread and the torso has returned to nearly horizontal. Comparing the landing in 13.383–13.533 s with the second takeoff in 13.150–13.383 s, the landing position is farther screen-right.",
+    "time_scope": "13.150–13.383 s: Second-takeoff reference; 13.383–13.533 s: Leveling and landing, with landing position compared against the second takeoff in 13.150–13.383 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.65,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.383,
+          "end": 13.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查短时落地中的四足展开、躯干恢复近水平、腿部缓冲及再次撑起。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.15,
+        13.383,
+        13.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The foot ends at the end closer to the grass support first, the body still standing diagonally, and the other end then flips back and comes down. At about 13.48 seconds the four feet are spread and the torso returns to near horizontal; the legs bend noticeably to cushion, then push back up, the landing point being further to the right of the frame than the takeoff position. Preserve the order of sequential touchdown followed by righting; do not compress it into an instantaneous pose switch."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "Stable final state and direct ending",
+    "dimension": "Final state",
+    "criterion": "The robot stands steadily on the grass with bent legs, making only small joint rebounds and center-of-gravity corrections. The light-gray top frame and simple cylindrical joints at both ends are visible. The video ends directly.",
+    "time_scope": "13.533–14.000 s: Final settling and direct ending.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.033,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.533,
+          "end": 14.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补326、328–329、331–332、334等末窗源帧，核验保留的微关节反弹与重心纠正。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.533,
+        14.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The robot braces stably on four legs on the grass, the joints rebound slightly and correct the center of gravity, finally holding a bent-leg stance. The dark long side panel faces the camera obliquely, the light-gray top frame and the cylindrical joints at both ends are visible, and the four dark foot ends each press into the grass. After completing the rightward follow, the camera settles slightly, with the robot in the lower middle of the frame; the light-colored walkway intersection and the route extending into the distance occupy the upper part of the frame, retaining the gray-blue edge strip, dark lamp post, low green hedge and a few red-purple plant blocks. Frame 336 reaches this final state and ends directly, without adding captions, fade to black or a hold segment."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "Relative composition of the final robot and intersection",
+    "dimension": "Final composition",
+    "criterion": "The camera settles. The robot remains visible; the light walkway intersection and receding route occupy the upper part, with gray-blue edge bands, a dark lamp post, and low green hedges remaining visible.",
+    "time_scope": "13.533–14.000 s: Final composition as the camera settles.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.033,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.533,
+        14.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The robot braces stably on four legs on the grass, the joints rebound slightly and correct the center of gravity, finally holding a bent-leg stance. The dark long side panel faces the camera obliquely, the light-gray top frame and the cylindrical joints at both ends are visible, and the four dark foot ends each press into the grass. After completing the rightward follow, the camera settles slightly, with the robot in the lower middle of the frame; the light-colored walkway intersection and the route extending into the distance occupy the upper part of the frame, retaining the gray-blue edge strip, dark lamp post, low green hedge and a few red-purple plant blocks. Frame 336 reaches this final state and ends directly, without adding captions, fade to black or a hold segment."
+    ],
+    "observation_limits": "Assess only video-visible relationships permitted by the target coarse geometry/proxies, rigid motion, and camera work; do not restore omitted manufacturing or human-body details.",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  }
+]

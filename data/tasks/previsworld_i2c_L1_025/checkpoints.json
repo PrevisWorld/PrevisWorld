@@ -1,0 +1,273 @@
+{
+  "case": "case0045",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0045_CP001",
+      "title": "Physical upper-door opening and ordered exit",
+      "criterion": "Use a recessed real rectangular upper doorway bounded by wall sides and a lintel, connected to shallow supported space. Its separate thick door leaf swings outward toward the platform around a vertical hinge, beginning at 0.100 seconds and establishing clearance for the complete person-and-bag envelope before 0.600 seconds. Only then do P01 and D01 continuously cross the threshold: the upper portion of the body becomes visible first and the bag appears lower in the doorway. The leaf and foreground wall provide physical occlusion without penetration. Keep the door open through platform arrival and the pause before its prescribed return.",
+      "time_scope": "Initial closed state, opening, exit and open-door hold before the prescribed return",
+      "query_quotes": [
+        "Build the door wall from wall blocks on both sides and one lintel to form a real rectangular passage.",
+        "Use a separate moving block with thickness for the door leaf, opening outward toward the platform around a vertical hinge axis.",
+        "P01 continuously crosses the threshold from the shallow interior space, first partially revealing the upper part of the main body, then increasing its visible coverage, with D01 appearing with him from the lower part of the doorway.",
+        "Implementation choice: begin opening at 0.100 seconds, reach an angle providing at least the clearance required by the person and bag before 0.600 seconds, then allow passage; validate the opening angle against the actual envelope.",
+        "P01 reaches the platform while the door remains open.",
+        "E03 Door leaf rotation back: P01 and D01 have left the door leaf's swept area -> the door leaf gradually approaches the doorway during 5.000-7.500 seconds -> it leaves the visible area due to camera position and architectural occlusion."
+      ],
+      "rubric_id": "L1_C0045_RB001"
+    },
+    {
+      "id": "L1_C0045_CP002",
+      "title": "Upright, undeforming person motion",
+      "criterion": "Both person proxies remain upright and retain unchanged rigid proportions and contour after accounting for perspective, yaw and occlusion. Their visible motion consists of coherent translation and rotation about the vertical axis, without horizontal-axis tipping, bending, stretching, shape changes or cyclic gait/breathing jitter. Changes in screen occupancy arise from movement and photography rather than body deformation.",
+      "time_scope": "Throughout each person's visible appearance",
+      "query_quotes": [
+        "P01 and P02 must each use a single closed, fixed main body with unequal width and depth and front-back asymmetry.",
+        "Apply the dimensions at creation, then keep scale=(1,1,1), using only location and yaw.",
+        "Neither person has a falling-over event.",
+        "Do not stretch, fold, change shape, or add cyclic gait/breathing jitter; squatting, sitting, kneeling, and bending forward still remain upright and must be recorded in `REPRESENTATION_LIMITS`."
+      ],
+      "rubric_id": "L1_C0045_RB002"
+    },
+    {
+      "id": "L1_C0045_CP003",
+      "title": "Stable soft lighting and unblurred spatial layers",
+      "criterion": "Maintain stable, broad soft illumination that makes body volumes, passage boundaries, ground-contact layers and occlusion order readable throughout movement and holds. Required blocks and cavity edges remain visible rather than disappearing into overexposure or obscuring darkness. Foreground, midground and background retain jointly readable geometry without strong outline effects, deliberate shallow-focus blur or motion smearing that conceals clearance and contact relationships. Judge these visible effects, not renderer settings.",
+      "time_scope": "Whole rendered shot",
+      "query_quotes": [
+        "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layers.",
+        "Basic lighting must remain stable and support volume and occlusion readability, without pursuing the source video's lighting or photographic quality.",
+        "Disable depth of field and motion blur; do not use blur to hide passage or contact problems.",
+        "Avoid overexposure that makes blocks disappear or black roofs that obscure the space completely",
+        "Do not bake in cinematic grading, film grain, realistic textures, strong outlines, strong depth of field, or cheap game-style highlights."
+      ],
+      "rubric_id": "L1_C0045_RB003"
+    },
+    {
+      "id": "L1_C0045_CP004",
+      "title": "Empty opening and foreground-wall concealment",
+      "criterion": "Begin with an empty, wide, slightly upward view of the upper architecture and a closed upper door. Preserve the image-constrained proportions and relative positions of the tall left foreground wall, narrow inclined stair route, recessed upper doorway, sloping parapet and center-right main wall. The left foreground wall must physically conceal the outside of the stair route and part of the upper doorway.",
+      "time_scope": "Opening composition and initial architectural state",
+      "query_quotes": [
+        "Use primitives to match the positions, proportions, perspective, and occlusion of the large left foreground wall, narrow stairs, sloping parapet wall on the right, closed door at the top of the stairs, and main wall in the center-right background.",
+        "The camera is stationary, framing a wide shot looking slightly upward at the upper wall.",
+        "In the first frame, both P01 and P02 are occluded by architecture, and the door at the top of the stairs is closed.",
+        "The tall left foreground wall in the input image must physically occlude the outside of the stairs and part of the upper door."
+      ],
+      "rubric_id": "L1_C0045_RB004"
+    },
+    {
+      "id": "L1_C0045_CP005",
+      "title": "Lower openings relative to the parapet",
+      "criterion": "Keep the left rectangular lower opening partly concealed by the sloping stair parapet and the right opening in the middle-right background.",
+      "time_scope": "Lower openings when visible",
+      "query_quotes": [
+        "The left opening is partly occluded by the sloping parapet wall, and the camera can see the shallow space through it; the right opening leads to P02's entrance route and must genuinely connect to the courtyard."
+      ],
+      "rubric_id": "L1_C0045_RB005"
+    },
+    {
+      "id": "L1_C0045_CP006",
+      "title": "Two rectangular passages and scheduled reveal",
+      "criterion": "Retain exactly two side-by-side rectangular lower passages with a central pier and real shallow spaces beyond. During 7.5–10.0 seconds, reveal their upper edges first, followed by side boundaries, the central pier and interiors. Preserve this scheduled entry rather than substantially exposing the lower passages in the opening.",
+      "time_scope": "Lower-opening construction and 7.5–10.0-second reveal",
+      "query_quotes": [
+        "Retain two side-by-side lower openings, corresponding to the left and right pointed arches in the original scene.",
+        "Use three rectangular wall piers and the continuous upper main wall to form two rectangular passages; do not sculpt pointed arch curves, spandrels, or projecting pier edges.",
+        "The camera continues descending and tilting downward, and the upper building's horizontal reference gradually approaches the top of the active image area; reveal the upper edges of the two lower openings first, then their side boundaries, central pier, and interior spaces."
+      ],
+      "rubric_id": "L1_C0045_RB006"
+    },
+    {
+      "id": "L1_C0045_CP007",
+      "title": "Initial upper-volume reveal of O01",
+      "criterion": "During 10.0–11.5 seconds, the continuing camera descent reveals the upper occluding volume of O01 in the lower-space composition. This initial entry precedes the additional foreground-volume exposure required during the woman's exit.",
+      "time_scope": "10.0–11.5-second lower-space reveal",
+      "query_quotes": [
+        "### 00:10.000-00:11.500 | Frames 301-345: Lower space opens up, woman becomes partially visible",
+        "The camera continues descending, revealing the lower openings and the upper occluding volume of O01, without adding the omitted furnishings."
+      ],
+      "rubric_id": "L1_C0045_RB007"
+    },
+    {
+      "id": "L1_C0045_CP008",
+      "title": "Right-side bag carriage and complete swing progression",
+      "criterion": "Keep D01 continuously on P01's bodily right side at thigh-to-knee-equivalent height, projecting onto image-left when first seen frontally. Maintain distinct, non-interpenetrating placement beside the person block and clearance from the ground and stair-route boundaries. Its swing diminishes after platform arrival and stabilizes during the pause, then resumes small forward-back motion during descent. During the final approach at 13.5–14.7 seconds, that swing settles more noticeably while D01 remains low and off the ground, before the separately checked final outward swing.",
+      "time_scope": "Visible carriage throughout; platform settling, descent swing and 13.5–14.7-second approach settling",
+      "query_quotes": [
+        "It must always remain on the man's bodily right side, at the equivalent of thigh-to-knee height, without switching hands or touching the ground; when first visible from the front, verify that it projects onto the left side of the image.",
+        "D01 gently settles its swing and then stabilizes",
+        "D01 resumes a small forward-back swing.",
+        "D01 always remains on the body's right side with clearance from the walls.",
+        "D01 settles its swing somewhat more noticeably with the final movement, remaining low on the right side and off the ground.",
+        "Record support states and actual body contact separately."
+      ],
+      "rubric_id": "L1_C0045_RB008"
+    },
+    {
+      "id": "L1_C0045_CP009",
+      "title": "Basket travel tilt and approach-phase interior reveal",
+      "criterion": "During 11.5–13.5 seconds, D02 makes a slight whole-container tilting motion while P02 travels through and out of the right opening. During 13.5–14.7 seconds, its opening faces the camera more and its actual interior cavity is readable in the approach view. Assess this travel-to-approach progression without treating fabric appearance or actual gripping as geometrically implemented.",
+      "time_scope": "Basket orientation during the woman's exit and subsequent approach, 11.5–14.7 seconds",
+      "query_quotes": [
+        "P02 slowly advances outward through the right opening, first passing the corresponding threshold position and then reaching the ground in front of the opening; D02 maintains its relative height in front of her and tilts slightly as it travels.",
+        "D02 is slightly tilted, with its opening facing the camera more and its actual interior cavity visible",
+        "this process, palm/finger contact, fabric conformity, and actual support are all classified as SEMANTIC_ONLY and unobservable; D02's continuous trajectory cannot serve as contact validation."
+      ],
+      "rubric_id": "L1_C0045_RB009"
+    },
+    {
+      "id": "L1_C0045_CP010",
+      "title": "Block arrival at the upper-platform front",
+      "criterion": "During 1.0–1.9 seconds, P01 finishes exiting and reaches near the front edge of the upper platform, oriented somewhat frontally toward the courtyard. Keep the entire main block readable and supported by the platform as its motion briefly settles before the pause.",
+      "time_scope": "Platform arrival and beginning of the pause, 1.0–1.9 seconds",
+      "query_quotes": [
+        "### 00:01.000-00:01.900 | Frames 31-57: Reaching the top landing",
+        "P01 finishes exiting and walks near the front edge of the landing, facing somewhat frontally toward the courtyard, keeping the entire block readable and briefly settling his motion; D01 stays low on the right side, with its swing diminishing.",
+        "The original stable support on both feet and lowering of the left hand are action semantics only; the geometry must at least keep the bottom of the main body supported by the platform."
+      ],
+      "rubric_id": "L1_C0045_RB010"
+    },
+    {
+      "id": "L1_C0045_CP011",
+      "title": "Supported descent with intermediate route milestones",
+      "criterion": "P01 begins leaving the platform at 4.2 seconds and descends steadily along the sole narrow inclined route. During 10.0–11.5 seconds he reaches the lower half of the stairs while continuing toward the left foreground; during 11.5–13.5 seconds he continues descending. During 13.5–14.7 seconds he completes the final route section and transitions continuously onto courtyard support, reaching it before 14.7 seconds. Preserve rigid body dimensions and continuous support-height changes without teleporting, skipping sections, penetrating boundaries or adding repeated stops. This checks block displacement and support, not articulated step-by-step gait.",
+      "time_scope": "Descent from 4.2 seconds through courtyard arrival before 14.7 seconds",
+      "query_quotes": [
+        "he begins leaving the platform at 4.200 seconds -> he continuously lowers along the sole stair route -> he enters the courtyard support surface before 14.700 seconds.",
+        "P01 reaches the lower half of the stairs and continues approaching the left foreground",
+        "P01 continues descending the left stairs, and the two people do not make contact.",
+        "### 00:13.500-00:14.700 | Frames 406-441: Man reaches the courtyard, woman stops in front of the opening",
+        "P01 completes the final section of the stair route and transitions onto the courtyard ground, continuing toward the left foreground with a continuous transition in support height, without intersecting the ground or disappearing early.",
+        "a continuous descending trajectory must not be judged as passing step-by-step descent."
+      ],
+      "rubric_id": "L1_C0045_RB010"
+    },
+    {
+      "id": "L1_C0045_CP012",
+      "title": "Brief rightward orientation and return during descent",
+      "criterion": "During 10.0–11.5 seconds, P01 briefly redirects his observable whole-body orientation toward the courtyard-right direction, then returns toward the stair descent direction while continuing to descend. Express this through limited body yaw under the prescribed camera, without requiring eye movement, looking down or independent head/neck motion.",
+      "time_scope": "Lower-half stair approach, 10.0–11.5 seconds",
+      "query_quotes": [
+        "P01 reaches the lower half of the stairs and continues approaching the left foreground, briefly directing attention to the right before returning to the descending direction; eye and downward-looking semantics are not guaranteed by geometry.",
+        "Use limited yaw to express observable orientation stages, without claiming that it is equivalent to eye, head/neck, or shoulder movement; looking down cannot be represented by the upright proxy."
+      ],
+      "rubric_id": "L1_C0045_RB010"
+    },
+    {
+      "id": "L1_C0045_CP013",
+      "title": "Rigid right-passage occlusion and clearance",
+      "criterion": "Use a minimal lateral rigid boundary inside the right opening to preserve partial side occlusion of P02. Together with the opening wall edge, it must leave a genuine passable route for her exit rather than a solid or false passage.",
+      "time_scope": "Right passage during partial reveal and exit",
+      "query_quotes": [
+        "Inside the right opening, place a minimal lateral rigid occlusion block to constrain P02's partial visibility during 10.000-11.500 seconds and the subsequent passage clearance; it represents only the passage occlusion caused by the original curtain edge and is not a curtain model.",
+        "This block and the edge of the opening wall must together leave passable clearance; neither the person nor the laundry basket may pass through it."
+      ],
+      "rubric_id": "L1_C0045_RB011"
+    },
+    {
+      "id": "L1_C0045_CP014",
+      "title": "Woman withheld until the designated reveal",
+      "criterion": "Keep the woman outside the active picture area before the phase beginning at 10.0 seconds.",
+      "time_scope": "Opening, platform pause and descent before the woman's reveal",
+      "query_quotes": [
+        "D01 gently settles its swing and then stabilizes, while P02 remains absent from the active image area.",
+        "P02 and D02 are already behind the right opening, connected to the courtyard -> they first become partially visible during 10.000-11.500 seconds"
+      ],
+      "rubric_id": "L1_C0045_RB011"
+    },
+    {
+      "id": "L1_C0045_CP015",
+      "title": "Partial interior reveal of woman block and basket",
+      "criterion": "During 10.0–11.5 seconds, gradually reveal P02's main block and D02 while they remain inside the right background passage. Preserve partial body occlusion by the opening wall edge and inner rigid boundary, with continuous basket appearance consistent with P02's movement.",
+      "time_scope": "P02's initial right-opening visibility, 10.0–11.5 seconds",
+      "query_quotes": [
+        "P02 and D02 gradually become visible in the background passage behind the right opening, with part of the body occluded by the opening wall edge and the inner rigid boundary.",
+        "D02's appearance must be continuous and consistent with P02.",
+        "they first become partially visible during 10.000-11.500 seconds"
+      ],
+      "rubric_id": "L1_C0045_RB011"
+    },
+    {
+      "id": "L1_C0045_CP016",
+      "title": "Upward-left projection of upper architectural volumes",
+      "criterion": "As the camera lowers, make the upper architectural mass and its horizontal reference move gradually upward and left toward the top of the active image, without introducing visible window or cornice geometry.",
+      "time_scope": "Upper architecture during descending follow",
+      "query_quotes": [
+        "The camera physically lowers slowly and tilts downward, adjusting slightly to the right so that the upper background moves upward and leftward in the image while P01 remains on the left side; his image coverage gradually increases through actual approach.",
+        "The camera continues descending and tilting downward, and the upper building's horizontal reference gradually approaches the top of the active image area; reveal the upper edges of the two lower openings first, then their side boundaries, central pier, and interior spaces.",
+        "The positions of the three upper-level windows and the height of the cornice line in the image are used to record architectural proportions, but these windows and decorations, which are not used for passage or views through them, must not be made as visible geometry."
+      ],
+      "rubric_id": "L1_C0045_RB012"
+    },
+    {
+      "id": "L1_C0045_CP017",
+      "title": "Scheduled upper-building exit and lower-opening emphasis",
+      "criterion": "During 11.5–13.5 seconds, let the upper building gradually exit through the active image's top as the background emphasis shifts to the two rectangular lower openings.",
+      "time_scope": "11.5–13.5-second shift to lower architecture",
+      "query_quotes": [
+        "### 00:11.500-00:13.500 | Frames 346-405: Woman walks out carrying the basket, man continues descending",
+        "The camera lowers to a height that shows the courtyard ground and more foreground occluding volume; the upper building gradually exits through the top of the active image area, and the background emphasis shifts to the two lower openings."
+      ],
+      "rubric_id": "L1_C0045_RB012"
+    },
+    {
+      "id": "L1_C0045_CP018",
+      "title": "Soft camera onset and final deceleration",
+      "criterion": "Begin the prescribed camera movement softly at 4.800 seconds, continuously joining the descent and downward tilt rather than drifting earlier or starting abruptly. In the late courtyard phase, approach courtyard eye level and progressively decelerate, coming smoothly to rest by the last frame.",
+      "time_scope": "Movement onset at 4.800 seconds and late approach through frame 471",
+      "query_quotes": [
+        "The camera starts softly near the end of this stage, with the implemented start time set to 4.800 seconds, continuously joining the downward tracking movement.",
+        "The camera approaches courtyard eye level and gradually decelerates",
+        "After completing its descent and downward tilt, the camera comes smoothly to rest, with no cut."
+      ],
+      "rubric_id": "L1_C0045_RB012"
+    },
+    {
+      "id": "L1_C0045_CP019",
+      "title": "Left-side subject framing and increasing occupancy",
+      "criterion": "During 5.0–7.5 seconds, retain P01 on image-left while his frame coverage gradually increases through actual approach. Continue the prescribed approach toward the left foreground in later descent, leading coherently to the large foreground subject in the ending rather than shifting him to the opposite side or keeping his projected occupancy artificially constant.",
+      "time_scope": "5.0–7.5-second follow and subsequent approach to the left foreground",
+      "query_quotes": [
+        "The camera physically lowers slowly and tilts downward, adjusting slightly to the right so that the upper background moves upward and leftward in the image while P01 remains on the left side; his image coverage gradually increases through actual approach.",
+        "P01 reaches the lower half of the stairs and continues approaching the left foreground",
+        "keeping P01 large in the left foreground and P02's essentially complete block in the center-right background"
+      ],
+      "rubric_id": "L1_C0045_RB012"
+    },
+    {
+      "id": "L1_C0045_CP020",
+      "title": "Final separated block tableau",
+      "criterion": "At the last frame, keep P01 large near the stair bottom in the left foreground and P02 separated in front of the right opening in the center-right background. Retain the two rectangular openings, prominent sloping parapet divider and O01 with correct occlusion. P02's essentially complete block remains visible; only P01's lower portion may be partly outside the active image.",
+      "time_scope": "Final composition, frame 471",
+      "query_quotes": [
+        "The camera approaches courtyard eye level and gradually decelerates, keeping P01 large in the left foreground and P02's essentially complete block in the center-right background, with the sloping parapet wall becoming a clear architectural divider between them.",
+        "The final state must be reached at frame 471, the last frame whose starting time is 15.667 seconds: P01 is near the bottom of the stairs in the left foreground, P02 is in front of the right opening in the center-right background, D01 remains on P01's right side, D02 remains in front of P02, and the two openings, sloping parapet wall, and O01 maintain correct occlusion; P01's lower portion may be partly outside the active image area, while P02 remains visible as an essentially complete block."
+      ],
+      "rubric_id": "L1_C0045_RB013"
+    },
+    {
+      "id": "L1_C0045_CP021",
+      "title": "Final limited body-block turn toward the woman",
+      "criterion": "After P01 stops near the stair bottom, use limited main-body yaw to orient him toward P02 on image-right, without turning his back to the camera. Do not treat this as verification of looking down or independent head and neck movement.",
+      "time_scope": "Final stopping and orientation phase, 14.7–15.7 seconds",
+      "query_quotes": [
+        "P01 stops translating near the bottom of the stairs, preserving the action purpose in the order \"first look slightly down, then turn the head to look toward P02 on image right, with the shoulders and chest following slightly.\"",
+        "Looking down and independent head turning are unobservable; express the final orientation only through limited main-body yaw, without turning his back to the camera."
+      ],
+      "rubric_id": "L1_C0045_RB013"
+    },
+    {
+      "id": "L1_C0045_CP022",
+      "title": "Final outward bag swing and side-face reveal",
+      "criterion": "During the final stopping and orientation phase, D01 makes a slight outward settling swing that reveals another face of its primitive volume, then gradually stabilizes. Preserve this spatial side reveal without requiring panels, straps or decoration.",
+      "time_scope": "Final stopping and bag settling, 14.7–15.7 seconds",
+      "query_quotes": [
+        "Preserve continuous carried motion, small forward-back swings, swing settling when he stops, and the spatial change of a slight outward swing in the final section that reveals a side face.",
+        "D01 swings slightly outward, reveals another side face, and gradually stabilizes, without added decoration."
+      ],
+      "rubric_id": "L1_C0045_RB013"
+    }
+  ]
+}

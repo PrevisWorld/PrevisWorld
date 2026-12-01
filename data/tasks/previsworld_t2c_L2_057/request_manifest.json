@@ -1,0 +1,781 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L2/previsworld_t2c_L2_057",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP02",
+        "CP45"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 29.958333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.975,
+            "end": 28.225,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "28.100秒末段边界的显露前后状态与P4首次可辨时刻。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.75,
+            "end": 29.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末段三人从遮挡后显露时，逐帧核验各自粗腿外蹬相位及换足，包含显露前邻态。",
+            "scope_role": "event_context"
+          },
+          {
+            "start": 29.708333,
+            "end": 29.958,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末段粗分节腿交替外蹬的短换足相位。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.75,
+            "end": 29.958333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "P4尾部短暂首次显露的前态、首次可辨与末态。",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.4,
+          28.1,
+          29.1,
+          29.958
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP06",
+        "CP10",
+        "CP48",
+        "CP55"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 6.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.8,
+            "end": 6.4,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "P1从下缘退出的可见动作与出框边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.9,
+            "end": 5.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.3,
+            "end": 5.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "P2从右近缘擦过并退出的阶段末边界。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 14.1,
+            "end": 17.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.4,
+          4.0,
+          4.8,
+          6.4,
+          14.6,
+          16.8
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP08",
+        "CP42",
+        "CP43",
+        "CP63"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 27.6,
+            "end": 29.958333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.75,
+            "end": 29.958333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "P4尾部短暂可见时的分节蹬滑、承重转换与手块带杆联动。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 29.1,
+            "end": 29.958,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "棚、必要外围栏/灯杆轮廓从右近处退出的短事件。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.6,
+            "end": 29.958333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.1,
+            "end": 29.958,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "两游客从近并立向各自两侧迈开粗分节腿并摆臂的短时过程。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          28.1,
+          29.1,
+          29.958
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP09",
+        "CP15",
+        "CP51",
+        "CP52"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 5.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.9,
+            "end": 2.9,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "杆横伸后收与相机超越衔接时手块保持对所属粗杆的握持。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.3,
+            "end": 4.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "杆臂右下退出末段的可见手块握持与裁切边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.1,
+            "end": 11.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.4,
+          4.8,
+          8.6,
+          10.6
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP19",
+        "CP25",
+        "CP62"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 10.1,
+            "end": 15.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.9,
+            "end": 15.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.6,
+          12.4,
+          14.6
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP20",
+        "CP24",
+        "CP46",
+        "CP47"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 16.3,
+            "end": 26.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.7,
+            "end": 26.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 20.4,
+            "end": 25.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.3,
+            "end": 23.2,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.8,
+            "end": 19.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "粗绿筒与蓝梁从右近处快速擦过，逐源帧核验近掠过程及阶段边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 20.9,
+            "end": 22.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "机械弯臂及末端浅灰小舱从右近处快速扫过，逐源帧核验近掠过程及阶段边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.7,
+            "end": 21.4,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.3,
+            "end": 27.2,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.2,
+            "end": 26.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "尾部蓝牌在宽景追随段末前后的退出边界。",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          16.8,
+          19.2,
+          20.9,
+          22.7,
+          24.8,
+          26.2,
+          26.45,
+          26.7
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP22",
+        "CP26",
+        "CP56"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 16.3,
+            "end": 19.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.8,
+            "end": 19.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "上跨轨道从下半幅经过至退出下缘的短时构图转换。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.1,
+            "end": 17.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.1,
+            "end": 19.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          14.6,
+          16.8,
+          19.2
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP23",
+        "CP30",
+        "CP31",
+        "CP49",
+        "CP50"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 1.9,
+            "end": 6.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.667,
+            "end": 4.958,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查近柱进入和退出时的实体边界及可见遮挡连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.1,
+            "end": 19.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.0,
+            "end": 9.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补9.000–9.125秒真正初显窗口的源帧217、218及邻态，核验粗轮柱先于座位的显露顺序。；补9.000–9.125秒短车首次入画附近缺少的源帧217、218，核验底壳先显与座位后显顺序。",
+            "scope_role": "event_context"
+          },
+          {
+            "start": 10.0,
+            "end": 12.4,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短车首次入画及粗夹轨轮柱先于两排座位显露的短暂过渡。；沿塔接近短车时，轮组底壳/压架先显露、两排座位随后入画的短暂先后过程。；24fps检查粗底壳首次从上缘露出到两排座位开始入画的短暂过渡。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          2.4,
+          6.4,
+          8.6,
+          10.6,
+          12.4,
+          14.6,
+          16.8,
+          19.2
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP28",
+        "CP53"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 4.3,
+            "end": 6.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.5,
+            "end": 6.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.125,
+            "end": 4.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核验P1下缘短暂裁出及前后可见状态，区分提前退出与规定抬升段内退出。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.675,
+            "end": 4.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核验抬升前可见状态与4.800秒进入抬升退出阶段的衔接，不要求边界瞬时退尽。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.0,
+          4.8,
+          6.4
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP29",
+        "CP57",
+        "CP58",
+        "CP59",
+        "CP60"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 5.9,
+            "end": 11.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.3,
+            "end": 9.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.3,
+            "end": 11.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.8,
+          6.4,
+          8.6,
+          10.6
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG010"
+    },
+    {
+      "group_id": "TG011",
+      "checkpoint_ids": [
+        "CP37",
+        "CP38",
+        "CP40",
+        "CP41",
+        "CP61"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 24.3,
+            "end": 29.6,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.95,
+            "end": 29.6,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.1,
+            "end": 29.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "枢轴及空双座依次近过镜头下方的短时过程。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.6,
+            "end": 29.6,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.1,
+            "end": 29.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "操作台短时近掠中的操作员身份位置可见性。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.3,
+            "end": 28.6,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.95,
+            "end": 28.6,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          24.8,
+          26.45,
+          28.1,
+          29.1
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_057_TG011"
+    }
+  ]
+}

@@ -1,0 +1,2065 @@
+[
+  {
+    "id": "CP03",
+    "title": "H01's cropped entrance",
+    "criterion": "H01 enters partly cropped by the left frame edge.",
+    "dimension": "query_motion",
+    "time_scope": "0.000–1.167 s: Opening entrance phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP04",
+    "title": "H01's separated shaft contacts and arm bending",
+    "criterion": "During ordinary two-hand holds within 0.000–3.033 s, 3.467–18.200 s, and 19.433–20.000 s, H01 contacts the front P01 shaft with the anatomical left hand and the rear shaft with the right hand, with the hands spread along the shaft; the gripping arms bend compatibly through their own elbows and wrists as the two grips redirect.",
+    "dimension": "query_motion",
+    "time_scope": "0.000–3.033 s: Ordinary two-hand approach; 3.467–18.200 s: Post-first-crouch regrip, turns and wheels; 19.433–20.000 s: Final regrip and hold. 3.033–3.467 s: Excluded released-left-hand ground support; 18.200–19.433 s: Excluded released-left recovery. Both grip and arm-bending requirements apply during ordinary two-hand holds in each of the three included intervals; initially cropped contact details are not inferred.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 18.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.933,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.467,
+          "end": 3.592,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次左手触地支撑解除后重新接触P01前杆，24fps核验双手握持恢复边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.875,
+          "end": 10.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "低位过腿枪路中，24fps核验前后手持续接触及握点重定向时各自肘腕的兼容弯曲。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.433,
+          "end": 19.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "最终左前手恢复握持的短接触建立事件，24fps核验19.433–19.500秒内前后手分离接触的恢复。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.033,
+        3.467,
+        18.2,
+        19.433,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "H02's terminal right-hand hilt hold",
+    "criterion": "H02’s actual right holding hand holds the short P02 handle.",
+    "dimension": "query_motion",
+    "time_scope": "19.267–20.000 s: Terminal right-hand P02 hold with normal local wrist/body occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.767,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.267,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "Initial high-low exchange and brow guard",
+    "criterion": "During 2.033–2.067 s within the 1.167–2.100 s initial approach, P01 and P02 cross in projection above the performers’ heads, after which during 2.100–2.600 s, P01 follows its high-to-low route; in that same 2.100–2.600 s interval, H02 briefly places the free left forearm horizontally before the brows and makes a small bent-knee yielding step coordinated with the low P01 line.",
+    "dimension": "query_motion",
+    "time_scope": "1.167–2.600 s: Initial approach and high cross followed by the first high-to-low route and yielding/guard preparation; 1.167–2.100 s: Initial approach and high cross; 2.033–2.067 s: Cross above the performers’ heads within that approach; 2.100–2.600 s: First high-to-low route and yielding/guard preparation after the cross.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.667,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.033,
+          "end": 2.067,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验P01与P02在两人头顶上方的短暂投影交叉及随后进入首次高到低枪路的顺序。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.1,
+          "end": 2.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验首次高到低枪路期间短暂的眉前水平左前臂，以及随低位P01线协调的小幅屈膝让步。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.167,
+        2.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "First opposite turns and weapon routes",
+    "criterion": "H01 turns to the anatomical right through front, profile and back views and returns toward H02; P01 passes from above through a near-horizontal shoulder/back line before becoming upright. H02 turns to the anatomical left through right profile and back and returns toward H01, circling the right-hand P02 upward with the shoulder while the free left palm opens high.",
+    "dimension": "query_motion",
+    "time_scope": "2.600–3.000 s: First opposite whole-body turns through the prescribed views and return toward the partner, with connected weapon routes.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.1,
+          "end": 3.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.6,
+          "end": 3.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次相反方向转身及相连武器路线发生在短窗口内，需以24fps核验H01正面、侧面、背面至转回H02及P01由上方经肩背近水平至竖直的连续变化，同时核验H02侧面、背面至转回H01、右手P02上绕和左掌高举。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.6,
+        3.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "First low spear passage",
+    "criterion": "H01 sends the P01 working tip and functional tassel low beside H02’s front foot.",
+    "dimension": "query_motion",
+    "time_scope": "3.033–3.467 s: First deep bend and its exit; the low P01 passage applies to the deep-bend subphase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.533,
+          "end": 3.967,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.033,
+          "end": 3.467,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "在首次深俯身的短窗口内，以24fps核验P01工作尖端和功能枪穗低位经过H02前脚旁的路线，以及H02右手P02从H01弓起的头背上方通过的相对位置与连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.033,
+        3.467
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "H01's supported rise, overhead circle and side landing",
+    "criterion": "During 3.467–4.433 s, H01 rises over a retained supporting foot while the other raised leg extends and lands toward screen left with knee and hip cushioning; P01 circles near horizontally overhead, with the right rear hand above the head and the left front hand lower. During 3.700–3.800 s, H01 lifts the anatomical right knee toward its own right side to nearly hip height.",
+    "dimension": "query_motion",
+    "time_scope": "3.467–4.433 s: First-low-bend recovery with retained support, screen-left extension and receiving landing around 4.333 s, with the overhead P01 circle and relative grip heights in the same exit; 3.700–3.800 s: Right-knee lift within that recovery, followed by the screen-left extension and receiving landing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.967,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.7,
+          "end": 3.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps核验约3.700–3.800秒起身中的短时支撑转换，以及H01解剖右膝向自身右侧抬至接近髋高；只检查原起身、保留支撑与右膝判据所需的转换。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.208,
+          "end": 4.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps核验伸出的抬起腿在约4.333秒向画面左侧接触地面的边界，以及随后的膝部和髋部承接缓冲；结合退出阶段确认P01近水平头顶绕行及右后手高、左前手低的相对关系。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.467,
+        4.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "H01's sustained hip-front low spear",
+    "criterion": "H01 keeps P01 near horizontal in front of the hips, with its working tip toward screen right, the right rear hand near the right waist and the left front arm low toward the left thigh and front.",
+    "dimension": "query_motion",
+    "time_scope": "4.433–7.333 s: Throughout the low wide hold and H02’s pointing gesture.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.933,
+          "end": 7.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.433,
+        7.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "H02's side-to-face signal",
+    "criterion": "During 4.433–5.867 s, H02 opens the free anatomical left arm to its own left side and holds a fist or half-fist. The arm draws from that side toward the chest during 5.867–6.000 s and gives during 6.133–6.267 s a nose/mouth-side signal with the elbow outward/down; during 6.400–6.533 s, the head turns slightly forward. The left hand then returns outward during 6.800–6.933 s within 6.800–7.333 s as a half-fist.",
+    "dimension": "query_motion",
+    "time_scope": "4.433–5.867 s: Free-left side hold; 5.867–6.000 s: Side-to-chest draw; 6.133–6.267 s: Nose/mouth-side signal with elbow outward/down; 6.400–6.533 s: Slight forward head turn; 6.800–7.333 s: Outward half-fist before the rise at 7.333 s; 6.800–6.933 s: Outward half-fist within that final interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.933,
+          "end": 7.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.867,
+          "end": 6.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps核验左臂从侧方收向胸前的短促转换。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.133,
+          "end": 6.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps核验鼻／嘴旁竖左食指、其余手指卷曲及肘部外下朝向的短时示意。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.4,
+          "end": 6.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps核验示意中头部略转向前的短促变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.8,
+          "end": 6.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps核验左手向外返回半拳及原time_scope中的头部回转。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.433,
+        6.0,
+        6.133,
+        6.267,
+        6.4,
+        6.533,
+        6.8,
+        7.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "H02's sustained diagonal saber",
+    "criterion": "Throughout 4.433–7.333 s, including both 4.433–5.867 s and 5.867–7.333 s: H02 holds the P02 handle with the right elbow bent; the blade remains diagonal across the upper chest toward the anatomical left shoulder.",
+    "dimension": "query_motion",
+    "time_scope": "4.433–7.333 s: Continuous diagonal saber hold across both successive phases. 4.433–5.867 s: Held wide pose. 5.867–7.333 s: Free-left gesture following the held wide pose. The saber-hold requirements apply continuously across both phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.933,
+          "end": 7.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.433,
+        7.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "H02's flat-palm blade assistance",
+    "criterion": "Within 7.333–8.167 s, at about 7.470–7.600 s: H02 briefly rests the open left palm flat on P02’s broad middle-to-outer blade face to steady it, then releases the palm within 7.333–8.167 s.",
+    "dimension": "query_motion",
+    "time_scope": "7.333–8.167 s: Rising preparation before the turn, including the brief flat-palm rest and subsequent release. About 7.470–7.600 s: Brief flat-palm rest, followed by release within 7.333–8.167 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.833,
+          "end": 8.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.345,
+          "end": 8.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps核验左掌接触前态、约7.470–7.600秒在刀身中外段宽面短暂平贴，以及7.333–8.167秒阶段内随后解除接触的转折和邻态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.333,
+        7.47,
+        7.6,
+        8.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "H02's rising stance and saber preparation",
+    "criterion": "During 7.333–8.167 s: H02 lands the raised foot at 8.100–8.167 s. During 7.333–8.167 s: P02 prepares fairly level in front of the waist, rises above and in front of the forehead with the free left palm guarding chest/face, then during 8.167–8.400 s lowers through a near-horizontal waist-front sweep as the free left arm opens to the side.",
+    "dimension": "query_motion",
+    "time_scope": "7.333–8.400 s: Rising preparation followed by the guard-lowering extension. 7.333–8.167 s: Rising preparation from the held pose before the second left turn; waist-level preparation rises into the high guard. 8.100–8.167 s: Raised-foot landing within the rising preparation. 8.167–8.400 s: Subsequent guard lowering through the waist-front sweep and free-left-arm opening around 8.270 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.833,
+          "end": 8.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.975,
+          "end": 8.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps检查8.100–8.167秒短时宽落地及接触转换，窗口在落地子段两端各扩展0.125秒，保留抬脚、落地与落地后邻态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.145,
+          "end": 8.395,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps检查约8.270秒高位刀下降经过近水平腰前及左臂向侧打开的短时转换，事件前后各0.125秒。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.333,
+        8.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "Second high cross",
+    "criterion": "During 7.933–8.067 s within 7.333–8.167 s: P01 and P02 form a second projected high cross.",
+    "dimension": "query_motion",
+    "time_scope": "7.333–8.167 s: Rising phase containing the second high cross; 7.933–8.067 s: Second projected high cross within the rising phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.833,
+          "end": 8.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.808,
+          "end": 8.192,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps检查7.933–8.067秒短时第二次高位投影交叉及连续滑开，两端各扩展0.125秒以比较交叉前态、交叉与分离后态；8.167秒后仅作分离边界邻态。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.333,
+        8.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "H01's raised rear hand and face-to-low spear passage",
+    "criterion": "During 8.167–9.133 s: H01 raises the right rear hand on its own right side while the left hand guides the front P01 shaft around the shoulder. During 9.133–9.900 s, especially 9.267–9.433 s: The working tip and front shaft then pass near H02’s mouth/chest projection; next within 9.133–9.900 s, the rear hand rises while the front hand and working tip lower.",
+    "dimension": "query_motion",
+    "time_scope": "8.167–9.900 s: Second-left-turn shoulder guidance followed by face/chest-line passage and downward working-end preparation before the low exchange at 9.900 s. 8.167–9.133 s: Second-left-turn shoulder guidance. 9.133–9.900 s: Face/chest-line passage, then right-high/left-low grip and downward working-end preparation before the low exchange at 9.900 s. 9.267–9.433 s: Especially the face/chest-line passage within 9.133–9.900 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.667,
+          "end": 10.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.267,
+          "end": 9.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps检查工作端及前杆短时经过H02口胸附近投影，保留近身路线与左导手、右后肘、胸肩前送的同步关系。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.167,
+        9.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "H02's second left turn",
+    "criterion": "H02 follows right profile to back view and then a left-facing view toward H01 in one continuing anatomical-left turning direction; the P02-control arm bends compatibly through its own elbow and wrist throughout this turn.",
+    "dimension": "query_motion",
+    "time_scope": "8.167–9.133 s: Second continuing anatomical-left H02 turn through right profile, back view and left-facing return; the P02-control arm bends compatibly through its own elbow and wrist.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.667,
+          "end": 9.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.167,
+          "end": 8.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较H01先转、H02稍后跟随的短启动相位差，并覆盖起转前态与初始转向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.167,
+        9.133
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "Middle low spear and saber crossing",
+    "criterion": "During 9.900–10.600 s, H01 sends the P01 working tip low near H02’s front shin and knee; during 9.933–10.067 s, P02 sweeps downward into a projected crossing near P01’s functional tassel.",
+    "dimension": "query_motion",
+    "time_scope": "9.900–10.600 s: Middle low-line exchange: entry, passage and exit. 9.933–10.067 s: The P02/P01 projected crossing within this same low passage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.4,
+          "end": 11.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.933,
+          "end": 10.067,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P02下扫与P01低线在功能性穗附近短暂形成投影交叉的进入、交叉与退出。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.9,
+        10.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "H02's free-left palm withdrawal and guard return",
+    "criterion": "During 9.133–9.900 s, H02 moves the free left palm away from the right wrist; during 10.600–11.267 s, the whole left palm returns to a face-front guard while the hand remains free.",
+    "dimension": "query_motion",
+    "time_scope": "9.133–9.900 s: Free-left palm withdrawal from the right wrist; 10.600–11.267 s: Face-front free-hand guard.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.633,
+          "end": 11.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.883,
+          "end": 11.117,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较10.933–11.067秒自由左前臂与P01前杆的短暂投影重叠及其前后分离状态，辨明左掌仍自由、没有抓握。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.133,
+        9.9,
+        10.6,
+        11.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "H02's alternating low forward leg reaches",
+    "criterion": "During 9.900–10.600 s, H02 raises and folds one leg over the other supporting foot, extends it forward toward H01 and lowers it into a receiving landing. During 10.600–11.533 s, H02 transfers to that landed foot, raises the opposite leg into a backward fold, then reaches it low forward toward H01 and lands it close with knee and hip reception.",
+    "dimension": "query_motion",
+    "time_scope": "9.900–11.533 s: First right-leg low-line round followed by the opposite left-leg round; each round continues through its receiving landing. 9.900–10.600 s: First right-leg low-line round over left support, through its receiving landing. 10.600–11.533 s: Opposite left-leg round over right support, following the first round and continuing through its receiving landing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.4,
+          "end": 12.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.467,
+          "end": 10.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查右鞋落地前后、接受重量和左腿后折启动，辨别右脚落地换撑与仍未接重的悬脚状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.0,
+          "end": 11.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps连接左腿短促低位前伸、下降收近和膝髋接收落地，检查第二轮完整的落地接重。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.9,
+        11.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "H01's early circular rear-hand lead",
+    "criterion": "During 10.600–11.767 s, H01 first leads P01 with the right rear hand in a circular route past the face, forehead and shoulder as the working tip rises from the low line toward upper right and P01 becomes upright. During 11.767–12.500 s, H01 lifts the anatomical right elbow.",
+    "dimension": "query_motion",
+    "time_scope": "10.600–12.500 s: Circular entry followed by the head-down vertical wheel. 10.600–11.767 s: H01’s right-rear-hand circular entry and low-to-upper-right P01 rise precede the head-down vertical wheel. 11.767–12.500 s: The right-elbow lift during the subsequent near-vertical-plane wheel.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.1,
+          "end": 13.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.767,
+          "end": 12.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps检查近竖直平面快速P01枪轮中右肘抬至额侧的相邻状态，区分实际右肘高度与右后手握点高度。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.6,
+        12.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "H01's opposed hand heights and head-down spear",
+    "criterion": "H01 raises the right rear hand above the forehead and lowers the left front hand beside the hip/thigh; P01 is nearly vertical beside the body, with the capped butt up and working tip down.",
+    "dimension": "query_motion",
+    "time_scope": "13.733–14.467 s: H01 rises from the shared squat into the head-down turn; the opposed hand heights and P01 orientation are assessed together during this rising transition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.233,
+          "end": 14.967,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.733,
+        14.467
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "H02's behind-crown saber entry and low sweep",
+    "criterion": "During 11.767–12.500 s, H02 brings the complete P02 behind its own crown (around 12.267 s), then during 12.300–12.330 s, sweeps it edge-down near low P01.",
+    "dimension": "query_motion",
+    "time_scope": "11.767–12.500 s: Behind-crown P02 entry followed by the low sweep during the vertical-wheel exchange; the behind-crown position around 12.267 s precedes the low edge-down passage. 12.300–12.330 s: Low edge-down passage near low P01 after the behind-crown position.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.267,
+          "end": 13.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.125,
+          "end": 12.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps连续检查完整P02冠后入场、12.300–12.330秒刃向下接近低位P01及低扫退出衔接，保留先后顺序并区分整刀绕冠与仅刀柄移到肩后。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.767,
+        12.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "H02's duck, turn and recovery palm alignment",
+    "criterion": "H02 flexes hips and knees and ducks and twists beneath or beside rising P01, opening the free left arm back/up for balance; the body passes through a back-facing view and returns toward H01. The exposed right P02-control palm remains joined and aligned to the right forearm.",
+    "dimension": "query_motion",
+    "time_scope": "12.367–13.267 s: Low-wheel duck/twist and circling recovery; the back-facing view around 12.667 s precedes the return toward H01 around 12.933 s. Turn direction and hidden foot transfers remain unknown; no added full revolution.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.867,
+          "end": 13.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.367,
+          "end": 12.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps检查快速上升P01前后的屈髋屈膝、低头侧扭及左臂向后/上开启的必要相邻状态；背向与回向恢复以及其间暴露右掌的连接对齐仍按8fps核对。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.367,
+        13.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "Supported synchronous squat and staggered rise",
+    "criterion": "H01 and H02 have close but separated foot bases and synchronously deepen hips/knees into a low squat; the feet support the low pose and knees stay above the stage. H02 extends the knees to rise slightly before still-lower H01 follows.",
+    "dimension": "query_motion",
+    "time_scope": "13.267–13.733 s: Synchronous supported squat and brief low point, followed by the staggered rise: H02 starts rising around 13.530 s while H01 remains lower around 13.600 s before following.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.767,
+          "end": 14.233,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.267,
+          "end": 13.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：核验短暂低点、双足支撑与膝盖离台，以及H02先起、H01随后起身的转换顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.267,
+        13.733
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "Traveling first position swap",
+    "criterion": "Throughout 13.733–15.267 s, H01 crosses in the foreground toward screen right while H02 travels behind toward screen left with a phase offset. Their body roots exchange positions through occlusion around 14.467–14.600 s.",
+    "dimension": "query_motion",
+    "time_scope": "13.733–15.267 s: First traveling swap with a phase offset: H01 travels in the foreground toward screen right and H02 behind toward screen left; around 14.467–14.600 s: Strong occlusion and position exchange.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.233,
+          "end": 15.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.733,
+          "end": 14.467,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：核验第一轮快速自身右转的连续朝向、两主体旋向与相位差。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.467,
+          "end": 15.133,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：衔接强遮挡、位置交换与第二轮连续朝向，核验两轮计数。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.733,
+        14.467,
+        14.6,
+        15.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "H01's wide wheel and lower-left exit",
+    "criterion": "H01 maintains wide back-view knee/hip support while wheeling the P01 working tip from head-down through upper left above the head/shoulders, lower front and then outward toward screen lower left, in that order; the right rear arm remains joined from shoulder to the retained P01 grip.",
+    "dimension": "query_motion",
+    "time_scope": "15.267–15.967 s: Post-first-swap P01 wheel: head-down, overhead passage around 15.400 s, lower-front descent, then outward exit toward screen lower left; adjacent exposed endpoints remain continuous across torso occlusion. Right rear-arm continuity applies during its exposures within this wheel.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.767,
+          "end": 16.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.267,
+          "end": 15.967,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：追踪P01工作端的短促越头、低前下降、脚间近地与外退顺序，并衔接躯干遮挡前后的可见端点。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.267,
+        15.967
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "H02's right-foot support and wider left-foot return",
+    "criterion": "On screen left, H02 supports on the anatomical right foot and returns the left foot wider.",
+    "dimension": "query_motion",
+    "time_scope": "15.267–15.967 s: H02’s post-first-swap right-support phase and wider left-foot return around 15.670 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.767,
+          "end": 16.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.333,
+          "end": 15.795,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：覆盖左足短抬离地前后、约15.417秒抬足与约15.670秒较宽落回的接触边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.267,
+        15.67,
+        15.967
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "H02's turning free-arm rise and cross-body exit",
+    "criterion": "During 13.733–15.267 s, H02 raises the free left arm from beside the right wrist into a high side-open posture; during 15.267–15.967 s, it passes in front of the chest near the right shoulder and opens toward H01, with the left palm higher than the saber hand. Throughout 13.733–15.967 s, The P02-control arm bends compatibly through its own elbow and wrist as the body turns.",
+    "dimension": "query_motion",
+    "time_scope": "13.733–15.967 s: Free-left-arm high side opening and subsequent chest/right-shoulder passage and opening toward H01; compatible P02-control-arm elbow and wrist bending throughout. 13.733–15.267 s: Free-left-arm high side opening during the traveling right turns; 15.267–15.967 s: Chest/right-shoulder passage and opening toward H01 after the first swap, with the palm higher than the saber hand.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.233,
+          "end": 16.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.6,
+          "end": 15.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：逐源帧观察约15.67 s左掌在胸前近右肩的短暂通过、约15.80 s向H01打开及左掌高于持刀手，核验跨胸后外开的先后与相对高度。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.733,
+        15.267,
+        15.967
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "Near-horizontal spear crossing above H02",
+    "criterion": "During 15.900–16.167 s, H01 lifts P01 from low left to a near-horizontal line with its working tip left, crossing P02 in projection above the front of H02’s neutral head during 15.967–16.100 s.",
+    "dimension": "query_motion",
+    "time_scope": "15.900–16.167 s: Pre-second-swap P01 lift; 15.967–16.100 s: Near-horizontal projected P02 crossing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.4,
+          "end": 16.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.9,
+          "end": 16.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps连续核验低左接近、肩高近水平且工作端向左、H02中性头部前上方的P02投影交叉及退出，仅覆盖原判据所需的短转换与相邻状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.9,
+        16.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Second opposed-path swap and saber turns",
+    "criterion": "Throughout 15.967–16.833 s, the following requirements apply: H01 travels in the foreground toward screen left, mainly back-oblique, while H02 travels behind toward screen right and completes two anatomical-left turns with short interlaced steps; H01 makes the partial facing change of this travel. H02 passes through strong occlusion and reappears on the right. Hidden foot sides are not fabricated.",
+    "dimension": "query_motion",
+    "time_scope": "15.967–16.833 s: Second opposed-path swap: H01’s mainly back-oblique foreground leftward travel and partial facing change; H02’s background rightward travel, two anatomical-left turns and short interlaced steps, followed by right-side emergence through strong occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.467,
+          "end": 17.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.967,
+          "end": 16.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验第一轮快速自身左转、P02高至低路线与短交织步，比较相邻朝向、刀位及可见落脚状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.433,
+          "end": 16.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验第二轮快速自身左转及强遮挡至右侧重现，比较显露前后朝向和本轮结束朝向，不补造遮挡中的脚侧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.967,
+        16.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "P01 working end late routes",
+    "criterion": "During 15.967–16.833 s, H01 sends the working tip and functional tassel from left through upper right; during 16.833–17.167 s, that working end points upper right before lowering toward the waist; during 19.267–19.500 s, the same working end lowers toward screen lower left.",
+    "dimension": "query_motion",
+    "time_scope": "15.967–17.167 s: Shoulder-side P01 passage during the second swap followed by upper-right direction and waist lowering during the low hop; 19.267–19.500 s: The same working end’s lower-left descent during the final regrip; 15.967–16.833 s: Shoulder-side P01 passage during the second swap; 16.833–17.167 s: Upper-right direction then waist lowering during the low hop.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.467,
+          "end": 17.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.767,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.433,
+          "end": 16.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps连续追踪P01同一工作端及功能性穗从肩旁左侧经右上至两人之间的快速换向。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.833,
+          "end": 17.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验原判据中低跳时同一工作端先指向右上再降至腰部的短时路线。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.267,
+          "end": 19.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验原判据中最后重新握持下放时同一工作端向屏幕左下降低的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.967,
+        17.167,
+        19.267,
+        19.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "H01 left-foot opening and H02 hop or step",
+    "criterion": "During 16.833–17.167 s, H01 opens the left foot toward screen right. H02 makes a small crossed bent-knee hop or step and settles into a stance.",
+    "dimension": "query_motion",
+    "time_scope": "16.833–17.167 s: H01 left-foot opening and H02 bent-knee hop or step into its settling stance.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.333,
+          "end": 17.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.833,
+          "end": 17.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对短时双脚离地、右后脚先落地、左脚接收落地及H02稍早落稳的顺序与膝髋接收。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.833,
+        17.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "H02's right support, left rear hook and lunge",
+    "criterion": "During 17.167–17.667 s, H02 supports on the anatomical right foot while the left leg folds backward, then extends rearward around 17.60 s. The left foot lands during 17.667–18.133 s toward screen right-rear into a long rear leg, with the right front knee deeply bent, pelvis low and chest leaning forward. During 17.667–18.133 s, the free left arm opens toward side-rear.",
+    "dimension": "query_motion",
+    "time_scope": "17.167–18.133 s: H02’s right-supported left rear hook, rear extension and receiving lunge. 17.167–17.667 s: H02’s right-supported left rear hook, with the hook around 17.470 s and rear extension around 17.60 s. 17.667–18.133 s: Rear-foot landing and receiving lunge, with rear-foot landing around 17.730 s; free-left-arm side-rear opening applies to the lunge.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.667,
+          "end": 18.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.333,
+          "end": 17.855,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较右脚支持下左腿后钩、后伸和左后脚接地的快速相邻状态；落地后稳定弓步用8fps检查。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.167,
+        17.47,
+        17.6,
+        17.667,
+        17.73,
+        18.133
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "H01's bowed pass and very-low working end",
+    "criterion": "From a wide entry stance, H01 advances low toward screen right/front during 18.133–18.600 s while the rear right leg lifts and folds; during 18.133–18.600 s, deep hip/knee flexion lowers chest, back and head beneath P02. During 18.300–18.530 s, The P01 working tip and functional tassel pass very low beside H02’s feet and continue rearward.",
+    "dimension": "query_motion",
+    "time_scope": "18.133–18.600 s: Low right/front advance with bowed clearance and rear-leg lifting/folding; 18.300–18.530 s: Low working-end/tassel passage beside and behind H02’s feet. The overall path passes continuously through the occlusion zone during about 18.430–18.570 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.167,
+          "end": 19.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.067,
+          "end": 18.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对左前脚低步落地、承重与膝髋接收的接触前后状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.267,
+          "end": 18.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对右后腿抬折及P01工作尖端和功能穗由H02足旁到后侧的短时轨迹，比较遮挡前后可见状态；不判定枪尖触地。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.667,
+        18.133,
+        18.3,
+        18.43,
+        18.53,
+        18.57,
+        18.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "H01's open free-left rear recovery",
+    "criterion": "During 18.600–19.267 s, H01 raises the free left arm behind and above the head; the left hand remains open throughout this released recovery before actual front-shaft regrip during 19.433–19.500 s.",
+    "dimension": "query_motion",
+    "time_scope": "18.600–19.500 s: Released free-left recovery before front-shaft regrip. 18.600–19.267 s: Released free-left rise behind and above the head. 19.433–19.500 s: Actual front-shaft regrip, after the released recovery. The left hand remains open throughout the released recovery, before the regrip.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.1,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.333,
+          "end": 19.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps区分恢复末段仍张开的左手与再握接触边界，仅核对原判据的张手持续性和适用终点。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.6,
+          "end": 19.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "sol旧pass新fail的低侧后开放和deepseek旧pass新fail的实际闭合重握细节删除；gpt6/gemini未决缺高抬和下降过渡的448–449、451–452、457–458、460–461，补原恢复阶段逐源帧。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.6,
+        19.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "H01's right rear-hook recovery",
+    "criterion": "H01’s anatomical right lower leg folds into a rear hook during 19.267–19.500 s. The left leg extends forward during 19.500–19.733 s.",
+    "dimension": "query_motion",
+    "time_scope": "19.267–19.500 s: Right lower-leg rear hook; 19.500–19.733 s: Left-leg forward extension.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.767,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.267,
+          "end": 19.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps辨认H01同一解剖学右小腿后钩、下降回落及19.470秒附近接回支撑的短时先后关系；不检查右脚相对内收。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.267,
+        19.5,
+        19.733
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Terminal front and rear leg roles",
+    "criterion": "H01 has a wide bent-knee base mainly supported on the left front leg with the right rear leg longer; H02 has a bent right front knee and the left leg extended toward left-rear.",
+    "dimension": "query_motion",
+    "time_scope": "19.733–20.000 s: Final facing low-bow front/rear leg roles.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.233,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.733,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Terminal low weapon exchange and rise",
+    "criterion": "During 19.500–19.733 s, H01 lowers the front-slanting P01 working tip toward screen lower left near the ground. During 19.500–19.733 s, P02 lowers through waist-horizontal toward low P01; their low lines come close and cross in projection, then during 19.733–20.000 s, immediately rise: P01 moves through upper left to near horizontal while P02 rises forward to a face/chest vertical guard.",
+    "dimension": "query_motion",
+    "time_scope": "19.500–19.733 s: Final regrip low exchange; 19.733–20.000 s: Immediate rise to near-level P01 and vertical P02. Collision/contact depth remains unknown in both intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.0,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.5,
+          "end": 20.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps检查P02由竖直到约19.600秒腰前水平、19.670–19.733秒低位接近并投影交叉后立即上行，以及P01在19.800–19.870秒向左上挑起、19.900–19.970秒回落近水平和P02在19.930–19.970秒升为面胸前竖直防护的连续短时转换；仅核验兵器低级现有判据。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.5,
+        19.733,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "Selected palm and base-foot alignment",
+    "criterion": "For H02’s free-left palm and fingers, in each of 1.467–2.100 s, 2.100–3.033 s, 15.267–15.967 s, 15.967–16.433 s, 16.433–16.833 s, 17.667–18.133 s, 19.733–20.000 s: The complete palm and fingers continue from the wrist in an exterior direction compatible with the distal forearm. For H01’s base feet, in each of 1.167–2.100 s, 4.433–5.867 s, 5.867–7.333 s, 15.267–15.967 s, and for H02’s base foot in 17.667–18.133 s: Each actual base foot retains an exterior orientation compatible with its distal calf and knee.",
+    "dimension": "naturalness",
+    "time_scope": "1.167–2.100 s: H01 base feet: early approach; 2.100–3.033 s: H02 free-left palm/fingers: guard/circle; 4.433–5.867 s: H01 base feet: held stance; 5.867–7.333 s: H01 base feet: held-stance continuation; 15.267–15.967 s: H02 free-left palm/fingers: opening phase; H01 base feet: post-first-swap wide stance; 15.967–16.433 s: H02 free-left palm/fingers: first-turn guard; 16.433–16.833 s: H02 free-left palm/fingers: second-turn open palm; 17.667–18.133 s: H02 free-left palm/fingers: side-rear opening; H02 base foot: late rear-foot lunge; 19.733–20.000 s: H02 free-left palm/fingers: terminal guard; 1.467–2.100 s: H02 free-left palm/fingers: entry guard. Each alignment must be readable within its own phase, allowing normal brief local occlusion. Initially cropped H01 right-foot details remain unknown.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.667,
+          "end": 3.533,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.933,
+          "end": 7.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.767,
+          "end": 18.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.233,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.167,
+        2.1,
+        3.033,
+        4.433,
+        5.867,
+        7.333,
+        15.267,
+        15.967,
+        16.433,
+        16.833,
+        17.667,
+        18.133,
+        19.733,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "Complete weapon path continuity",
+    "criterion": "During each of 11.767–12.500 s (vertical wheel) and 15.267–16.833 s (wide wheel at 15.267–15.967 s and second swap at 15.967–16.833 s), complete P01 follows a continuous rendered path between successive poses, including endpoints and directional reversals; during 13.267–13.733 s only (shared squat/recovery), complete P02 follows a continuous rendered path between successive poses, including endpoints and directional reversals.",
+    "dimension": "naturalness",
+    "time_scope": "11.767–12.500 s: P01 vertical wheel; 15.267–15.967 s: P01 wide wheel; 15.967–16.833 s: P01 second swap; 13.267–13.733 s: P02 shared squat/recovery. Each stated complete-path condition applies within its own interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.267,
+          "end": 17.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.767,
+          "end": 12.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查快速近竖平面轮枪的整件P01路径、两端及上下翻向，保留相邻姿态以判定连续运动。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.267,
+          "end": 13.867,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查共蹲至起身的短时翻向：P01在13.267–13.867秒的低点与起身路径，P02在13.267–13.733秒的低线至眉上回收路径；13.733秒之后仅检查P01。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.267,
+          "end": 16.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查宽轮及第二换位中整件P01两端的反复高低翻向与相邻姿态连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.767,
+        12.5,
+        13.267,
+        14.467,
+        15.267,
+        16.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP51",
+    "title": "H02's earlier wide recovery landing",
+    "criterion": "H02 retains one supporting foot on stage while raising the other knee/foot, opens the raised foot toward screen left and lands wider with knee cushioning before H01 completes its side landing.",
+    "dimension": "query_motion",
+    "time_scope": "3.467–4.433 s: First-evade H02 supported recovery and wide landing; H02 lands around 4.000 s, before H01’s side landing around 4.333 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.967,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.875,
+          "end": 4.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查H02约4.000秒落地的接触边界、落地前单脚支撑及落地后膝部缓冲。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.208,
+          "end": 4.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查H01约4.333秒侧落地的接触边界，与H02约4.000秒落地比较先后。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.467,
+        4.0,
+        4.333,
+        4.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP51"
+    ]
+  },
+  {
+    "id": "CP55",
+    "title": "H01's first palm support and release",
+    "criterion": "During the first deep crouch at 3.033–3.467 s, with actual palm support at 3.267–3.400 s, H01 supports with the open left palm on stage while the right hand controls P01 throughout 3.033–4.433 s; after actual contact, around 3.467 s the left palm leaves the stage and during 3.467–4.433 s the body rises from this supported low sweep.",
+    "dimension": "query_motion",
+    "time_scope": "3.033–4.433 s: Supported low sweep and initial rise with two-hand regrip recovery; 3.033–3.467 s: First deep crouch; 3.267–3.400 s: Actual left-palm support; 3.467–4.433 s: Initial rise and two-hand regrip recovery after release around 3.467 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.533,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.142,
+          "end": 3.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查左掌约3.267–3.400秒实际接地支撑及约3.467秒离地释放的关键接触边界，保留接触前、支撑中、释放后和初始起身的相邻状态，同时检查右手仍控制P01。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.033,
+        4.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP55"
+    ]
+  }
+]

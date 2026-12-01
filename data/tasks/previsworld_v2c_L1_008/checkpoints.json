@@ -1,0 +1,331 @@
+[
+ {
+  "id": "CP01",
+  "title": "Overall SUV block proportions",
+  "dimension": "Vehicle proxy geometry and layout",
+  "criterion": "Represent the SUV with one rounded-cuboid body preserving its overall tall, broad length-width-height proportions. Use only simple front/rear bevel differences to distinguish heading; do not reconstruct hood shoulders, side creases, fenders or static wheels.",
+  "time_scope": "Exterior views showing the vehicle body",
+  "query_quotes": [
+   "For vehicles, use one rounded cuboid body (different front and rear bevels indicate the vehicle's forward direction, at the same level of abstraction as person proxies), without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components.",
+   "Maintain the number, size, positions, and occlusion of the original independent vehicles."
+  ],
+  "rubric_id": "RB01",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP20",
+  "title": "Coarse front seating and visible footwell gap",
+  "dimension": "Cabin blocks and spatial clearance",
+  "criterion": "In the open-door reveal, represent the front seat backs only by the coarse occluding volume needed by that view. Preserve the visible open passenger-footwell gap between this volume and the rear-bench support block, without separate headrests or shaped seating details.",
+  "time_scope": "Cabin-visible views and the open rear doorway at 39.00–40.30 seconds",
+  "query_quotes": [
+   "For furniture, use support surfaces, bases, or necessary occluding surfaces, and omit slats, seams, and decoration.",
+   "Tables/chair backs must still be independent spatial components when they affect camera and person occlusion.",
+   "Do not build by default; only entities genuinely required by person counts, main spatial connectivity, camera trajectories/reveals, key occlusion, or key events may enter the visible-geometry whitelist."
+  ],
+  "rubric_id": "RB08",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP22",
+  "title": "Rear-bench support block in the doorway reveal",
+  "dimension": "Cabin support geometry",
+  "criterion": "A single coarse rear-bench support block occupies the reference bench location and is visible through the open rear doorway. Do not reproduce cushion contouring or upholstery divisions.",
+  "time_scope": "Open-door interior at 39.00–40.30 seconds",
+  "query_quotes": [
+   "For furniture, use support surfaces, bases, or necessary occluding surfaces, and omit slats, seams, and decoration.",
+   "Do not build by default; only entities genuinely required by person counts, main spatial connectivity, camera trajectories/reveals, key occlusion, or key events may enter the visible-geometry whitelist."
+  ],
+  "rubric_id": "RB08",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP23",
+  "title": "Already-open rear-door block and real doorway",
+  "dimension": "Rigid door state and opening",
+  "criterion": "The rear passenger door is one rigid block attached along its forward vertical hinge axis and held widely open, approximately perpendicular to the closed side body. Retain a real doorway with only the minimum surrounding rigid boundaries needed for the interior view. Maintain this already-open state throughout the shot; do not add an opening action or detailed inner-panel geometry.",
+  "time_scope": "Already-open rear-door shot at 39.00–40.30 seconds",
+  "query_quotes": [
+   "Doors/lids/drawers may be minimal rigid bodies with explicit hinges or slide rails.",
+   "actual doorways and window openings are retained only when a person / object / camera passes through them or the camera frames a view through them.",
+   "if the reference video shows it remaining open, as fixed in the director plan, maintain the original opening amount throughout the segment.",
+   "if the reference video shows only a final state, as fixed in the director plan, do not arbitrarily add opening/closing, waving, or new plot developments."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP26",
+  "title": "Central engine-bay target block",
+  "dimension": "Engine-bay mass placement",
+  "criterion": "Use one primitive for the central engine-cover mass, preserving its overall location and occupied extent in the dedicated engine-bay close-up and withdrawal. Omit molded shoulders, stepped edges, circular recesses, the loop handle, ribs and raised identification blocks.",
+  "time_scope": "Engine-bay shot at 26.00–31.20 seconds, including the close-up around 26.67 seconds",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies; do not sculpt shape contours or segmented sloped surfaces, and do not retain local protrusions or recesses, small panels, or trim from the original shape.",
+   "Do not build by default; only entities genuinely required by person counts, main spatial connectivity, camera trajectories/reveals, key occlusion, or key events may enter the visible-geometry whitelist."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP28",
+  "title": "Right-side engine-bay reveal block",
+  "dimension": "Engine-bay side-mass placement",
+  "criterion": "Represent the right-side housing by one coarse primitive beside the central engine-bay block, preserving the side region occupied by that housing as the camera withdraws. Do not retain a separate sloping lid, ribbed conduit or rear transverse tube.",
+  "time_scope": "Engine-bay shot at 26.00–31.20 seconds",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies; do not sculpt shape contours or segmented sloped surfaces, and do not retain local protrusions or recesses, small panels, or trim from the original shape.",
+   "Do not build by default; only entities genuinely required by person counts, main spatial connectivity, camera trajectories/reveals, key occlusion, or key events may enter the visible-geometry whitelist."
+  ],
+  "rubric_id": "RB11",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP31",
+  "title": "Foreground engine-bay support block",
+  "dimension": "Foreground support and occlusion",
+  "criterion": "One thick transverse block occupies the support panel's foreground position, preserving its broad coverage and front-to-back relationship to the central engine-bay mass during the withdrawal. Omit molded reinforcement divisions.",
+  "time_scope": "Engine-bay foreground, including the widened late-shot view",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies; do not sculpt shape contours or segmented sloped surfaces, and do not retain local protrusions or recesses, small panels, or trim from the original shape."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP34",
+  "title": "Intact exterior block boundaries",
+  "dimension": "Proxy surface integrity",
+  "criterion": "The vehicle proxy and retained exterior rigid blocks have coherent, intact coarse boundaries without unintended gaps, torn surfaces, projecting fragments, spikes or overlapping sheets intruding into neighboring retained blocks. Do not require fitted contours for omitted body, glazing, lamp or wheel-arch details.",
+  "time_scope": "All exterior shots",
+  "query_quotes": [
+   "L1 is a spatial/cinematographic reference with three-dimensional volume and real parallax.",
+   "For vehicles, use one rounded cuboid body (different front and rear bevels indicate the vehicle's forward direction, at the same level of abstraction as person proxies), without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP36",
+  "title": "Within-shot block identity, shape and door-state continuity",
+  "dimension": "Temporal and spatial continuity",
+  "criterion": "Within uninterrupted shots, the vehicle block and retained components maintain their positions, orientations, identities, proportions and volumes without jumps, replacement or disappearance. Established door states persist unless a shot transition or visible event changes them.",
+  "time_scope": "Continuous shots throughout the timeline",
+  "query_quotes": [
+   "Trajectories must be continuous within shots, without interpolation across hard-cut boundaries; do not remove original events lasting less than one second.",
+   "Moving objects must not teleport, pass through walls, or change state during the wrong time interval; the camera must actually move around solid objects, and fake doorways must not be rendered."
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP37",
+  "title": "Stable rendered block boundaries",
+  "dimension": "Block image stability",
+  "criterion": "Shading and visible boundaries of retained blocks remain stable and readable without flicker or competing coplanar surfaces. Do not introduce auxiliary component divisions to imitate omitted vehicle details.",
+  "time_scope": "Retained scene throughout the video",
+  "query_quotes": [
+   "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layering; do not bake in cinematic color grading, film grain, realistic textures, strong outlines, strong depth of field, or cheap game-style highlights.",
+   "Do not build components that have none of the above functions and only provide material detail or decorative segmentation."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP38",
+  "title": "Abstract object wording and omitted overlays",
+  "dimension": "Text and graphic abstraction",
+  "criterion": "No exact brand, model or other object wording is legible on plates, badges, covers or bodywork. Opening typography and unrelated graphic overlays are omitted rather than recreated or replaced by covering strips or blocks.",
+  "time_scope": "Opening and subsequent video frames",
+  "query_quotes": [
+   "No text, ID, arrows, trajectories, coordinates, grid lines, or debugging UI may appear in the image.",
+   "Do not build components that have none of the above functions and only provide material detail or decorative segmentation."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "CP39",
+  "title": "Block readability and camera clearance",
+  "dimension": "Spatial clarity and camera quality",
+  "criterion": "Basic illumination makes the vehicle-block contours, retained engine-bay masses and open-door interior readable. Close views remain clear rather than defocused. Full-vehicle views retain moderate perspective, and camera movement avoids entry into opaque blocks or unintended near-clipping holes.",
+  "time_scope": "Representative exterior, engine-bay and open-door views",
+  "query_quotes": [
+   "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layering; do not bake in cinematic color grading, film grain, realistic textures, strong outlines, strong depth of field, or cheap game-style highlights.",
+   "Retain the established camera viewpoint.",
+   "Moving objects must not teleport, pass through walls, or change state during the wrong time interval; the camera must actually move around solid objects, and fake doorways must not be rendered."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP40",
+  "title": "Opening vehicle-block establishment and frontal withdrawal",
+  "dimension": "Early shot composition and motion",
+  "criterion": "The vehicle block is absent at 1.30 seconds and established by 2.60 seconds in a low front-three-quarter view, with its front left and side extending right. That view withdraws slightly by 3.90 seconds. The following frontal detail centers the block's front symmetrically and withdraws to reveal progressively more of its upper and lower extent by 7.80 seconds, matching the original camera crop without rebuilding grille or lamp details.",
+  "time_scope": "1.30–7.80 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components."
+  ],
+  "rubric_id": "RB16",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP41",
+  "title": "Two rear-quarter block shot progressions",
+  "dimension": "Rear-shot composition, angular motion and timing",
+  "criterion": "The first rear-side shot places the rear left and front right, withdrawing from a cropped side view at 9.10 seconds to a complete vehicle block at 14.30 seconds while progressively exposing more rear face. Only then does a hard cut introduce the second rear-quarter shot between 14.30 and 15.60 seconds. The second shot retains rear-left/front-right direction, starts tightly cropped on the corresponding lower-side region at 15.60 seconds, and withdraws to the complete block with surrounding floor by 19.50 seconds.",
+  "time_scope": "9.10–19.50 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "do not separate static wheels, mirrors, windshields, or lights into components."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP42",
+  "title": "Opposite and later front-quarter block withdrawals",
+  "dimension": "Exterior camera progression and door state",
+  "criterion": "The opposite front-quarter shot places the vehicle's front right and side receding left, withdrawing from a cropped front corner to nearly the entire block by 24.70 seconds. The later closed-door exterior places the front left and side extending right, withdrawing from a cropped front quarter to the reference-sized complete-vehicle composition with surrounding space by 45.50 seconds. Lamp illumination is not represented.",
+  "time_scope": "20.80–24.70 and 41.60–45.50 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "Doors/lids/drawers retain independent moving blocks and real openings only for key state events.",
+   "do not separate static wheels, mirrors, windshields, or lights into components."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP43",
+  "title": "Engine-bay block camera angle and withdrawal",
+  "dimension": "Engine-bay camera",
+  "criterion": "View the engine-bay blocks obliquely downward, with the central engine-cover block centered and the transverse support block crossing the foreground. Gradually withdraw to reveal more of the retained surrounding masses, including the right-side housing block, without restoring peripheral plumbing or hardware.",
+  "time_scope": "26.00–31.20 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "Do not build by default; only entities genuinely required by person counts, main spatial connectivity, camera trajectories/reveals, key occlusion, or key events may enter the visible-geometry whitelist."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP44",
+  "title": "Rear-side detail cut and target region",
+  "dimension": "Detail-shot target and timing",
+  "criterion": "A hard cut between 31.20 and 32.50 seconds establishes the original tight rear-side detail view. Center the crop on the region of the vehicle block corresponding to the rear door-handle location, preserving the original viewing direction and framing without modeling the handle, glazing or wheel-arch detail.",
+  "time_scope": "31.20–32.50 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "do not retain local protrusions or recesses, small panels, or trim from the original shape."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP45",
+  "title": "Rear-face detail cut and tight crop",
+  "dimension": "Rear-detail target and timing",
+  "criterion": "A hard cut between 32.50 and 33.80 seconds establishes the original tight rear-face detail view. Preserve the camera target, direction and crop of the region corresponding to the tailgate identification area on the vehicle block, without recreating the badge or raised identification row.",
+  "time_scope": "32.50–33.80 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "No text, ID, arrows, trajectories, coordinates, grid lines, or debugging UI may appear in the image.",
+   "Do not build components that have none of the above functions and only provide material detail or decorative segmentation."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP46",
+  "title": "Transition to the head-on vehicle-block view",
+  "dimension": "Shot transition and viewing direction",
+  "criterion": "A hard cut between 33.80 and 35.10 seconds introduces the head-on front view of the vehicle block. Preserve the transition and viewing direction without adding a local lamp-illumination state.",
+  "time_scope": "33.80–35.10 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "do not separate static wheels, mirrors, windshields, or lights into components."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP47",
+  "title": "Symmetric head-on block composition",
+  "dimension": "Frontal framing",
+  "criterion": "At 35.10 seconds, the head-on view symmetrically frames the front and upper-body regions of the vehicle block using the original camera crop and viewing direction. Separate hood, grille, lamp and windshield geometry is not required.",
+  "time_scope": "Head-on view at 35.10 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP48",
+  "title": "Front-quarter block detail and upward reframe",
+  "dimension": "Camera orientation and directional movement",
+  "criterion": "The close front-quarter detail places the front-center region left and the near lower-side region right. Between 36.40 and 37.70 seconds, framing shifts upward from the lower front-side region toward the upper cabin region of the single vehicle block, preserving the original camera direction and progression.",
+  "time_scope": "36.40–37.70 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP49",
+  "title": "Open-door block composition and camera approach",
+  "dimension": "Interior-reveal camera",
+  "criterion": "The side-rear view places the rear-body region left and the open door block with the exposed cabin opening right. The camera approaches the doorway between 39.00 and 40.30 seconds, enlarging the retained coarse front seat-back occluder and inner face of the door block.",
+  "time_scope": "39.00–40.30 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "actual doorways and window openings are retained only when a person / object / camera passes through them or the camera frames a view through them.",
+   "Tables/chair backs must still be independent spatial components when they affect camera and person occlusion."
+  ],
+  "rubric_id": "RB20",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP50",
+  "title": "Final near-front detail and endpoint crop",
+  "dimension": "Final-shot composition",
+  "criterion": "The final shot begins tightly on the near-front corner region of the vehicle block, with the front-center region cropped left and the near lower-side region visible right. Preserve the original last-frame crop across the front-center and near-front regions, with the upper and right portions of the vehicle remaining outside the frame. Do not recreate separate lamps, plate carrier, intake or wheel arch.",
+  "time_scope": "Final-shot opening at 46.80 seconds and last frame at 51.967 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ }
+]

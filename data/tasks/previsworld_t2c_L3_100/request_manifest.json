@@ -1,0 +1,788 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L3/previsworld_t2c_L3_100",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP01",
+        "CP31",
+        "CP53"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 11.35,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.85,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右侧切片快速向右翻落",
+            "scope_role": ""
+          },
+          {
+            "start": 12.2,
+            "end": 12.916667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "切片外端下皮边与白板右侧桌面的接触建立及落定前后，逐源帧核对真实表面承托关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.7,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.2,
+            "end": 12.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "退出期间一次小右移与倾角反向摇晃按源24fps逐帧，包含f293–302微小往复和趋稳边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          11.85,
+          12.2,
+          12.917
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_100_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP02",
+        "CP03",
+        "CP04",
+        "CP24",
+        "CP35"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 11.7,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.2,
+            "end": 12.916667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "刀刃从下方切口完全退出的接触解除及前后邻帧，核验刀刃沿切口退出至不再接触的状态变化。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          11.85,
+          12.2,
+          12.917
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_100_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP05",
+        "CP12",
+        "CP13",
+        "CP14"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.45,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补源帧1、2、4、5，核验早段短停到下降的连续前态。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 0.0,
+            "end": 1.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.225,
+            "end": 0.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "刀刃首触前近邻、间隙闭合及接触边界按源视频24fps逐帧；并核对接触后短缝先后。；补切口建立源帧13–21，包含缺失19、20及其前后状态。；刀刃首触前近邻、间隙闭合及接触边界按源视频24fps逐帧；保留首触判分上界0.450秒。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.35,
+          0.45,
+          1.4
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_100_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP06",
+        "CP11",
+        "CP32",
+        "CP40",
+        "CP44"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 10.3,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.85,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右侧切片快速向右翻落",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.7,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.3,
+            "end": 12.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.85,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "快速翻落中刀具和白夹具保持低位右斜且不瞬间消失，源24fps逐帧。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.35,
+          0.45,
+          10.8,
+          11.85,
+          12.2,
+          12.917
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_100_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP07",
+        "CP10",
+        "CP42",
+        "CP43",
+        "CP52"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.3,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.85,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右侧切片快速向右翻落",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.7,
+            "end": 7.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.3,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.9,
+            "end": 4.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.3,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 9.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.833,
+            "end": 1.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "初期小倾斜后回正的短循环按源24fps逐帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.458,
+            "end": 1.917,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "前段反复短抬起/压下及细小回摆的完整局部循环，源24fps逐帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.208,
+            "end": 2.667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "前段反复短抬起/压下及细小回摆的完整局部循环，源24fps逐帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.958,
+            "end": 3.417,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "前段反复短抬起/压下及细小回摆的完整局部循环，源24fps逐帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.8,
+            "end": 8.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "有限外倾阶段中持续重复的小倾斜、回正和短行程切动，源24fps完整保留全部循环。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.45,
+          1.4,
+          4.2,
+          6.8,
+          8.8,
+          10.8,
+          11.85,
+          12.2,
+          12.917
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_100_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP08",
+        "CP18",
+        "CP29",
+        "CP39"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 6.3,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.85,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右侧切片快速向右翻落",
+            "scope_role": ""
+          },
+          {
+            "start": 6.3,
+            "end": 12.35,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.3,
+            "end": 11.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.3,
+            "end": 6.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "前段起始边界的0.5秒证据扩边，完整保留进入小倾斜或回正循环的前态，不将截断的短动作当作完整对照。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 6.8,
+            "end": 8.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "6.800–8.800秒小幅倾斜、回正与短行程切动的完整有限对照阶段，逐源帧比较后段腕转的明显程度。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.8,
+            "end": 9.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "8.800秒前段回正与后段首个短促腕转的共用边界，结合前段末端逐源帧保留动作起止。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.0,
+            "end": 9.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短促腕转及回正的完整局部循环，按源24fps逐帧；三个循环分别保留。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.583,
+            "end": 9.834,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短促腕转及回正的完整局部循环，按源24fps逐帧；三个循环分别保留。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.0,
+            "end": 10.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短促腕转及回正的完整局部循环，按源24fps逐帧；三个循环分别保留。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.3,
+            "end": 11.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "后段10.800秒结束边界前后各0.5秒，保留末次短促腕转、回正及转入下一姿态的衔接；扩边仅作动作完整性证据，不能以随后斜下摆动替代后段几次短转。",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          6.8,
+          8.8,
+          10.8,
+          11.85,
+          12.2,
+          12.917
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_100_TG006"
+    },
+    {
+      "group_id": "BUG007",
+      "checkpoint_ids": [
+        "CP09",
+        "CP22",
+        "CP33",
+        "CP36",
+        "CP47",
+        "CP48",
+        "CP49",
+        "CP51"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 8.3,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.85,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "切片快速翻落期间核查低位刀具与白板、支撑块和桌面的空间关系，区分表面接触与进入内部。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          8.8,
+          10.8,
+          11.85,
+          12.2,
+          12.917
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_100_BUG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP15",
+        "CP16",
+        "CP17",
+        "CP20",
+        "CP21"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 12.35,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 11.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 12.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.85,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右侧切片快速向右翻落",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.45,
+          4.2,
+          6.8,
+          8.8,
+          10.8,
+          11.85,
+          12.2
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_100_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP19",
+        "CP27",
+        "CP28",
+        "CP30",
+        "CP50"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 3.7,
+            "end": 12.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.85,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右侧切片快速向右翻落",
+            "scope_role": ""
+          },
+          {
+            "start": 3.7,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.2,
+          6.8,
+          8.8,
+          10.8,
+          11.85,
+          12.2,
+          12.917
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_100_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP23",
+        "CP25",
+        "CP34",
+        "CP37",
+        "CP46"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "片头数帧短停到连续接近的边界，源24fps逐帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.3,
+            "end": 12.916667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.85,
+            "end": 12.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右侧切片快速向右翻落；快速翻落后低位极短停到上后回收的边界，源24fps逐帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.375,
+            "end": 12.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补退刀起步前态与后收中间源帧，核验位置姿态和非冲击速度衔接。",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.45,
+          8.8,
+          10.8,
+          11.85,
+          12.2,
+          12.917
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_100_TG010"
+    }
+  ]
+}

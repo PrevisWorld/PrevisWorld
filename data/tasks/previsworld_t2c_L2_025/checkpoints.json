@@ -1,0 +1,2194 @@
+[
+  {
+    "id": "CP03",
+    "title": "Fixed curved column with stable scale",
+    "criterion": "The following requirements apply to both 6.867–7.300 s and 7.300–7.400 s, with stable scale compared across the two phases: The fixed column presents a curved cylindrical support surface and stable scale; its exposed surface and silhouette express solid cylindrical volume.",
+    "dimension": "appearance and support geometry",
+    "time_scope": "6.867–7.300 s: Foot-push sequence: approach, contact, compression and push. 7.300–7.400 s: Reverse-view departure. Compare the exposed column surface and silhouette across both phases for stable scale.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.367,
+          "end": 7.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.867,
+        7.3,
+        7.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP04",
+    "title": "Left rail support and sideways torso rise",
+    "criterion": "The left palm heel and held-sheath region brace the rail top (during 0.967–1.333 s and 1.333–2.033 s, and during 2.033–2.433 s until support release). The left elbow opens from bent (during 0.967–1.333 s), the pelvis moves around this fulcrum above the left shoulder (during 1.333–2.033 s), and the chest tilts sideways (during 1.333–2.033 s) before recovering toward descent (during 2.033–2.433 s).",
+    "dimension": "support transfer",
+    "time_scope": "0.967–1.333 s: Initial hand/sheath support. 1.333–2.033 s: Supported sideways rise. 2.033–2.433 s: Recovery toward descent and support release. These rail-vault stages occur in this order; hand/sheath support continues across the stages until release.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.467,
+          "end": 2.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.967,
+          "end": 1.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查掌根与持鞘区域建立栏顶支撑的短阶段，以及左肘由屈曲至近伸直的承重衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.333,
+          "end": 2.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查左手／持鞘支撑由仍靠近栏顶至随身体离开的关键解除边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.967,
+        1.333,
+        2.033,
+        2.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "Scissors-vault leg sequence",
+    "criterion": "The right knee leads upward (during 0.967–1.333 s), followed by a long right leg toward the camera and screen left (during 1.333–2.033 s). The bent left leg rises toward near-vertical, making wide scissors (during 1.333–2.033 s); it then swings down toward screen right (during 2.033–2.433 s) as the right leg lowers (during 2.033–2.433 s). These ordered leg stages (across 0.967–1.333 s, 1.333–2.033 s and 2.033–2.433 s, in this order) form one scissors-vault sequence.",
+    "dimension": "specified leg trajectory",
+    "time_scope": "0.967–1.333 s: Right-knee lead. 1.333–2.033 s: Supported scissors. 2.033–2.433 s: High-leg downswing. These stages form one scissors-vault sequence in this order.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.467,
+          "end": 2.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.1,
+          "end": 1.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps保留短时右膝先领起的起始顺序及其向长右腿阶段的衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.033,
+          "end": 2.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps保留0.400秒内高左腿向画右回摆与右腿屈膝降低的有序转换。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.967,
+        1.333,
+        2.033,
+        2.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "Pre-cut whole-sword lowering and rail arm roles",
+    "criterion": "The left hand takes the still-sheathed whole sword diagonally past the left side of the head and down beside the body (during 0.667–0.967 s, with left-hand-only control established at about 0.800–0.933 s); the whole remains left-controlled (throughout 0.667–0.967 s, 0.967–1.333 s, 1.333–2.033 s and 2.033–2.433 s) with sheath end screen left and hilt screen right (during 1.333–2.033 s). The empty right arm provides balance while staying clear of the rail (during 0.967–1.333 s and 1.333–2.033 s), and the whole leaves with the left hand (during 2.033–2.433 s).",
+    "dimension": "paired arm roles",
+    "time_scope": "0.667–0.967 s: Whole-sword lowering. 0.967–1.333 s: Rail-support establishment. 1.333–2.033 s: Supported scissors. 2.033–2.433 s: Descent and support release. Left-hand control continues across all four stages; right-arm balance belongs to 0.967–1.333 s and 1.333–2.033 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 2.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.667,
+          "end": 1.092,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps保留0.300秒切前整剑斜过头侧再下放的顺序，以及0.967秒硬切前后左手控制不变。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.333,
+          "end": 2.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查支撑解除时整剑与左手共同离开的关键边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        0.967,
+        1.333,
+        2.033,
+        2.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "Lower-right exit into near-empty column view",
+    "criterion": "The body descends front-right and leaves lower-right. The remaining edge fragments diminish into a near-empty rail/column view before the ground-and-running-shadow cut, preserving the ordered exit, edge-remnant and near-empty end stages. Whole-frame quantization and small edge remnants are allowed.",
+    "dimension": "event timing and visibility",
+    "time_scope": "2.433–3.200 s: Outside-rail descent and lower-right exit, followed by diminishing edge remnants and the near-empty rail/column end stage, in this order, before the ground-and-running-shadow cut.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.933,
+          "end": 3.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.608,
+          "end": 3.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约2.733秒出右下的±0.125秒邻域及随后边缘残片递减、有限近空尾段和3.200秒切镜前末态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.433,
+        3.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "Fourth running support and rear-view arm roles",
+    "criterion": "The fourth alternating landing retains support through the segment end (during 3.200–4.233 s, with the fourth landing around 4.033–4.100 s and support continuing to around 4.200 s). the empty right arm pumps with a bent elbow while the left hand carries the sheathed whole sword behind the hip (during 4.233–5.167 s).",
+    "dimension": "gait and contact sequence",
+    "time_scope": "3.200–4.233 s: Low running view, with fourth landing around 4.033–4.100 s: Fourth alternating landing; receiving support continues through the support-segment end around 4.200 s. 4.233–5.167 s: Following rear running view, covering the arm and sword-carrying roles; cropped rear feet receive only minimal alternating-support completion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.7,
+          "end": 5.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.908,
+          "end": 4.358,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查4.033–4.100秒第四次接地及其前邻帧、承托延续到约4.200秒和4.233秒切镜前后±0.125秒的支撑末态/后视手臂持剑初态；相接邻域合并。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.2,
+        4.233,
+        5.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "Airborne approach and free-right balance",
+    "criterion": "Both feet are free. The empty right arm opens toward the side relative to the shoulder/chest for balance; a bent elbow or small opening is allowed.",
+    "dimension": "body-relative turn and balance",
+    "time_scope": "5.600–6.867 s: Prolonged airborne approach before column contact. Apply the airborne and balancing requirements to this approach only, ending before column support and the reverse departure shot.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.1,
+          "end": 7.367,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.6,
+        6.867
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "Chest-up to tuck and descending recovery stages",
+    "criterion": "The torso, during 7.467–8.300 s, develops a chest-up phase before the later tuck, then recovers toward descending upright posture.",
+    "dimension": "body phase and controlled implement path",
+    "time_scope": "7.300–8.300 s: Reverse column departure and side-back flip through the return of support. 7.300–7.467 s: Reverse column departure, with both feet clear around 7.400 s. 7.467–8.300 s: Side-back flip, progressing from chest-up through tuck to descending receiving posture before the first landing cushion. Support returns by 8.300 s; the visible landing end state locates this transition, while first sole contact may occur off-screen.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.8,
+          "end": 8.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.3,
+          "end": 7.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约7.400秒双脚离柱边界，确认离柱后进入胸部朝上阶段。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.175,
+          "end": 8.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "下降接地姿态至8.300秒可见双足落地末态的关键边界，确认恢复先于首次缓冲；首次足底接触允许在画外。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.3,
+        8.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "First landing cushion and foot reopening",
+    "criterion": "The left-forward/right-back landing develops a left-knee cushion. Both knees continue cushioning, then the feet reopen and the knees extend as the chest rises. This concerns the visible landing/recovery body sequence.",
+    "dimension": "landing and recovery sequence",
+    "time_scope": "8.300–8.833 s: Post-flip visible landing cushion followed by the crossing-step recovery and rise, with continued two-knee cushioning during the recovery transition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.8,
+          "end": 9.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.3,
+          "end": 8.425,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "可见左前右后落地及初始缓冲边界，检查左膝深度缓冲、低骨盆和前倾胸部。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.467,
+          "end": 8.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "恢复中的短时双膝持续缓冲，衔接随后双脚重新打开、双膝伸展及胸部抬起。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.3,
+        8.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "Open-palm approach and clear draw ownership",
+    "criterion": "The open right palm, during 9.700–9.933 s, approaches the hilt while the left hand controls the sheath mouth. A clear draw, during 9.933–10.100 s, exposes a separate blade, after which the right hand controls the sword and the left hand the sheath.",
+    "dimension": "grasp and control transition",
+    "time_scope": "9.700–10.100 s: Draw preparation followed by the first draw and post-draw control. 9.700–9.933 s: Draw preparation. 9.933–10.100 s: First draw and post-draw control. Small native-frame exposure differences are allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.2,
+          "end": 10.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.808,
+          "end": 10.058,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约9.933秒首次清晰露出独立剑身及右手持剑、左手持鞘的控制归属转折，允许原生帧间的小幅显露时点差异。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.7,
+        10.1
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "Right sword lift, held extension and next circle",
+    "criterion": "After drawing, during 9.933–10.100 s, the right sword travels from front-low through the chest/right-outside to above the right head side with elbow extension, then during 10.100–11.400 s, holds the diagonally extended outer-rear high pose until about 11.267 s. During 11.400–11.900 s, it returns and circles during 11.900–12.433 s to the head top.",
+    "dimension": "right-arm sword path",
+    "time_scope": "9.933–12.433 s: Post-draw sword lift, low forward-bent hold and release, return, and next circle to the head top, in this order. 9.933–10.100 s: Post-draw sword lift. 10.100–11.400 s: Low forward-bent hold and release, with the high arm pose held until about 11.267 s. 11.400–11.900 s: Return. 11.900–12.433 s: Next circle to the head top. Compare these sword transitions in this order.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.433,
+          "end": 12.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.933,
+          "end": 10.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次抽剑后从前低经胸部/右外侧到头部右侧高位并伸肘的0.167秒短弧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.933,
+        10.1,
+        11.267,
+        11.4,
+        11.9,
+        12.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "Left sheath during lift and first circle",
+    "criterion": "The empty left sheath, during both 9.933–10.100 s and 10.100–11.400 s, stays horizontal; during 9.933–10.100 s it yields oppositely. It then during 11.400–11.900 s passes high and nearly horizontal beside/above the left head, lowers to the side, and during 11.900–12.433 s returns nearly horizontal behind the waist with the specified own-right/screen-left tail direction. No exact crown-clearance amplitude is imposed in any of the listed intervals (9.933–10.100 s, 10.100–11.400 s, 11.400–11.900 s, and 11.900–12.433 s).",
+    "dimension": "left-sheath path",
+    "time_scope": "9.933–10.100 s: Initial sword lift, with the sheath horizontal, yielding oppositely. 10.100–11.400 s: Low forward-bent hold, with the same horizontal-sheath requirement. 11.400–11.900 s: Rise, with the sheath passing high and nearly horizontal beside/above the left head, then lowering to the side. 11.900–12.433 s: First sword circle, with the sheath returning nearly horizontal behind the waist with the specified own-right/screen-left tail direction. The horizontal-sheath requirement applies in both 9.933–10.100 s and 10.100–11.400 s; opposite yielding applies only in 9.933–10.100 s. Compare the sheath transitions in this order. No exact crown-clearance amplitude is imposed in any of these intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.433,
+          "end": 12.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.933,
+          "end": 10.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次短抬剑阶段，检查左侧空鞘低位水平及反向让位。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.4,
+          "end": 11.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "连续源帧覆盖未决的局部路线或逐帧连续性检查。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.933,
+        10.1,
+        11.4,
+        11.9,
+        12.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "Two early sword turns",
+    "criterion": "During 12.433–13.300 s: The body passes through a back view with both arms opened and returns frontward; the right sword passes head-side to front/down and the left sheath crosses the chest. During 13.300–14.167 s: The body turns while the left sheath lowers from upright at the left side to waist-horizontal.",
+    "dimension": "body and implement turn sequence",
+    "time_scope": "12.433–13.300 s: First early sword turn. 13.300–14.167 s: Second head-circle and turn, following the first turn. The first turn passes from back view to front view; compare the first turn with the following turn.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.933,
+          "end": 14.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.767,
+          "end": 12.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次短背视、双臂打开及回前序列，并检查右剑由头侧经身前向下、左鞘横过胸前。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.7,
+          "end": 13.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次短背视回前，检查左鞘由左侧直立降至腰部水平。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.433,
+        13.3,
+        14.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "First long level thrust stance",
+    "criterion": "During 15.433–16.267 s: For the first clear long level thrust, the feet first settle widely and turn on the soles/forefeet, with the pelvis first facing screen left-rear, then passing through front-facing toward screen right; around 16.000–16.200 s, the front knee bends, the rear leg extends long with its heel slightly raised, and the supported pelvis and forward-driving chest/shoulders accompany the right sword. Around 16.000–16.200 s: The left sheath balances.",
+    "dimension": "lunge and support",
+    "time_scope": "15.433–16.267 s: First long level thrust buildup and arrival; compare support settling and the pelvis/chest turn before the reached thrust pose. Around 16.000–16.200 s: Reached sword thrust and sheath balance checked together.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.933,
+          "end": 16.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.0,
+          "end": 16.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂长刺到位姿态，检查原有前后腿支撑与左鞘腰后斜下平衡同右剑长刺的同时成立。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.433,
+          "end": 15.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "连续源帧覆盖未决的局部路线或逐帧连续性检查。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.433,
+        16.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "First high bare-foot sweep and low preparation",
+    "criterion": "During 14.167–14.567 s: The right sword is low and horizontal before the abdomen and the left sheath yields at the waist; during 14.567–15.433 s, the raised right knee extends into the high bare-foot sweep, folds back down and lowers. During 14.567–15.433 s: the sheath remains behind the waist to clear the high leg and returns.",
+    "dimension": "kick and clearance sequence",
+    "time_scope": "14.167–14.567 s: Low preparation before the first high sweep. 14.567–15.433 s: First high sweep and recovery, following the low preparation; compare the two phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.667,
+          "end": 15.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.167,
+          "end": 14.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短低位准备阶段，检查右剑腹前低位水平、胸部前转背与左鞘腰部让位。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.567,
+          "end": 15.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速抬膝伸展高扫、折回和落腿序列，检查左鞘腰后让出高腿空间及返回左前髋的顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.167,
+        14.567,
+        15.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "Thrust recovery and sinking turn",
+    "criterion": "During 16.267–16.867 s: After the first thrust the right sword retracts beside the face, while the left sheath rises above the left head and chops down low. During 16.867–17.433 s: The next level thrust occurs (especially around 17.167–17.300 s), the sheath withdraws, and during 17.433–18.000 s, the following low turn passes front-to-back and returns front-facing.",
+    "dimension": "attack recovery and body orientation",
+    "time_scope": "16.267–16.867 s: Face-side sword retraction and sheath rise/chop. 16.867–17.433 s: Next level-thrust phase and sheath withdrawal, especially the second level thrust around 17.167–17.300 s. 17.433–18.000 s: Front-to-back and front-facing body turn.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.767,
+          "end": 18.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.742,
+          "end": 17.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查16.867秒附近左足抬落的接触边界及其衔接17.167–17.300秒短第二平刺。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.267,
+        18.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "Slow high-knee segment low-implement pose",
+    "criterion": "During 18.467–19.200 s, including the emphasized 18.600–19.033 s: The right arm reaches to the own-right-front-low, screen-left low point with the sword diagonal in that direction; the left sheath stays nearly horizontal behind the waist throughout 18.467–19.200 s. The right-arm and sword low-placement requirement excludes the sword-lifting transition approaching 19.200 s.",
+    "dimension": "airborne pose and sword direction",
+    "time_scope": "18.467–19.200 s: Intentional slow high-knee airborne-pose phase. Especially 18.600–19.033 s: Slow airborne-pose emphasis. The left-sheath placement requirement applies throughout 18.467–19.200 s. The right-arm and sword low-placement requirement applies within 18.467–19.200 s, including 18.600–19.033 s, but excludes the sword-lifting transition approaching 19.200 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.967,
+          "end": 19.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.467,
+        18.6,
+        19.033,
+        19.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Low two-foot end state",
+    "criterion": "At the first sinking turn’s end around 18.000 s, both feet remain apart at the ground and both knees form a low pose. Both hands retain their implements away from palm support.",
+    "dimension": "foot-supported pose",
+    "time_scope": "17.433–18.000 s: First sinking turn and low-pose endpoint; feet apart on the ground and both knees in a low pose, with hands retaining implements away from palm support.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.933,
+          "end": 18.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.875,
+          "end": 18.067,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps确认约18.000秒深蹲终点双足接地，区分紧随其后的离地，避免将延伸帧中的起跳误判为终点缺少足部支撑。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.433,
+        18.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "Renewed jump preparation",
+    "criterion": "The left leg lifts outward from the restored support, the staggered feet open, and the body leans forward and turns. Both arms open with the right sword in front of the waist and the left sheath behind the back, before the feet briefly close and the knees sink into takeoff.",
+    "dimension": "takeoff preparation",
+    "time_scope": "19.567–20.267 s: Renewed-jump preparation: staggered steps and outward left-leg shift leading into push-off.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.067,
+          "end": 20.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.733,
+          "end": 19.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查左腿从已恢复支撑中短暂外抬及同阶段的打开双臂与腰前剑、背后鞘位置。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.908,
+          "end": 20.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约20.033秒双足短暂靠拢、双膝下沉及其衔接起跳的接触变化，不判定最终蹬地足的左右侧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.567,
+        20.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "Left-leg tuck during renewed takeoff",
+    "criterion": "The left leg tucks during onset.",
+    "dimension": "leg timing and airborne posture",
+    "time_scope": "20.267–20.633 s: Left-leg tuck during onset.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.767,
+          "end": 21.133,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.267,
+          "end": 20.633,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "再起跳短非对称起始：比较左腿先收与右腿稍后斜伸，并检查腰前右剑共时。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.267,
+        20.633
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "Renewed-flight landing and low recovery",
+    "criterion": "The renewed flip returns toward the front after the left-foot landing and knee/hip cushioning, and ends in close two-foot support with both knees deeply bent while chest and implements continue moving.",
+    "dimension": "landing and two-foot recovery",
+    "time_scope": "21.067–21.600 s: Renewed-flight left-foot landing, followed by continuous turning steps and low recovery.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.567,
+          "end": 22.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.0,
+          "end": 21.192,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左足21.067秒首次清楚接地的接触边界，比较接触前下伸与接触后的膝髋缓冲。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 21.4,
+          "end": 21.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "转回前与右膝短暂抬起再落下，检查落地恢复中的短动作连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.067,
+        21.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "Later-kick low sword and sheath-to-waist path",
+    "criterion": "The right sword lowers to the own-right side during 21.600–21.933 s and stays low during 21.933–22.433 s. The left sheath moves across both 21.600–21.933 s and 21.933–22.433 s from front diagonal/vertical to horizontal at the waist.",
+    "dimension": "paired implement positions",
+    "time_scope": "21.600–21.933 s: Later rise and initial implement transitions; 21.933–22.433 s: Airborne high-kick phase, with the sword low and the sheath completing its transition to horizontal at the waist. Assess the sheath transition across both intervals, comparing the rise with the sword-and-sheath pose during the kick.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.1,
+          "end": 22.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.6,
+        21.933,
+        22.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Forward-down chop and held low lunge",
+    "criterion": "The right sword chops forward/down into a low, nearly level position below the front knee, with perspective-dependent knee-level approximation allowed. The deep front knee, long rear leg and lowered pelvis/chest form a low lunge that is held.",
+    "dimension": "sword path and lunge endpoint",
+    "time_scope": "22.900–23.333 s: Forward-down chop into the low lunge; assess the resulting lunge hold through the following beat within this interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 22.4,
+          "end": 23.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.9,
+          "end": 23.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：短时大弧低劈至低刀位置及低弓步保持终态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        22.9,
+        23.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "Low right-leg slide, sweep and retraction",
+    "criterion": "The left leg flexes during 23.333–23.700 s and stays deeply flexed during 23.700–24.433 s while the right leg starts extending low during 23.333–23.700 s. The right leg sweeps long from screen right through the foreground toward screen left during 23.700–24.433 s, then bends and retracts during 24.433–24.800 s; the right foot remains a moving foot rather than a fixed ground pivot in all three intervals (23.333–23.700 s, 23.700–24.433 s and 24.433–24.800 s).",
+    "dimension": "leg trajectory and contact mode",
+    "time_scope": "23.333–23.700 s: Low floor-turn preparation; 23.700–24.433 s: Low right-leg sweep; 24.433–24.800 s: Right-leg retraction. Compare the right leg’s initial low extension, sweep and retraction across the three phases. Left-leg flexion applies to preparation, and sustained deep flexion applies to the sweep; the moving right foot rather than a fixed ground pivot applies to all three intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 22.833,
+          "end": 25.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.333,
+        23.7,
+        24.433,
+        24.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "Left-palm side support and chest rise",
+    "criterion": "The left palm heel, with readable genuine palm/finger-surface exposure (assessed at 24.300–24.400 s), supports beside the left knee after contact is established within 23.700–24.433 s as the torso lies sideways over the left palm and foot during 23.700–24.433 s. The left shoulder/arm bears the side tilt through the left-foot push and beginning right-leg retraction during 24.433–24.800 s, assessed at 24.500–24.700 s, and the chest rises during 24.433–24.800 s. The uncertain scabbard grip receives the query’s minimal wrist-back completion with real hand–scabbard space during both 23.700–24.433 s and 24.433–24.800 s (23.700–24.800 s); it must not delete the palm support.",
+    "dimension": "palm support and load transition",
+    "time_scope": "23.700–24.433 s: Left-palm support after contact establishment and sideways posture; genuine palm/finger exposure at 24.300–24.400 s. 24.433–24.800 s: Arm-side tilt and chest rise, with arm-side load through the left-foot push and beginning right-leg retraction assessed at 24.500–24.700 s. Minimal wrist-back/scabbard-space relationship throughout 23.700–24.800 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.2,
+          "end": 25.367,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.3,
+          "end": 24.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：真实掌面/指面接触的短可辨窗口。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.675,
+          "end": 24.867,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：比较起胸、持续掌接触、掌卸载和明确抬离的接触边界，核对胸先起、掌后卸载。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.7,
+        24.3,
+        24.4,
+        24.433,
+        24.5,
+        24.7,
+        24.8,
+        24.867
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "Visible tucked-knee rise and sheath re-emergence",
+    "criterion": "The visible right knee remains tucked, the chest/shoulders rise and turn and the left hand rises to the body side; the sheath end becomes visible again and follows the waist/back under left-hand ownership.",
+    "dimension": "visible recovery and retained prop",
+    "time_scope": "24.800–25.300 s: Rise after left-palm unloading and open the implements to both sides; assess the right knee in its visible exposure during the rise and the sheath end re-emerging around 25.000 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.3,
+          "end": 25.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.8,
+        25.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "Close sword preparation and continuous return",
+    "criterion": "The right sword first points horizontally left. The left sheath moves forward low; the sword moves up, then retracts close to the chest as the sheath yields, with no pause.",
+    "dimension": "ordered implement trajectory",
+    "time_scope": "25.300–26.200 s: Low, close-to-body turn, with initial horizontal-left sword preparation, low forward sheath movement, and upward sword movement followed by close-to-chest retraction as the sheath yields. Assess the movements without a pause.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.8,
+          "end": 26.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.767,
+          "end": 26.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约25.767秒鞘先接近、25.933秒剑随后通过及26.100秒胸侧回收，判定原有先后顺序和无停顿要求。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.3,
+        26.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "Folded high right knee",
+    "criterion": "The visible raised own-right leg keeps its lower segment bent rather than becoming a second full straight high kick.",
+    "dimension": "specified flexed-knee shape",
+    "time_scope": "26.200–26.467 s: Later high-knee phase with left-foot support.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.7,
+          "end": 26.967,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.2,
+          "end": 26.467,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖短高膝阶段，检查26.233–26.400秒可见折小腿形态及26.400–26.467秒下降前后衔接，区分抬膝与完整直腿高踢。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.2,
+        26.467
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "Late high preparation and long upward thrust",
+    "criterion": "The preparation during 26.200–26.467 s keeps the left sheath nearly horizontal above the brow and the right sword low beside the right hip. The lowered right foot then forms rear support behind the bent front left leg during 26.467–26.833 s; the root drives a long left-forward lunge during the same 26.467–26.833 s interval while the sword extends diagonally forward/up and the high left sheath retracts.",
+    "dimension": "paired arm action and lunge",
+    "time_scope": "26.200–26.467 s: Late high-knee preparation with left-foot support; 26.467–26.833 s: Step-down and long diagonal forward-upward thrust with sheath retraction. Compare the preparation with the subsequent thrust and sheath retraction.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.7,
+          "end": 27.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.2,
+          "end": 26.467,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖短高膝准备阶段，仅检查原判据要求的眉上近水平左鞘与右髋旁低右剑。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.467,
+          "end": 26.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查右足降低建立后支持、前左腿弯曲的接触转换与根部驱动长弓步、右肘伸剑斜前上、左鞘撤至腰后的短时配合；相邻准备段加密共同覆盖26.467秒边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.2,
+        26.467,
+        26.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "Low wide-stance weight shift",
+    "criterion": "The stance is low and wide as the body shifts from one side toward the other.",
+    "dimension": "weight transfer and support",
+    "time_scope": "26.833–27.500 s: Low wide-stance weight shift during the low sword return; compare successive body configurations and the shift from one side toward the other.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.333,
+          "end": 28.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.833,
+          "end": 27.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖约27.067秒膝近地最低位和27.167–27.433秒反向移重，检查原有足支持而非跪姿判据及屈膝/对侧长腿交替。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.833,
+        27.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Low return and crossover sword sweep",
+    "criterion": "During 26.833–27.500 s, The late right sword returns downward to near-ground diagonal while the left sheath passes chest-front and lowers nearly vertical. During 27.500–28.333 s, The crossover turn then sends the sword over the shoulder, around back to front/down and from low to waist-horizontal; the left sheath moves low/front to chest/waist-horizontal as the body returns frontward.",
+    "dimension": "implement return and turning recovery",
+    "time_scope": "26.833–27.500 s: Low sword return and wide-stance weight shift; 27.500–28.333 s: Crossover turn and back-to-front sword sweep, following the low return.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.333,
+          "end": 28.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.833,
+          "end": 28.033,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "At 24fps, inspect all source frames and boundary floor/ceil neighbors for the sword sweep from behind the body to front/down and the left sheath transition from low/front to chest/waist-horizontal, resolving their short paths and order.",
+          "scope_role": ""
+        },
+        {
+          "start": 28.133,
+          "end": 28.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "At 24fps, inspect all source frames and boundary floor/ceil neighbors for the right sword's drop to the low side followed by its lift to waist-horizontal, resolving the direction reversal as the body returns frontward, stands taller and opens the feet.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.833,
+        27.5,
+        28.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "Ending sword and elbow sequence",
+    "criterion": "During 28.333–29.300 s, The right arm largely straight and the sword easing from slightly up to level and slightly down. During 29.300–29.700 s, The elbow then begins bending as the hilt rises and the blade turns nearly vertical tip-down; during 29.700–30.000 s, the wrist continues raising/turning into a horizontal blade with its tip right and slightly up.",
+    "dimension": "local arm and sword path",
+    "time_scope": "28.333–29.300 s: Sword extension and slowing; 29.300–29.700 s: Elbow/wrist transition through the tip-down intermediate state; 29.700–30.000 s: Final horizontal phase, following the tip-down transition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 27.833,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.3,
+          "end": 29.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对0.400秒内屈肘、提柄及剑刃转至近竖直尖下的中间态和方向转换。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.7,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对0.300秒内继续转腕抬剑、约29.800秒眉前横刃建立及剑腕动作至片末的衔接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.333,
+        29.3,
+        29.7,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "Unfinished ending",
+    "criterion": "The action stays unfinished with no added sheathing, sword lowering, center return or frozen closing pose.",
+    "dimension": "head direction and final state",
+    "time_scope": "29.700–30.000 s: Unfinished ending, with no added sheathing, lowering, center return or frozen closing pose.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 29.2,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.7,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对0.300秒未完成收尾内约29.933秒头胸转向镜头与头部运动至末帧，同时检查低位后方剑鞘不与剑对接及无新增收势。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.7,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Low rapid orbit with sudden close push",
+    "criterion": "The low-angle view combines a rapid local camera orbit and a sudden close push.",
+    "dimension": "camera trajectory",
+    "time_scope": "13.300–14.167 s: Camera movement during the second head-circling sword/body-turn phase; compare the views before and after the close push within this phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.8,
+          "end": 14.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.875,
+          "end": 14.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约14.000秒突然低角近推与快速局部绕镜，前后各0.125秒以24fps核对相邻画面的尺度、背景投影及运动速度变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.3,
+        14.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "Eight hard cuts and continuous camera bridges",
+    "criterion": "Within 0.842–1.092 s, 3.075–3.325 s, 4.108–4.358 s, 5.042–5.292 s, 6.742–6.992 s, 7.175–7.425 s, 8.708–8.958 s, 19.442–19.692 s: Keep the eight hard cuts around 0.967, 3.2, 4.233, 5.167, 6.867, 7.3, 8.833 and 19.567 seconds, respectively, accepting native whole-frame quantization. Across all listed intervals, for viewpoint changes other than those eight hard cuts, including the continuous camera bridges at 13.300–14.167 s and 28.333–30.000 s: Other viewpoint changes remain continuous, with no extra cut or inserted all-black frame. Across all listed intervals: Native cropping and fast camera motion are allowed.",
+    "dimension": "shot continuity",
+    "time_scope": "0.842–1.092 s: Hard-cut boundary to the railing-vault wide shot; 3.075–3.325 s: Hard-cut boundary to the near-ground running-feet shot; 4.108–4.358 s: Hard-cut boundary to the back tracking shot; 5.042–5.292 s: Hard-cut boundary to the frontal running shot; 6.742–6.992 s: Hard-cut boundary to the low-angle view; 7.175–7.425 s: Hard-cut boundary to the feet on the pillar surface; 8.708–8.958 s: Hard-cut boundary to the reverse-side wide shot; 13.300–14.167 s: Continuous low-angle push-in and rapid orbit; 19.442–19.692 s: Hard-cut boundary to the wider ground-level view; 28.333–30.000 s: Continuous ending approach.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.342,
+          "end": 1.592,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.575,
+          "end": 5.792,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.242,
+          "end": 7.925,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.208,
+          "end": 9.458,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.8,
+          "end": 14.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.942,
+          "end": 20.192,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.833,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.842,
+          "end": 1.092,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "规定硬切的前后源帧",
+          "scope_role": ""
+        },
+        {
+          "start": 3.075,
+          "end": 3.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "规定硬切的前后源帧",
+          "scope_role": ""
+        },
+        {
+          "start": 4.108,
+          "end": 4.358,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "规定硬切的前后源帧",
+          "scope_role": ""
+        },
+        {
+          "start": 5.042,
+          "end": 5.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "规定硬切的前后源帧",
+          "scope_role": ""
+        },
+        {
+          "start": 6.742,
+          "end": 6.992,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "规定硬切的前后源帧",
+          "scope_role": ""
+        },
+        {
+          "start": 7.175,
+          "end": 7.425,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "规定硬切的前后源帧",
+          "scope_role": ""
+        },
+        {
+          "start": 8.708,
+          "end": 8.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "规定硬切的前后源帧",
+          "scope_role": ""
+        },
+        {
+          "start": 19.442,
+          "end": 19.692,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "规定硬切的前后源帧",
+          "scope_role": ""
+        },
+        {
+          "start": 13.3,
+          "end": 14.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核对低角近推与快速绕镜的连续衔接，识别短暂额外切镜或全黑帧。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.333,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核对末段接近的镜头连续性，识别短暂额外切镜或全黑帧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.842,
+        1.092,
+        3.075,
+        3.325,
+        4.108,
+        4.358,
+        5.042,
+        5.292,
+        6.742,
+        6.992,
+        7.175,
+        7.425,
+        8.708,
+        8.958,
+        13.3,
+        14.167,
+        19.442,
+        19.692,
+        28.333,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Exposed right wrist-to-whole-palm transitions",
+    "criterion": "Throughout 29.300–30.000 s, with the same requirement applying to both 29.300–29.700 s and 29.700–30.000 s: The exposed right distal forearm/wrist exterior joins the palm base.",
+    "dimension": "distal-joint shape and transition",
+    "time_scope": "29.300–30.000 s: Exposed wrist-to-palm transitions across both phases; 29.300–29.700 s: Wrist-turn/tip-down phase; 29.700–30.000 s: Brow-horizontal ending phase, following the wrist-turn/tip-down phase. The same exposed wrist-to-palm requirements apply across both phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.8,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.3,
+          "end": 29.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短促右腕翻转时既有腕外侧至整掌基部的形状和体积连续性，识别暴露的夹缩、反折或塌陷。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.7,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查眉旁继续转腕抬手的短结束阶段，比较既有腕至整掌连接在相邻帧中的形状和体积。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.3,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "Exposed ankle-to-base-foot transitions",
+    "criterion": "During lower-leg folding and turning, there is no independent exposed foot reversal or collapse.",
+    "dimension": "distal-joint shape and transition",
+    "time_scope": "5.600–6.867 s: Airborne leg split followed by knee tuck in the low-angle sky shot.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.1,
+          "end": 7.367,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.6,
+        6.867
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Selected rigid-sheath exterior continuity",
+    "criterion": "In all listed intervals (7.300–8.300 s, including 7.300–7.467 s and 7.467–8.300 s; 27.500–28.333 s; 29.300–30.000 s, including 29.300–29.700 s and 29.700–30.000 s), the following requirements apply jointly: The retained rigid sheath has a coherent visible exterior boundary without an unexplained termination followed by an isolated rigid segment; assess the visible prop continuity. genuine exterior-edge occlusion may hide part of the sheath and is not an isolated-segment continuity failure.",
+    "dimension": "prop/body surface relation",
+    "time_scope": "7.300–8.300 s: Reverse-side column departure followed by the side back-flip (7.300–7.467 s: Reverse-side column departure; 7.467–8.300 s: Side back-flip); 27.500–28.333 s: Crossover back-to-front sword swing; 29.300–30.000 s: Wrist-turn/tip-down followed by the brow-horizontal ending (29.300–29.700 s: Wrist-turn/tip-down phase; 29.700–30.000 s: Brow-horizontal ending phase). Assess visible prop continuity and exterior-edge occlusion in the selected exposed sheath views within all these phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.8,
+          "end": 8.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.0,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.458,
+          "end": 7.708,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查侧后翻起始附近短暂可见的刚鞘边界接续，比较遮挡前后是否出现无解释的终止及孤立刚性段。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.833,
+          "end": 28.033,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查背向交叉步中鞘从低位抬至胸腰侧的短段，仅判别可见刚鞘边界连续性与真实外缘遮挡。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.7,
+          "end": 30,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "连续源帧覆盖未决的局部路线或逐帧连续性检查。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.3,
+        8.3,
+        27.5,
+        28.333,
+        29.3,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "Continuous limb paths and hand/forearm connections",
+    "criterion": "In both 0.667–0.967 s and 7.300–8.833 s: Neighboring-frame configurations follow coherent paths without an isolated reconfiguration or sharp local elbow reversal/rebound. Each represented hand retains a continuous wrist connection to its own forearm; free motion of an empty hand is allowed.",
+    "dimension": "segment and control-path timing",
+    "time_scope": "0.667–0.967 s: Initial whole-sword lowering. 7.300–8.833 s: Reverse departure, side flip and landing recovery. Neighboring-state and wrist-connection checks within each continuous shot.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 1.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.8,
+          "end": 10.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.667,
+          "end": 0.967,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "初次整剑下降仅0.300秒；24fps覆盖放手前后手腕与前臂连接及肘部路径，判别孤立重配、局部反转或回弹；切镜只比较邻态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.7,
+          "end": 10.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抽剑接续仅0.400秒；24fps完整覆盖准备张肘、接柄、首次抽离及随后上扬的肢体路径与手腕连接，保留接触边界前后邻态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.3,
+          "end": 8.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "7.300–8.833秒离柱、空中侧后翻及落地回升链以24fps全部源帧核验相邻肢体配置、局部肘部路径及手腕与自身前臂的持续连接，保留端点floor/ceil邻帧；合法硬切只比较邻态，不跨切插值。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        0.967,
+        7.3,
+        8.833,
+        9.7,
+        10.1
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The left hand takes the weight of P02 and lifts P01, still in its scabbard, off the shoulders and back together with it, first letting the long axis pass diagonally upright beside the left side of the head, then swinging down to the side of the body. At about 0.800–0.933 seconds, the right hand has released the grip and lowered as an empty hand, and the left hand alone controls the whole prop. The pelvis sinks, the chest and shoulders lean forward and turn toward the next action, and the segment ends with a hard cut to a full-body oblique wide shot from the far side of the railing, with the holding relationship unchanged.",
+      "The left hand controls the area near the scabbard mouth, and the right palm moves from in front of the face to the sword grip, completing the grip at about 9.800–9.900 seconds. The right elbow opens toward his own right side and the right shoulder draws back; the left hand keeps P02 on his own left side, the two hands pull apart in opposite directions along the prop's long axis, the chest and shoulders twist accordingly, and the knees and hips begin to sink. Keep the scabbard mouth aligned with the blade section being drawn out; only at 9.933 seconds does a clearly exposed blade separated from the scabbard appear.",
+      "Treat the time segments as one continuous motion, not as posing segment by segment. Except for explicit pauses, landing cushioning, or direction changes, do not zero the velocities of all controllers simultaneously at every segment boundary; keep the support state, torso trend, hand/foot paths, and turning coherent across adjacent segments. Choose key poses, passing poses, and timing curves that fit the motion, and check the interpolated in-betweens, not only the keyframes. Avoid mechanically synchronized starts and stops of all body parts, constant-speed back-and-forth motion, periodic stiff halts, freezing then catching up, and abrupt sharp turns. Arrange the coordination of pelvis—chest/shoulders—head/neck and the limbs, with appropriate offsets and follow-through in recovery, according to the motion; do not use random swaying, repeated bobbing, or excessive smoothing to erase clear strikes, stomps, pauses, and amplitude peaks.",
+      "Use the torso, hand/foot IK/FK, elbow/knee poles, and necessary finger controllers that actually exist, or equivalent Rigify controllers. Turn off IK Stretch, keep the elbow/knee bending planes stable, and match the pose first when switching IK/FK. Free arm swings, long arcs, and clear elbow shapes may preferentially be shaped with FK, while contact/support may be held with IK; the choice should serve the motion, and it is not mandatory to turn every gesture into wrist-point tracking. The bone hierarchy and weights must be correct, with no detachment, cracks, stretching artifacts, spikes, obvious reverse bending, abnormal twisting, or limb lengthening/shortening. Do not translate elbow/knee joints or scale bone segments to reach targets. The shoulder girdle and torso participate in arm raising, and the pelvis and hips participate in leg actions; Rigify itself does not guarantee that all poses fall within the human range of motion.",
+      "**H01.** The only character in the entire video, with young-adult proportions, a slender build, fairly long limbs, clearly defined shoulder-to-waist proportions, and an athletic quality. Use a Quaternius base clay-model human body that matches the body proportions, the reachability required by the actions, and has complete palms/fingers and hands/feet, with a neutral base head; remove clothing and hair, shoes, purely decorative elements, and facial expressions, while retaining the head-and-neck movements that turn with the props and the body. The body uses an untextured neutral matte material, and contacts are calibrated to the soles of the feet, the heels of the palms, and the body surface."
+    ],
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP51",
+    "title": "Flip whole-sword arc and free-right balance",
+    "criterion": "The left-controlled rigid coaxial sheathed whole sword rises above the head and descends past the body side. The empty right arm opens for balance relative to the torso. Flexed elbow and modest opening are allowed; sword and sheath stay together in the left hand.",
+    "dimension": "body phase and controlled implement path",
+    "time_scope": "7.300–8.300 s: Reverse column departure and side flip: the whole-sword high starting state followed by its descent to the body side, with empty-right-arm balance across the sequence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.8,
+          "end": 8.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.3,
+          "end": 7.467,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "离柱高举整剑与空右臂打开仅0.167秒；24fps保留高起点及随后下扫的前态，以检查既有整剑弧线与空右臂平衡判据。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.3,
+        8.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP51"
+    ]
+  },
+  {
+    "id": "CP52",
+    "title": "Pre-draw sheathed-whole-sword preparation",
+    "criterion": "The left-controlled sheathed whole sword goes into upright/diagonal orientation. It rotates vertically and horizontally in front of the chest. At the end of preparation before drawing, the hilt is on the figure’s own right side.",
+    "dimension": "landing and recovery sequence",
+    "time_scope": "8.300–9.700 s: First landing through pre-draw preparation: upright/diagonal orientation, followed by chest-front rotation and the final hilt-own-right state as one left-controlled sheathed sequence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.8,
+          "end": 10.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.567,
+          "end": 9.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "胸前近竖位到9.700秒横胸、柄在自身右侧的转换仅0.133秒；24fps保留近竖、斜、横胸和边界邻态，检查既有拔剑前整剑准备末态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.3,
+        9.7
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP52"
+    ]
+  }
+]

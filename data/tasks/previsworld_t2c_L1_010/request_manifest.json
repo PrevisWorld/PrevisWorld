@@ -1,0 +1,204 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_010",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP06"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.4
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_010_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP07",
+        "CP12",
+        "CP19",
+        "CP35",
+        "CP42"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 13.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.6,
+            "end": 4.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.1,
+            "end": 3.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "相面对位打开为同向推进的转换仅0.400秒，24fps检查两人物整体朝向从相对到同向的连续变化，不以单一同向后态替代打开过程。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.15,
+            "end": 9.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.65,
+            "end": 9.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps逐源帧观察快速共同圆转中H02先侧面、继而背面经过的朝向转换及双人路线，辨明局部前景遮挡下的转换先后。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.85,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.833333333333334,
+            "end": 11.041666666666666,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps联读规定10.910–10.940秒整体升离地前的最后可见地面状态、离地边界及首次可见离地后态，区分被遮挡的边界与较晚可见高位，检查是否提前或延迟离地；只核查H02整体location与地面关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 3.6,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.95,
+            "end": 10.4,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.41,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.4,
+          3.1,
+          3.4,
+          3.5,
+          4.4,
+          6.0,
+          7.45,
+          8.65,
+          9.25,
+          9.9,
+          10.0,
+          10.35,
+          10.91,
+          10.94,
+          11.042,
+          12.65,
+          15.015
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_010_TG002"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP34"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 14.05,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          14.55,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_010_TG004"
+    }
+  ]
+}

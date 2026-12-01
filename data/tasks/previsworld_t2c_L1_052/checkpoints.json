@@ -1,0 +1,1461 @@
+[
+  {
+    "id": "CP06",
+    "title": "玄关内开木门",
+    "criterion": "前木门保持内开，门板与玄关门洞保有各自独立边界。",
+    "time_scope": "0.000–0.600秒：玄关转向客厅主段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "起始房间布局",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "后隔断通道边界",
+    "criterion": "后隔断通道保持独立边界和布局；不要求细白框淡蓝透片。 本段必须可辨上述必要边界，允许正常局部遮挡。",
+    "time_scope": "0.600–2.600秒：客厅低位广角接近沙发主段；不要求每帧全边界无遮挡。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.1,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.6,
+        2.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "起始房间布局",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "沿沙发背后接近",
+    "criterion": "同一P1沿沙发背后向镜头接近；骑姿渐压低仅语义，不要求粗体弯曲。",
+    "time_scope": "0.600–2.600秒：切入客厅后沿沙发接近主段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.1,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.6,
+        2.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "沙发准备换撑",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "前轮高与跳离沙发",
+    "criterion": "前轮高；车跳离沙发背顶向前下送车。人体前压、髋后移为语义。",
+    "time_scope": "2.600–5.200秒：沙发阶段；3.800–4.400秒适用前轮高，4.600–4.800秒适用跳离背顶向前下送车；人体前压、髋后移仅语义。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.1,
+          "end": 5.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.875,
+          "end": 3.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前胎接触沙发窄背顶的支撑起始边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.675,
+          "end": 3.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前后胎换撑至后胎短撑窄顶、前轮高的接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.6,
+          "end": 4.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "车跳离靠背并向前下送车的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.6,
+        5.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "沙发准备换撑",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "后胎下降与起点锅边界",
+    "criterion": "后胎下降；罐列前唯一倒扣锅与刚体轮胎保有各自独立边界。",
+    "time_scope": "4.800–5.200秒：后胎下降与轮锅独立边界观察阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.3,
+          "end": 5.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.875,
+          "end": 5.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后胎下降接锅顶时的轮锅独立边界与相容接触。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.8,
+        5.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "沙发准备换撑",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "过罐镜头与粗边界",
+    "criterion": "车滚过单排罐顶，相机在车前后退。",
+    "time_scope": "5.200–8.800秒：滚罐列连续运镜段；正常镜头裁切允许。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.7,
+          "end": 9.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.2,
+        8.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "罐列运镜",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "退坐操作区举倒车",
+    "criterion": "12.800–13.760秒，同一P1位置退向左后洗衣机操作区，车头朝右；13.760–15.320秒，车实际从侧下抬转到上方倒置，轮朝上。两段均适用：坐仰卧、抬腿及手把鞋踏接触仅语义，不要求固定粗体横躺。",
+    "time_scope": "12.800–13.760秒: 侧景退坐位置与过程；13.760–15.320秒: 抬转过程与倒车结果。13.760秒切近景，阶段按原顺序衔接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.3,
+          "end": 15.82,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.635,
+          "end": 13.885,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "切近景前后退坐位置与抬转起始的顺序衔接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.8,
+        13.76,
+        15.32
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "退坐与仰卧举车",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "倒车装置向右滚行",
+    "criterion": "机体底座向右开门实际滚行，P1身份在操作区、倒车随装置。原肘膝脚位局部调整及踝连接只保语义。",
+    "time_scope": "15.320–18.960秒：室内宽景装置滚行段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.82,
+          "end": 19.46,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.32,
+        18.96
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "同伴示意与骑手调位",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "同伴转向左离场",
+    "criterion": "P2左侧示意后转向，向画面左退出，保持无击掌和无推机；举右掌、撤臂及肩臂连接仅语义。",
+    "time_scope": "15.320–18.960秒：宽景中的同伴示意至离场阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.82,
+          "end": 19.46,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.2,
+          "end": 16.48,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验短时示意及无击掌、无推机。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.4,
+          "end": 17.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验向画面左退出的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.32,
+        18.96
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "同伴示意与骑手调位",
+    "rubric_id": "RB25",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "独立倒车越杆",
+    "criterion": "轮朝上的车与人物操作区分离并独立走杆上，机体连续走杆下；白杆固定在两支架。真实手脚间隙、收腿迎手和人体压低通过净空为语义/表示不足，不能要求粗体变形或以粗体存在判真人通过。",
+    "time_scope": "20.320–21.280秒：离踏板、抛车越杆及接回阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.82,
+          "end": 21.78,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.64,
+          "end": 20.96,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验倒车独立走杆上与机体连续走杆下的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.32,
+        21.28
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "装置背面与越杆",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "低托盘回骑轮位",
+    "criterion": "22.400–23.960秒，车转前轮高后轮低，后胎落低台；23.960–24.400秒，重现后仍后轮低台前轮高。两段均适用：双臂关节和真实抓把仅语义。",
+    "time_scope": "22.400–23.960秒: 近镜回骑及后胎落低台；23.960–24.400秒: 同次起跃前重现。23.960秒切远侧，约24.200秒仍后胎在低台、前轮高。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.9,
+          "end": 24.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.275,
+          "end": 22.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验回骑转车时前轮高、后轮低的轮位变化。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 22.8,
+          "end": 23.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验后胎落低台的接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.2,
+          "end": 23.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验后轮低台短跳的离台和回落。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.835,
+          "end": 24.085,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验切远侧重现的同次动作对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.075,
+          "end": 24.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验重现起跃前后轮仍在低台、前轮高的轮位。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        22.4,
+        23.96,
+        24.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "托盘回骑与跃升",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "近镜车向左上跃",
+    "criterion": "车从低托盘向画面左上高堆跃起，同一P1保参与身份位置；人体蹬伸只保语义。",
+    "time_scope": "23.400–23.960秒：近镜向高托盘起跃阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 22.9,
+          "end": 24.46,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.475,
+          "end": 23.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验车离开低托盘并向画面左上高堆跃起的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.4,
+        23.96
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "托盘回骑与跃升",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "高堆阶段前轮抬",
+    "criterion": "前轮抬；人体骑姿受力不由粗体证明。",
+    "time_scope": "24.600–25.400秒：远侧同次跃升重现中的高堆阶段；约25.000秒起适用前轮抬，人体骑姿受力不由粗体证明。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.1,
+          "end": 25.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.475,
+          "end": 24.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前胎到高堆顶的接触边界。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 24.675,
+          "end": 24.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前后胎换撑的快速转换。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.875,
+          "end": 25.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后胎上顶并开始承托、前轮抬起的边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.6,
+        25.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "托盘回骑与跃升",
+    "rubric_id": "RB26",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "木墙跃升后轮带高",
+    "criterion": "后轮随跃升带高。",
+    "time_scope": "25.600–26.560秒：向更高木墙跃升阶段；约26.000秒适用后轮随跃升带高。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.1,
+          "end": 27.06,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.675,
+          "end": 25.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前胎先接木墙窄顶成为支点的接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.875,
+          "end": 26.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后轮随跃升带高的短事件及前后顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.6,
+        26.56
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "木墙支点与调向",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "木墙顶部车头朝右",
+    "criterion": "车头朝画面右。",
+    "time_scope": "26.560–27.500秒：木墙顶部阶段；27.000–27.400秒适用车头朝画面右。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.06,
+          "end": 28.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.675,
+          "end": 26.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抬前轮的短事件及前胎离开窄顶的接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.0,
+          "end": 27.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后胎在窄顶小跳调向的离顶、回接边界及车头朝向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.56,
+        27.0,
+        27.4,
+        27.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "木墙支点与调向",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "同次跃升重现和取景",
+    "criterion": "23.960–25.600秒，切远侧后退至低台起跃前，以新角度重现同一次跃上高堆并保与23.200–23.960秒的时间重叠，两段均不增P1或第二次跃升。",
+    "time_scope": "23.200–23.960秒: 近跟镜起跃前至跃升的比较段；23.960–25.600秒: 远侧庭院全景重现主段，23.960秒切远侧并退回起跃前。两段对照同次动作及时间重叠。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 22.7,
+          "end": 26.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.475,
+          "end": 23.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近跟镜低台起跃短事件，用于与远侧重现的同次动作比较。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.835,
+          "end": 24.085,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "切远侧并退回起跃前的剪辑边界与时间重叠。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.275,
+          "end": 24.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "远侧重现低台起跃短事件，用于与近跟镜的同次动作比较。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.2,
+        23.96,
+        25.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "重叠剪辑与室外构图",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "木墙蹦床及山后景",
+    "criterion": "21.280–22.400秒，转向院子更多高木墙及远山入画；26.560–28.200秒，车离台目标为画面左矩形蹦床，远山持续在后景。",
+    "time_scope": "21.280–22.400秒: 接稳后滚向平台阶段，转向院子使高木墙及远山更多入画；26.560–28.200秒: 切至蹦床旁、转向后侧并跃离阶段，保持远山在后景。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.78,
+          "end": 22.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.06,
+          "end": 28.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.28,
+        22.4,
+        26.56,
+        28.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "重叠剪辑与室外构图",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "車两次反弹后转截断",
+    "criterion": "28.600–29.200秒，车首次直立方向升空，约29.000秒到高点后于29.200–29.400秒回落；第二次升起抬前轮（29.760秒）、双轮腾空开始后转（29.880秒），末帧（30.000秒）车两轮在操作区上方且一高一低，直接停后翻前段。",
+    "time_scope": "28.200–30.000秒: 连续蹦床镜；28.600–29.200秒: 首次升空，约29.000秒到高点；29.200–29.400秒: 回落；第二次升起中，29.760秒: 抬前轮；29.880秒: 双轮腾空并开始后转；30.000秒: 末帧对应第二次后翻前段，直接截断。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 27.7,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.275,
+          "end": 29.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一次回落至第二次反弹的接触及升降转换。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.635,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抬前轮、双轮腾空后转及末帧截断的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.2,
+        28.6,
+        29.2,
+        29.4,
+        29.76,
+        29.88,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "蹦床响应与动作连续",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "连续镜粗身份與车朝向",
+    "criterion": "0.600–2.600秒，同一P1粗体位置/yaw保持连续；2.600–5.200秒、5.200–8.800秒、12.800–13.760秒、13.760–15.320秒、18.960–20.320秒、20.320–21.280秒、22.400–23.960秒、23.960–25.600秒及26.560–28.200秒各镜内，同一P1粗体位置/yaw与车轮连接体朝向边界保持连续，车轮与连接体相容联动；25.600–26.560秒，保持同一P1粗体身份，车轮与连接体相容联动。各列出区间的人体关节姿态/肢体联动仅语义。23.960秒切入重现时允许退回起跃前。",
+    "time_scope": "0.600–2.600秒: 沿沙发接近，检查P1位置/yaw连续性；2.600–5.200秒: 沙发阶段；5.200–8.800秒: 滚罐列；12.800–13.760秒: 退坐操作区；13.760–15.320秒: 举倒车；18.960–20.320秒: 经桥板接近横杆；20.320–21.280秒: 抛接越杆；22.400–23.960秒: 回骑并跃向高托盘；23.960–25.600秒: 同次跃升重现；26.560–28.200秒: 蹦床旁跃离。上述后九段各镜内检查P1位置/yaw、车轮连接体朝向边界连续性及轮与连接体联动。25.600–26.560秒: 木墙跃升，检查同一P1身份及车轮与连接体联动。各段人体关节姿态/肢体联动仅语义；只在23.960秒重现切点允许退回起跃前，不将硬切两侧作连续插值。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.1,
+          "end": 9.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.3,
+          "end": 15.82,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.46,
+          "end": 21.78,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.9,
+          "end": 28.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.6,
+          "end": 4.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "离开沙发窄顶短跃时车轮与连接体的朝向边界连续。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.875,
+          "end": 5.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后胎落锅前后车轮与连接体相容联动。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.635,
+          "end": 13.885,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近景切镜两侧分别识别同一P1与车，不强连镜内轨迹。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.435,
+          "end": 20.685,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抛车分离前后保持人车身份与轮架边界，不将规定分离判作断裂。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.995,
+          "end": 21.245,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "车与P1操作区接回前后的粗体位置及车辆朝向连续。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.835,
+          "end": 24.085,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "同次跃升重现切镜两侧保持身份，允许退回起跃前。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.675,
+          "end": 24.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时换撑中的车轮与连接体朝向联动。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.435,
+          "end": 26.685,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "蹦床旁切镜两侧分别核验人车身份及轮架边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.475,
+          "end": 27.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "离墙前后车轮与连接体朝向边界连续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.6,
+        2.6,
+        5.2,
+        8.8,
+        12.8,
+        13.76,
+        15.32,
+        18.96,
+        20.32,
+        21.28,
+        22.4,
+        23.96,
+        25.6,
+        26.56,
+        28.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "姿态、局部关节与边界连续",
+    "rubric_id": "RB27",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "刚体路径速度与跳撑因果",
+    "criterion": "2.600–5.200秒、20.320–21.280秒及22.400–23.960秒各镜内，车與P1身份位置轨迹速度連续，车的变化与起跳/接触/支点转换和接回事件相容；23.960–25.600秒及25.600–26.560秒，保持车與P1的身份；27.000–27.400秒，后轮依窄顶小跳调向，支点及小跳运动与27.600秒蹬离相接；27.600–28.200秒，车离墙空中路径与支撑解除、27.600秒蹬离作用及重力相容。各列出区间均不把未建真人施力当作缺陷；23.960秒切入重现时允许退回起跃前。",
+    "time_scope": "2.600–5.200秒: 沙发换撑至落锅；20.320–21.280秒: 抛车越杆再接住；22.400–23.960秒: 起身回骑并跃向高托盘。前三段各镜内检查身份位置轨迹速度连续及起跳/接触/支点转换/接回相容性。23.960–25.600秒: 同次跃升重现；25.600–26.560秒: 攀上木墙，后两段检查车與P1身份，23.960秒重现切点允许退回起跃前。27.000–27.400秒: 后轮窄顶小跳调向与27.600秒蹬离衔接；27.600–28.200秒: 离墙空中路径与支撑解除、蹬离作用及重力相容。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.1,
+          "end": 5.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.82,
+          "end": 21.78,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.9,
+          "end": 28.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.675,
+          "end": 3.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抬前轮至前胎接窄靠背顶的支点建立。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.675,
+          "end": 3.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "换到后胎承顶的接触前后状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.6,
+          "end": 4.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "离开背顶短跃的支撑解除及路径。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.875,
+          "end": 5.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后胎落锅的接触与速度转换。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.435,
+          "end": 20.685,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "车被抛出并与P1分离的前后路径。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.995,
+          "end": 21.245,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "车被接回前后的路径及速度相容。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.8,
+          "end": 23.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "回骑时后胎落低托盘的接触建立。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.2,
+          "end": 23.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "低托盘短跳平衡中的支点解除及恢复。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.475,
+          "end": 23.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "由低托盘向高堆跃升的蹬离与路径。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.8,
+          "end": 23.92,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近侧跃升前胎够到高顶的短接触。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.835,
+          "end": 24.085,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "同次跃升重现切镜允许回到起跃前，不误判为路径跳变。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.275,
+          "end": 24.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "远侧重现中蹬离低台的支撑解除。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.475,
+          "end": 24.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前胎到高堆顶的接触建立。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.675,
+          "end": 25.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时换撑至后胎到顶的支点与速度转换。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.475,
+          "end": 25.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "高堆蹬离至前胎到木墙窄顶的起跳与接触。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.875,
+          "end": 26.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后轮带上木墙窄顶的接触及路径。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.2,
+          "end": 26.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两轮短暂在木墙顶的支撑状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.0,
+          "end": 27.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后轮依窄顶小跳调向与随后蹬离相接的前状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.475,
+          "end": 27.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "离墙接触解除前后的路径及速度。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.6,
+        5.2,
+        20.32,
+        21.28,
+        22.4,
+        23.96,
+        25.6,
+        26.56,
+        27.0,
+        27.4,
+        27.6,
+        28.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "根位置轨迹、速度与运动因果",
+    "rubric_id": "RB27",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP57",
+    "title": "罐列近镜实体边界",
+    "criterion": "画内P1固定粗体、粗连接体保持连续完整的实体表面和各自边界；两轮保留实体表面；不要求人体细件、线管或辐条。",
+    "time_scope": "5.200–8.800秒：罐列近镜阶段，相机靠近时适用；允许正常遮挡和镜头裁切，不要求所有部件每帧完整入画。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.7,
+          "end": 9.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.75,
+          "end": 6.166666666666667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验两轮及粗连接体内部截面短事件，比较变化前后状态以区分边界破坏与正常裁切。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.2,
+        8.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "罐列运镜",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP57"
+    ]
+  },
+  {
+    "id": "CP61",
+    "title": "退坐转车边界与本层关节相容",
+    "criterion": "退坐操作区转移和车抬转过程中，P1固定粗体与自行车保留各自实体边界；真实坐仰卧、髋膝和手把鞋踏仅语义，不要求固定体变形或横倒。",
+    "time_scope": "12.800–15.320秒：退坐与切近景抬转全过程；允许正常局部遮挡。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.3,
+          "end": 15.82,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.8,
+        15.32
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "退坐举车",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP61"
+    ]
+  },
+  {
+    "id": "CP68",
+    "title": "远侧全景画幅与黑边式取景",
+    "criterion": "远侧庭院全景中，保留1280×720输出画幅及上下轻微窄黑边式取景。",
+    "time_scope": "23.960–25.600秒：远侧庭院全景阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.46,
+          "end": 26.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.96,
+          "end": 24.085,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验切入远侧全景后的主体占幅、输出画幅与上下窄黑边式取景。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.96,
+        25.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "重叠剪辑与构图",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP68"
+    ]
+  },
+  {
+    "id": "CP70",
+    "title": "两次反弹的人车独立边界",
+    "criterion": "P1固定粗体与车保独立实体边界；人体伸臂近横蜷腿及手脚把踏接触仍仅语义，不旋转粗体伪造人体后翻。",
+    "time_scope": "28.200–30.000秒：两次反弹与车后转前段全过程；允许正常局部遮挡。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 27.7,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.2,
+          "end": 28.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验双轮到达蹦床标定高度时P1固定粗体与车的独立实体边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.475,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验第二次回落、回升至抬轮腾空及车后转前段中的独立实体边界，并核对固定粗体未旋转伪造人体后翻。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.2,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "蹦床边界",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP70"
+    ]
+  }
+]

@@ -1,0 +1,1004 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L2/previsworld_t2c_L2_105",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP01",
+        "CP06",
+        "CP08",
+        "CP41",
+        "CP47"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 1.8,
+            "end": 9.5,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 6.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：确认首次V3/V4接触边界，以判定碰撞前行驶方向及V5尚未进入院内。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.6,
+            "end": 6.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：检查短暂偏置前端表面接触及随后的急转或摆动，区分仍分离与接触后响应。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 9.5,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次接触后短时扭摆中的宏观篷布形变及刚性安装完整性。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.3,
+          4.1,
+          4.6,
+          5.5,
+          9.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP02",
+        "CP09",
+        "CP10",
+        "CP23",
+        "CP50"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 5.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.5,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 12.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.041,
+            "end": 9.459,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：比较接触建立、静止末态与位移、偏航和侧倾的起始边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.875,
+            "end": 10.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：保留约10秒的V2响应起始前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.0,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：覆盖第二次实际接触及位移、偏航、侧倾起始的先后边界，并保留货厢与深色篷布的真实接触遮挡。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 13.2,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.7,
+            "end": 12.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：比较可辨非接触净距、连续闭合、首次表面接触与随后起退的边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.0,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查V2受挤期间车体与右侧堆体的接触边界；若附近小杂物移动，检查局部接触先于反应。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.0,
+            "end": 10.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：保留V5/V2撞击起始附近上半身轻微后缩的相邻状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.3,
+          4.6,
+          5.5,
+          9.0,
+          12.2,
+          12.7,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP04",
+        "CP05",
+        "CP07"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 5.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.3,
+          4.6
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP11"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 4.1,
+            "end": 6.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：检查短时首次前端接触及侧滑建立时的实体边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.6,
+          5.5
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP12",
+        "CP15",
+        "CP17",
+        "CP34",
+        "CP38"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 4.1,
+            "end": 9.5,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.7,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：检查首次接触后短时偏航和侧滑建立期间的表面接触或分离，确认无相互穿过。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.1,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次接触后短时摆转中的翻倒状态及整车连接连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Cargo support and containment during the abrupt V3/V4 first-contact response.",
+            "scope_role": ""
+          },
+          {
+            "start": 4.1,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：检查首次道路接触或侧滑与贴地起尘的先后关系。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 8.5,
+            "end": 9.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：检查V5与V2接触边界及随后轮底、车侧尘土涌起。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.5,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：定位 V5/V2 实际接触与随后轮底、车侧首次涌尘，核验接触先于起尘。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.0,
+            "end": 12.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.292,
+            "end": 8.792,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查入口转弯后段车斗和后轮扫过薄围栏边界时是否从真实缺口通过。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.6,
+          5.5,
+          9.0,
+          12.2,
+          14.958333,
+          14.959,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP13",
+        "CP14",
+        "CP19",
+        "CP20",
+        "CP40"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 4.1,
+            "end": 9.5,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次接触后短时摆转和侧滑的去向。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次接触后短时摆转中驾驶室、底盘及货箱安装连接的连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.0,
+            "end": 9.5,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "V3/V4 first-contact boundary and immediate continuation of slide or turn rather than a contact freeze.",
+            "scope_role": ""
+          },
+          {
+            "start": 5.25,
+            "end": 5.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Slide or turn continues across the first-response and subsequent-deceleration phase boundary.",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.6,
+          5.5,
+          9.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP18",
+        "CP22",
+        "CP33",
+        "CP39",
+        "CP46"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 5.0,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.0,
+            "end": 9.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第二次接触建立时两车表面边界及紧邻帧，不能用后续分离代替首触检查。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.875,
+            "end": 9.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "比较笼架车接触边界前后的实体身份、位置和姿态，检查是否跳变或提前消失。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.075,
+            "end": 12.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "比较SUV推接边界前后的实体身份、位置、姿态和整体尺度连续性。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          5.5,
+          9.0,
+          12.2,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP21",
+        "CP25",
+        "CP37"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 8.5,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.875,
+            "end": 9.292,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "V5/V2 实际接触前后，核对 V2 由静止转为摆向和受推的起始顺序。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 9.0,
+            "end": 12.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查实际接触后的整车翻滚及轮胎或低侧支撑边界，覆盖旋转中可能出现的穿地或悬空。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.5,
+            "end": 12.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.1,
+            "end": 6.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.6,
+          5.5,
+          9.0,
+          12.2,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP29",
+        "CP30"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 11.7,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          11.7,
+          12.0,
+          12.2,
+          14.958333,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP28",
+        "CP31",
+        "CP49"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 11.5,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.075,
+            "end": 12.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约12.200秒首次V5/V1表面接触建立前后的闭合边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.7,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.075,
+            "end": 12.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查首次V5/V1接触前后从接近到连续推进和被动后退的关键边界。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 11.2,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          11.7,
+          12.0,
+          12.2,
+          14.958333,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG010"
+    },
+    {
+      "group_id": "TG011",
+      "checkpoint_ids": [
+        "CP42",
+        "CP43",
+        "CP44",
+        "CP45",
+        "CP48"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 12.833,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.475,
+            "end": 4.725,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次道路接触边界，区分接触冲量变速与位置或姿态跳变。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 5.375,
+            "end": 5.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "转弯阶段衔接处核对普通行驶没有停走重启。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 8.875,
+            "end": 9.292,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "转弯阶段衔接及V5/V2实际接触前后，区分边界停走、允许的冲量变速和持续前进。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.042,
+            "end": 12.333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "实际首次V5/V1接触前后，核对持续前进的适用截止边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.975,
+            "end": 6.125,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.375,
+            "end": 9.625,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.575,
+            "end": 12.825,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.475,
+            "end": 4.725,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "比较4.600秒动作阶段衔接前后的固定机位与构图，检查短切换或视点重置。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.375,
+            "end": 5.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "比较5.500秒动作阶段衔接前后的固定机位与构图，检查短切换或视点重置。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.875,
+            "end": 9.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "比较9.000秒动作阶段衔接前后的固定机位与构图，检查短切换或视点重置。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.075,
+            "end": 12.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "比较12.200秒动作阶段衔接前后的固定机位与构图，检查短切换或视点重置。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 2.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.975,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.475,
+            "end": 4.85,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核对首次道路接触的短促起始及紧邻响应，比较连续接近与接触后运动，检查停顿、重置或均匀慢化。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.875,
+            "end": 9.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核对笼架车接触起始及紧邻响应，比较转入与碰后运动的连续推进。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.075,
+            "end": 12.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核对SUV首次接触前后的接近与推动起始，检查是否以停顿或重置替代连续推进。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.0,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.475,
+            "end": 4.725,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "道路卡车首次接触及快速偏转起始，核对姿态变化中的轮胎地面支撑。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.042,
+            "end": 9.292,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "V5/V2接触引起姿态变化时核对V5的轮胎地面支撑。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.042,
+            "end": 12.333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次SUV接触前后，核对V5地面支撑判据的实际截止边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 10.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.5,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 5.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次接触后由道路行驶转为侧滑，比较轮筒自转与纵向位移，不能以侧向滑移替代滚动。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.0,
+            "end": 9.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "V5/V2接触后车辆转向和滚倾，分别核对可见轮筒自转与纵向行程。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.042,
+            "end": 13.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "实际SUV接触前的静止轮相与接触后初段反向滚动，核对退行方向和轮筒滚动量。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.3,
+          4.475,
+          4.6,
+          4.725,
+          5.375,
+          5.5,
+          5.625,
+          8.875,
+          9.0,
+          9.125,
+          9.5,
+          11.0,
+          12.075,
+          12.2,
+          12.325,
+          12.333,
+          14.5,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_105_TG011"
+    }
+  ]
+}

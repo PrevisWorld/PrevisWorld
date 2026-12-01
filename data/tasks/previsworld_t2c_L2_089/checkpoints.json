@@ -1,0 +1,2495 @@
+[
+  {
+    "id": "CP01",
+    "title": "Matte proxies and stable identity colors",
+    "dimension": "Final appearance and readability",
+    "criterion": "The following requirements apply in both 0.000–1.500 s and 8.750–12.375 s. The main volumes use white and light-gray matte surfaces. A few auxiliary colors consistently distinguish the discs, chain bands, engine body, and background objects; these colors remain stable, without unjustified changes.",
+    "time_scope": "0.000–1.500 s: Matte surfaces and stable auxiliary identity colors. 8.750–12.375 s: Matte surfaces and stable auxiliary identity colors. Color consistency applies across viewpoint changes within these intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5,
+        8.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Present the main volumes with white and light-gray matte surfaces; where necessary, use stable auxiliary colors to distinguish the discs, chain band, engine body, and background objects. Auxiliary colors do not reproduce original object colors and must be written into the material Base Color actually used for Cycles rendering, not merely set as viewport display colors. Do not make real metal, specular reflection, refraction, complex transparency, surface texture, volumes, emission lighting the environment, depth of field, or motion blur, and fine fluid or cloth simulation is not required. Basic lighting only needs to make the coarse forms, recessed spaces, and occlusion clear; the auxiliary colors of all objects remain stable throughout."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP02",
+    "title": "Readable coarse structures, recesses, and occlusion",
+    "dimension": "Final appearance and readability",
+    "criterion": "Basic lighting makes the coarse discs, narrow bands, guides, pipe bundles, real recessed spaces, and front-to-back layering readable. Coarse silhouettes remain clear; motion blur does not replace camera movement.",
+    "time_scope": "8.750–12.375 s: Throughout the selected interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.5,
+          "end": 10.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查约10秒短暂上下抖动及恢复清晰观察时的粗轮廓可读性，运动模糊不得代替相机运动。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Present the main volumes with white and light-gray matte surfaces; where necessary, use stable auxiliary colors to distinguish the discs, chain band, engine body, and background objects. Auxiliary colors do not reproduce original object colors and must be written into the material Base Color actually used for Cycles rendering, not merely set as viewport display colors. Do not make real metal, specular reflection, refraction, complex transparency, surface texture, volumes, emission lighting the environment, depth of field, or motion blur, and fine fluid or cloth simulation is not required. Basic lighting only needs to make the coarse forms, recessed spaces, and occlusion clear; the auxiliary colors of all objects remain stable throughout.",
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "Intersecting wall panels and a high coarse window",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The back and left walls are intersecting panels that preserve the workshop space relative to the continuous floor and car front. A high window opening and its coarse frame are recognizable on the back wall.",
+    "time_scope": "0.000–5.750 s: From the opening through the forward approach until the walls leave the frame; check the wall-visible portion of this interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scene is a repair workshop with a fairly high ceiling. The back wall and left wall are two intersecting wall panels, and the floor is a continuous slab; maintain the space between the wall corner, the floor, and the car's nose. The ceiling is a flat slab with a few long beam boxes, and the ceiling lights extending in depth into the upper part of the frame are narrow, long box blocks; a nearly square window opening with a coarse frame is retained high on the back wall. Remove masonry joints, thin wall pipes, insulation folds, floor stains, seams, and reflections, and do not replace these appearances with small geometric decorations. Two tall lift columns stand on the left and right of the car respectively, expressed with rectangular posts, base blocks, a few diagonal braces, and coarse-bar lift arms spread out near the floor, with bottom supports on the ground; no chain links or fine slots on the column sides."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP04",
+    "title": "Coarse ceiling, beam boxes, and lights extending in depth",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The ceiling consists of a flat slab and a few long beam boxes. Narrow ceiling-light boxes extend in depth from the upper part of the frame, maintaining the high-level layering.",
+    "time_scope": "0.000–1.500 s: The opening stage while the ceiling is visible; check its visible portions within this interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scene is a repair workshop with a fairly high ceiling. The back wall and left wall are two intersecting wall panels, and the floor is a continuous slab; maintain the space between the wall corner, the floor, and the car's nose. The ceiling is a flat slab with a few long beam boxes, and the ceiling lights extending in depth into the upper part of the frame are narrow, long box blocks; a nearly square window opening with a coarse frame is retained high on the back wall. Remove masonry joints, thin wall pipes, insulation folds, floor stains, seams, and reflections, and do not replace these appearances with small geometric decorations. Two tall lift columns stand on the left and right of the car respectively, expressed with rectangular posts, base blocks, a few diagonal braces, and coarse-bar lift arms spread out near the floor, with bottom supports on the ground; no chain links or fine slots on the column sides."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "Fixed mounting of the raised hood",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The raised hood is a thick plate, retaining its mounting relationship with the car body and its upward space occupation. Its angle and position remain fixed.",
+    "time_scope": "0.000–3.750 s: While the hood is in frame during the opening and approach to the car front. The required features must be discernible within this observation window; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "A car is parked facing the camera between the two columns; the body and cabin are made from combinations of coarse boxes and slanted plates respectively, and the front end stays wide and thick. The front wheels visible on both sides are represented by untextured cylinders touching the ground; do not guess off-frame parts. The hood is a thick plate fixed in the raised position, retaining its mounting relation with the car body and its upward space occupation, motionless throughout. The work light set crosswise inside the hood is represented by a horizontal bar, support blocks at both ends, and a narrow, long light box beneath, the light box marked with a stable light-colored matte surface; real emission is not required. The hood panel has no lining layers, ribs, holes, latches, or labels. Each side of the car's nose keeps a coarse headlight cavity with a thick frame, preserving the state of already lacking complete light units; do not add internal mechanisms or hole rows inside the light cavities. The bumper below is a long horizontal block, the lights on both sides are kept only as round discs, and a rectangular air-intake opening with a coarse mounting frame is kept in the middle; no glass or chrome appearance is made. The license plate on the right side of the frame is a thin rectangular plate, and the visible protruding side mirror retains its lateral space occupation only with a short rod and a block."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "Coarse supports for the transverse work light",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The work light inside the hood consists of a horizontal bar, support blocks at both ends, and a narrow light box below. The supports connect to the light and remain fixed relative to the hood; the light-colored matte surfaces of the work light and ceiling lights remain stable.",
+    "time_scope": "0.000–5.750 s: While the work light and ceiling lights are in frame during the opening and approach, including the work light's continued overhead visibility until it leaves the frame. The required features must be discernible within this observation window; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "A car is parked facing the camera between the two columns; the body and cabin are made from combinations of coarse boxes and slanted plates respectively, and the front end stays wide and thick. The front wheels visible on both sides are represented by untextured cylinders touching the ground; do not guess off-frame parts. The hood is a thick plate fixed in the raised position, retaining its mounting relation with the car body and its upward space occupation, motionless throughout. The work light set crosswise inside the hood is represented by a horizontal bar, support blocks at both ends, and a narrow, long light box beneath, the light box marked with a stable light-colored matte surface; real emission is not required. The hood panel has no lining layers, ribs, holes, latches, or labels. Each side of the car's nose keeps a coarse headlight cavity with a thick frame, preserving the state of already lacking complete light units; do not add internal mechanisms or hole rows inside the light cavities. The bumper below is a long horizontal block, the lights on both sides are kept only as round discs, and a rectangular air-intake opening with a coarse mounting frame is kept in the middle; no glass or chrome appearance is made. The license plate on the right side of the frame is a thin rectangular plate, and the visible protruding side mirror retains its lateral space occupation only with a short rod and a block.",
+      "The scene is a repair workshop with a fairly high ceiling. The back wall and left wall are two intersecting wall panels, and the floor is a continuous slab; maintain the space between the wall corner, the floor, and the car's nose. The ceiling is a flat slab with a few long beam boxes, and the ceiling lights extending in depth into the upper part of the frame are narrow, long box blocks; a nearly square window opening with a coarse frame is retained high on the back wall. Remove masonry joints, thin wall pipes, insulation folds, floor stains, seams, and reflections, and do not replace these appearances with small geometric decorations. Two tall lift columns stand on the left and right of the car respectively, expressed with rectangular posts, base blocks, a few diagonal braces, and coarse-bar lift arms spread out near the floor, with bottom supports on the ground; no chain links or fine slots on the column sides."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "Two coarse headlight cavities",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "Each side of the car front retains one coarse headlight cavity with a thick frame. Both cavities remain without complete light units, and their recesses and coarse boundaries are recognizable.",
+    "time_scope": "1.500–3.750 s: The continued approach to the car front, when the two headlight cavities are easier to observe; check only while the relevant objects remain in frame. The required features must be discernible within this observation window; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 4.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        3.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "A car is parked facing the camera between the two columns; the body and cabin are made from combinations of coarse boxes and slanted plates respectively, and the front end stays wide and thick. The front wheels visible on both sides are represented by untextured cylinders touching the ground; do not guess off-frame parts. The hood is a thick plate fixed in the raised position, retaining its mounting relation with the car body and its upward space occupation, motionless throughout. The work light set crosswise inside the hood is represented by a horizontal bar, support blocks at both ends, and a narrow, long light box beneath, the light box marked with a stable light-colored matte surface; real emission is not required. The hood panel has no lining layers, ribs, holes, latches, or labels. Each side of the car's nose keeps a coarse headlight cavity with a thick frame, preserving the state of already lacking complete light units; do not add internal mechanisms or hole rows inside the light cavities. The bumper below is a long horizontal block, the lights on both sides are kept only as round discs, and a rectangular air-intake opening with a coarse mounting frame is kept in the middle; no glass or chrome appearance is made. The license plate on the right side of the frame is a thin rectangular plate, and the visible protruding side mirror retains its lateral space occupation only with a short rod and a block."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "Bumper and coarse intake opening",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The lower bumper is a long horizontal block, with a disc for each side light. Its central rectangular air-intake opening and coarse mounting frame are recognizable.",
+    "time_scope": "1.500–3.750 s: The continued approach to the car front, focused on the bumper and lower opening while they remain in frame. The required features must be discernible within this observation window; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 4.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        3.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "A car is parked facing the camera between the two columns; the body and cabin are made from combinations of coarse boxes and slanted plates respectively, and the front end stays wide and thick. The front wheels visible on both sides are represented by untextured cylinders touching the ground; do not guess off-frame parts. The hood is a thick plate fixed in the raised position, retaining its mounting relation with the car body and its upward space occupation, motionless throughout. The work light set crosswise inside the hood is represented by a horizontal bar, support blocks at both ends, and a narrow, long light box beneath, the light box marked with a stable light-colored matte surface; real emission is not required. The hood panel has no lining layers, ribs, holes, latches, or labels. Each side of the car's nose keeps a coarse headlight cavity with a thick frame, preserving the state of already lacking complete light units; do not add internal mechanisms or hole rows inside the light cavities. The bumper below is a long horizontal block, the lights on both sides are kept only as round discs, and a rectangular air-intake opening with a coarse mounting frame is kept in the middle; no glass or chrome appearance is made. The license plate on the right side of the frame is a thin rectangular plate, and the visible protruding side mirror retains its lateral space occupation only with a short rod and a block."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP55",
+    "title": "Visible mounting and boundaries of coarse front components",
+    "dimension": "Geometry, attachment, and spatial consistency",
+    "criterion": "The following requirements apply in both 0.000–3.750 s and 3.750–5.750 s, within 0.000–5.750 s; during 3.750–5.750 s, check only while the relevant front components and neighboring front wheels remain visible. The retained coarse headlight frames, bumper block, side-light discs, and lower-front components keep their described positions and visible mounting or support relationships on the stationary car. Their visible external boundaries remain distinct from the front-wheel cylinders and other blocking surfaces.",
+    "time_scope": "0.000–5.750 s: Visible mounting and external boundaries of coarse front components. 0.000–3.750 s: Opening and continuous approach to the front fascia (main phase). 3.750–5.750 s: Front-edge passage; continue only while the relevant front components and neighboring front wheels remain visible.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "A car is parked facing the camera between the two columns; the body and cabin are made from combinations of coarse boxes and slanted plates respectively, and the front end stays wide and thick. The front wheels visible on both sides are represented by untextured cylinders touching the ground; do not guess off-frame parts. The hood is a thick plate fixed in the raised position, retaining its mounting relation with the car body and its upward space occupation, motionless throughout. The work light set crosswise inside the hood is represented by a horizontal bar, support blocks at both ends, and a narrow, long light box beneath, the light box marked with a stable light-colored matte surface; real emission is not required. The hood panel has no lining layers, ribs, holes, latches, or labels. Each side of the car's nose keeps a coarse headlight cavity with a thick frame, preserving the state of already lacking complete light units; do not add internal mechanisms or hole rows inside the light cavities. The bumper below is a long horizontal block, the lights on both sides are kept only as round discs, and a rectangular air-intake opening with a coarse mounting frame is kept in the middle; no glass or chrome appearance is made. The license plate on the right side of the frame is a thin rectangular plate, and the visible protruding side mirror retains its lateral space occupation only with a short rod and a block.",
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera.",
+      "Maintain the proportions, entity boundaries, connections, containment, support, passage, and occlusion relationships required by the current representation, and avoid unintended interpenetration, self-intersection, penetration, or geometric anomalies that break these relationships. For example, an object entering an entity that should block it, passing through a closed boundary during motion, or sinking into a support surface for no reason are all problems to be identified on this basis. Normal occlusion, passing through holes, container containment, and reasonable overlaps needed to compose the same model are not directly judged as interpenetration. Inspection centers on the spatial relationships the task requires and does not require filling in the full thickness, internal structure, or surface detail of the real object for this purpose."
+    ],
+    "observation_limits": "Check identifiable coarse components and visible mounting or support interfaces only. Do not add headlight internals, brackets, fasteners, plate-frame detail, or hidden geometry. Normal occlusion and projection overlap do not alone establish detachment or penetration. The supported cloth and intentionally disconnected front-right tube keep their separately specified relationships.",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "Grounded drip trays and stationary contents",
+    "dimension": "Geometry, support, and containment",
+    "criterion": "The two low rectangular drip trays in front of the car each have a base plate and thick four-sided walls and rest on the floor. A stationary opaque sheet inside the left tray represents liquid; the right tray retains a darker interior. No added rising, lowering, or flowing motion occurs in the trays or liquid surface.",
+    "time_scope": "0.000–3.750 s: While the drip trays are in frame during the opening and continued approach.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "On the ground in front of the car are two low rectangular drip trays, each represented by a base plate and thick four-sided walls. Inside the left tray, a static opaque sheet represents the liquid surface; the right tray keeps only a darker interior space, and no liquid motion may be added; both trays rest on the ground. The two tool cabinets at the right rear are each separate box blocks, one of which is a wide horizontal cabinet body, with no drawer gaps, handles, or logos. The mechanic's creeper on the right is a long, narrow thin board leaning at an angle, its bottom end touching the ground and kept leaning, with no grooves or small casters. The cardboard box on the floor is represented by an open box body and several coarse lid flaps open in different directions; the plastic bottle beside it is a cylindrical body plus a narrower short neck, and both rest on the ground. At the far left edge of the frame only a small section of a tool cart's frame bar, upright, and low caster post is exposed; do not fill in a complete tool cart. The flat board against the wall is kept as a thin board for placeholder and leaning purposes. A coarse folded piece draped over the left compartment frame at the front of the car serves as a rag, supported by contact with the compartment frame, with no wrinkles or stains."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "Two lift columns and grounded base blocks",
+    "dimension": "Geometry, connections, and support",
+    "criterion": "The two tall lift columns stand separately from the car on its left and right, using posts and base blocks. Their bases touch the ground.",
+    "time_scope": "0.000–1.500 s: Observe the visible portions of the lift columns during the opening view, before the columns leave the frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scene is a repair workshop with a fairly high ceiling. The back wall and left wall are two intersecting wall panels, and the floor is a continuous slab; maintain the space between the wall corner, the floor, and the car's nose. The ceiling is a flat slab with a few long beam boxes, and the ceiling lights extending in depth into the upper part of the frame are narrow, long box blocks; a nearly square window opening with a coarse frame is retained high on the back wall. Remove masonry joints, thin wall pipes, insulation folds, floor stains, seams, and reflections, and do not replace these appearances with small geometric decorations. Two tall lift columns stand on the left and right of the car respectively, expressed with rectangular posts, base blocks, a few diagonal braces, and coarse-bar lift arms spread out near the floor, with bottom supports on the ground; no chain links or fine slots on the column sides."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "Untextured front wheels and ground support",
+    "dimension": "Geometry and support",
+    "criterion": "The following requirements apply in both 0.000–3.750 s and 7.000–8.000 s, while the front wheels are in frame. The visible front wheels are untextured cylinders, preserving coarse tire thickness, outer contours, and ground support.",
+    "time_scope": "0.000–3.750 s: Untextured front-wheel cylinders and ground support while the front wheels are in frame. 7.000–8.000 s: Untextured front-wheel cylinders and ground support while the front wheels are in frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.5,
+          "end": 8.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.75,
+        7.0,
+        8.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "A car is parked facing the camera between the two columns; the body and cabin are made from combinations of coarse boxes and slanted plates respectively, and the front end stays wide and thick. The front wheels visible on both sides are represented by untextured cylinders touching the ground; do not guess off-frame parts. The hood is a thick plate fixed in the raised position, retaining its mounting relation with the car body and its upward space occupation, motionless throughout. The work light set crosswise inside the hood is represented by a horizontal bar, support blocks at both ends, and a narrow, long light box beneath, the light box marked with a stable light-colored matte surface; real emission is not required. The hood panel has no lining layers, ribs, holes, latches, or labels. Each side of the car's nose keeps a coarse headlight cavity with a thick frame, preserving the state of already lacking complete light units; do not add internal mechanisms or hole rows inside the light cavities. The bumper below is a long horizontal block, the lights on both sides are kept only as round discs, and a rectangular air-intake opening with a coarse mounting frame is kept in the middle; no glass or chrome appearance is made. The license plate on the right side of the frame is a thin rectangular plate, and the visible protruding side mirror retains its lateral space occupation only with a short rod and a block."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "Coarse volumes of two tool cabinets",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The two tool cabinets at the right rear are separate box blocks. Their right-rear positions and separate identities remain stable.",
+    "time_scope": "0.000–1.500 s: Observe the tool cabinets while they are visible in the opening full-workstation view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "On the ground in front of the car are two low rectangular drip trays, each represented by a base plate and thick four-sided walls. Inside the left tray, a static opaque sheet represents the liquid surface; the right tray keeps only a darker interior space, and no liquid motion may be added; both trays rest on the ground. The two tool cabinets at the right rear are each separate box blocks, one of which is a wide horizontal cabinet body, with no drawer gaps, handles, or logos. The mechanic's creeper on the right is a long, narrow thin board leaning at an angle, its bottom end touching the ground and kept leaning, with no grooves or small casters. The cardboard box on the floor is represented by an open box body and several coarse lid flaps open in different directions; the plastic bottle beside it is a cylindrical body plus a narrower short neck, and both rest on the ground. At the far left edge of the frame only a small section of a tool cart's frame bar, upright, and low caster post is exposed; do not fill in a complete tool cart. The flat board against the wall is kept as a thin board for placeholder and leaning purposes. A coarse folded piece draped over the left compartment frame at the front of the car serves as a rag, supported by contact with the compartment frame, with no wrinkles or stains."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "Long, narrow creeper placement and floor contact",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The creeper on the right is a long, narrow thin board. It retains its leaning pose, with its bottom end touching the ground.",
+    "time_scope": "0.000–1.500 s: Observe the creeper while it is visible in the opening full-workstation view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 1.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查躺板底端与地面接触及倾靠支撑的可见边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "On the ground in front of the car are two low rectangular drip trays, each represented by a base plate and thick four-sided walls. Inside the left tray, a static opaque sheet represents the liquid surface; the right tray keeps only a darker interior space, and no liquid motion may be added; both trays rest on the ground. The two tool cabinets at the right rear are each separate box blocks, one of which is a wide horizontal cabinet body, with no drawer gaps, handles, or logos. The mechanic's creeper on the right is a long, narrow thin board leaning at an angle, its bottom end touching the ground and kept leaning, with no grooves or small casters. The cardboard box on the floor is represented by an open box body and several coarse lid flaps open in different directions; the plastic bottle beside it is a cylindrical body plus a narrower short neck, and both rest on the ground. At the far left edge of the frame only a small section of a tool cart's frame bar, upright, and low caster post is exposed; do not fill in a complete tool cart. The flat board against the wall is kept as a thin board for placeholder and leaning purposes. A coarse folded piece draped over the left compartment frame at the front of the car serves as a rag, supported by contact with the compartment frame, with no wrinkles or stains."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP56",
+    "title": "Coarse box, floor support, and neighboring post boundary",
+    "dimension": "Geometry and support",
+    "criterion": "In both 0.000–1.500 s and 1.500–3.750 s, while the cardboard box is in frame, the following requirements apply: The cardboard box is a box body with coarse flaps. It rests on the floor and remains stationary. During 1.500–3.750 s, as the camera approaches, the visible box walls and flaps retain their separate external boundary from the neighboring lift column.",
+    "time_scope": "0.000–1.500 s: Opening, while the cardboard box is in frame; 1.500–3.750 s: Approach, while the cardboard box is in frame, including separation from the neighboring lift column.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 1.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查纸箱与地面的可见支撑接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.5,
+          "end": 3.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "比较推进中纸箱壁、翻盖与邻近立柱的可见外轮廓边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5,
+        3.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "On the ground in front of the car are two low rectangular drip trays, each represented by a base plate and thick four-sided walls. Inside the left tray, a static opaque sheet represents the liquid surface; the right tray keeps only a darker interior space, and no liquid motion may be added; both trays rest on the ground. The two tool cabinets at the right rear are each separate box blocks, one of which is a wide horizontal cabinet body, with no drawer gaps, handles, or logos. The mechanic's creeper on the right is a long, narrow thin board leaning at an angle, its bottom end touching the ground and kept leaning, with no grooves or small casters. The cardboard box on the floor is represented by an open box body and several coarse lid flaps open in different directions; the plastic bottle beside it is a cylindrical body plus a narrower short neck, and both rest on the ground. At the far left edge of the frame only a small section of a tool cart's frame bar, upright, and low caster post is exposed; do not fill in a complete tool cart. The flat board against the wall is kept as a thin board for placeholder and leaning purposes. A coarse folded piece draped over the left compartment frame at the front of the car serves as a rag, supported by contact with the compartment frame, with no wrinkles or stains.",
+      "Maintain the proportions, entity boundaries, connections, containment, support, passage, and occlusion relationships required by the current representation, and avoid unintended interpenetration, self-intersection, penetration, or geometric anomalies that break these relationships. For example, an object entering an entity that should block it, passing through a closed boundary during motion, or sinking into a support surface for no reason are all problems to be identified on this basis. Normal occlusion, passing through holes, container containment, and reasonable overlaps needed to compose the same model are not directly judged as interpenetration. Inspection centers on the spatial relationships the task requires and does not require filling in the full thickness, internal structure, or surface detail of the real object for this purpose.",
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera."
+    ],
+    "observation_limits": "Judge only visible coarse box and column contours. Normal occlusion by the post and projection overlap do not alone establish penetration. Do not require a measured gap, folded-corner detail, extra interior, changed placement, or hidden-boundary verification.",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP53"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "Rag placement on the bay frame and folded platform cloth support",
+    "dimension": "Geometry and support",
+    "criterion": "In each of 1.500–3.750 s, 3.750–5.750 s, and 5.750–8.750 s, while the respective cloth piece is in frame, the following requirements apply: The rag on the left engine-bay frame at the car front is a coarse piece positioned on that frame. The platform cloth is also a coarse folded piece, supported by the platform or an underlying item.",
+    "time_scope": "1.500–3.750 s: Approach, while the cloth pieces are in frame; 3.750–5.750 s: Passing over the front edge, while the cloth pieces are in frame; 5.750–8.750 s: Rising overhead passage, while the cloth pieces are in frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.5,
+          "end": 5.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查前左发动机舱框架上粗折叠布与框架的可见支撑接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.75,
+          "end": 8.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查平台粗折叠布与平台或下方物件的可见支撑接触边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        3.75,
+        5.75,
+        8.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "On the ground in front of the car are two low rectangular drip trays, each represented by a base plate and thick four-sided walls. Inside the left tray, a static opaque sheet represents the liquid surface; the right tray keeps only a darker interior space, and no liquid motion may be added; both trays rest on the ground. The two tool cabinets at the right rear are each separate box blocks, one of which is a wide horizontal cabinet body, with no drawer gaps, handles, or logos. The mechanic's creeper on the right is a long, narrow thin board leaning at an angle, its bottom end touching the ground and kept leaning, with no grooves or small casters. The cardboard box on the floor is represented by an open box body and several coarse lid flaps open in different directions; the plastic bottle beside it is a cylindrical body plus a narrower short neck, and both rest on the ground. At the far left edge of the frame only a small section of a tool cart's frame bar, upright, and low caster post is exposed; do not fill in a complete tool cart. The flat board against the wall is kept as a thin board for placeholder and leaning purposes. A coarse folded piece draped over the left compartment frame at the front of the car serves as a rag, supported by contact with the compartment frame, with no wrinkles or stains.",
+      "The windshield is an inclined matte panel keeping its position and composition; reflections of the ceiling lights, insulation layer, and beams in the window are not duplicated as extra solids, nor is a mirror effect simulated; remove hanging decorations and paper text. The wiper at the lower edge of the glass is a horizontal bar, and the platform below is a thin tabletop. The removed parts on the platform are divided into left and right groups, each using a few coarse long bars and end blocks to keep horizontal placement, diagonal placement, and mutual overlapping; do not make handwritten numbers, round-hole mounting lugs, plug details, or wear, and do not guess model numbers or total part counts from them. The metal long rod beside them is a rod body, the cloth piece a coarse folded piece, and a row of small parts low combined blocks as placeholders, all supported by the platform or by items beneath, with no disassembly or assembly action."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "Matte windshield-position panel",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "In both 3.750–8.750 s and 10.000–12.375 s, while the windshield area is in frame, the following requirements apply: A matte panel preserves the windshield position, without mirror reflections of the environment.",
+    "time_scope": "3.750–8.750 s: Engine-front and rising overhead views, while the windshield area is in frame; 10.000–12.375 s: Late lowering and final pullback, while the windshield area is in frame. The required features must be discernible within the selected observation windows; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.5,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        8.75,
+        10.0,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The windshield is an inclined matte panel keeping its position and composition; reflections of the ceiling lights, insulation layer, and beams in the window are not duplicated as extra solids, nor is a mirror effect simulated; remove hanging decorations and paper text. The wiper at the lower edge of the glass is a horizontal bar, and the platform below is a thin tabletop. The removed parts on the platform are divided into left and right groups, each using a few coarse long bars and end blocks to keep horizontal placement, diagonal placement, and mutual overlapping; do not make handwritten numbers, round-hole mounting lugs, plug details, or wear, and do not guess model numbers or total part counts from them. The metal long rod beside them is a rod body, the cloth piece a coarse folded piece, and a row of small parts low combined blocks as placeholders, all supported by the platform or by items beneath, with no disassembly or assembly action."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Overlapping support of two groups of coarse platform parts",
+    "dimension": "Geometry, overlap, and support",
+    "criterion": "During 3.750–8.750 s, while the platform parts are in frame, the removed parts on the platform form left and right groups. Each uses a few coarse long bars and end blocks to preserve horizontal placement, diagonal placement, and mutual overlap. The parts are supported by the platform or by items beneath; all positions remain fixed.",
+    "time_scope": "3.750–8.750 s: While the platform parts are in frame. The required features must be discernible within the selected observation windows; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        8.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The windshield is an inclined matte panel keeping its position and composition; reflections of the ceiling lights, insulation layer, and beams in the window are not duplicated as extra solids, nor is a mirror effect simulated; remove hanging decorations and paper text. The wiper at the lower edge of the glass is a horizontal bar, and the platform below is a thin tabletop. The removed parts on the platform are divided into left and right groups, each using a few coarse long bars and end blocks to keep horizontal placement, diagonal placement, and mutual overlapping; do not make handwritten numbers, round-hole mounting lugs, plug details, or wear, and do not guess model numbers or total part counts from them. The metal long rod beside them is a rod body, the cloth piece a coarse folded piece, and a row of small parts low combined blocks as placeholders, all supported by the platform or by items beneath, with no disassembly or assembly action."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "Coarse sloped shoulders and fixed engine placement",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "In both 3.750–8.750 s and 10.750–12.375 s, while the relevant objects are in frame, the following requirements apply: The engine has two upper sloped shoulder blocks extending rearward and remains fixed inside the car.",
+    "time_scope": "3.750–8.750 s: Engine-front and rising overhead views, while the relevant objects are in frame; 10.750–12.375 s: Final pullback, while the relevant objects are in frame. The required features must be discernible within the selected observation windows; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        8.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The engine front cover has been removed; do not restore a closed front panel covering the discs and chain belts. The engine body is composed of two sloped shoulder blocks at the top and a narrower coarse block below, wider at the top and narrower at the bottom overall, fixed inside the car. The front mating edge is represented by a few thick strips along the coarse outer contour, and an open coarse slot cavity is kept at the bottom; remove fine casting ribs, fine mount shapes, bolt lugs, continuous rows of holes, notches, and surface machining marks, and do not follow the real engine contour point by point.",
+      "The two sloped shoulders of the engine body extend rearward into left and right coarse long platforms; each row keeps three rectangular openings arranged in depth, six in total, with actual depth inside the openings, not merely dark paint on a solid surface. The thick edges at the front ends of the two rows use coarse folded plates to form a valley opening wider at the top and narrower at the bottom, keeping its occlusion relationship with the discs in front, without wavy edges, fine fillets, or rim remnants. The short cylinders, plugs, and one plug core in the center seam keep only their relative positions using a few cylinders and blocks, without plug-in details or fine lines spanning the opening. The shafts and shaft mounts arranged in depth on the outer sides are combined into coarse long bars, blocks, and a few short posts, keeping the visible repeating rhythm and the area hidden by coarse tubes, without guessing unspecified totals or internal mechanisms. The rearmost transverse tube is a horizontal cylinder, and the forward-facing circular opening in its middle is a short hollow cylinder; the vertical line above it is one fixed thin rod ending in a small block, with no wrapped-cloth texture or small fittings."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "Coarse mating edge and open bottom slot",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "In both 3.750–5.750 s and 10.750–12.375 s, while the relevant objects are in frame, the following requirements apply: A few thick strips along the coarse front contour form the engine mating edge. A genuinely open coarse slot cavity remains at the bottom.",
+    "time_scope": "3.750–5.750 s: Engine-front view, while the relevant objects are in frame; 10.750–12.375 s: Final pullback, while the relevant objects are in frame. The required features must be discernible within the selected observation windows; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        5.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The engine front cover has been removed; do not restore a closed front panel covering the discs and chain belts. The engine body is composed of two sloped shoulder blocks at the top and a narrower coarse block below, wider at the top and narrower at the bottom overall, fixed inside the car. The front mating edge is represented by a few thick strips along the coarse outer contour, and an open coarse slot cavity is kept at the bottom; remove fine casting ribs, fine mount shapes, bolt lugs, continuous rows of holes, notches, and surface machining marks, and do not follow the real engine contour point by point."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "Identity, proportions, and layout of four thick discs",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The following requirements apply in both 3.750–5.750 s and 10.750–12.375 s: Each of the four discs is a single thick cylinder facing the camera. Two large discs occupy the upper inner positions and two small discs the lower outer positions; the large-disc diameter is about 1.5 times the small-disc diameter. Coarse thickness and rims are recognizable.",
+    "time_scope": "3.750–5.750 s: Engine-front approach: disc identity and layout; 10.750–12.375 s: Final front close-up: disc identity and layout. While the relevant objects are in frame. The required features must be discernible within the selected observation windows; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        5.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "On the front of the engine body are four discs, all facing the camera: the upper inner pair is larger and the lower outer pair is smaller, with the large discs about one and a half times the diameter of the small ones. Each is represented by a thick cylinder expressing position, orientation, and rim, with no teeth, central collars, hole arrays, engraved lines, small colored marks, or machining texture added. The chains are represented by smooth narrow bands with visible width and thickness, without modeling individual link plates and pins link by link; they run in contact along the outer edges of the discs. The two straighter upper chain runs each descend diagonally from the two large discs toward the central small gear proxy, forming converging lines; the outer chain segments extend along long left and right arcs to near the lowest short shaft. Only these exposed paths are implemented; connections hidden by the discs or the engine body are not completed as exposed mechanisms."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "Smooth chain bands with visible width and thickness",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The following requirements apply in both 3.750–5.750 s and 8.750–12.375 s: The chains are smooth narrow bands with visible width and thickness. Runs leaving the rims retain their narrow-band volume.",
+    "time_scope": "3.750–5.750 s: Engine-front approach: chain-band form and volume; 8.750–12.375 s: Front lowering and pullback: chain-band form and volume. While the relevant objects are in frame. The required features must be discernible within the selected observation windows; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        5.75,
+        8.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "On the front of the engine body are four discs, all facing the camera: the upper inner pair is larger and the lower outer pair is smaller, with the large discs about one and a half times the diameter of the small ones. Each is represented by a thick cylinder expressing position, orientation, and rim, with no teeth, central collars, hole arrays, engraved lines, small colored marks, or machining texture added. The chains are represented by smooth narrow bands with visible width and thickness, without modeling individual link plates and pins link by link; they run in contact along the outer edges of the discs. The two straighter upper chain runs each descend diagonally from the two large discs toward the central small gear proxy, forming converging lines; the outer chain segments extend along long left and right arcs to near the lowest short shaft. Only these exposed paths are implemented; connections hidden by the discs or the engine body are not completed as exposed mechanisms."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "Converging diagonal chains and outer arc paths",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The following requirements apply in both 3.750–5.750 s and 8.750–12.375 s: The two straighter upper chain runs descend diagonally from the large discs toward the central small gear proxy and converge. The outer left and right runs follow long arcs to near the lowest short shaft. Only the specified exposed paths are shown; hidden connections are not completed as visible geometry.",
+    "time_scope": "3.750–5.750 s: Engine-front approach: exposed diagonal and outer-arc paths; 8.750–12.375 s: Front lowering and pullback: exposed diagonal and outer-arc paths. While the relevant objects are in frame. The required features must be discernible within the selected observation windows; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        5.75,
+        8.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "On the front of the engine body are four discs, all facing the camera: the upper inner pair is larger and the lower outer pair is smaller, with the large discs about one and a half times the diameter of the small ones. Each is represented by a thick cylinder expressing position, orientation, and rim, with no teeth, central collars, hole arrays, engraved lines, small colored marks, or machining texture added. The chains are represented by smooth narrow bands with visible width and thickness, without modeling individual link plates and pins link by link; they run in contact along the outer edges of the discs. The two straighter upper chain runs each descend diagonally from the two large discs toward the central small gear proxy, forming converging lines; the outer chain segments extend along long left and right arcs to near the lowest short shaft. Only these exposed paths are implemented; connections hidden by the discs or the engine body are not completed as exposed mechanisms."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Coarse strips behind chains and curved side guides",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The following requirements apply in both 3.750–5.750 s and 8.750–12.375 s: Fixed coarse strips sit behind the inner diagonal chains. The lower left and right guides are simple curved bars or plates, retaining both long arc paths and their front-to-back layering.",
+    "time_scope": "3.750–5.750 s: Engine-front approach: guide forms, paths, and layering; 8.750–12.375 s: Front lowering and pullback: guide forms, paths, and layering. While the relevant objects are in frame. The required features must be discernible within the selected observation windows; ordinary local occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        5.75,
+        8.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Behind the inner diagonal chain runs, fixed coarse strips serve as placeholders; the long arc guides at the lower left and lower right are each represented by a simple curved bar or curved plate, fitting against the corresponding chain band. Keep the guide paths and layering on both sides, without making recessed grooves, fine edges, screws, or holes; the chain bands and guides do not pass through the discs or float away from the engine body. The central small gear is a short cylinder protruding forward, and the lowest short shaft is also a short cylinder, the two roughly vertically aligned. The open short tube between them, slightly toward the right of the frame, is represented by a coarse hollow cylinder, keeping a visible recessed space. The gear and shaft have no fine teeth, splines, stepped caps, or precision shaft holes. The four discs, chain bands, guides, small gear, short shaft, and tube opening stay fixed throughout."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "Guides fitting the bands and compatible boundaries",
+    "dimension": "Contact and spatial consistency",
+    "criterion": "The following requirements apply in all listed intervals (3.750–5.750 s; 5.750–8.750 s; 8.750–10.750 s; 10.750–12.375 s): The two guides fit against their respective chain bands and retain their specified positions on the engine body. Chain bands and guides respect the disc boundaries, without passing through the discs or floating away from the engine.",
+    "time_scope": "3.750–5.750 s: Engine-front approach: guide fit and disc boundaries; 5.750–8.750 s: Overhead viewpoint: guide fit and disc boundaries; 8.750–10.750 s: Front lowering: guide fit and disc boundaries; 10.750–12.375 s: Final front close-up: guide fit and disc boundaries. While the guides are in frame. The required features must be discernible within these intervals; ordinary local occlusion and cropping are allowed. Absence or indiscernibility throughout these intervals does not waive the requirement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        5.75,
+        8.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Behind the inner diagonal chain runs, fixed coarse strips serve as placeholders; the long arc guides at the lower left and lower right are each represented by a simple curved bar or curved plate, fitting against the corresponding chain band. Keep the guide paths and layering on both sides, without making recessed grooves, fine edges, screws, or holes; the chain bands and guides do not pass through the discs or float away from the engine body. The central small gear is a short cylinder protruding forward, and the lowest short shaft is also a short cylinder, the two roughly vertically aligned. The open short tube between them, slightly toward the right of the frame, is represented by a coarse hollow cylinder, keeping a visible recessed space. The gear and shaft have no fine teeth, splines, stepped caps, or precision shaft holes. The four discs, chain bands, guides, small gear, short shaft, and tube opening stay fixed throughout.",
+      "Behind the inner diagonal chain runs, fixed coarse strips serve as placeholders; the long arc guides at the lower left and lower right are each represented by a simple curved bar or curved plate, fitting against the corresponding chain band. Keep the guide paths and layering on both sides, without making recessed grooves, fine edges, screws, or holes; the chain bands and guides do not pass through the discs or float away from the engine body. The central small gear is a short cylinder protruding forward, and the lowest short shaft is also a short cylinder, the two roughly vertically aligned. The open short tube between them, slightly toward the right of the frame, is represented by a coarse hollow cylinder, keeping a visible recessed space. The gear and shaft have no fine teeth, splines, stepped caps, or precision shaft holes. The four discs, chain bands, guides, small gear, short shaft, and tube opening stay fixed throughout."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "Central gear and slightly right-offset open tube",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The following requirements apply in all listed intervals (8.750–10.750 s; 10.750–12.375 s). The central gear proxy is a short cylinder projecting forward. Slightly to the right in the frame, a coarse hollow short cylinder has a forward-facing, visibly recessed opening.",
+    "time_scope": "8.750–10.750 s: Approaching and lowering toward the central gear and tube opening; 10.750–12.375 s: Pullback close-up of the central gear and tube opening. While the relevant objects are in frame. The required features must be discernible within these intervals; ordinary local occlusion and cropping are allowed. Absence or indiscernibility throughout these intervals does not waive the requirement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Behind the inner diagonal chain runs, fixed coarse strips serve as placeholders; the long arc guides at the lower left and lower right are each represented by a simple curved bar or curved plate, fitting against the corresponding chain band. Keep the guide paths and layering on both sides, without making recessed grooves, fine edges, screws, or holes; the chain bands and guides do not pass through the discs or float away from the engine body. The central small gear is a short cylinder protruding forward, and the lowest short shaft is also a short cylinder, the two roughly vertically aligned. The open short tube between them, slightly toward the right of the frame, is represented by a coarse hollow cylinder, keeping a visible recessed space. The gear and shaft have no fine teeth, splines, stepped caps, or precision shaft holes. The four discs, chain bands, guides, small gear, short shaft, and tube opening stay fixed throughout."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "Two rows of six genuinely deep openings",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "Each coarse long platform on the left and right has three rectangular openings, six in total, arranged correspondingly in depth. Every opening has real recessed depth.",
+    "time_scope": "5.750–8.750 s: While the six openings are in frame. The required features must be discernible within these intervals; ordinary local occlusion and cropping are allowed. Absence or indiscernibility throughout these intervals does not waive the requirement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.75,
+        8.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two sloped shoulders of the engine body extend rearward into left and right coarse long platforms; each row keeps three rectangular openings arranged in depth, six in total, with actual depth inside the openings, not merely dark paint on a solid surface. The thick edges at the front ends of the two rows use coarse folded plates to form a valley opening wider at the top and narrower at the bottom, keeping its occlusion relationship with the discs in front, without wavy edges, fine fillets, or rim remnants. The short cylinders, plugs, and one plug core in the center seam keep only their relative positions using a few cylinders and blocks, without plug-in details or fine lines spanning the opening. The shafts and shaft mounts arranged in depth on the outer sides are combined into coarse long bars, blocks, and a few short posts, keeping the visible repeating rhythm and the area hidden by coarse tubes, without guessing unspecified totals or internal mechanisms. The rearmost transverse tube is a horizontal cylinder, and the forward-facing circular opening in its middle is a short hollow cylinder; the vertical line above it is one fixed thin rod ending in a small block, with no wrapped-cloth texture or small fittings."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "Thick row-front edges and front-disc occlusion",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The following requirements apply in all listed intervals (5.750–8.750 s; 8.750–10.750 s; 10.750–12.375 s). The thick front edges of the two rows preserve the specified occlusion relationship with the discs in front.",
+    "time_scope": "5.750–8.750 s: Overhead view of the thick row-front edges and front-disc occlusion; 8.750–10.750 s: Lowering toward the front discs and thick row-front edges; 10.750–12.375 s: Final close-up of the thick row-front edges and front-disc occlusion. Visible areas from 5.750 s to the final state. The required features must be discernible within these intervals; absence or indiscernibility throughout them does not waive the requirement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.75,
+        8.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two sloped shoulders of the engine body extend rearward into left and right coarse long platforms; each row keeps three rectangular openings arranged in depth, six in total, with actual depth inside the openings, not merely dark paint on a solid surface. The thick edges at the front ends of the two rows use coarse folded plates to form a valley opening wider at the top and narrower at the bottom, keeping its occlusion relationship with the discs in front, without wavy edges, fine fillets, or rim remnants. The short cylinders, plugs, and one plug core in the center seam keep only their relative positions using a few cylinders and blocks, without plug-in details or fine lines spanning the opening. The shafts and shaft mounts arranged in depth on the outer sides are combined into coarse long bars, blocks, and a few short posts, keeping the visible repeating rhythm and the area hidden by coarse tubes, without guessing unspecified totals or internal mechanisms. The rearmost transverse tube is a horizontal cylinder, and the forward-facing circular opening in its middle is a short hollow cylinder; the vertical line above it is one fixed thin rod ending in a small block, with no wrapped-cloth texture or small fittings."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Relative positions of center-seam posts and blocks",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "A few cylinders and blocks represent the short cylinders, plugs, and one plug core in the seam between the two rows, preserving the relative positions of these coarse proxies.",
+    "time_scope": "5.750–8.750 s: While visible in the overhead view. The required features must be discernible within these intervals; ordinary local occlusion and specified cropping are allowed. Absence or indiscernibility throughout these intervals does not waive the requirement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.75,
+        8.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two sloped shoulders of the engine body extend rearward into left and right coarse long platforms; each row keeps three rectangular openings arranged in depth, six in total, with actual depth inside the openings, not merely dark paint on a solid surface. The thick edges at the front ends of the two rows use coarse folded plates to form a valley opening wider at the top and narrower at the bottom, keeping its occlusion relationship with the discs in front, without wavy edges, fine fillets, or rim remnants. The short cylinders, plugs, and one plug core in the center seam keep only their relative positions using a few cylinders and blocks, without plug-in details or fine lines spanning the opening. The shafts and shaft mounts arranged in depth on the outer sides are combined into coarse long bars, blocks, and a few short posts, keeping the visible repeating rhythm and the area hidden by coarse tubes, without guessing unspecified totals or internal mechanisms. The rearmost transverse tube is a horizontal cylinder, and the forward-facing circular opening in its middle is a short hollow cylinder; the vertical line above it is one fixed thin rod ending in a small block, with no wrapped-cloth texture or small fittings."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "Repeating rhythm of coarse outer shaft assemblies",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "Coarse long bars, blocks, and a few short posts form the shafts and mounts along both outer edges. Their visible repeating rhythm extends in depth. No unspecified total part count is imposed.",
+    "time_scope": "5.750–8.750 s: While visible in the overhead view. The required features must be discernible within these intervals; ordinary local occlusion and specified cropping are allowed. Absence or indiscernibility throughout these intervals does not waive the requirement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.75,
+        8.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two sloped shoulders of the engine body extend rearward into left and right coarse long platforms; each row keeps three rectangular openings arranged in depth, six in total, with actual depth inside the openings, not merely dark paint on a solid surface. The thick edges at the front ends of the two rows use coarse folded plates to form a valley opening wider at the top and narrower at the bottom, keeping its occlusion relationship with the discs in front, without wavy edges, fine fillets, or rim remnants. The short cylinders, plugs, and one plug core in the center seam keep only their relative positions using a few cylinders and blocks, without plug-in details or fine lines spanning the opening. The shafts and shaft mounts arranged in depth on the outer sides are combined into coarse long bars, blocks, and a few short posts, keeping the visible repeating rhythm and the area hidden by coarse tubes, without guessing unspecified totals or internal mechanisms. The rearmost transverse tube is a horizontal cylinder, and the forward-facing circular opening in its middle is a short hollow cylinder; the vertical line above it is one fixed thin rod ending in a small block, with no wrapped-cloth texture or small fittings."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "Rear transverse tube opening and fixed hanging rod",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "The following requirements apply in all listed intervals (5.750–8.750 s; 10.750–12.375 s). A short hollow cylinder preserves a forward-facing opening at the center of the rearmost horizontal cylinder. One fixed thin rod hangs above it, with a small block connected at its end.",
+    "time_scope": "5.750–8.750 s: Overhead view of the rear transverse tube and rod-end block; 10.750–12.375 s: Pullback close-up. While the relevant objects are in frame. The required features must be discernible within these intervals; ordinary local occlusion and specified cropping are allowed. Absence or indiscernibility throughout these intervals does not waive the requirement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.75,
+        8.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two sloped shoulders of the engine body extend rearward into left and right coarse long platforms; each row keeps three rectangular openings arranged in depth, six in total, with actual depth inside the openings, not merely dark paint on a solid surface. The thick edges at the front ends of the two rows use coarse folded plates to form a valley opening wider at the top and narrower at the bottom, keeping its occlusion relationship with the discs in front, without wavy edges, fine fillets, or rim remnants. The short cylinders, plugs, and one plug core in the center seam keep only their relative positions using a few cylinders and blocks, without plug-in details or fine lines spanning the opening. The shafts and shaft mounts arranged in depth on the outer sides are combined into coarse long bars, blocks, and a few short posts, keeping the visible repeating rhythm and the area hidden by coarse tubes, without guessing unspecified totals or internal mechanisms. The rearmost transverse tube is a horizontal cylinder, and the forward-facing circular opening in its middle is a short hollow cylinder; the vertical line above it is one fixed thin rod ending in a small block, with no wrapped-cloth texture or small fittings."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP57",
+    "title": "Coarse pipe-bundle continuity and blocking boundaries",
+    "dimension": "Geometry, connections, and spatial consistency",
+    "criterion": "The following requirements apply in all listed intervals (3.750–5.750 s; 5.750–8.750 s; 10.750–12.375 s). The rear thick hose, rigid pipe, and wiring harness are represented separately by coarse curved rods or bands, with thin wires merged into their bundles. A wide curved rigid pipe connects to a short, squat cylindrical canister. The specified crossings and continuous connections hold at the coarse-volume scale. Visible proxy routes preserve their front-to-back layering and respect the closed boundaries of nearby coarse solid parts; their specified joints and free ends remain stable.",
+    "time_scope": "3.750–5.750 s: Visible pipes and wiring during the engine-front approach; 5.750–8.750 s: Visible pipes and wiring in the overhead view; 10.750–12.375 s: Pipe bundles during the final pullback close-up. While the pipes and wiring are in frame. The required features must be discernible within these intervals; ordinary local occlusion and specified cropping are allowed. Absence or indiscernibility throughout these intervals does not waive the requirement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        5.75,
+        8.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Around the engine, keep only the coarse tubes and components that carry front-to-back layering and occlusion. The thick hose, rigid pipe, and wiring harness crossing at the rear are each expressed as coarse curved rods or bands; thin wires are merged into the corresponding bundles, not routed one by one; a wide curved rigid pipe connects to a short, squat cylindrical canister. The rear-wall heat insulation is a fixed matte thin panel, keeping the background area behind the engine, without grid patterns, wrinkles, plugs, or small clips. The right-rear reservoir uses an opaque box plus a cap block, with a disc kept behind it; no transparency effect is required. The disconnected thick tube standing upright at the front right is represented by a thick-walled open cylinder and a coarse curved segment, keeping the opening and the frame-edge occlusion, without raised ribs, dust, or hose clamps. Another cylinder at the lower right and the multiple rings at its end are combined into a simple cylinder, without fine rings or labels.",
+      "The two sloped shoulders of the engine body extend rearward into left and right coarse long platforms; each row keeps three rectangular openings arranged in depth, six in total, with actual depth inside the openings, not merely dark paint on a solid surface. The thick edges at the front ends of the two rows use coarse folded plates to form a valley opening wider at the top and narrower at the bottom, keeping its occlusion relationship with the discs in front, without wavy edges, fine fillets, or rim remnants. The short cylinders, plugs, and one plug core in the center seam keep only their relative positions using a few cylinders and blocks, without plug-in details or fine lines spanning the opening. The shafts and shaft mounts arranged in depth on the outer sides are combined into coarse long bars, blocks, and a few short posts, keeping the visible repeating rhythm and the area hidden by coarse tubes, without guessing unspecified totals or internal mechanisms. The rearmost transverse tube is a horizontal cylinder, and the forward-facing circular opening in its middle is a short hollow cylinder; the vertical line above it is one fixed thin rod ending in a small block, with no wrapped-cloth texture or small fittings.",
+      "Maintain the proportions, entity boundaries, connections, containment, support, passage, and occlusion relationships required by the current representation, and avoid unintended interpenetration, self-intersection, penetration, or geometric anomalies that break these relationships. For example, an object entering an entity that should block it, passing through a closed boundary during motion, or sinking into a support surface for no reason are all problems to be identified on this basis. Normal occlusion, passing through holes, container containment, and reasonable overlaps needed to compose the same model are not directly judged as interpenetration. Inspection centers on the spatial relationships the task requires and does not require filling in the full thickness, internal structure, or surface detail of the real object for this purpose.",
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera."
+    ],
+    "observation_limits": "Judge visible coarse routes, joins, and blocking surfaces only. Thin wires stay merged into bundles; corrugations, clamps, and fine routing are omitted. The fixed hanging rod and the intentionally disconnected upward-open front-right tube retain their specified free ends. Normal occlusion, specified openings, and overlaps forming the same bundle are allowed; do not infer hidden connections or penetration from an unidentified line.",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP52"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "Fixed rear-wall insulation panel",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "Throughout both 3.750–8.750 s and 10.750–12.375 s, all of the following requirements apply: The rear-wall insulation is a fixed matte thin panel, maintaining its background area and position behind the engine.",
+    "time_scope": "3.750–8.750 s: fixed rear-wall insulation panel; 10.750–12.375 s: fixed rear-wall insulation panel. The relevant objects and their required features must be discernible within these windows. Ordinary local occlusion is allowed; absence or indiscernibility throughout these windows does not exempt evaluation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        8.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Around the engine, keep only the coarse tubes and components that carry front-to-back layering and occlusion. The thick hose, rigid pipe, and wiring harness crossing at the rear are each expressed as coarse curved rods or bands; thin wires are merged into the corresponding bundles, not routed one by one; a wide curved rigid pipe connects to a short, squat cylindrical canister. The rear-wall heat insulation is a fixed matte thin panel, keeping the background area behind the engine, without grid patterns, wrinkles, plugs, or small clips. The right-rear reservoir uses an opaque box plus a cap block, with a disc kept behind it; no transparency effect is required. The disconnected thick tube standing upright at the front right is represented by a thick-walled open cylinder and a coarse curved segment, keeping the opening and the frame-edge occlusion, without raised ribs, dust, or hose clamps. Another cylinder at the lower right and the multiple rings at its end are combined into a simple cylinder, without fine rings or labels."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "Open thick front-right tube and curved segment",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "Throughout both 3.750–8.750 s and 10.750–12.375 s, all of the following requirements apply: The disconnected thick tube standing at the front right consists of a thick-walled open cylinder and a coarse curved segment. Its opening faces upward, and it maintains occlusion at the right frame edge.",
+    "time_scope": "3.750–8.750 s: open front-right tube and curved segment; 10.750–12.375 s: open front-right tube and curved segment. The relevant objects and their required features must be discernible within these windows. Ordinary local occlusion and frame-edge cropping are allowed; absence or indiscernibility throughout these windows does not exempt evaluation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        8.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Around the engine, keep only the coarse tubes and components that carry front-to-back layering and occlusion. The thick hose, rigid pipe, and wiring harness crossing at the rear are each expressed as coarse curved rods or bands; thin wires are merged into the corresponding bundles, not routed one by one; a wide curved rigid pipe connects to a short, squat cylindrical canister. The rear-wall heat insulation is a fixed matte thin panel, keeping the background area behind the engine, without grid patterns, wrinkles, plugs, or small clips. The right-rear reservoir uses an opaque box plus a cap block, with a disc kept behind it; no transparency effect is required. The disconnected thick tube standing upright at the front right is represented by a thick-walled open cylinder and a coarse curved segment, keeping the opening and the frame-edge occlusion, without raised ribs, dust, or hose clamps. Another cylinder at the lower right and the multiple rings at its end are combined into a simple cylinder, without fine rings or labels."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB24",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP58",
+    "title": "Lower-front box, harness, short wire, and blocking boundaries",
+    "dimension": "Geometry and spatial relationships",
+    "criterion": "Throughout both 3.750–5.750 s and 10.750–12.375 s, all of the following requirements apply: A coarse harness rod or band crosses in front of the lower-front flat box, with a short thin rod representing the short wire clamped there. A coarse flat base plate sits below, preserving the relative layering. The short wire proxy has a continuous visible contour and retains its clamped relationship to the harness. The wire and harness preserve their front-to-back layers and separate external boundaries from nearby blocking coarse components through viewpoint changes.",
+    "time_scope": "3.750–5.750 s: lower-front harness, clamped short wire, and base-plate layering; 10.750–12.375 s: lower-front harness, clamped short wire, and base-plate layering. The relevant objects and their required features must be discernible within these windows, including across viewpoint changes. Ordinary local occlusion is allowed; absence or indiscernibility throughout these windows does not exempt evaluation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.75,
+          "end": 5.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Check the briefly visible lower-front box and harness for the retained layering, visible wire contour and clamped relationship, and separate blocking boundaries.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        5.75,
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The grooved pulley at the lower left is represented by a cylinder, with a coarse box-shaped housing behind it, without pulley grooves. The plastic box at the lower front is a flat box, with a coarse wiring-harness rod or band crossing in front of it, plus a short section of thin rod representing the short wire clamped there, with no clips added. The lower base plate is a coarse flat plate, without crisscrossing fine ribs or oil stains. The small round canister at the front right is represented by an open short cylinder and a static sheet inside its mouth, without rim layering or labels. A wrench lies flat on the front crossbeam, expressed as a long strip with thickness and a wide head block, and is supported by contact with the crossbeam.",
+      "Maintain the proportions, entity boundaries, connections, containment, support, passage, and occlusion relationships required by the current representation, and avoid unintended interpenetration, self-intersection, penetration, or geometric anomalies that break these relationships. For example, an object entering an entity that should block it, passing through a closed boundary during motion, or sinking into a support surface for no reason are all problems to be identified on this basis. Normal occlusion, passing through holes, container containment, and reasonable overlaps needed to compose the same model are not directly judged as interpenetration. Inspection centers on the spatial relationships the task requires and does not require filling in the full thickness, internal structure, or surface detail of the real object for this purpose.",
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera."
+    ],
+    "observation_limits": "Check visible coarse wire, harness, and solid-component contours and the specified clamped relationship. Do not add clips, corrugations, stamped ribs, an unspecified wire terminal, a weld, or a connector; the source red-wire color is not a requirement. Normal harness containment, free ends, specified passages, and occlusion are allowed; overlapping projections alone do not establish hidden penetration.",
+    "rubric_id": "RB24",
+    "source_l3_checkpoint_ids": [
+      "CP51"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "Stable coarse mechanism identities and fixed states",
+    "dimension": "Global state consistency",
+    "criterion": "The four discs, central gear proxy, chain bands, guides, lowest short shaft, and open tube remain fixed. Object identities, counts, and coarse proportions stay consistent.",
+    "time_scope": "3.750–12.375 s: Throughout.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.5,
+          "end": 10.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Check fixed mechanism states and identity, count, and coarse-proportion continuity through the brief camera shake around 10 seconds.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Behind the inner diagonal chain runs, fixed coarse strips serve as placeholders; the long arc guides at the lower left and lower right are each represented by a simple curved bar or curved plate, fitting against the corresponding chain band. Keep the guide paths and layering on both sides, without making recessed grooves, fine edges, screws, or holes; the chain bands and guides do not pass through the discs or float away from the engine body. The central small gear is a short cylinder protruding forward, and the lowest short shaft is also a short cylinder, the two roughly vertically aligned. The open short tube between them, slightly toward the right of the frame, is represented by a coarse hollow cylinder, keeping a visible recessed space. The gear and shaft have no fine teeth, splines, stepped caps, or precision shaft holes. The four discs, chain bands, guides, small gear, short shaft, and tube opening stay fixed throughout.",
+      "The camera initially faces the stationary vehicle head-on, with the front of the car occupying about sixty percent of the frame width, the raised hood in the middle, and the front of the engine still fairly small. The beam boxes above, ceiling, ceiling light boxes, and high windows are visible, and the two lift columns fully flank the vehicle; the two tool cabinets on the right, the leaning creeper, the cardboard box, the bottle, and a large area of floor below are all in frame. The two drip trays sit below the front of the car in the composition, with the tray bottoms and front wheels touching the ground. The camera walks forward with slight walking bob; the front of the car grows larger and the floor area decreases, with all solids keeping their relative positions. The horizontal light inside the hood stays fixed and visible, and matte materials have no sliding reflections."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "Continuous camera path and motion clearance",
+    "dimension": "Camera motion and spatial consistency",
+    "criterion": "Each camera movement is continuous. Actual camera advance changes the framing while preserving close-range perspective. The car and engine do not scale or translate as whole objects. The camera is the only continuous source of motion and produces the framing changes through the visible gap in front of the car without entering solid geometry.",
+    "time_scope": "0.000–5.750 s: Throughout the advance.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera.",
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera.",
+      "Choose the fastest effective method for each check's purpose. First use numerical evaluation to check specifications, camera animation at multiple moments, and contact distances, confirming that the camera animation actually takes effect, that the action slots are bound, and that the vehicle and all mechanical parts have no unintended motion. Silhouette, layout, occlusion, support, contact, and motion may use the viewport, Workbench, or fast EEVEE; auxiliary colors and basic lighting trends may use EEVEE; finally, use the necessary Cycles representative frames from the delivered project to confirm the actual matte materials, Base Color, and readability of forms and openings. Fast previews cannot prove that the formal Cycles appearance has passed. The four discs, the chain band, the six upper openings, the foreground tube mouth, and their occlusion must be viewed at a resolution sufficient to identify the coarse structure, and detail must not be restored because of close-up checks. Verify segment transitions, the slowdown at seven to eight seconds, the shake around ten seconds, and the final state; after consolidated fixes, re-check only affected or still unconfirmed parts, then formally render the full film. Re-rendering the full film for every adjustment is not required, checks yielding no new information are not repeated, and no fixed number of check rounds is set. When the camera approaches the engine bay, verify clipping and real occlusion; the camera enters the visible gap from in front of the car's nose and must not pass through solid geometry. If multiple scenes are used, evaluate within the corresponding scene and view layer."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP37_A"
+    ]
+  },
+  {
+    "id": "CP37_B",
+    "title": "Continuous camera path and motion clearance",
+    "dimension": "Camera motion and spatial consistency",
+    "criterion": "Each camera movement is continuous. Actual camera advance, rise, and pitch changes the framing while preserving close-range perspective, slight walking bob, and roll. The car and engine do not scale or translate as whole objects. The camera is the only continuous source of motion and produces the framing changes through the visible gap in front of the car without entering solid geometry.",
+    "time_scope": "5.750–8.750 s: Throughout the rise and downward pitch.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.75,
+        8.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera.",
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera.",
+      "Choose the fastest effective method for each check's purpose. First use numerical evaluation to check specifications, camera animation at multiple moments, and contact distances, confirming that the camera animation actually takes effect, that the action slots are bound, and that the vehicle and all mechanical parts have no unintended motion. Silhouette, layout, occlusion, support, contact, and motion may use the viewport, Workbench, or fast EEVEE; auxiliary colors and basic lighting trends may use EEVEE; finally, use the necessary Cycles representative frames from the delivered project to confirm the actual matte materials, Base Color, and readability of forms and openings. Fast previews cannot prove that the formal Cycles appearance has passed. The four discs, the chain band, the six upper openings, the foreground tube mouth, and their occlusion must be viewed at a resolution sufficient to identify the coarse structure, and detail must not be restored because of close-up checks. Verify segment transitions, the slowdown at seven to eight seconds, the shake around ten seconds, and the final state; after consolidated fixes, re-check only affected or still unconfirmed parts, then formally render the full film. Re-rendering the full film for every adjustment is not required, checks yielding no new information are not repeated, and no fixed number of check rounds is set. When the camera approaches the engine bay, verify clipping and real occlusion; the camera enters the visible gap from in front of the car's nose and must not pass through solid geometry. If multiple scenes are used, evaluate within the corresponding scene and view layer."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB15",
+    "source_checkpoint_id": "CP37",
+    "source_l3_checkpoint_ids": [
+      "CP37_B"
+    ]
+  },
+  {
+    "id": "CP37_C",
+    "title": "Continuous camera path and motion clearance",
+    "dimension": "Camera motion and spatial consistency",
+    "criterion": "Each camera movement is continuous. Actual camera advance and lowering pitch change the framing while preserving close-range perspective, slight walking bob, and roll. The car and engine do not scale or translate as whole objects. The camera is the only continuous source of motion and produces the framing changes through the visible gap in front of the car without entering solid geometry.",
+    "time_scope": "8.750–10.750 s: Throughout the renewed approach and lowering of the viewing angle.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.25,
+          "end": 11.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.75,
+          "end": 10.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：约10秒短上下颠的相邻状态，用于核对轻微步颠与镜头运动连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.75,
+        10.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera.",
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera.",
+      "Choose the fastest effective method for each check's purpose. First use numerical evaluation to check specifications, camera animation at multiple moments, and contact distances, confirming that the camera animation actually takes effect, that the action slots are bound, and that the vehicle and all mechanical parts have no unintended motion. Silhouette, layout, occlusion, support, contact, and motion may use the viewport, Workbench, or fast EEVEE; auxiliary colors and basic lighting trends may use EEVEE; finally, use the necessary Cycles representative frames from the delivered project to confirm the actual matte materials, Base Color, and readability of forms and openings. Fast previews cannot prove that the formal Cycles appearance has passed. The four discs, the chain band, the six upper openings, the foreground tube mouth, and their occlusion must be viewed at a resolution sufficient to identify the coarse structure, and detail must not be restored because of close-up checks. Verify segment transitions, the slowdown at seven to eight seconds, the shake around ten seconds, and the final state; after consolidated fixes, re-check only affected or still unconfirmed parts, then formally render the full film. Re-rendering the full film for every adjustment is not required, checks yielding no new information are not repeated, and no fixed number of check rounds is set. When the camera approaches the engine bay, verify clipping and real occlusion; the camera enters the visible gap from in front of the car's nose and must not pass through solid geometry. If multiple scenes are used, evaluate within the corresponding scene and view layer."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB15",
+    "source_checkpoint_id": "CP37",
+    "source_l3_checkpoint_ids": [
+      "CP37_C"
+    ]
+  },
+  {
+    "id": "CP37_D",
+    "title": "Continuous camera path and motion clearance",
+    "dimension": "Camera motion and spatial consistency",
+    "criterion": "Each camera movement is continuous. Actual camera retreat changes the framing while preserving close-range perspective, slight walking bob, and roll. The car and engine do not scale or translate as whole objects. The camera is the only continuous source of motion and produces the framing changes through the visible gap in front of the car without entering solid geometry.",
+    "time_scope": "10.750–12.375 s: Throughout the final retreat.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera.",
+      "The frame is a vertical close-range perspective, starting wider so that both the workshop and the vehicle are recognizable; then the camera genuinely moves forward, rises, pitches, and backs off slightly so that the engine bay fills the frame. Zooming or translating the vehicle or engine in place of camera movement is forbidden. Keep slight walking bob, roll, and handheld drift; the coarse close-up structures stay clear throughout, with no photographic blur, sliding highlights, or exposure changes added. There are no people or hands in the frame; all vehicle parts and workshop items keep their existing mounting, leaning, or placement relationships; the only continuous motion comes from the camera.",
+      "Choose the fastest effective method for each check's purpose. First use numerical evaluation to check specifications, camera animation at multiple moments, and contact distances, confirming that the camera animation actually takes effect, that the action slots are bound, and that the vehicle and all mechanical parts have no unintended motion. Silhouette, layout, occlusion, support, contact, and motion may use the viewport, Workbench, or fast EEVEE; auxiliary colors and basic lighting trends may use EEVEE; finally, use the necessary Cycles representative frames from the delivered project to confirm the actual matte materials, Base Color, and readability of forms and openings. Fast previews cannot prove that the formal Cycles appearance has passed. The four discs, the chain band, the six upper openings, the foreground tube mouth, and their occlusion must be viewed at a resolution sufficient to identify the coarse structure, and detail must not be restored because of close-up checks. Verify segment transitions, the slowdown at seven to eight seconds, the shake around ten seconds, and the final state; after consolidated fixes, re-check only affected or still unconfirmed parts, then formally render the full film. Re-rendering the full film for every adjustment is not required, checks yielding no new information are not repeated, and no fixed number of check rounds is set. When the camera approaches the engine bay, verify clipping and real occlusion; the camera enters the visible gap from in front of the car's nose and must not pass through solid geometry. If multiple scenes are used, evaluate within the corresponding scene and view layer."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB15",
+    "source_checkpoint_id": "CP37",
+    "source_l3_checkpoint_ids": [
+      "CP37_D"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Opening coarse workshop composition",
+    "dimension": "Framing and timing",
+    "criterion": "The camera faces the stationary car head-on. The front occupies about sixty percent of the frame width, with the raised hood in the middle and the engine front still small. Beam boxes, ceiling, ceiling-light boxes, and high windows are visible above. Two complete lift columns flank the car; two cabinets, a leaning creeper, a cardboard box, a bottle, and a large floor area are visible on the right and below. Two trays sit below the car front in the composition.",
+    "time_scope": "0.000–1.500 s: Opening workstation composition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera initially faces the stationary vehicle head-on, with the front of the car occupying about sixty percent of the frame width, the raised hood in the middle, and the front of the engine still fairly small. The beam boxes above, ceiling, ceiling light boxes, and high windows are visible, and the two lift columns fully flank the vehicle; the two tool cabinets on the right, the leaning creeper, the cardboard box, the bottle, and a large area of floor below are all in frame. The two drip trays sit below the front of the car in the composition, with the tray bottoms and front wheels touching the ground. The camera walks forward with slight walking bob; the front of the car grows larger and the floor area decreases, with all solids keeping their relative positions. The horizontal light inside the hood stays fixed and visible, and matte materials have no sliding reflections."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "Initial two push-in stages and specified cropping",
+    "dimension": "Framing and timing",
+    "criterion": "During 0.000–1.500 s: The camera advances with slight walking bob; the car front grows larger and the floor area decreases. During 1.500–3.750 s: The continuous push-in follows the original direction, taking the car front from having edge margins to nearly spanning the frame width. The columns gradually exit. The upper hood edge approaches the top and is then cropped; the license-plate sheet and two trays exit below. Throughout both 0.000–1.500 s and 1.500–3.750 s: Slight roll and vertical fluctuations continue, without objects physically rising or lowering.",
+    "time_scope": "0.000–1.500 s: Initial push-in; 1.500–3.750 s: Continued push-in and progressive cropping, following the initial push-in.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.5,
+          "end": 3.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：机盖上沿裁切及车牌薄片、两只托盘出画的短时边界变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5,
+        3.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera initially faces the stationary vehicle head-on, with the front of the car occupying about sixty percent of the frame width, the raised hood in the middle, and the front of the engine still fairly small. The beam boxes above, ceiling, ceiling light boxes, and high windows are visible, and the two lift columns fully flank the vehicle; the two tool cabinets on the right, the leaning creeper, the cardboard box, the bottle, and a large area of floor below are all in frame. The two drip trays sit below the front of the car in the composition, with the tray bottoms and front wheels touching the ground. The camera walks forward with slight walking bob; the front of the car grows larger and the floor area decreases, with all solids keeping their relative positions. The horizontal light inside the hood stays fixed and visible, and matte materials have no sliding reflections.",
+      "Moving closer along the original direction, the front of the car changes from having some edge margin to nearly spanning the frame width. The two empty headlight cavities, coarse frame, bumper light discs, and thin license plate become easier to recognize; the two columns exit toward the frame edges, and the tool items on the right and the large floor area are gradually cropped out. By about three seconds, the upper edge of the hood approaches the top of the frame and is then cropped out, and the license plate and the two trays also exit toward the lower edge. The hood, wheels, and components do not actually rise or lower. The camera has slight left-right roll and up-down fluctuation, remaining a continuous push-in."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "Enlarging the mechanism past the front edge and first revealing six openings",
+    "dimension": "Framing and timing",
+    "criterion": "The camera approaches the engine bay from outside the front crossbeam. The lower-front flat box and transverse harness rod or band briefly occupy the lower frame, and the disconnected thick front-right tube is revealed. The four discs, diagonal chain bands, engine body, right guide, and lower shaft enlarge into the main close-up subject; the rear-wall panel and windshield platform remain visible. A slight rise begins to reveal the two upper rows of openings over the front discs.",
+    "time_scope": "3.750–5.750 s: Third approach stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.25,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.75,
+          "end": 5.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：下部平盒和横向线束杆或带短暂占据下沿、断开粗管及上部开口初次显露的边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.75,
+        5.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera continues to approach the engine bay from outside the front crossbeam, and the bumper, license plate, and workshop walls exit frame one after another. The lower-front flat box and the horizontal harness rod or band briefly occupy the lower part of the frame, and the open small canister and disconnected thick tube at the front right appear; the horizontal light box inside the hood briefly remains at the top and then also moves up out of frame. The four discs, inner diagonal chain bands, engine blocks, right-side guide plate, and lower short shaft expand from a medium shot into the main close-up subject, while the rear-wall thin panel and windshield platform remain visible. The camera approaches and rises slightly, beginning to see over the front discs to the two rows of openings above. All machine parts are static, and the chain bands keep contact with the original rims and guides."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "Front-component and work-light exits",
+    "dimension": "Framing and timing",
+    "criterion": "Over the continuous approach spanning 2.500–3.750 s and 3.750–5.750 s, as the camera continues to approach, the coarse bumper and license-plate sheet successively leave the frame. During 3.750–5.750 s, the hood work-light box briefly remains above, then exits upward.",
+    "time_scope": "2.500–3.750 s: Preceding extension; 3.750–5.750 s: Third approach stage. The successive frame exits span the preceding extension and third approach stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.0,
+          "end": 6.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.5,
+          "end": 3.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约3秒车牌向下退出画面的短事件，比较退出前后的可见状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.75,
+          "end": 5.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：机盖内工作灯盒短暂保留在上沿后向上出画，核验短暂可见状态与出画先后。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.5,
+        3.75,
+        5.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera continues to approach the engine bay from outside the front crossbeam, and the bumper, license plate, and workshop walls exit frame one after another. The lower-front flat box and the horizontal harness rod or band briefly occupy the lower part of the frame, and the open small canister and disconnected thick tube at the front right appear; the horizontal light box inside the hood briefly remains at the top and then also moves up out of frame. The four discs, inner diagonal chain bands, engine blocks, right-side guide plate, and lower short shaft expand from a medium shot into the main close-up subject, while the rear-wall thin panel and windshield platform remain visible. The camera approaches and rises slightly, beginning to see over the front discs to the two rows of openings above. All machine parts are static, and the chain bands keep contact with the original rims and guides."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "Overhead reveal of six openings and coarse shafts",
+    "dimension": "Framing, reveal, and occlusion",
+    "criterion": "the camera continues slightly forward, rises, and looks down, revealing the two rows in depth. Three deep openings on each side, the center-seam posts and blocks, and the coarse outer shafts and mounts successively appear more complete. The four discs and guides remain in the lower half.",
+    "time_scope": "5.750–8.750 s: Rising overhead-view stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.75,
+        8.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera continues to approach slightly and rise, looking down so that the two rows of structures on top of the engine body are more fully revealed along the depth. The three deep openings in each row, the center-seam short posts and plug blocks, and the outer coarse shafts and shaft mounts successively appear more complete; the four discs and guides remain in the lower half. The rear transverse tube, the block at the end of the vertical line, and the rear-wall thin panel stay fixed. The bottom of the windshield, the horizontal wiper, and the left and right groups of removed parts pass by the upper edge and are then gradually cropped out; exiting frame is not achieved by moving objects. Around seven to eight seconds the push-in slows, keeping a higher overhead close-up with slight handheld drift; there are no cuts and no disassembly or assembly."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Platform reference objects passing the upper edge",
+    "dimension": "Framing, reveal, and occlusion",
+    "criterion": "the bottom of the windshield panel, horizontal-bar wiper, and both groups of coarse removed parts pass the upper frame edge and are gradually cropped. Objects do not move to achieve their exit.",
+    "time_scope": "5.750–8.750 s: Rising overhead-view stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.25,
+          "end": 9.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.75,
+        8.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera continues to approach slightly and rise, looking down so that the two rows of structures on top of the engine body are more fully revealed along the depth. The three deep openings in each row, the center-seam short posts and plug blocks, and the outer coarse shafts and shaft mounts successively appear more complete; the four discs and guides remain in the lower half. The rear transverse tube, the block at the end of the vertical line, and the rear-wall thin panel stay fixed. The bottom of the windshield, the horizontal wiper, and the left and right groups of removed parts pass by the upper edge and are then gradually cropped out; exiting frame is not achieved by moving objects. Around seven to eight seconds the push-in slows, keeping a higher overhead close-up with slight handheld drift; there are no cuts and no disassembly or assembly."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "Slower overhead push-in around seven to eight seconds",
+    "dimension": "Camera motion and timing",
+    "criterion": "the push-in slows, maintaining a higher overhead close-up with slight drift.",
+    "time_scope": "7.000–8.000 s: Around 7–8 s, the overhead push-in enters its slower subphase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.5,
+          "end": 8.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.0,
+        8.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera continues to approach slightly and rise, looking down so that the two rows of structures on top of the engine body are more fully revealed along the depth. The three deep openings in each row, the center-seam short posts and plug blocks, and the outer coarse shafts and shaft mounts successively appear more complete; the four discs and guides remain in the lower half. The rear transverse tube, the block at the end of the vertical line, and the rear-wall thin panel stay fixed. The bottom of the windshield, the horizontal wiper, and the left and right groups of removed parts pass by the upper edge and are then gradually cropped out; exiting frame is not achieved by moving objects. Around seven to eight seconds the push-in slows, keeping a higher overhead close-up with slight handheld drift; there are no cuts and no disassembly or assembly."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Occlusion of all six openings as the viewpoint lowers",
+    "dimension": "Framing, reveal, and occlusion",
+    "criterion": "The camera probes closer and slowly lowers its line of sight, bringing the two large discs closer to face-on. The discs and coarse thick front edges gradually occlude the six upper openings, reducing the visible area of rear shaft mounts.",
+    "time_scope": "8.750–10.750 s: Continued close approach with a slowly lowering viewpoint.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.25,
+          "end": 11.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.75,
+        10.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "From the overhead state, the camera probes further toward the front of the engine while slowly lowering its line of sight, so that the two large discs become increasingly close to face-on. The six upper openings are gradually occluded by the discs and the front thick edges, and the visible area of the rear shaft mounts decreases; the two large discs, the central small gear cylinder, chain bands, left and right guides, and the open short tube become the center of the frame. By the end of this segment, the large discs nearly touch the left and right edges and the outer small discs are partially cropped, keeping the disc faces, band widths, and front-to-back gaps readable, without adding teeth, link plates, micro-holes, lettering, or scratches. Around ten seconds, keep one brief up-down shake, then return to steady, clear viewing; the shake is expressed by camera motion, without enabling motion blur. There is no gear rotation, chain conveyance, or new contact."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Closest framing and readable coarse structure",
+    "dimension": "Close-up framing and readability",
+    "criterion": "The two large discs, central short cylinder, chain bands, both guides, and open tube occupy the center. Near the end of 8.750–10.750 s: The large discs nearly touch the left and right frame edges and the outer small discs are partly cropped. Disc faces, band widths, and front-to-back gaps remain readable; in the latter part of 8.750–10.750 s, steady, clear viewing resumes after the shake around ten seconds.",
+    "time_scope": "8.750–10.750 s: Closest-approach stage. Frame-edge proximity and partial cropping apply near the stage end; renewed steadiness applies in the latter part of the stage, after the shake around ten seconds.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.25,
+          "end": 11.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.75,
+          "end": 10.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂摇动结束与稳定清晰近景恢复的前后状态边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.75,
+        10.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "From the overhead state, the camera probes further toward the front of the engine while slowly lowering its line of sight, so that the two large discs become increasingly close to face-on. The six upper openings are gradually occluded by the discs and the front thick edges, and the visible area of the rear shaft mounts decreases; the two large discs, the central small gear cylinder, chain bands, left and right guides, and the open short tube become the center of the frame. By the end of this segment, the large discs nearly touch the left and right edges and the outer small discs are partially cropped, keeping the disc faces, band widths, and front-to-back gaps readable, without adding teeth, link plates, micro-holes, lettering, or scratches. Around ten seconds, keep one brief up-down shake, then return to steady, clear viewing; the shake is expressed by camera motion, without enabling motion blur. There is no gear rotation, chain conveyance, or new contact.",
+      "From the overhead state, the camera probes further toward the front of the engine while slowly lowering its line of sight, so that the two large discs become increasingly close to face-on. The six upper openings are gradually occluded by the discs and the front thick edges, and the visible area of the rear shaft mounts decreases; the two large discs, the central small gear cylinder, chain bands, left and right guides, and the open short tube become the center of the frame. By the end of this segment, the large discs nearly touch the left and right edges and the outer small discs are partially cropped, keeping the disc faces, band widths, and front-to-back gaps readable, without adding teeth, link plates, micro-holes, lettering, or scratches. Around ten seconds, keep one brief up-down shake, then return to steady, clear viewing; the shake is expressed by camera motion, without enabling motion blur. There is no gear rotation, chain conveyance, or new contact."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "Brief vertical shake around ten seconds",
+    "dimension": "Camera motion and timing",
+    "criterion": "One brief up-and-down shake occurs.",
+    "time_scope": "9.750–10.250 s: Brief shake around 10 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.25,
+          "end": 10.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.75,
+          "end": 10.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "一次短暂上下摇动的快速偏移与反向往返。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.75,
+        10.0,
+        10.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "From the overhead state, the camera probes further toward the front of the engine while slowly lowering its line of sight, so that the two large discs become increasingly close to face-on. The six upper openings are gradually occluded by the discs and the front thick edges, and the visible area of the rear shaft mounts decreases; the two large discs, the central small gear cylinder, chain bands, left and right guides, and the open short tube become the center of the frame. By the end of this segment, the large discs nearly touch the left and right edges and the outer small discs are partially cropped, keeping the disc faces, band widths, and front-to-back gaps readable, without adding teeth, link plates, micro-holes, lettering, or scratches. Around ten seconds, keep one brief up-down shake, then return to steady, clear viewing; the shake is expressed by camera motion, without enabling motion blur. There is no gear rotation, chain conveyance, or new contact."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "Final retreat restoring the outer contour",
+    "dimension": "Framing, reveal, and occlusion",
+    "criterion": "The camera retreats slightly, restoring a more complete view of the four discs and engine outer contour. It remains nearly face-on, with only gentle vertical drift and slight roll. The upper openings remain mostly blocked by the front, while the rear-wall panel and coarse pipe bundles become slightly more visible.",
+    "time_scope": "10.750–12.375 s: Final slight-retreat stage; compare contour recovery and increased rear visibility with the preceding closest view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera backs off slightly from its closest state, restoring a more complete view of the four discs and the outer edge of the engine body. The near-face-on orientation is basically maintained, with only gentle up-down drift and slight roll; the upper openings remain mostly blocked by the front end, and the rear-wall thin panel and pipe bundles reappear a little more. The lower open short tube, lowest short shaft, bottom slot cavity, short wire rod, and base plate are simultaneously visible, and the upright thick tube at the front right forms an occlusion at the frame edge. The disc orientations, chain-band paths, and their fixed relationships all remain unchanged, ending directly on this engine close-up; frame 297 reaches this final state."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "Final engine close-up at frame 297",
+    "dimension": "Final-state framing and timing",
+    "criterion": "The open short tube, lowest short shaft, bottom slot cavity, short wire rod, and coarse base plate are visible together. The upright thick front-right tube occludes the frame edge. Disc orientations, chain-band paths, and fixed relationships remain unchanged. The film ends directly on the engine close-up.",
+    "time_scope": "10.750–12.375 s: Final segment and frame 297.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.25,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.25,
+          "end": 12.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查第297帧到达共同可见的终态及镜头直接结束于发动机近景。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.75,
+        12.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera backs off slightly from its closest state, restoring a more complete view of the four discs and the outer edge of the engine body. The near-face-on orientation is basically maintained, with only gentle up-down drift and slight roll; the upper openings remain mostly blocked by the front end, and the rear-wall thin panel and pipe bundles reappear a little more. The lower open short tube, lowest short shaft, bottom slot cavity, short wire rod, and base plate are simultaneously visible, and the upright thick tube at the front right forms an occlusion at the frame edge. The disc orientations, chain-band paths, and their fixed relationships all remain unchanged, ending directly on this engine close-up; frame 297 reaches this final state."
+    ],
+    "observation_limits": "Check only the coarse proxies, spatial relationships, and camera projection explicitly retained at L2; do not require omitted manufacturing details.",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  }
+]

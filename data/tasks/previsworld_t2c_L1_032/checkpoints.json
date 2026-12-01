@@ -1,0 +1,1385 @@
+[
+  {
+    "id": "CP12",
+    "title": "熊猫顶视粗体追包子",
+    "criterion": "顶视中，左侧熊猫实际靠近高处包子。",
+    "time_scope": "0.467–1.700秒：顶视追踪阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.467,
+        1.7
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "熊猫低仰对应近景连续",
+    "criterion": "在1.700–3.800秒、3.800–4.100秒与4.100–5.533秒各列出区间，镜头保持熊猫对应头部区域的低仰近景；夺取（3.800–4.100秒）及反应（4.100–5.533秒）沿同一近景连续。",
+    "time_scope": "1.700–3.800秒: 同一低仰近景中的嘴外靠近；3.800–4.100秒: 同一低仰近景中的右侧夺走；4.100–5.533秒: 同一低仰近景中的熊猫反应。三阶段间近景连续。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.2,
+          "end": 6.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.8,
+          "end": 4.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短时夺取及进入反应阶段的同一低仰近景连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.7,
+        3.8,
+        4.1,
+        5.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "构图",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "小动物从右夺包子再携包子离画",
+    "criterion": "同一低仰近景中，小动物从右迅速跃入，到熊猫嘴旁语义目标，双筷取得同一包子，随后携包子出画。",
+    "time_scope": "3.800–4.100秒：右侧夺走至离画阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.3,
+          "end": 4.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.8,
+          "end": 4.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查迅速跃入、约3.867秒到达嘴旁、约3.933秒双筷取得同一包子的接触边界及右下携包子出画。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.8,
+        4.1
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "路径",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "熊猫粗体近镜遮挡",
+    "criterion": "落桌同镜中，5.833–6.000秒，熊猫整体粗体沿上下路径贴镜掠过，先遮住画面大部再退出；在5.533–6.167秒前后对照范围内，对比5.533–5.833秒与6.000–6.167秒，前后小动物、三空碗和树带与岩壁空间位置连续。",
+    "time_scope": "5.833–6.000秒: 落桌同镜中的近镜掠过阶段；5.533–6.167秒: 前后对照范围；其中5.533–5.833秒: 遮挡前段；6.000–6.167秒: 退出后段。前后小动物、三空碗和树带与岩壁空间位置连续。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.033,
+          "end": 6.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.833,
+          "end": 6.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查整体粗体贴镜掠过、先遮住画面大部再退出的短事件及遮挡、退出边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.533,
+        5.833,
+        6.0,
+        6.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "遮挡",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "小动物脸旁举包子",
+    "criterion": "展示中，小动物双筷将同一枚包子连续移到脸旁语义目标，明确展示并保持；包子随夹持连续移动，不独自闪换位置。",
+    "time_scope": "6.167–7.433秒：涵盖连续移举到脸旁的过程，约7.000秒进入明确展示阶段并保持至7.433秒。允许正常筷子的局部遮挡，但主展示不可全段藏去。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.667,
+          "end": 7.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.167,
+        7.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "熊猫粗体离地连续翻起",
+    "criterion": "宽景中，熊猫整个固定粗体在倒立朝向后离地腾空并连续翻起。",
+    "time_scope": "7.433–8.900秒：宽景中倒立朝向后离地翻起阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.933,
+          "end": 9.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.875,
+          "end": 8.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约8.000秒倒立朝向及随后离地短腾空、连续翻起的整体运动转换，按24fps连续采样。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.433,
+        8.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "熊猫翻起后移向桌边的可见路径",
+    "criterion": "宽景中，熊猫翻起后整体跨步移向石桌边。",
+    "time_scope": "8.308–8.900秒：翻起后向石桌边推进阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.808,
+          "end": 9.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.308,
+          "end": 8.558,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约8.433秒整体落地前后各0.125秒，按24fps核验短腾空至接地的边界及落地到推进的连续顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.308,
+        8.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "石桌边熊猫与小动物左右关系",
+    "criterion": "7.433–8.900秒，背后宽景，小动物在桌上前右、熊猫在桌左地面；10.267–11.133秒，斜俯中熊猫身份在左、小动物在右；11.133–13.300秒，低仰中熊猫身份占位左、小动物右上；13.300–14.933秒，小动物筷参与。",
+    "time_scope": "7.433–8.900秒: 背后宽景；10.267–14.933秒: 斜俯、低仰及立碗斜俯三机位阶段；其中10.267–11.133秒: 斜俯；11.133–13.300秒: 低仰；13.300–14.933秒: 立碗斜俯中的小动物筷参与。前三个机位阶段核对身份与左右占位，第四阶段核对小动物筷参与，均允许原碗或角色遮挡。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.933,
+          "end": 9.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.767,
+          "end": 15.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.433,
+        8.9,
+        10.267,
+        14.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "构图",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "小动物送食物近嘴",
+    "criterion": "近景中，小动物将双筷间同一枚包子送近嘴前语义目标。",
+    "time_scope": "8.900–9.700秒：嘴边挑离近景阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.4,
+          "end": 10.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.9,
+          "end": 9.083333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐送近嘴前初段源帧215及相邻帧，核验短促送近过程。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.9,
+        9.7
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "熊猫双筷接触并挑包子",
+    "criterion": "拦截中，熊猫双筷先接触小动物筷间同枚包子，再挑动其离开夹持；包子从较低位置沿宏观向上路径移动。",
+    "time_scope": "9.075–9.400秒：嘴边拦截中的接触、挑离阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.575,
+          "end": 9.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.075,
+          "end": 9.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验双筷接触同枚包子到挑离夹持的关键接触边界及上挑触发顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.075,
+        9.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "熊猫双筷从左上探前碗",
+    "criterion": "三碗近景中，熊猫双筷从画面左上探向近前正口碗内同枚包子。",
+    "time_scope": "10.075–10.267秒：三碗近景中的探筷阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.575,
+          "end": 10.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.075,
+          "end": 10.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验双筷从画面左上探向前碗内同枚包子的短时动作。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.075,
+        10.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "包子移向前碗右内壁",
+    "criterion": "拉升斜俯镜中，同枚包子移向近前正口碗的画面右侧内壁。",
+    "time_scope": "10.267–11.133秒：连续拉升斜俯交筷阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.767,
+          "end": 11.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.833,
+          "end": 11.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验同枚包子移向近前正口碗画面右侧内壁的短时运动。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.267,
+        11.133
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "碗内低仰口沿与主体前后层次",
+    "criterion": "近口沿在左前形成巨大弧边；两动物身份占位在其后保持可辨前后层次。",
+    "time_scope": "11.133–13.300秒：碗内低仰交筷阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.633,
+          "end": 13.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.133,
+        13.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "构图",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "包子近镜再回碗",
+    "criterion": "同枚包子从前景低处近镜，因透视变大，再沿连续路径返回碗内低处。",
+    "time_scope": "11.133–13.300秒：碗内低仰中的近镜、回碗往返阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.633,
+          "end": 13.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.133,
+        13.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "四根木筷碗内交叉后分开",
+    "criterion": "两动物各两筷共四根探同碗，筷杆交叉后分开，不互穿或贯穿实心碗壁；从真实碗口探入和正常遮挡允许。",
+    "time_scope": "11.133–13.300秒：碗内低仰交筷阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.633,
+          "end": 13.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.133,
+          "end": 13.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验本有限阶段内反复快速交叉、外表面相抵的接触建立及解除，区分相抵、正常遮挡与筷杆或实心碗壁贯穿。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.133,
+        13.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "交互",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "前碗外底转向镜头再转回内壁",
+    "criterion": "约14.400–14.467秒，同一近前碗外底转向镜头；随后在13.300–14.933秒的段末，连续转回显露内壁。",
+    "time_scope": "13.300–14.933秒: 前碗立转的立碗紧景阶段；约14.400–14.467秒: 外底的短显露子段，随后在14.933秒前的段末连续转回显露内壁。比较两次显露的先后及连续转向中的真实面关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.8,
+          "end": 15.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.4,
+          "end": 14.467,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验外底转向镜头时低圈足的短暂显露，衔接同一前碗随后连续转回显露内壁的顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.3,
+        14.467,
+        14.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "碗转",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "扣碗换位中包子被遮挡",
+    "criterion": "17.100–19.667秒：包子由不透明扣碗完全遮住，17.100秒起始允许两扣一翻转过渡，隐藏路线不可见。20.667–21.800秒：包子由不透明扣碗完全遮住，其隐藏路线不可见。两段共同判据：三同样碗外观一致，无标记暴露食物位置。",
+    "time_scope": "17.100–19.667秒: 顶视三碗换位，17.100秒允许两扣一翻转过渡；20.667–21.800秒: 顶视三碗换位。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.6,
+          "end": 22.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.1,
+          "end": 17.358,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "上碗从翻转过渡到倒扣的短事件，以24fps检查同枚包子及隐藏路线的遮挡连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.1,
+        19.667,
+        20.667,
+        21.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "隐藏",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "小动物在右侧推动三碗",
+    "criterion": "小动物在右，筷接触碗缘/圈足并推动相应碗换位，口沿保持桌面支撑。",
+    "time_scope": "17.100–19.667秒：顶视三碗换位，推动阶段与对应接触阶段对照；17.100–约17.233秒为上碗翻转过渡，桌面支撑对应翻转后的推动阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.6,
+          "end": 20.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.1,
+          "end": 19.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "有限换位窗内反复出现筷接触碗缘/圈足、对应碗启动与脱离，以24fps检查先触后推及解除的顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.1,
+        19.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "隐藏",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "熊猫伸手准备与秋林后景",
+    "criterion": "镜中，呈现熊猫半身目标构图，粗树遮挡体/树带在后。",
+    "time_scope": "19.667–20.667秒：熊猫准备伸手语义的半身镜头阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.167,
+          "end": 21.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.667,
+        20.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "构图",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "后段正口碗容纳包子",
+    "criterion": "24.733–25.800秒、25.800–27.500秒、27.500–29.200秒各区间均适用：同枚包子位于正口浅碗内弧/口沿附近；24.733–25.800秒阶段允许约25.000秒夹起离碗，并于约25.067–25.133秒落回。",
+    "time_scope": "24.733–25.800秒: 提起回落；25.800–27.500秒: 调握与阻挡；27.500–29.200秒: 最后抵挡。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.233,
+          "end": 29.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.0,
+          "end": 25.183,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps观察同枚包子离碗后的25.067–25.133秒回落及重新进入碗内弧/口沿附近的边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.717,
+          "end": 25.817,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps观察约25.767秒短暂轻弹与回落，检查同枚包子和正口浅碗的位置关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.017,
+          "end": 29.117,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约29.067秒同枚包子仍在该正口浅碗内。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.733,
+        25.8,
+        27.5,
+        29.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "后争",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "熊猫横置双筷与双方双筷分开",
+    "criterion": "25.800–27.500秒低侧争夺中，熊猫横置双筷；27.500–29.200秒低侧争夺中，双方双筷分开。",
+    "time_scope": "25.800–27.500秒: 熊猫横置双筷；27.500–29.200秒: 双方双筷分开。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.3,
+          "end": 29.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.575,
+          "end": 26.825,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约26.700秒熊猫横双筷阻挡小动物爪/筷目标时四杆的实际位置关系；爪部仅作语义。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.575,
+          "end": 29.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约28.700秒双方水平双筷实际碰挡，并覆盖随后分开至最后抵挡阶段末端的分离边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.8,
+        27.5,
+        29.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "后争",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "四根木筷辅助色稳定",
+    "criterion": "8.900–15.533秒、17.100–19.667秒、20.667–23.967秒、24.733–29.200秒各区间均适用：两动物各一双独立木筷共四根，固定归属且简单哑光辅助色稳定；单人近景和规定遮挡可令另一对暂在画外，不新增或删除筷实体。",
+    "time_scope": "8.900–15.533秒: 连续争夺/操碗；17.100–19.667秒: 连续操碗；20.667–23.967秒: 连续争夺/操碗；24.733–29.200秒: 连续争夺。规定连续争夺/操碗阶段的段内及跨段对照；正常遮挡及单人近景画外允许。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.4,
+          "end": 16.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.6,
+          "end": 29.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.9,
+        15.533,
+        17.1,
+        19.667,
+        20.667,
+        23.967,
+        24.733,
+        29.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "后争",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "石桌争夺镜头连续拉远升高",
+    "criterion": "同一近碗镜连续快速拉远升高，成为斜俯；两主体、三碗和桌随相机产生相容透视变化，各主体尺度稳定。",
+    "time_scope": "10.267–11.133秒：连续拉升交筷阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.767,
+          "end": 11.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.291667,
+          "end": 10.416667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐源帧247–250，尤其缺失源帧248，核验快速拉远升高连续过渡。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.267,
+        11.133
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "复杂",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "三碗状态对应",
+    "criterion": "各列出区间均适用：同一组共三只外形相同的浅碗保持数量和身份对应。0.467–1.700秒（0.467秒初始），初始顶视为近前一只、后两只正口小三角排列；5.533–15.533秒规定桌景中，近前碗争夺、立转及倒扣前后，两只后碗仍正口。17.100–19.667秒中，顶视入段时两碗已扣、第三碗处于翻转过渡，随后在约17.233–19.667秒及20.667–21.800秒，三碗均倒扣；约17.233–19.667秒及20.667–21.800秒内，换位保持三扣碗对应；21.800–22.300秒，同一近右下扣碗随熊猫双筷挑动显露内壁，短暂离桌斜转，至约22.000秒再转正接回下落包子；20.667–23.967秒及24.733–29.200秒所列窗口中，在该目标碗转正后，另两只持续倒扣，随构图可在后方或边缘显露。",
+    "time_scope": "0.467–1.700秒: 初始三正口小三角排列；5.533–15.533秒: 近前碗争夺、立转及倒扣前后，后两碗正口；17.100–19.667秒: 17.100秒两扣一翻转，随后三扣碗换位；20.667–23.967秒: 三扣碗换位、目标碗挑转接回及转正后争夺；24.733–29.200秒: 目标碗转正后的低侧争夺，另两碗持续倒扣；17.233–19.667秒: 三扣阶段与换位；20.667–21.800秒: 三扣阶段与换位；21.800–22.300秒: 同一近右下碗显露内壁、离桌斜转，至约22.000秒转正接回。规定桌景及遮挡、翻转、换位前后对应；15.533秒前所列窗口中的规定桌景，后两碗正口；目标碗转正后的所列窗口中另两碗持续倒扣。正常遮挡、画外和边缘裁切允许，不补未展示的翻碗路线。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.033,
+          "end": 16.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.6,
+          "end": 29.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.542,
+          "end": 14.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约13.667秒前碗立起至约14.000秒近竖，检查同一前碗立转及后两碗正口对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.942,
+          "end": 15.192,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约15.067秒前碗倒扣建立，检查翻转前后身份及后两碗仍正口。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.1,
+          "end": 17.358,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "顶视入段两扣一翻转，约17.167秒侧立至约17.233秒第三碗倒扣，检查三碗状态对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.8,
+          "end": 22.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "同一近右下碗约21.867秒显露内壁、约21.933秒离桌斜转、约22.000秒转正接回包子，检查短事件和重新入碗接触边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.467,
+        1.7,
+        5.533,
+        15.533,
+        17.1,
+        17.233,
+        19.667,
+        20.667,
+        21.8,
+        22.3,
+        23.967,
+        24.733,
+        29.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "复杂",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "末镜包子画外且未吞食",
+    "criterion": "包子保持画外，本镜未展示其入口或吞食并直接结束。",
+    "time_scope": "29.200–30.000秒：带笑向下的末态镜头。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.7,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.2,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "复杂",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP57",
+    "title": "石桌主窗形体",
+    "criterion": "7.433–8.900秒背后宽景中，石桌形体可辨；0.467–1.700秒、5.533–15.533秒、17.100–19.667秒、20.667–23.967秒、24.733–29.200秒各区间的规定桌景均适用：保持同一形体。",
+    "time_scope": "0.467–1.700秒: 初始顶视规定桌景对照；5.533–15.533秒: 规定桌景及遮挡前后形体对照；17.100–19.667秒: 顶视操碗规定桌景对照；20.667–23.967秒: 顶视争夺规定桌景对照；24.733–29.200秒: 近桌低侧规定桌景对照；7.433–8.900秒: 背后宽景形体主阶段。7.433–8.900秒背后宽景形体主阶段与其余所列窗口中的规定桌景对照。允许动物或碗遮挡、俯视侧边裁切及规定画外；主宽景形体须可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.033,
+          "end": 16.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.6,
+          "end": 29.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.467,
+        1.7,
+        5.533,
+        15.533,
+        17.1,
+        19.667,
+        20.667,
+        23.967,
+        24.733,
+        29.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "环境",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP57"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "同枚包子主展示粗形及身份持续",
+    "criterion": "6.167–7.433秒（约7.000秒为明确展示时点），同枚包子在双筷间移到动物头旁语义目标，底略扁的粗圆凸体及完整实体边界可辨，尺度相容。在6.167–7.433秒、8.900–15.533秒、17.100–19.667秒、20.667–23.967秒、24.733–30.000秒各列出区间均适用：该同一粗形和身份保持；不补隐藏轨迹或入口。",
+    "time_scope": "6.167–7.433秒: 头旁主展示，约7.000秒为明确展示时点；8.900–15.533秒: 可观察轨迹及争夺阶段；17.100–19.667秒: 扣碗隐藏阶段；20.667–23.967秒: 扣碗换位后挑碗接回及碗内争夺；24.733–30.000秒: 低侧争夺及末镜画外身份持续；20.667–21.800秒: 扣碗隐藏阶段；29.200–30.000秒: 末镜画外阶段。6.167–7.433秒头旁主展示与其他规定可观察轨迹及争夺阶段对照。各列出区间同一粗形和身份保持，正常筷和物体遮挡允许，主展示粗形应可辨；不补隐藏轨迹或入口，不要求收口褶、馅料。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.667,
+          "end": 7.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.4,
+          "end": 16.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.6,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.8,
+          "end": 22.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验扣碗显露、短腾空与重新入碗边界处同枚包子的粗形及身份连续，不补被遮住的轨迹。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.067,
+          "end": 25.133,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验短暂落回碗事件前后同枚包子的粗形及身份持续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.167,
+        7.433,
+        8.9,
+        15.533,
+        17.1,
+        19.667,
+        20.667,
+        21.8,
+        23.967,
+        24.733,
+        29.2,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP60",
+    "title": "前碗立转中包子滚低侧支撑",
+    "criterion": "同枚包子随碗转动沿内弧滚向低侧并获得碗面支撑，不无依据悬停。",
+    "time_scope": "13.300–14.933秒：前碗立转全阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.8,
+          "end": 15.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.375,
+          "end": 14.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "外底快速转向镜头时，核验同枚包子沿内弧位于低侧及碗面支撑，保留转折前后相邻源帧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.3,
+        14.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "碗转",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP60"
+    ]
+  }
+]

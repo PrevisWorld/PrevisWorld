@@ -1,0 +1,325 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_006",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP05",
+        "CP09",
+        "CP13",
+        "CP16"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 9.5,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.245,
+            "end": 6.555,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约6.370–6.430秒较小代理体实际离冰起升前后及镜头开始跟随的短边界。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 6.942,
+            "end": 7.192,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约7.067秒站立高度阶段上升前后镜头对较小代理体实际上升的跟随；不检查无几何的腿部、靴子或冰刀裁切。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.675,
+            "end": 8.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约8.800秒从较紧构图拉远的短边界及代理体构图前后变化。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 6.93,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.133,
+            "end": 6.555,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查最后准备阶段至约6.370–6.430秒较小代理体实际离冰前后的低位滑行连续性与适用终点；只看固定代理体位置和行进，不检查膝、冰刀或掌部接触。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 0.0,
+            "end": 1.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.175,
+            "end": 0.425,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约0.300秒两固定代理体由贴近起始间距拉开至初始引导分离间距的短事件，比较建立前后的身体间距；不检查掌部连接或腕部姿态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.3,
+            "end": 2.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.1,
+            "end": 2.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查短暂的遮挡退出及左侧重新显露边界，核对身份、位置路径连续和面向伙伴。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.167,
+            "end": 5.533,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.8,
+          2.3,
+          2.667,
+          5.033,
+          6.0,
+          6.37,
+          6.43,
+          9.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_006_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP10"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.5,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_006_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP25",
+        "CP35",
+        "CP36",
+        "CP46",
+        "CP50"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 6.567,
+            "end": 8.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.067,
+            "end": 7.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查不足半秒的共同承载上升，比较较高伙伴渐进上升与较小伙伴随之继续上行的连续关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.5,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.5,
+            "end": 12.57,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第一圈短暂背向里程碑，保持自身左侧—正面—相反侧—背面的完整朝向顺序。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.5,
+            "end": 13.63,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第二圈短暂相反侧至背面开始的朝向里程碑，仅检查固定身体yaw。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.867,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.367,
+            "end": 14.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "两圈快速连续转向及第二圈完成、减速起始，以24fps检查相邻朝向、正侧背地标不停顿、同向累计转角及首圈与较慢第二圈的节奏比较。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.6,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.1,
+            "end": 15.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验11.100–15.000 s较小伙伴整体朝向的相邻源帧连接，覆盖转向前稳定朝向、两圈累计转向、减速滑出及T=15.000 s边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.87,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.37,
+            "end": 6.767,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查6.370–6.430秒整体离冰起升边界及6.400–6.767秒短促受控升高，相邻帧仅判断较小身体相对较大身体的整体位置与高度连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.067,
+            "end": 7.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查站起阶段带来的短时整体占据位置继续升高，仅比较两身体的宏观高度关系及连续上升。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.275,
+            "end": 11.525,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查11.400秒伙伴握持释放语义边界前后的高位轨迹连续性，不检查手臂或接触几何。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.5,
+            "end": 13.63,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查释放靴的短语义窗口内较小身体仍保持连续高位轨迹，不检查靴、手指或腿部细节。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.85,
+            "end": 14.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查重新握持语义窗口前后的高位连续性，不能出现降落后重新接起的整体位置变化；不检查握持接触几何。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          6.37,
+          7.067,
+          7.5,
+          8.0,
+          11.1,
+          11.367,
+          11.4,
+          13.9,
+          14.1,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_006_TG003"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+[
+ {
+  "id": "CP01",
+  "title": "Cylindrical head silhouette and relative depth",
+  "dimension": "Geometry",
+  "criterion": "Represent the main watch head with one cylindrical primitive retaining its circular disc-like outline and substantial front-to-back thickness smaller than its diameter. A sculpted bulging sidewall is not required.",
+  "time_scope": "Exposed head views, including 1–3 s, 8–12 s, and 15–17 s",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies; do not sculpt shape contours or segmented sloped surfaces, and do not retain local protrusions or recesses, small panels, or trim from the original shape."
+  ],
+  "rubric_id": "RB01",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP07",
+  "title": "Persistent head-to-bracelet proxy attachment",
+  "dimension": "Assembly contact",
+  "criterion": "The merged bracelet ends meet the head proxy at their established attachment locations and maintain those contacts throughout the turn. Individual terminal links and lug pairs are not required.",
+  "time_scope": "All exposed head-to-bracelet connections throughout the display",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Similar objects in stacks, rows, piles, or columns (including rows of columns / light fixtures / steps / roadside buildings, expanses of woodland, and a group of objects moving synchronously) are combined into one overall volume"
+  ],
+  "rubric_id": "RB03",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP09",
+  "title": "Merged bracelet footprint, viewing opening, and width",
+  "dimension": "Geometry",
+  "criterion": "Merge the bracelet links and rows into the minimum coarse rigid boundaries needed to preserve its closed-loop footprint and substantial real wrist-viewing opening. Its aggregate width remains approximately half the head diameter. Exact oval sculpting and individual link structure are not required.",
+  "time_scope": "Overall bracelet silhouette throughout the rotating display",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Similar objects in stacks, rows, piles, or columns (including rows of columns / light fixtures / steps / roadside buildings, expanses of woodland, and a group of objects moving synchronously) are combined into one overall volume",
+   "Any component beyond one main body must specify a concrete time window, event/cinematographic consequences, and why removing it would cause failure; generic claims of identity, support, or camera_anchor do not qualify it for inclusion."
+  ],
+  "rubric_id": "RB05",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP14",
+  "title": "Closed bracelet state without separate clasp detail",
+  "dimension": "Clasp structure and state",
+  "criterion": "The merged bracelet proxy remains in its closed-loop state throughout the display, without an introduced clasp opening or a separate large buckle. Separate clasp hardware, central-row boundaries, and fine closure seams are not required.",
+  "time_scope": "Closed state throughout the rotating display",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "if the reference video shows only a final state, as fixed in the director plan, do not arbitrarily add opening/closing, waving, or new plot developments."
+  ],
+  "rubric_id": "RB06",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP16",
+  "title": "Horizontal wrist opening and upright head front plane",
+  "dimension": "Pose",
+  "criterion": "The plane enclosed by the coarse bracelet boundaries remains approximately horizontal, while the head proxy's front plane remains nearly upright rather than face-up on the support surface.",
+  "time_scope": "Whole-watch orientation throughout the display",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Take the scene content from the reference video `/workspace/reference/reference.mp4`; do not recalculate the frame count, delete frames, change the overall playback speed, or change the action speed through the encoding frame rate."
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP17",
+  "title": "Grounded lower boundaries of the watch proxies",
+  "dimension": "Support contact",
+  "criterion": "The coarse bracelet stands on its lower boundary with its aggregate width extending approximately vertically. The head base and lowest bracelet boundaries maintain support-surface contact without visible floating gaps or penetration beyond their resting contacts.",
+  "time_scope": "Supporting boundaries throughout the turn, especially 1–2 s, 9–10 s, and 15–17 s",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "For every key event, specify: participants and objects → preconditions → reachable positions/support or contact conditions → initiator and sequence → necessary transition → resulting state → hold window."
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP23",
+  "title": "Omitted product lettering",
+  "dimension": "Functional identification",
+  "criterion": "Readable brand names, trademarks, and tiny product lettering are absent from the retained watch proxies. Substitute calendar-identification marks are not required.",
+  "time_scope": "All exposed watch proxies throughout the display",
+  "query_quotes": [
+   "No text, ID, arrows, trajectories, coordinates, grid lines, or debugging UI may appear in the image."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "CP26",
+  "title": "Clockwise sweep of one rigid seconds-indicator block",
+  "dimension": "Mechanism motion",
+  "criterion": "During the front-facing presentation, one rigid seconds-indicator block advances clockwise through the reference's modest arc about the central pivot location, within a plane parallel to the head's front plane. Needle fineness, dial markers, and a separate hub are not required.",
+  "time_scope": "Front-facing presentation, especially 12–16 s",
+  "query_quotes": [
+   "only an item individually picked up, put down, or serving as an event subject receives its own block",
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP27",
+  "title": "Uninterrupted stationary elevated product view",
+  "dimension": "Camera",
+  "criterion": "The presentation remains one uninterrupted product shot. The viewing position and framing stay stationary while the watch turns, with a slightly downward view from above the bracelet loop revealing its interior.",
+  "time_scope": "Opening through closing",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "do not add handheld motion to an originally fixed shot"
+  ],
+  "rubric_id": "RB11",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP28",
+  "title": "Centered complete proxy and reference-scale framing",
+  "dimension": "Composition",
+  "criterion": "The complete retained watch proxy, including the head and merged bracelet, remains approximately centered and fully inside the frame with surrounding margins. It occupies roughly three-fifths to two-thirds of image width and three-fifths to three-quarters of image height, depending on viewing angle. The omitted crown is not required.",
+  "time_scope": "Visible watch throughout the turn",
+  "query_quotes": [
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state.",
+   "do not retain local protrusions or recesses, small panels, or trim from the original shape."
+  ],
+  "rubric_id": "RB11",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP29",
+  "title": "Rear-to-front layering of the head and merged bracelet",
+  "dimension": "Occlusion",
+  "criterion": "In rear views, the near bracelet boundary occludes the lower rear surface of the head while the far bracelet boundary appears behind and above it through the real wrist opening. In front views, the head becomes the foremost central layer with bracelet volumes receding to either side. These changes follow the turning geometry without arbitrary layer swaps.",
+  "time_scope": "Rear views through the front-facing reveal",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP30",
+  "title": "Continuous steady one-directional full-watch turn",
+  "dimension": "Overall motion",
+  "criterion": "The complete watch turns continuously about an approximately vertical axis through the central region of its footprint, covering approximately one revolution at a broadly steady rate. The head proceeds from left through rear, right, and front back toward left, without reversal, abrupt speed changes, teleportation, or pose jumps.",
+  "time_scope": "Whole rotating display",
+  "query_quotes": [
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies.",
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP31",
+  "title": "Coordinated rigid proxies and persistent component identity",
+  "dimension": "Motion coherence",
+  "criterion": "The head and merged bracelet participate in the same overall turn without independent gross articulation. Their proportions, volumes, established attachment relationships, and spacing remain stable. The retained component inventory persists without unexplained replacement, duplication, or disappearance; individual-link joints and omitted hardware are not assessed.",
+  "time_scope": "Whole rotating display",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Similar objects in stacks, rows, piles, or columns (including rows of columns / light fixtures / steps / roadside buildings, expanses of woodland, and a group of objects moving synchronously) are combined into one overall volume"
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP32",
+  "title": "Opening head orientation and rear-center approach timing",
+  "dimension": "Timed view progression",
+  "criterion": "At the beginning of the visible display, the head is left with its front plane strongly foreshortened and the merged bracelet extending right. Around 3–4 seconds, the head's rear surface is rear-left; around 5–6 seconds, it is near the rear center behind the foreground bracelet boundary.",
+  "time_scope": "Beginning of visible display through approximately 6 s",
+  "query_quotes": [
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state.",
+   "Take the scene content from the reference video `/workspace/reference/reference.mp4`; do not recalculate the frame count, delete frames, change the overall playback speed, or change the action speed through the encoding frame rate."
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP33",
+  "title": "Rear-right passage and front-right proxy reveal timing",
+  "dimension": "Timed view progression",
+  "criterion": "Around 7–8 seconds, the head occupies the rear-right portion of the bracelet footprint. Around 9–10 seconds, it is on the right with its front plane strongly foreshortened. Around 11–12 seconds, that plane is exposed in a front-right three-quarter view; detailed dial readability is not required.",
+  "time_scope": "Approximately 7–12 s",
+  "query_quotes": [
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state.",
+   "Take the scene content from the reference video `/workspace/reference/reference.mp4`; do not recalculate the frame count, delete frames, change the overall playback speed, or change the action speed through the encoding frame rate."
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP34",
+  "title": "Frontal head presentation and return-to-left timing",
+  "dimension": "Timed view progression",
+  "criterion": "The head's front plane reaches its most nearly frontal presentation around 13–14 seconds. The head enters a front-left three-quarter view around 15–16 seconds and returns close to its initial left-side orientation by 17 seconds.",
+  "time_scope": "Approximately 13–17 s",
+  "query_quotes": [
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state.",
+   "Take the scene content from the reference video `/workspace/reference/reference.mp4`; do not recalculate the frame count, delete frames, change the overall playback speed, or change the action speed through the encoding frame rate."
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP35",
+  "title": "No discernible watch proxy in the dark opening frame",
+  "dimension": "Brightness event",
+  "criterion": "At time zero, the opening frame is dark enough that the retained watch proxy is not yet discernible.",
+  "time_scope": "0.000 s, opening frame",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP41",
+  "title": "Soft-light readability of coarse volumes across depth",
+  "dimension": "Lighting and readability",
+  "criterion": "Broad soft illumination makes exposed head and bracelet volumes, their lower support boundaries, and their depth layering readable. Exposed main proxies remain readable at both near and far depths rather than being deliberately blurred according to depth. Fine surface details are not assessed.",
+  "time_scope": "Representative exposed front, rear, and oblique proxies during the main display",
+  "query_quotes": [
+   "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layering; do not bake in cinematic color grading, film grain, realistic textures, strong outlines, strong depth of field, or cheap game-style highlights."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP36",
+  "title": "Smooth illumination-based fade-in and sustained proxy display",
+  "dimension": "Brightness timing",
+  "criterion": "The opening fade-in progresses smoothly from the effectively black first frame to clearly visible retained watch proxies within the first second, without intermittent black flashes or abrupt dark-to-bright jumps during the opening interval through 1.339 seconds. The scene remains broadly illuminated during the main turn. Opening and closing brightness transitions affect scene-wide illumination while leaving the retained geometry and assembly state unchanged.",
+  "time_scope": "Opening transition at 0.000–1.339 s, main display at approximately 1–16 s, and transition consistency at both ends",
+  "query_quotes": [
+   "which is the sole source of scene content (entities and counts, layout, routes, events, camera, shot boundaries, and timing), to be fixed in the director plan",
+   "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layering",
+   "Check the first and last frames, both sides of cut points, occlusion changes, close foreground passes, states before/during/after key actions, and decoding of the complete video."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP37",
+  "title": "Smooth closing darkening with a discernible final silhouette",
+  "dimension": "Brightness timing",
+  "criterion": "Overall brightness progressively decreases from 16 to 17 seconds, with smooth closing darkening rather than intermittent black flashes or an abrupt bright-to-black jump, including the closing interval from 16.650 seconds to the end. The last supplied view is dimmer than the preceding view but still contains a discernible watch silhouette.",
+  "time_scope": "16 s through the end of the video, especially 16.650 s through the last frame beginning at 17.000 s",
+  "query_quotes": [
+   "which is the sole source of scene content (entities and counts, layout, routes, events, camera, shot boundaries, and timing), to be fixed in the director plan",
+   "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layering",
+   "the actual whole-frame video duration is 511/30 seconds, and the last frame begins at 17.000 seconds."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP42",
+  "title": "Coherent retained proxy geometry and intact camera boundaries",
+  "dimension": "Visible geometry integrity",
+  "criterion": "Retained watch primitives do not pass through one another beyond intended assembly connections. Their opaque boundaries remain free of camera penetration and near-clipping gaps, and the retained geometry remains free of unintended spikes, stretched strips, mesh explosions, or stray bridges between separated components. In particular, the coarse bracelet boundaries remain intact around the real wrist-viewing opening, without collapsed interior geometry or unintended thin line-like strips inside the loop. Individual links, lugs, and other omitted fine parts are not assessed.",
+  "time_scope": "All exposed watch geometry throughout the display, with particular attention to the bracelet interior at 0.838–10.29 s",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies",
+   "Correct camera values do not replace checking the actual projection; verifying files alone does not constitute spatial compliance."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ }
+]

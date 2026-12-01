@@ -1,0 +1,221 @@
+[
+  {
+    "id": "CP09",
+    "title": "Retained body and workbench matte readability",
+    "criterion": "The retained H01 body and P02 workbench use simple neutral matte materials and basic lighting that make their visible forms readable. This requirement applies in all listed intervals: 0.000–0.750 s; 2.002–2.650 s; 8.942–9.209 s.",
+    "dimension": "Visual presentation",
+    "time_scope": "0.000–0.750 s: Opening close-up; 2.002–2.650 s: Wider work-area view; 8.942–9.209 s: Final-shot workbench view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.502,
+          "end": 3.15,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.442,
+          "end": 9.709,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.75,
+        2.002,
+        2.65,
+        8.942,
+        9.209
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_ref": "frozen_query.md",
+    "query_quotes": [
+      "Necessary functional entities: H01 the sole operator, 1 fixed headless, limbless asymmetric coarse body; P02 the fixed workbench, 1 support coarse body; the ground, 1 plane. The semantic entity P01 is only 1 flexible dough sheet, persisting with the same ID across all three shots; per the zero-geometry boundary for soft objects, P01 has no renderable geometry and must not be replaced with a rigid plate, a thin sheet, a wavy mesh or two dough sheets. The count, controlling hand, path and state of P01 must be preserved in the entity and event records, and its missing key visual evidence must be disclosed.",
+      "Use only neutral matte surfaces, broad soft light, and readable grounding/occlusion layering; do not bake in cinematic grading, film grain, realistic textures, strong outlines, strong depth of field, or cheap game-style highlights. Avoid overexposure that makes blocks disappear and black ceilings that block out the space; where necessary, keep translucent roofs with readable perspective. Final cinematic lighting belongs to the V2V/ art reference; rendering here serves only spatial legibility.",
+      "Visible blocks use only neutral matte, low-saturation stable identity auxiliary colors, and broad soft base lighting. Colors are written into the Base Color of the official Cycles materials, not set only as viewport colors. Keep grounding, front/back occlusion, and required state color changes readable, avoiding overexposure and overly dark areas. Necessary functional transparency only indicates explicit spatial boundaries; do not do skin, clothing/hair, PBR, SSS, reflection/refraction reproduction, volumetric scattering, strong depth of field, motion blur, film grain, photographic light effects, or micro-geometry."
+    ],
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "Opening close composition and two wider resets",
+    "criterion": "During 0.000–0.750 s: The opening view is close; during 1.877–2.127 s, the direct cut resets to the wider upper-body working-area composition of the same H01. During 8.484–8.734 s: The direct cut resets composition with more of P02 tabletop and the intended right-hand working area in view.",
+    "dimension": "Camera and framing",
+    "time_scope": "0.000–0.750 s: Opening close view; 1.877–2.127 s: Framing before and after the first direct cut at 2.002 s to the wider work-area view; 8.484–8.734 s: Framing before and after the second direct cut at 8.609 s to the larger tabletop view. Each cut directly resets composition, with no continuous trajectory across it.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.377,
+          "end": 2.627,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.984,
+          "end": 9.234,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.877,
+          "end": 2.127,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次硬切前后比较：近景直接重置为同一H01的较宽上半身工作区构图，24fps检查切点边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.484,
+          "end": 8.734,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次硬切前后比较：构图直接重置为更多P02台面及预定右手工作区，24fps检查切点边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.75,
+        1.877,
+        2.127,
+        8.484,
+        8.734
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_ref": "frozen_query.md",
+    "query_quotes": [
+      "The camera is outside the workbench, looking slightly down at the tabletop, with the hat top, head and chest, both arms and waist/hips as the main shot size; the lower limbs are occluded or cropped. 0–2.002 seconds is a closer oblique-frontal composition, with the operating area mainly in the right half of the frame; **hard cut at 2.002 seconds** to a wider, more frontal view of the same operator, and after the cut the positions of the hands and P01 are reset directly according to the new segment. **Second hard cut at 8.6086 seconds**; after the cut the tabletop occupies a larger share, and H01 again operates with the right hand behind the counter. The 8.609 in the time title is only the millisecond display of that cut point; the actual cut point is 8.6086 seconds. Neither cut fills in hand or dough-sheet trajectories across the cut point.",
+      "In this section, the cinematography, shots/cut points, framing boundaries, and main spatial relationships are executed directly. Body parts are used to indicate the original framing targets and action semantics, and do not authorize building heads/limbs or altering the fixed body blocks. Preserve all original cropping; do not change the camera to make the proxies easier to demonstrate. When the fixed bodies cannot maintain the original pose's frame coverage/occlusion, record REPRESENTATION_LIMITS and unobservable per window.",
+      "REPRESENTATION_LIMITS: P01 is the main event object of this example but is a soft object, and there is no dough-sheet geometry anywhere in 0–T. The face covering in 0–2.002 s, the table contact and peeling in 8.942–9.209 s, the high toss and hand change in 10.68–11.18 s, and the continuous deformation cannot obtain motion evidence from the L0 video. P01 must not be changed into a rigid disc, and the semantic ID must not be treated as an already-visible prop. H01 has no head or hands, so the original chest/face and hand compositions can serve only as cinematography targets. The actual occlusion and manipulation close-ups may be insufficient; this must be explicitly disclosed, and stronger soft-object/motion references should be recommended. The low off-screen contacts in 4.2–4.4, 7.1–7.4, and 10.2–10.31 s are unknown, and 9.45–9.57 s is only near the table; no second confirmed contact may be added."
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "Camera drift and high-toss follow",
+    "criterion": "Inside each shot (in all listed shot-internal intervals: 0.000–2.002 s; 2.002–3.950 s; 8.609–9.209 s; 10.440–11.710 s), slight lateral and vertical camera drift and roll follow H01’s intended working area. Around the intended high toss (approximately 10.700–11.300 s, within 10.440–11.710 s), the camera follows upward and returns toward catch height.",
+    "dimension": "Camera motion",
+    "time_scope": "0.000–2.002 s: Opening-shot internal camera drift and roll; 2.002–3.950 s: Middle-shot internal camera drift and roll; 8.609–9.209 s: Final-shot internal camera drift and roll; 10.440–11.710 s: High-toss upward-follow and return-to-catch-height observation window; 10.700–11.300 s: Approximately the high-toss upward-follow and return-to-catch-height phase within 10.440–11.710 s. Shot-internal drift and roll apply in all listed intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.45,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.109,
+          "end": 9.709,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.94,
+          "end": 12.21,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.7,
+          "end": 11.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "高抛短阶段的相机向上跟随及回接高度路线以24fps检查；不检查柔性面片飞行或手部接触几何。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.002,
+        3.95,
+        8.609,
+        9.209,
+        10.44,
+        11.71
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_ref": "frozen_query.md",
+    "query_quotes": [
+      "Within each shot there is slight handheld lateral drift, up-and-down shake, and roll, following the hands and P01 to maintain the main composition; at about 10.7–11.3 seconds it follows slightly upward with the high toss and then returns to catching height, but the highest phase of P01 remains above the top of the frame. Do not turn into a full-body wide shot just to show the hidden feet. The low-position actions at 4.2–4.4, 7.1–7.4 and 10.2–10.31 seconds partly cross the lower edge of the original framing; preserve these frame-entry and frame-exit relations.",
+      "In this section, the cinematography, shots/cut points, framing boundaries, and main spatial relationships are executed directly. Body parts are used to indicate the original framing targets and action semantics, and do not authorize building heads/limbs or altering the fixed body blocks. Preserve all original cropping; do not change the camera to make the proxies easier to demonstrate. When the fixed bodies cannot maintain the original pose's frame coverage/occlusion, record REPRESENTATION_LIMITS and unobservable per window.",
+      "REPRESENTATION_LIMITS: P01 is the main event object of this example but is a soft object, and there is no dough-sheet geometry anywhere in 0–T. The face covering in 0–2.002 s, the table contact and peeling in 8.942–9.209 s, the high toss and hand change in 10.68–11.18 s, and the continuous deformation cannot obtain motion evidence from the L0 video. P01 must not be changed into a rigid disc, and the semantic ID must not be treated as an already-visible prop. H01 has no head or hands, so the original chest/face and hand compositions can serve only as cinematography targets. The actual occlusion and manipulation close-ups may be insufficient; this must be explicitly disclosed, and stronger soft-object/motion references should be recommended. The low off-screen contacts in 4.2–4.4, 7.1–7.4, and 10.2–10.31 s are unknown, and 9.45–9.57 s is only near the table; no second confirmed contact may be added."
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP11",
+      "CP61",
+      "CP62"
+    ]
+  }
+]

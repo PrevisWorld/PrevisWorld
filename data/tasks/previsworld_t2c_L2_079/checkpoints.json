@@ -1,0 +1,1786 @@
+[
+  {
+    "id": "CP07",
+    "title": "Connected coarse torso and pelvis proxies",
+    "criterion": "The coarse chest, waist and pelvis/body proxies of the blue and black players in each listed interval (0.083–0.958 s, 2.208–3.792 s, 8.417–9.083 s, and 11.917–12.625 s) retain continuous connected body boundaries; layered shirt/shorts assembly is outside scope.",
+    "time_scope": "0.083–0.958 s: Normal-speed pass preparation and pass; 2.208–3.792 s: Normal-speed descent and baseline gathering; 8.417–9.083 s: Low-replay stride and gather; 11.917–12.625 s: Low-replay final gathering and turn. Throughout the specified court-player movement in the possession and replays; normal occlusion and partial framing are allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.458,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.708,
+          "end": 4.292,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.917,
+          "end": 9.583,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.417,
+          "end": 12.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.083,
+        0.958,
+        2.208,
+        3.792,
+        8.417,
+        9.083,
+        11.917,
+        12.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "bodyjoins",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "Blue passer’s left-side ball lift",
+    "criterion": "Blue 13 has the basketball rise from his own left side.",
+    "time_scope": "0.083–0.583 s: Opening ball-lift phase from Blue13’s left side.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.083,
+          "end": 0.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Blue 13屈膝向内迈步与自身左侧篮球抬升的短时重叠。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.083,
+        0.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "passlift",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "Black players occlude the attacker’s hand–ball action",
+    "criterion": "The black player group occludes part of Blue 12’s hand-block/basketball action according to their actual front-to-back positions; do not infer extra dribbles within the occlusion.",
+    "time_scope": "0.958–1.583 s: Normal-speed drive into the key and foreground occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.458,
+          "end": 2.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.958,
+          "end": 1.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐25/26、28/29、31/32、34/35帧所在全0.958–1.583s前景交叉，核验保留黑组手球遮挡。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.958,
+        1.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "driveocclusion",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "Blue attacker leaves the normal-speed view",
+    "criterion": "During 2.208–3.792 s, Blue 12 continues out of the image.",
+    "time_scope": "2.208–3.792 s: Normal-speed layup descent and continued rightward movement out of the image before the high-replay cut at 3.792 s; 2.208–2.625 s: Normal-speed layup descent within 2.208–3.792 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.708,
+          "end": 4.292,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.208,
+        3.792
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "normalexit",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "Blue attacker’s supported rightward descent after the layup",
+    "criterion": "Blue 12 follows a continuous downward proxy-body path toward screen-right.",
+    "time_scope": "2.208–2.625 s: Normal-speed descent after the layup.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.708,
+          "end": 3.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.208,
+          "end": 2.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "上篮后向画面右侧连续下落的短动作。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.208,
+        2.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "normaldescent",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "Blue attacker’s continuous right-hand basketball carry",
+    "criterion": "During 9.083–10.417 s, Blue 12’s right arm carries the ball screen-left and outside behind his shoulder, then forward toward his head proxy; his own right hand block supports the ball in the right-hand-carry portion, with transfer of support to the left hand allowed during 10.200–10.400 s. Hand-block contact and ball motion remain coherent.",
+    "time_scope": "9.083–10.417 s: Low-replay right-hand carry, allowing support to shift to the left hand during 10.200–10.400 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.583,
+          "end": 10.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.2,
+          "end": 10.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双手块围球会合与支持向左手转换",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.083,
+        10.2,
+        10.4,
+        10.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "supportchain",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "Blue attacker’s ball release from both hand blocks",
+    "criterion": "The basketball leaves both of Blue 12’s hand blocks at 10.625–10.708 s.",
+    "time_scope": "10.417–10.750 s: Low-replay release phase; the ball leaves both hand blocks at 10.625–10.708 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.7,
+          "end": 11.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.2,
+          "end": 10.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右手块向左手块连续转移支持的短交接",
+          "scope_role": ""
+        },
+        {
+          "start": 10.417,
+          "end": 10.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短上舀动作及10.625–10.708秒释放前的手块控制边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.2,
+        10.4,
+        10.417,
+        10.625,
+        10.708,
+        10.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "leftsupport",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "Blue attacker’s left hand separates from the ball in the high replay",
+    "criterion": "Blue 12’s own left hand block separates from the basketball at release.",
+    "time_scope": "6.292–6.958 s: High-replay ball release.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.792,
+          "end": 7.458,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.292,
+          "end": 6.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左手块上舀及横梁遮挡中的释放分离边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.292,
+        6.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "highscoop",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Lower-left rim and approaching support geometry",
+    "criterion": "The orange coarse rim is visible at lower-left; necessary support tubes and coarse connectors approach as the portrait camera follows the rim opening.",
+    "time_scope": "5.542–7.792 s: High-replay rim view while the portrait camera follows the opening.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.042,
+          "end": 8.292,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.542,
+        7.792
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "highwide",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "Fixed advertising crossbar at bottom edge",
+    "criterion": "the fixed dark-blue basket crossbar approaches and occludes the extreme bottom image edge; advertising lettering is omitted.",
+    "time_scope": "4.875–8.417 s: High-replay basket approach and subsequent rim/net close view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.375,
+          "end": 8.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.875,
+        8.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "highbar",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "Blue attacker’s body descends behind the basket crossbar",
+    "criterion": "Blue 12’s body descends behind the fixed dark-blue bottom crossbar. Visible hand-block/ball states on both sides of occlusion connect while the bar retains its world position.",
+    "time_scope": "6.292–6.958 s: Body descends behind the fixed crossbar, with coherent hand/ball states across occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.792,
+          "end": 7.458,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.292,
+          "end": 6.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "部分遮挡中的释放边界及可见手块与球前后态连续性",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.292,
+        6.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "highreleaseoccl",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "Free ball travels toward the hoop",
+    "criterion": "the released single basketball flies alone continuously from slightly lower-right toward the orange rim.",
+    "time_scope": "6.292–6.958 s: High-replay free-ball flight toward the rim.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.792,
+          "end": 7.458,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.292,
+          "end": 6.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "受控球转为独立自由球的释放边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.292,
+        6.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "highflight",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "Main black-uniformed defender’s back faces the high-replay camera",
+    "criterion": "Black 2’s proxy occupies the foreground with its back toward the camera ahead of the incoming Blue 12.",
+    "time_scope": "3.792–4.458 s: High-replay entry, as Blue 12 approaches.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.292,
+          "end": 4.958,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.792,
+        4.458
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "highdefender",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "Extremely tall blue teammate is partly cropped at upper left",
+    "criterion": "the taller/wider Blue 14 proxy is only partially visible at the far upper-left edge.",
+    "time_scope": "3.792–4.458 s: Beginning of the high replay.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.292,
+          "end": 4.958,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.792,
+        4.458
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "highblue14",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Blue attacker’s diagonal pre-takeoff stride in the high replay",
+    "criterion": "Blue 12 moves within the high-replay frame with a long diagonal pre-takeoff stride toward the rim.",
+    "time_scope": "3.792–4.458 s: High-replay long diagonal pre-takeoff stride toward the rim.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.292,
+          "end": 4.958,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.917,
+          "end": 4.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Blue 12约4.042秒从右侧长跨入画的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.792,
+        4.042,
+        4.458
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "highentry",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "Blue attacker gathers the ball and then rises",
+    "criterion": "Blue 12 gathers the waist-front basketball, then rises beside Black 2.",
+    "time_scope": "4.458–4.875 s: Waist-front ball gather, then rise beside Black2.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.958,
+          "end": 5.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.458,
+          "end": 4.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双手块收球及自身左脚块支撑蹬地至离地上升的短动作与接触转换。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.458,
+        4.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "highgather",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "Main black-uniformed defender spreads his hands and jumps",
+    "criterion": "Foreground Black 2 spreads both arm/hand proxies and leaves the floor while Blue 12 gathers and rises.",
+    "time_scope": "4.458–4.875 s: High-replay hand-spread and takeoff phase, concurrent with Blue 12’s gather and rise.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.958,
+          "end": 5.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.458,
+          "end": 4.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双臂/手代理展开及离地的短动作",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.458,
+        4.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "highblackjump",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "Blue attacker’s ball rises from beside his waist",
+    "criterion": "Blue 12’s controlled ball rises from beside his waist proxy upward during the long stride and gather.",
+    "time_scope": "8.417–9.083 s: Low-replay ball rise from beside the waist during stride and gather.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.917,
+          "end": 9.583,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.417,
+          "end": 9.083,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐8.417–9.083s整段前景遮挡边界，检查腰侧起始及截止前上升可见状态。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.417,
+        9.083
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "lowgather",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "Blue attacker’s turn in the same possession and replays",
+    "criterion": "Across the same possession and replays, during each listed interval (1.583–2.625 s, 4.875–6.292 s, and 9.083–10.750 s), Blue 12 rotates.",
+    "time_scope": "1.583–2.625 s;4.875–6.292s;9.083–10.750s: Same possession body turn in normal, high and low replay views; resets are not additional turns.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.083,
+          "end": 3.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.375,
+          "end": 6.792,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.583,
+          "end": 11.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.083,
+          "end": 9.708,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查低回放前向短暂朝镜及继续转身的过渡。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.583,
+        2.625,
+        4.875,
+        6.292,
+        9.083,
+        9.708,
+        10.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "turn",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Blue attacker’s low left arm beside the black-uniformed defender’s right hip",
+    "criterion": "Blue 12’s own left arm proxy stays low near Black 2’s own right waist/pelvis region.",
+    "time_scope": "9.083–9.708 s: Low-replay arm-placement phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.583,
+          "end": 10.208,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.083,
+        9.708
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "lowlefthip",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "Extremely tall blue teammate enters the foreground and occludes the attacker’s lower body",
+    "criterion": "Blue 14 enters the near foreground from screen-right. He occludes Blue 12’s lower proxy body.",
+    "time_scope": "9.083–10.750 s: Blue 14 foreground entry and lower-body occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.583,
+          "end": 11.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.083,
+        10.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "lowblue14",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "Backboard enters the camera’s rising track of the blue attacker",
+    "criterion": "The low camera tracks right and tilts up, retaining Blue 12’s upper proxy body and the entering backboard within the portrait frame.",
+    "time_scope": "9.083–9.708 s: Low-camera tracking phase during the rise and backboard entry.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.583,
+          "end": 10.208,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.083,
+        9.708
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "lowboard",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Basketball leaves the blue attacker’s hands and flies upward",
+    "criterion": "The ball leaves Blue 12’s hand blocks and flies upward; his right hand block has separated.",
+    "time_scope": "10.625–10.708 s: Low-replay upward ball flight and separation from hand blocks.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.125,
+          "end": 11.208,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.625,
+          "end": 10.708,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左手上挑后的离手边界、右手块已分离及向上自由飞行。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 10.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐253/254帧所在10.500–10.625s接触释放前态，核验保留手球分离。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.625,
+        10.708
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "lowrelease",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "Ball reaches screen-left of the target box before approaching the rim",
+    "criterion": "The free basketball first reaches screen-left of the white target rectangle, then curves toward the rim’s left-front region and opening.",
+    "time_scope": "10.750–11.417 s: Low-replay free-flight sequence: the screen-left target-box-side phase, then the approach to the rim’s left-front region and opening.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.25,
+          "end": 11.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.75,
+          "end": 10.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐259/260帧所在10.750–10.875s自由球初始高点/目标框关系。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.75,
+        11.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "lowapex",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "Black-uniformed catcher’s connected arm and cushioned right-hand catch",
+    "criterion": "Black 28 catches the descending ball with his own right hand block, establishes continuous contact/control and cushions ball motion with connected shoulder–elbow–wrist proxies without abnormal reversal.",
+    "time_scope": "11.417–12.083 s: Low-replay catch at about 11.875 s and initial cushioning.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.917,
+          "end": 12.583,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.75,
+          "end": 12.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约11.875秒右手块接触建立及连续早期腕臂缓冲。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.417,
+        11.875,
+        12.083
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "catch",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "Camera follows the black-uniformed catcher downward and crops the rim and net",
+    "criterion": "The low camera continuously follows Black 28 downward and closely as he gathers, progressively cropping the rim and coarse net at the top edge.",
+    "time_scope": "11.917–12.625 s: Final gather, from downward close tracking through progressive top-edge cropping.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.417,
+          "end": 12.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.917,
+        12.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "finalcamera",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Black-uniformed catcher’s arm placement and final ball control",
+    "criterion": "Black 28 keeps his arm proxies outside the torso except normal joint attachments. The ball stays controlled and visible players continue their specified movement.",
+    "time_scope": "11.875–12.625 s: Arm placement after the catch and final ball control while visible players continue their specified movement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.375,
+          "end": 12.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.875,
+          "end": 12.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂头顶持球及左手加入的接触建立，覆盖12.083–12.208秒接触子段与邻帧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.875,
+        12.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "finalgather",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "Basketball film’s three cuts return to the same possession",
+    "criterion": "The portrait film retains four camera segments: two-frame steep-overhead pose (during 0.000–0.583 s), higher-sideline normal speed (during 0.000–0.583 s), high basket-side slow replay (during 3.667–4.458 s) and low courtside slow replay (during 8.292–9.083 s), with direct hard cuts in all three listed intervals. Replays (during 3.667–4.458 s and 8.292–9.083 s) return directly to earlier states of the same possession while the single ball, blue/black identities and fixed basket persist across all three listed intervals.",
+    "time_scope": "0.000–0.583 s: Two-frame overhead pose and entry into the higher-sideline normal-speed view, with the cut at frame 3; 3.667–4.458 s: Transition from the normal-speed view into the high basket-side slow replay, with the cut at frame 92; 8.292–9.083 s: Transition from the high slow replay into the low courtside slow replay, with the cut at frame 203. The four camera segments are assessed in these entry and transition windows. The replay entries return to earlier states of the same possession, with entity correspondence across all three cuts rather than continuous motion across replay resets.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.167,
+          "end": 4.958,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.792,
+          "end": 9.583,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第3帧硬切及两帧俯视姿态",
+          "scope_role": ""
+        },
+        {
+          "start": 3.667,
+          "end": 3.917,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第92帧硬切与高位回放入口对应",
+          "scope_role": ""
+        },
+        {
+          "start": 8.292,
+          "end": 8.542,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第203帧硬切与低位回放入口对应",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.583,
+        3.667,
+        4.458,
+        8.292,
+        9.083
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "cuts",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "Basketball arena’s timed overall brightening and restoration",
+    "criterion": "Existing arena-object auxiliary colors in each of 1.792–2.333 s, 5.292–5.583 s, 9.583–9.875 s and 10.167–10.500 s brighten, then restore. Positions, cuts and permanent blue/black identity colors remain continuous before, during and after each brightening/restoration pair in all four listed intervals.",
+    "time_scope": "1.792–2.333 s: Brightening at frames 47 and 53 is followed by restoration at frames 48 and 54, respectively; 5.292–5.583 s: Frame 131 brightens and frame 132 restores; 9.583–9.875 s: Frame 234 brightens and frame 235 restores; 10.167–10.500 s: Frames 248–249 brighten and frame 250 restores. Continuity spans the states before, during and after each brightening/restoration pair in all four listed intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.292,
+          "end": 2.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.792,
+          "end": 6.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.083,
+          "end": 11.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.792,
+          "end": 2.083,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第47帧增亮与第48帧恢复",
+          "scope_role": ""
+        },
+        {
+          "start": 2.042,
+          "end": 2.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第53帧增亮与第54帧恢复",
+          "scope_role": ""
+        },
+        {
+          "start": 5.292,
+          "end": 5.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第131帧增亮与第132帧恢复",
+          "scope_role": ""
+        },
+        {
+          "start": 9.583,
+          "end": 9.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第234帧增亮与第235帧恢复",
+          "scope_role": ""
+        },
+        {
+          "start": 10.167,
+          "end": 10.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第248–249帧增亮与第250帧恢复",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.792,
+        2.333,
+        5.292,
+        5.583,
+        9.583,
+        9.875,
+        10.167,
+        10.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "bright",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "Black28’s arm integrity during the normal-speed pass",
+    "criterion": "Black 28’s visible arm proxy retains continuous shoulder–elbow–wrist connections. Normal occlusion/cropping alone does not establish a missing arm.",
+    "time_scope": "0.583–0.958s: Visible Black28 shoulder–elbow–wrist connections; normal occlusion does not establish a missing arm.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.083,
+          "end": 1.458,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.583,
+          "end": 0.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Black 28与Blue 13前臂短暂接触或重叠及分离时的手臂连接",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.583,
+        0.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "arm_structure",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP56",
+    "title": "同一篮球粗形与固定尺度",
+    "criterion": "The single basketball retains a spherical form of fixed physical size. It remains the same ball at the same physical scale; changes in apparent size caused by the camera do not change its actual size.",
+    "time_scope": "6.958–7.792 s: Spherical form, single-ball identity and fixed physical size in the high-replay rim close-up. Lettering, pebbling and fine surface detail are not required.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.458,
+          "end": 8.292,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.958,
+        7.792
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "seams",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP56"
+    ]
+  },
+  {
+    "id": "CP51",
+    "title": "Blue14与Blue13独立粗主体及形体对应",
+    "criterion": "Blue14和Blue13的独立粗主体可辨，各自的身体比例与形体对应保持固定，不将透视缩放视为实际体型改变。",
+    "time_scope": "0.083–0.583秒：开场宽机位原同框为两人独立粗主体与固定身体比例的观察阶段；允许原边缘裁切，不新增两人全身比较镜头。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.083,
+        0.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "blue14build",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP51"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "Blue13粗肢分区",
+    "criterion": "Blue13自身左臂与两腿的稳定暗辅助区须可辨，并与未覆身体区和浅色足区区分；保持同一辅助分区，不要求衣袖衣裤层次。",
+    "time_scope": "0.083–0.583秒：开场宽机位为粗肢体暗分区主阶段；该阶段同人原取景保持左右与两腿分区对应，允许原遮挡和裁切。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.083,
+        0.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "blue13guard",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP57",
+    "title": "篮板粗形与透明实板",
+    "criterion": "厚矩形篮板边界、白目标框与封闭但功能透明的板面须可辨，能看见板后结构；篮板保持同一固定装配对应，不能用空洞假板代替透明实板。",
+    "time_scope": "10.750–11.417秒：低回放球与目标框近视为篮板与透明关系主阶段；该阶段保持篮板固定装配对应。允许原边缘裁切，不要求每镜展示全部篮架。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.25,
+          "end": 11.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.75,
+        11.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "assembly",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP57"
+    ]
+  },
+  {
+    "id": "CP58",
+    "title": "真实开放篮圈与固定装配",
+    "criterion": "真实开放橙色篮圈保持独立装配并可辨；同架装配固定，圈口有真实净空。",
+    "time_scope": "6.292–7.792秒：高回放真实开放篮圈的同架装配对应。允许下横梁裁底遮挡及上沿裁篮框。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.792,
+          "end": 8.292,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.292,
+        7.792
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "assembly",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP58"
+    ]
+  },
+  {
+    "id": "CP55",
+    "title": "同球通过内腔与下口",
+    "criterion": "正常2.875–3.000秒与低回放11.458–11.792秒期间，同一球从真实圈口进入并完整通过实际粗网的内腔与下口；不要求高回放在8.417秒切走前额外完成出网或接球。",
+    "time_scope": "2.875–3.000秒：正常速度完整通行阶段；11.458–11.792秒：低回放完整通行阶段。高回放在8.417秒切走，不要求其额外完成出网或接球。三段对应同次进球。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.375,
+          "end": 3.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.458,
+          "end": 8.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.958,
+          "end": 12.292,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.875,
+          "end": 3.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "正常速度同球通过真实网内腔与下口的短事件",
+          "scope_role": ""
+        },
+        {
+          "start": 6.958,
+          "end": 7.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "高回放同球由真实圈口进入粗网内腔的转变及相邻状态，核验入口通行而非穿越网壁。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.292,
+          "end": 8.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "高回放网内下降未完末态与切走边界",
+          "scope_role": ""
+        },
+        {
+          "start": 11.458,
+          "end": 11.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "低回放同球通过真实网内腔与下口的短事件",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.875,
+        3.0,
+        6.958,
+        8.375,
+        8.417,
+        11.458,
+        11.792
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "netstructure",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP55"
+    ]
+  },
+  {
+    "id": "CP54",
+    "title": "同一粗网与网口对应",
+    "criterion": "During the high-camera slow-motion close-up at 6.958–8.417 seconds, the same sparse coarse white net and its opening remain in correspondence as the ball passes through. Dense diamond mesh, fine knots, and strand-by-strand dynamics are not required.",
+    "time_scope": "6.958–8.417 seconds: Maintain correspondence of the same sparse coarse white net and its opening as the ball passes through in the high-camera slow-motion view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.458,
+          "end": 8.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.958,
+        8.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "netstructure",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  }
+]

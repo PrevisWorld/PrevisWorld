@@ -1,0 +1,232 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_009",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP51",
+        "CP52"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 6.0,
+            "end": 8.375,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.083,
+            "end": 7.208,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H05从右缘进入的短事件。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.25,
+            "end": 7.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H06从右缘外逐渐进入及其晚于H05的顺序。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.917,
+            "end": 7.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          5.417,
+          6.5,
+          7.875
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_009_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP53"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 7.583,
+            "end": 10.792,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.125,
+            "end": 10.292,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第二近景末段H06相对H05的短遮挡/显露边界，仅检查固定代理实际可见部分。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          8.083,
+          10.292
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_009_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP54",
+        "CP65"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 12.125,
+            "end": 13.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.875,
+            "end": 13.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps包含311/24秒末帧，检查H06末帧位置及至13秒剩余1/24秒的连续向左退场运动。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.792,
+            "end": 13.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.292,
+            "end": 10.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：约10.375秒首次推进启动前后的固定代理位置衔接；只检查位置/yaw的协调启动。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.583,
+            "end": 10.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：首次交叉语义接地边界对应的向左位置推进与恢复，衔接后续长持拍；不检查鞋或接触几何。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.208,
+            "end": 11.458,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：约11.333秒后绕恢复启动前后的固定代理位置连续性；不检查抬腿或头部动作。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.542,
+            "end": 11.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：后绕语义接地边界对应的位置恢复及进入较慢宽持拍的衔接；不检查脚部接触。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.167,
+            "end": 12.417,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：约12.292秒较慢宽持拍转入第二次向左推进的协调启动与中间位置。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.542,
+            "end": 12.583,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：第二次交叉语义接地边界对应的向左推进和位置恢复；不检查鞋或接触几何。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.625,
+            "end": 12.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：末段后绕语义启动对应的位置衔接，保持继续向左的路线。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.875,
+            "end": 12.917,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：末次语义接地边界对应的位置恢复，确认仍衔接持续向左运动而非结束停住。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.292,
+          10.625,
+          11.125,
+          11.667,
+          12.292,
+          12.625,
+          13.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_009_TG003"
+    }
+  ]
+}

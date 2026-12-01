@@ -1,0 +1,2414 @@
+[
+  {
+    "id": "CP01",
+    "title": "The headless mannequin, the yellow neck column, and the brown fixed arms with elbow bends are recognizable",
+    "criterion": "At the center of the frame is a headless mannequin: a torso wide at the top and narrow at the bottom, a short thick upright yellow neck cylinder with a dark flattened round cap, and one brown fixed arm bent at the elbow on each side of the torso. The upper arms extend downward along the torso sides and the forearms angle inward and downward toward the waist.",
+    "time_scope": "0.000–3.100 s: Recognize the static form in suitable clear views during the opening stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.1
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The mannequin is not a complete person; it has no head or face. Do not add a head, facial features, legs, or extra limbs.",
+      "- The torso is represented by a dark coarse block, wide at the top and narrow at the bottom, with slightly sloped shoulder tops and sides tapering inward toward the waist.",
+      "- The neck at the upper end is represented by a short, thick upright cylinder in a stable yellow matte auxiliary color; a dark flattened round cap is kept at the top.",
+      "- The mannequin's own two rigid arms and the two collaborative robotic arms are different entities. The two fixed arms use a brown matte auxiliary color, each consisting of a thicker upper-arm cylinder, a round elbow joint block, a thinner forearm cylinder, and the necessary hand block. They extend diagonally downward from below the left and right shoulders along the outer sides of the torso, bend at the elbow, and the forearms then angle inward and downward, maintaining a fixed pose with both hands near the waist. They must not be replaced by straight rods without an elbow bend."
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP02",
+    "title": "Each robotic hand preserves a coarse opening-and-closing form",
+    "criterion": "In both 0.000–3.100 s and 18.800–19.875 s: Each robotic hand has a palm block and coarse front finger rods, with the minimum pivots or bends needed for coarse opening (during release in 18.800–19.875 s) and closing (during grasping in 0.000–3.100 s). During 18.800–19.875 s, four coarse front finger rods remain recognizable. The hand preserves this grasp-state form rather than a fixed closed fist block or a two-finger gripper.",
+    "time_scope": "0.000–3.100 s: Static hand structure in clear views and closing during grasping; 18.800–19.875 s: Static hand structure in clear views and opening during release.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.3,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.2,
+          "end": 3.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抓握建立时粗手指杆和侧拇指的闭合形态变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "释放时粗手指杆和侧拇指的短时张开形态变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.1,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The robotic hands are represented by palm blocks and coarse opening/closing parts. To preserve the source action's four long front fingers, side thumb, and the states of closing around a cloth bundle and opening to face downward, each hand uses four coarse front finger rods and one side thumb block, with only the minimum pivots or bends needed to complete the coarse opening and closing. They are grasp-state proxies; do not model a complete, detailed palm-and-finger structure, segment-by-segment mechanical parts, thin rods, fingertip details, or metallic reflections. The whole hand must not be fixed as a closed fist block, nor should the original opening/closing relationship be changed into a two-finger gripper."
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "At the opening there is one scarf, with its two ends on the tabletop",
+    "criterion": "There is one continuous light-colored scarf band. Its two ends are on the left and right sides of the tabletop, with the light-pink and dark auxiliary wide bands attached to the end regions. Its middle crosses the tabletop from behind the mannequin, with a section hidden by the torso.",
+    "time_scope": "0.000–2.200 s: Initial state and tabletop support before grasping.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scarf is represented by a very long, narrow, continuous coarse thin band, its length clearly several times the mannequin's shoulder width. It is not a rope, nor a visual substitute assembled from several independent cloth pieces. Use a few wide thin segments or a coarse curved surface to maintain continuity, and use coarse control points to express sagging arcs, local twisting, gathered ends, and macro folds.",
+      "Initially the two ends are bunched on the left and right sides of the tabletop respectively, and the middle crosses the tabletop from behind the mannequin, with a section hidden by the torso. At grasp points the same band may be folded and gathered into a thicker end bundle, while unfolded parts keep the coarse proportions of a narrow thin band; the wide edges of the ends develop the necessary coarse folds or rolls with grasping, without fine soft wrinkles or detailed thin edges.",
+      "The main body of the scarf uses a light-colored matte. Both ends retain a light-pink auxiliary wide band, a dark auxiliary wide band, and a light-colored region at the very end, to track end identity, flipping, and the final long/short relationship; necessary flipping to the reverse side can be distinguished with a light-pink auxiliary face. Delete repeated flat prints such as black ring buckles and scissor-like crossed lines, and do not make small metal parts or other decorations. The auxiliary color regions always stay attached to the corresponding positions on the same band, moving with its bending.",
+      "At about two seconds, the hands' coarse opening/closing parts have entered the vicinity of the cloth bundles. The tabletop continues to support the scarf, and the middle remains hidden behind the mannequin. The mannequin and its fixed arms do not move; the robotic arms' descent paths must not pass through the mannequin's own brown arm proxies."
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP03",
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "The supporting tabletop and continuous central equipment are recognizable",
+    "criterion": "In both 0.000–2.200 s and 10.500–18.800 s: A light-colored tabletop slab spans the lower frame and supports the scarf during 0.000–2.200 s. Behind the neck is a continuous gray central column extending beyond the top edge, with a gray mounting plate. The robotic arms are mounted on the central equipment. These fixed structures persist.",
+    "time_scope": "0.000–2.200 s: Static structures in clear views and initial tabletop support; 10.500–18.800 s: Static structures in clear views and persistence from the opening window. Fixed structures persist across both intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 19.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.2,
+        10.5,
+        18.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The tabletop is represented by a light-colored flat slab spanning the lower part of the frame, preserving its support height and front-to-back extent. Behind the table is a set of folding screens enclosing toward the left and right, represented by light-colored thick boards and the necessary coarse vertical frames, maintaining the original angled placement of the panels, the gaps between panels, the enclosing layout, and the perspective compression. Delete the fine woven strips, dense small holes, surface wood grain, and decoration; do not replace the screens with a single solid-color wall. The back edge of the tabletop is continuously occluded by the robotic arms, the mannequin, and the scarf. Do not add people, furniture, or decoration in the background.",
+      "The two robotic arms are mounted on central equipment behind the mannequin, extending toward screen left and screen right respectively. They are persistently identified as the left robotic arm and the right robotic arm according to the screen side on which they initially sit; when the left robotic hand crosses to the screen-right side, the identities do not swap.",
+      "Behind the mannequin's neck, keep a continuous vertical column proxy extending from behind the neck to beyond the top of the frame. Use a gray rectangular column or coarse cylinder; at the upper part, keep the rough occupancy of the horizontal equipment block and black attachments, and represent the outward-curving wires with coarse lines. The visible mounting plate behind the neck is represented by a gray thin plate.",
+      "Delete the column's parallel fine grooves, the mounting plate's round holes, bolt dots, labels, and precision equipment structure. Do not guess internal connections occluded by the mannequin, robotic arms, or scarf, but do not interrupt the column that should be continuous, and do not create post-production blur masks. The column, the other robotic arm, and their occlusion must be able to hide the left hand or local cloth segments during the wrap-around phase.",
+      "At about two seconds, the hands' coarse opening/closing parts have entered the vicinity of the cloth bundles. The tabletop continues to support the scarf, and the middle remains hidden behind the mannequin. The mannequin and its fixed arms do not move; the robotic arms' descent paths must not pass through the mannequin's own brown arm proxies."
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP48",
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "Coarse folding-screen panels form a visible enclosure behind the table",
+    "criterion": "Light-colored thick folding-screen panels with coarse vertical frames enclose the space behind the table toward the left and right. Their angled placement, inter-panel gaps, enclosing layout and perspective compression remain recognizable; a single undivided wall does not supply this layout. Fine woven strips, tiny holes, wood grain and decoration are omitted.",
+    "time_scope": "0.000–2.200 s: Recognize the static background structure in suitable clear views during the opening descent stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The tabletop is represented by a light-colored flat slab spanning the lower part of the frame, preserving its support height and front-to-back extent. Behind the table is a set of folding screens enclosing toward the left and right, represented by light-colored thick boards and the necessary coarse vertical frames, maintaining the original angled placement of the panels, the gaps between panels, the enclosing layout, and the perspective compression. Delete the fine woven strips, dense small holes, surface wood grain, and decoration; do not replace the screens with a single solid-color wall. The back edge of the tabletop is continuously occluded by the robotic arms, the mannequin, and the scarf. Do not add people, furniture, or decoration in the background."
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "The opening composition crops the torso and fixed forearm ends at the bottom",
+    "criterion": "the mannequin is centered, the neck is in the upper-middle region, and the bottom border crops the lower torso edge and the lower ends of both fixed forearms.",
+    "time_scope": "0.000–2.200 s: Assess the opening composition during the descent stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scene is located above an indoor lab bench. The entire film has only one fixed shot, looking slightly down at the front of the mannequin. The mannequin is centered, with the neck in the upper-middle part of the frame; the shoulders are fairly wide, and the chest and waist narrow downward. The lower edge of the torso and the lower ends of the mannequin's own two forearms are cropped by the bottom of the frame."
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP51"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "The black hoses stay connected and free hose and wire paths do not penetrate solids",
+    "criterion": "The thick black hoses behind the arms remain connected from the central equipment to their respective robotic arms. The free hose and wire paths do not penetrate the interiors of the arms, column or mannequin; their visible endpoint assembly connections remain connected. Normal occlusion and continuous frame-edge exit or cropping are allowed.",
+    "time_scope": "3.100–8.800 s: Persistence throughout the selected interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.6,
+          "end": 9.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.1,
+        8.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The thicker black hoses and thinner purple-black wires behind the two arms are represented by coarse curved tubes, preserving the connection from the equipment to the robotic arms, their arcs, and the occupancy of their loops, and changing curvature as the joints flex and extend. They remain independent of the scarf at all times and must not be mistaken for extra cloth strips or merged with the scarf. Delete cable-bundle surface texture and small connectors; do not guess invisible internal connections.",
+      "The same entity persists throughout occlusion, leaving the frame, and reappearing. Segment boundaries are only action phases; position, pose, and velocity (when not subject to impact) are continuous, and each segment must not mechanically stop and restart. Contact impulses may change velocity but must not make position or pose jump. Check intermediate states of the actual interpolation curves to prevent automatic Bezier overshoot; collisions must not be bypassed by teleporting, swapping models, shrinking the subject, adding cuts, or hiding objects early.",
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations."
+    ],
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "The free sections of the hoses and wires form arcs or loops and change their bending as the joints flex and extend",
+    "criterion": "During 3.100–8.800 s: The free sections of the hoses and wires form arcs or loops between the equipment and the arms, and change curvature as the joints flex and extend.",
+    "time_scope": "3.100–8.800 s: Curvature changes throughout the selected interval; 3.100–6.400 s: Curvature changes during raising within 3.100–8.800 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.6,
+          "end": 9.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.1,
+        8.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The thicker black hoses and thinner purple-black wires behind the two arms are represented by coarse curved tubes, preserving the connection from the equipment to the robotic arms, their arcs, and the occupancy of their loops, and changing curvature as the joints flex and extend. They remain independent of the scarf at all times and must not be mistaken for extra cloth strips or merged with the scarf. Delete cable-bundle surface texture and small connectors; do not guess invisible internal connections.",
+      "### [00:03.100–00:06.400] Arms spread and raise high; the continuous coarse band forms a long hanging arc",
+      "Both hands continuously spread upward toward the two sides, then rise above the neck; the left hand is at upper left and the right hand at upper right. The robotic arm segments successively straighten and bend, and the hoses and wires behind them form larger arcs accordingly."
+    ],
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "The scarf keeps the form of a thin band that can bend and twist",
+    "criterion": "In each listed interval (3.100–6.400 s; 6.400–8.800 s; 8.800–10.500 s; 10.500–11.500 s; 18.800–19.875 s): The scarf remains a long narrow continuous coarse thin band that bends, twists, sags and conforms to the neck and shoulders during draping. A few thin segments or a coarse curved surface may express the band. Its ends may fold and gather into coarse end bundles or roll.",
+    "time_scope": "3.100–6.400 s: Raising and a long hanging arc; 6.400–8.800 s: Settling behind the neck root; 8.800–10.500 s: Initial drape; 10.500–11.500 s: Left end crossing in front of the neck; 18.800–19.875 s: Release-and-settling extension. The coarse-band requirements apply in every listed interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.6,
+          "end": 12.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.3,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.4,
+          "end": 8.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后颈及肩顶支撑建立时核对粗布带弯曲贴合的连续变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速前跨时核对粗布带扭转及宏观折叠。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "释放后的短下落与折卷需比较粗布带及端部厚束的相邻形态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.1,
+        6.4,
+        8.8,
+        10.5,
+        11.5,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scarf is represented by a very long, narrow, continuous coarse thin band, its length clearly several times the mannequin's shoulder width. It is not a rope, nor a visual substitute assembled from several independent cloth pieces. Use a few wide thin segments or a coarse curved surface to maintain continuity, and use coarse control points to express sagging arcs, local twisting, gathered ends, and macro folds.",
+      "Initially the two ends are bunched on the left and right sides of the tabletop respectively, and the middle crosses the tabletop from behind the mannequin, with a section hidden by the torso. At grasp points the same band may be folded and gathered into a thicker end bundle, while unfolded parts keep the coarse proportions of a narrow thin band; the wide edges of the ends develop the necessary coarse folds or rolls with grasping, without fine soft wrinkles or detailed thin edges.",
+      "After the scarf is lifted, its middle still sags; do not fix the whole cloth into a stiff U loop. When wrapping around the neck, the relative positions of the segments must actually change, and contact and support must be established in sequence on the tabletop, behind the neck, on the shoulder tops, and in front of the neck. Throughout, keep the same single scarf and the same pair of ends; do not add cloth strips, do not pass through the solid neck column, and do not form knots without an action basis.",
+      "Materials use only simple matte and stable auxiliary colors; colors are written into the Base Color of the materials actually used for Cycles rendering, not merely set as viewport display colors. Use basic lighting and shadows to distinguish forms, front-back layering, and contact; real metal, thin-sheet gloss, cloth materials, specular reflections, complex textures, depth of field, or motion blur are not required. The scarf needs only continuous bending, twisting, folding, sagging, and settling of a coarse band; fine cloth simulation is not required."
+    ],
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP30a",
+      "CP30b"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "Free cloth sections change shape with pulling",
+    "criterion": "In each listed interval (6.400–8.800 s; 8.800–10.500 s; 10.500–11.500 s; 11.500–14.400 s; 14.400–18.800 s): Free cloth sections that are neither gripped nor resting on a real supporting surface change shape with pulling. A section held under tension between established contacts may be relatively straight.",
+    "time_scope": "6.400–8.800 s: Settling behind the neck root; 8.800–10.500 s: Initial drape; 10.500–11.500 s: Loose arc crossing in front of the neck; 11.500–14.400 s: Loose arc tightening into a loop; 14.400–18.800 s: Adjustment before release. Pulling response and the tension exception apply in every listed interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.9,
+          "end": 19.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.4,
+          "end": 8.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "支撑接触建立时区分仍自由下垂的布段与已落在后颈或肩顶的布段。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短前跨拉动时比较自由布段形变，区分瞬态拉直与无支撑悬浮。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.4,
+        8.8,
+        10.5,
+        11.5,
+        14.4,
+        18.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "After the scarf is lifted, its middle still sags; do not fix the whole cloth into a stiff U loop. When wrapping around the neck, the relative positions of the segments must actually change, and contact and support must be established in sequence on the tabletop, behind the neck, on the shoulder tops, and in front of the neck. Throughout, keep the same single scarf and the same pair of ends; do not add cloth strips, do not pass through the solid neck column, and do not form knots without an action basis.",
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "### [00:06.400–00:08.800] Endpoints move forward and down; the middle section settles behind the neck root",
+      "### [00:14.400–00:18.800] The left hand returns to the left side and pulls down; the loop hugs the neck and both ends are adjusted"
+    ],
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Light-pink end zones stay attached throughout the listed phases and dark end zones during grasping and release",
+    "criterion": "The following requirements apply in each listed interval (2.200–3.100 s; 3.100–6.400 s; 6.400–8.800 s; 8.800–10.500 s; 10.500–11.500 s; 11.500–14.400 s; 14.400–18.800 s; 18.800–19.875 s). The light-pink end color zones stay at the corresponding material locations on the same scarf band as it bends, gathers, unfolds and falls. They move with the band rather than sliding along it or detaching as separate plates. During 2.200–3.100 s and 18.800–19.875 s, the dark end color zones also stay at the corresponding material locations and move with the band rather than sliding or detaching.",
+    "time_scope": "2.200–3.100 s: Grasping and initial lift; 3.100–6.400 s: Raised hanging arc; 6.400–8.800 s: Middle settling behind the neck; 8.800–10.500 s: Initial drape; 10.500–11.500 s: Crossing in front of the neck; 11.500–14.400 s: Wrapping behind the neck; 14.400–18.800 s: End adjustment and loop settling; 18.800–19.875 s: Release, end drop and final settling (extension).",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.7,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.2,
+          "end": 3.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抓握聚拢时比较端色区是否随同一粗布带形变而非独立成片。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前跨快速翻面时核对端色区与同一布带的对应位置。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "解除握持后的短展开与下落中核对端色区跟随布带而非滑移或脱离。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.2,
+        3.1,
+        6.4,
+        8.8,
+        10.5,
+        11.5,
+        14.4,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The main body of the scarf uses a light-colored matte. Both ends retain a light-pink auxiliary wide band, a dark auxiliary wide band, and a light-colored region at the very end, to track end identity, flipping, and the final long/short relationship; necessary flipping to the reverse side can be distinguished with a light-pink auxiliary face. Delete repeated flat prints such as black ring buckles and scissor-like crossed lines, and do not make small metal parts or other decorations. The auxiliary color regions always stay attached to the corresponding positions on the same band, moving with its bending.",
+      "With the pulling, the loop in front of the neck tightens slightly, moves up, and settles, and the scarf establishes stable support on the shoulders. The left end band gradually spreads horizontally and then hangs down, while the cloth end on the other side remains gathered under the right palm block; the auxiliary color bands stay attached as the coarse band deforms, without drifting or swapping ends.",
+      "### [00:18.800–00:19.875] Release; both ends of the scarf drop and the action ends"
+    ],
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "The cloth bunches on the tabletop stay still before the hands touch them",
+    "criterion": "Before each end establishes actual hand contact in either 0.000–2.200 s or 2.200–3.100 s: The tabletop supports the scarf ends. In both 0.000–2.200 s and 2.200–3.100 s: Changes caused by a hand pressing, gathering or lifting an end follow actual hand-to-cloth contact; an untouched end does not lift or actively reshape itself without an established interaction.",
+    "time_scope": "0.000–2.200 s: Initial approach before actual hand contact; 2.200–3.100 s: Grasp establishment; tabletop support until actual hand contact.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.2,
+          "end": 3.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "在手布接触与抓握建立的短过渡中核对按压、聚拢和离桌是否发生在实际接触之后。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.2,
+        3.1
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Before contact, both parties first approach along continuous trajectories; only after contact is established do the results of being pushed, rotated, placed, or released occur. While contact is maintained, solve the positions and poses of the two solids jointly, avoiding mutual penetration caused by interpolating each independently; after contact is released, keep the departure direction and velocity continuous. Existing damage or flexible changes apply only to components permitted at this level; do not scale an entire vehicle, an entire person, or an entire object to fake compression.",
+      "At about two seconds, the hands' coarse opening/closing parts have entered the vicinity of the cloth bundles. The tabletop continues to support the scarf, and the middle remains hidden behind the mannequin. The mannequin and its fixed arms do not move; the robotic arms' descent paths must not pass through the mannequin's own brown arm proxies.",
+      "Both hands close their coarse opening/closing parts, each enclosing an end cloth bundle carrying the light-pink and dark auxiliary wide bands. First establish hand-to-cloth contact at the tabletop, then lift outward and upward.",
+      "The two ends leave the tabletop while the middle briefly stays close to the tabletop along the table's back edge, then gradually slides up. Hand closing is synchronized with the gathering of the cloth ends; the cloth ends must not rise on their own without grasp contact, nor hang beside an open hand."
+    ],
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP08",
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "The scarf end positions and attached color bands are continuous frame by frame",
+    "criterion": "The following requirements apply in each listed interval (2.200–3.100 s; 10.500–11.500 s; 11.500–14.400 s; 18.800–19.875 s), including continuity across consecutive windows. The scarf remains the same band through gathering, unfolding and swinging. Its end positions and attached color bands change continuously. They do not jump, teleport or disappear without continuous motion or permitted occlusion.",
+    "time_scope": "2.200–3.100 s: Grasping and initial lift; 10.500–11.500 s: Crossing in front of the neck; 11.500–14.400 s: Occluded wrapping behind the neck; 18.800–19.875 s: Release and settling. Continuity also applies across consecutive windows, including release and settling.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.7,
+          "end": 3.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 14.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.3,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.2,
+          "end": 3.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "闭合抓握及离桌时布团形状和端位的连续变化",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前跨时布带展开及端位的连续变化",
+          "scope_role": ""
+        },
+        {
+          "start": 11.5,
+          "end": 14.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核对绕后过程中布带形状、端位和附着色区的连续变化，保留正常遮挡并比较遮挡前后同一布带。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.15,
+          "end": 14.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "松弧收成围颈环时形状连续变化",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "释放后布端展开、下落和摆动的连续变化",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.2,
+        3.1,
+        10.5,
+        11.5,
+        14.4,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The same entity persists throughout occlusion, leaving the frame, and reappearing. Segment boundaries are only action phases; position, pose, and velocity (when not subject to impact) are continuous, and each segment must not mechanically stop and restart. Contact impulses may change velocity but must not make position or pose jump. Check intermediate states of the actual interpolation curves to prevent automatic Bezier overshoot; collisions must not be bypassed by teleporting, swapping models, shrinking the subject, adding cuts, or hiding objects early.",
+      "The scarf first forms a U arc from the two grasp points and gravity, then establishes contact behind the neck/on the shoulder tops, and finally closes into a loose loop through continuous wrapping on the outside. The whole band has thickness and continuous length, and is not instantly replaced from a straight band with a finished ring; the clearance inside the loop exceeds the neck column's occupancy, and the front and back cloth layers do not interpenetrate. After the hands let go, the end constraints are released first, the ends drop and are supported by the neck and shoulders, and short swings gradually settle.",
+      "The main body of the scarf uses a light-colored matte. Both ends retain a light-pink auxiliary wide band, a dark auxiliary wide band, and a light-colored region at the very end, to track end identity, flipping, and the final long/short relationship; necessary flipping to the reverse side can be distinguished with a light-pink auxiliary face. Delete repeated flat prints such as black ring buckles and scissor-like crossed lines, and do not make small metal parts or other decorations. The auxiliary color regions always stay attached to the corresponding positions on the same band, moving with its bending."
+    ],
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "Each hand descends to the cloth end on its own side",
+    "criterion": "Both hands hover above the tabletop on opposite sides with the opening/closing parts facing downward. Through articulated arm bending and rotation, the left hand descends toward the left bundle and the right hand toward the right bundle; their opening/closing parts reach the vicinity of the respective bundles.",
+    "time_scope": "0.000–2.200 s: Opening posture followed by descent to the scarf ends.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two arms begin to bend outward, with both hands hovering above the tabletop on either side, the coarse opening/closing parts facing downward. The left and right arms descend through segment-by-segment bending and rotation of shoulder, elbow, and wrist; the left hand first approaches the bunched cloth end on screen left, and the right hand approaches the corresponding cloth end on the other side.",
+      "At about two seconds, the hands' coarse opening/closing parts have entered the vicinity of the cloth bundles. The tabletop continues to support the scarf, and the middle remains hidden behind the mannequin. The mannequin and its fixed arms do not move; the robotic arms' descent paths must not pass through the mannequin's own brown arm proxies.",
+      "### [00:00.000–00:02.200] The robotic hand proxies descend to the two ends of the scarf on the tabletop"
+    ],
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "The cloth ends leave the tabletop together with the hands",
+    "criterion": "The hands lift outward and upward in 2.200–3.100 s and continue this lifting in 3.100–6.400 s. The end bundles rise with them in both listed intervals and leave tabletop support during 2.200–3.100 s.",
+    "time_scope": "2.200–3.100 s: Initial lift and loss of tabletop support; 3.100–6.400 s: Continued lifting (extension).",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.7,
+          "end": 6.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.2,
+          "end": 3.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抓握接触建立与布端离开桌面支撑的先后边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.2,
+        3.1,
+        6.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Both hands close their coarse opening/closing parts, each enclosing an end cloth bundle carrying the light-pink and dark auxiliary wide bands. First establish hand-to-cloth contact at the tabletop, then lift outward and upward.",
+      "The two ends leave the tabletop while the middle briefly stays close to the tabletop along the table's back edge, then gradually slides up. Hand closing is synchronized with the gathering of the cloth ends; the cloth ends must not rise on their own without grasp contact, nor hang beside an open hand.",
+      "### [00:02.200–00:03.100] Close the coarse opening/closing parts to grasp both ends and remove tabletop support"
+    ],
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP10",
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "Each hand holds its own original end throughout",
+    "criterion": "The following requirements apply in each listed interval (2.200–3.100 s; 10.500–11.500 s; 11.500–14.400 s; 14.400–18.800 s; 18.800–19.875 s), from grasp establishment until each hand’s actual release in 18.800–19.875 s. Each hand retains the same original scarf end. The initially left and right hands and their respective end assignments do not swap when crossing, approaching or becoming occluded.",
+    "time_scope": "2.200–3.100 s: Original-end grasp establishment; 10.500–11.500 s: Original-end ownership during the front crossing; 11.500–14.400 s: Original-end ownership during occluded wrapping; 14.400–18.800 s: Original-end ownership during return and adjustment; 18.800–19.875 s: Original-end ownership until each hand’s actual release. From grasp establishment until each hand’s actual release in 18.800–19.875 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.7,
+          "end": 3.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.2,
+          "end": 3.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对抓握建立时各手与原布端的对应关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对横越接近期间两手及所持布端没有互换。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps定位各手实际释放边界，分别终止原端持握要求。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.2,
+        3.1,
+        10.5,
+        11.5,
+        14.4,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "From start to finish, the two mechanical hands each remain associated with their own original scarf end, and the mannequin, neck post, and brown fixed arm do not move. During 10.500–14.400 seconds, as the left hand crosses over and wraps back around, the hand, forearm, and scarf pass along the outside of the neck post, with the front section in front of the neck and the rear section wrapped around to the back of the neck; crossing the neck post on screen does not mean passing straight through the neck in three dimensions. When the two hands approach each other, they still maintain a physical clearance and do not swap end identities.",
+      "The two robotic arms are mounted on central equipment behind the mannequin, extending toward screen left and screen right respectively. They are persistently identified as the left robotic arm and the right robotic arm according to the screen side on which they initially sit; when the left robotic hand crosses to the screen-right side, the identities do not swap.",
+      "The two ends of the scarf rise with the hands while the middle sags, first crossing behind the mannequin's waist, then rising to behind the shoulders. At about five to six seconds, both hands approach the top edge of the frame, while the middle stays below the grasp points, forming a clear U shape. The coarse band twists locally, with the light-colored main face and the light-pink auxiliary color region alternately visible; the prints are not restored. Both hands maintain their grasp on their respective original ends throughout.",
+      "The left end and the connected cloth section pass diagonally in front of the yellow neck column, and the scarf forms a loose, large arc above the chest. The left hand approaches the right hand, but their identities and the ends they grip are not exchanged. The motion turns out the light pink end band, the dark band, and the light-colored reverse side, expressed as auxiliary color regions attached to the coarse band, without adding print detail.",
+      "Still holding the original left end, the left hand lifts from the upper right and wraps back around over and behind the neck column. The hand and local cloth sections will be occluded by the central column or the other robotic arm; maintain physical continuity and do not swap hands or cloth ends because of occlusion.",
+      "The two robotic hands open their coarse gripper parts one after the other, releasing their respective ends; do not additionally specify which hand goes first, as this is not given. Both hands stop above the front of the shoulders, with the opened front finger rods pointing downward."
+    ],
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP11",
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "Cloth ends keep hand contact until their respective releases",
+    "criterion": "The following requirements apply across all listed intervals, from 3.100 s until each hand’s actual release in 18.800–19.875 s: The cloth end does not lose contact before release.",
+    "time_scope": "3.100–6.400 s: Hand-to-cloth contact maintained while raising; 10.500–11.500 s: Hand-to-cloth contact maintained during front crossing; 11.500–14.400 s: Hand-to-cloth contact maintained during rear wrap; 14.400–18.800 s: Hand-to-cloth contact maintained during return and lowering; 18.800–19.875 s: Hand-to-cloth contact maintained until each hand’s actual release. From 3.100 s until each hand’s actual release in 18.800–19.875 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.6,
+          "end": 6.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对两手接近横越时布端仍在闭合部件的包围接触范围内。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对每手张开与解除布端接触的先后边界，不将释放后张开判作持握失败。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.1,
+        6.4,
+        10.5,
+        11.5,
+        14.4,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "When grasping, the coarse opening/closing parts close toward the palm block, with the cloth end located within their enclosing and contact range; when releasing, the opening/closing parts open and face downward. The cloth end must not hang beside an open hand, nor leave contact before release.",
+      "Both hands close their coarse opening/closing parts, each enclosing an end cloth bundle carrying the light-pink and dark auxiliary wide bands. First establish hand-to-cloth contact at the tabletop, then lift outward and upward.",
+      "The two robotic hands open their coarse gripper parts one after the other, releasing their respective ends; do not additionally specify which hand goes first, as this is not given. Both hands stop above the front of the shoulders, with the opened front finger rods pointing downward."
+    ],
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP11",
+      "CP24",
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "Both hands spread outward and upward and rise above neck level",
+    "criterion": "The two hands spread outward and upward to opposite sides, then rise above neck level, with the left hand at upper left and right hand at upper right. Both approach the top edge; an extremely high hand or cloth end may briefly cross it.",
+    "time_scope": "3.100–6.400 s: Spreading and raising.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.6,
+          "end": 6.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.0,
+          "end": 6.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对双手接近上缘以及手或布端短暂越界前后的连续位置。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.1,
+        6.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Both hands continuously spread upward toward the two sides, then rise above the neck; the left hand is at upper left and the right hand at upper right. The robotic arm segments successively straighten and bend, and the hoses and wires behind them form larger arcs accordingly.",
+      "The two ends of the scarf rise with the hands while the middle sags, first crossing behind the mannequin's waist, then rising to behind the shoulders. At about five to six seconds, both hands approach the top edge of the frame, while the middle stays below the grasp points, forming a clear U shape. The coarse band twists locally, with the light-colored main face and the light-pink auxiliary color region alternately visible; the prints are not restored. Both hands maintain their grasp on their respective original ends throughout.",
+      "The frame is wide enough to show both robotic hands spread out to the two sides and most of the robotic arm segments. A hand or cloth end raised extremely high may briefly cross the top edge; do not widen the frame to fully contain them. Throughout, the camera does not cut, dolly/zoom, or orbit; position, height, viewing angle, composition, and background perspective remain stable. Timeline segments only indicate action phases, not cuts.",
+      "### [00:03.100–00:06.400] Arms spread and raise high; the continuous coarse band forms a long hanging arc"
+    ],
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "The middle section leaves the tabletop and rises below the grasp points",
+    "criterion": "As the ends rise with the hands, the scarf middle gradually leaves the tabletop during 2.200–3.100 s, first passing behind the waist and then rising behind the shoulders during 3.100–6.400 s. It sags below the grasp points during 3.100–6.400 s, with shape changing in both 2.200–3.100 s and 3.100–6.400 s as the hands move rather than translating as a stiff fixed U loop.",
+    "time_scope": "2.200–3.100 s: Pickup transition; 3.100–6.400 s: Raising into the hanging arc. Cloth sections behind the torso may remain occluded; visible side sections and their continuous motion can show the transition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.7,
+          "end": 6.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.2,
+          "end": 3.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对布端提起时可见中段由仍靠近桌面到逐渐离桌的接触过渡。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.2,
+        3.1,
+        6.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two ends leave the tabletop while the middle briefly stays close to the tabletop along the table's back edge, then gradually slides up. Hand closing is synchronized with the gathering of the cloth ends; the cloth ends must not rise on their own without grasp contact, nor hang beside an open hand.",
+      "The two ends of the scarf rise with the hands while the middle sags, first crossing behind the mannequin's waist, then rising to behind the shoulders. At about five to six seconds, both hands approach the top edge of the frame, while the middle stays below the grasp points, forming a clear U shape. The coarse band twists locally, with the light-colored main face and the light-pink auxiliary color region alternately visible; the prints are not restored. Both hands maintain their grasp on their respective original ends throughout.",
+      "After the scarf is lifted, its middle still sags; do not fix the whole cloth into a stiff U loop. When wrapping around the neck, the relative positions of the segments must actually change, and contact and support must be established in sequence on the tabletop, behind the neck, on the shoulder tops, and in front of the neck. Throughout, keep the same single scarf and the same pair of ends; do not add cloth strips, do not pass through the solid neck column, and do not form knots without an action basis.",
+      "### [00:03.100–00:06.400] Arms spread and raise high; the continuous coarse band forms a long hanging arc"
+    ],
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP12",
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "The scarf middle settles behind the neck while the front yellow neck and chest panel remain visible",
+    "criterion": "The right hand remains higher. The scarf middle passes behind the shoulders, flattens and establishes actual support behind the yellow neck root. The front yellow neck and chest panel remain visible.",
+    "time_scope": "6.400–8.800 s: Higher right-hand position, middle-section flattening and rear-neck support, with the front yellow neck and chest panel visible.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.9,
+          "end": 9.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.0,
+          "end": 8.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：检查围巾中段变平并建立颈后及肩顶实际支撑的接触变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.4,
+        8.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Both arms adjust within the raised pose. The left hand descends slightly toward the left front; the right hand remains higher and then moves forward closer. The middle of the hanging arc gradually passes behind the shoulders and comes to rest behind the yellow neck column and on the shoulder tops.",
+      "The two wings of the scarf extend to either side; at the front, the yellow neck column and the wide yellow panel on the chest remain visible. At about seven to eight seconds, the middle section becomes flatter and forms actual support behind the neck root. The placement must be accomplished through coarse-band deformation and changes in contact; do not translate the entire scarf at once as a single fixed U loop. The black cables continuously follow the robotic arms and remain independent of the light-colored scarf.",
+      "### [00:06.400–00:08.800] Endpoints move forward and down; the middle section settles behind the neck root"
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "At about 10 seconds the scarf remains connected to the hands and the front of the neck is not closed",
+    "criterion": "The two scarf side sections are connected to the hands, with the middle supported behind the neck and on the shoulder tops. The front of the neck is not yet covered by a snug complete loop.",
+    "time_scope": "8.800–10.500 s: Initial drape; the stated neck-front state at about 10 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.3,
+          "end": 11.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.8,
+        10.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The left hand brings the left end down to the outer front of the left shoulder, and the right hand likewise brings the right end down toward the front of the right shoulder. The middle of the scarf rests against the back of the mannequin's neck; the two side sections hang down along the front of the shoulders, bending into soft wings, expressed with coarse-band curves and a small number of macro folds.",
+      "The light pink and dark auxiliary wide bands on the cloth bunch gripped at the right end become more visible. At about ten seconds, the two hands are above the neck column on the left and right; the left cloth section is lower, forming a curved pocket, and the right end is gathered outside the right shoulder. The middle section is supported by the back of the neck and the shoulder tops; the area directly in front of the neck is not yet covered by a snug, complete loop.",
+      "### [00:08.800–00:10.500] Both ends descend, forming the initial drape"
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "The left hand carries its original end across the upper front of the neck column to the right side of the frame",
+    "criterion": "The initially left hand carries its cloth end over the front and top of the neck column into the upper right side of the frame. Its connected cloth section passes diagonally in front of the yellow neck column.",
+    "time_scope": "10.500–11.500 s: Front crossing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.0,
+          "end": 12.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：检查短暂颈前横越中原左手携布端到达右上方及相连布段斜跨颈前的过程。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.5,
+        11.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The robotic hand initially on the left side of the frame lifts the left cloth end it has been holding all along and crosses over the front and top of the neck column to the right side of the frame. The right hand still keeps the original right end at the outer front of the right shoulder.",
+      "The left end and the connected cloth section pass diagonally in front of the yellow neck column, and the scarf forms a loose, large arc above the chest. The left hand approaches the right hand, but their identities and the ends they grip are not exchanged. The motion turns out the light pink end band, the dark band, and the light-colored reverse side, expressed as auxiliary color regions attached to the coarse band, without adding print detail.",
+      "### [00:10.500–00:11.500] The left hand carries the original left end across the front of the neck to the upper right side"
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP17",
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "The left hand wraps back around over the top of and behind the neck column",
+    "criterion": "After reaching the upper right, the initially left hand lifts over and around the outside of the neck column and wraps to its back. The hand continues through the permitted occlusion by the central column or other arm.",
+    "time_scope": "11.500–14.400 s: Outside-and-rear wrap.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.0,
+          "end": 14.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.5,
+        14.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Still holding the original left end, the left hand lifts from the upper right and wraps back around over and behind the neck column. The hand and local cloth sections will be occluded by the central column or the other robotic arm; maintain physical continuity and do not swap hands or cloth ends because of occlusion.",
+      "From start to finish, the two mechanical hands each remain associated with their own original scarf end, and the mannequin, neck post, and brown fixed arm do not move. During 10.500–14.400 seconds, as the left hand crosses over and wraps back around, the hand, forearm, and scarf pass along the outside of the neck post, with the front section in front of the neck and the rear section wrapped around to the back of the neck; crossing the neck post on screen does not mean passing straight through the neck in three dimensions. When the two hands approach each other, they still maintain a physical clearance and do not swap end identities.",
+      "### [00:11.500–00:14.400] The left hand wraps over and behind the neck; the loose arc gradually tightens into a loop"
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "The loop in front of the neck is produced by the hand wrapping around",
+    "criterion": "As the hand wraps around, the scarf gathers into a soft loop around the yellow neck column. The band deforms continuously with the wrapping action rather than being instantly replaced by a finished ring.",
+    "time_scope": "11.500–14.400 s: Wrapping into the loop.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.0,
+          "end": 14.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.5,
+        14.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The large cloth arc in front of the chest gradually rises from a low, loose state to the front of the neck root, wrapping snugly around the yellow neck column into a soft loop. The right hand keeps the original right end in front of the right shoulder with very small movements; neither end is released.",
+      "The scarf first forms a U arc from the two grasp points and gravity, then establishes contact behind the neck/on the shoulder tops, and finally closes into a loose loop through continuous wrapping on the outside. The whole band has thickness and continuous length, and is not instantly replaced from a straight band with a finished ring; the clearance inside the loop exceeds the neck column's occupancy, and the front and back cloth layers do not interpenetrate. After the hands let go, the end constraints are released first, the ends drop and are supported by the neck and shoulders, and short swings gradually settle.",
+      "### [00:11.500–00:14.400] The left hand wraps over and behind the neck; the loose arc gradually tightens into a loop"
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "The left hand pulls outward to the left and slightly downward, then lowers",
+    "criterion": "The left hand pulls outward to the left and slightly downward, then lowers.",
+    "time_scope": "14.400–18.800 s: Outward-left and slightly downward pull, followed by lowering.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.9,
+          "end": 19.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.4,
+        18.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The left hand returns from behind the neck to the left side of the frame, holding the same end, pulls it outward to the left and slightly downward, then lowers it to the front of the left shoulder. The right hand continues to support the original right end.",
+      "### [00:14.400–00:18.800] The left hand returns to the left side and pulls down; the loop hugs the neck and both ends are adjusted"
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "The right hand stays in front of the right shoulder while the left hand wraps and returns",
+    "criterion": "The right hand remains in the outer-front region of the right shoulder during the left hand front crossing (10.500–11.500 s) and rear wrap (11.500–14.400 s). During the later adjustment (14.400–18.800 s) it continues to support its end and lowers with the arms toward the front of the right shoulder.",
+    "time_scope": "10.500–11.500 s: Front crossing; 11.500–14.400 s: Rear wrap; 14.400–18.800 s: Return and lowering.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.0,
+          "end": 19.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.5,
+        11.5,
+        14.4,
+        18.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The robotic hand initially on the left side of the frame lifts the left cloth end it has been holding all along and crosses over the front and top of the neck column to the right side of the frame. The right hand still keeps the original right end at the outer front of the right shoulder.",
+      "The large cloth arc in front of the chest gradually rises from a low, loose state to the front of the neck root, wrapping snugly around the yellow neck column into a soft loop. The right hand keeps the original right end in front of the right shoulder with very small movements; neither end is released.",
+      "The left hand returns from behind the neck to the left side of the frame, holding the same end, pulls it outward to the left and slightly downward, then lowers it to the front of the left shoulder. The right hand continues to support the original right end.",
+      "Both arms begin to lower, with the two hands arriving to the left and right in front of the shoulders. Where the light-colored coarse band contacts the yellow neck-and-shoulder proxy, there must be correct occlusion and basic contact shadows; do not substitute material detail for the conforming contact relationship. The mannequin does not rotate.",
+      "### [00:10.500–00:11.500] The left hand carries the original left end across the front of the neck to the upper right side",
+      "### [00:11.500–00:14.400] The left hand wraps over and behind the neck; the loose arc gradually tightens into a loop",
+      "### [00:14.400–00:18.800] The left hand returns to the left side and pulls down; the loop hugs the neck and both ends are adjusted"
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "At the end of the film the opening/closing parts open, the hands stop above the front of the shoulders, and the two ends are not tied",
+    "criterion": "During release the two hands open their coarse parts one after the other, releasing their ends, and stop above the front of the shoulders with the opened front finger rods pointing downward. No order between left and right is specified. The ends remain untied and are not lifted by the hands again.",
+    "time_scope": "18.800–19.875 s: Release, followed by the opened-hand final state.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.3,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两手依次打开粗略开合部件并解除各自布端接触约束。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two robotic hands open their coarse gripper parts one after the other, releasing their respective ends; do not additionally specify which hand goes first, as this is not given. Both hands stop above the front of the shoulders, with the opened front finger rods pointing downward.",
+      "A soft loop remains at the neck root, with the yellow neck column visible above it. The left and right ends are not tied and are not lifted by the hands again. Finally, the camera keeps the original composition, both hands are open, the mannequin is still, and the scarf has settled; the final state is reached at frame 477 according to the established quantization rules.",
+      "### [00:18.800–00:19.875] Release; both ends of the scarf drop and the action ends"
+    ],
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "After each release, the cloth end leaves the hand and settles while the scarf is supported by the neck and shoulders",
+    "criterion": "After each hand releases its end constraint, that end leaves the hand. The scarf is supported by the neck and shoulders, and the ends settle.",
+    "time_scope": "18.800–19.875 s: For each end, begin at its corresponding hand’s release, then follow separation from the hand and settling in that order, with neck-and-shoulder support.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.3,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "各手解除对应布端约束及布端脱手下落。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scarf first forms a U arc from the two grasp points and gravity, then establishes contact behind the neck/on the shoulder tops, and finally closes into a loose loop through continuous wrapping on the outside. The whole band has thickness and continuous length, and is not instantly replaced from a straight band with a finished ring; the clearance inside the loop exceeds the neck column's occupancy, and the front and back cloth layers do not interpenetrate. After the hands let go, the end constraints are released first, the ends drop and are supported by the neck and shoulders, and short swings gradually settle.",
+      "The ends fall from beside the hands to the front of the mannequin, swing briefly, and then settle:",
+      "A soft loop remains at the neck root, with the yellow neck column visible above it. The left and right ends are not tied and are not lifted by the hands again. Finally, the camera keeps the original composition, both hands are open, the mannequin is still, and the scarf has settled; the final state is reached at frame 477 according to the established quantization rules.",
+      "### [00:18.800–00:19.875] Release; both ends of the scarf drop and the action ends"
+    ],
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "The same continuous scarf and its two ends persist through release",
+    "criterion": "The same continuous scarf and its existing two ends persist. Release does not add a new cloth strip.",
+    "time_scope": "18.300–18.800 s: Pre-release reference for the existing scarf and its two ends, using the state immediately before release for comparison; 18.800–19.875 s: Compare that reference with the released and settled scarf and its two ends.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.8,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "布端释放、下落及原有聚拢布料展开时的材料连续性比较。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.3,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scarf first forms a U arc from the two grasp points and gravity, then establishes contact behind the neck/on the shoulder tops, and finally closes into a loose loop through continuous wrapping on the outside. The whole band has thickness and continuous length, and is not instantly replaced from a straight band with a finished ring; the clearance inside the loop exceeds the neck column's occupancy, and the front and back cloth layers do not interpenetrate. After the hands let go, the end constraints are released first, the ends drop and are supported by the neck and shoulders, and short swings gradually settle.",
+      "The scarf is represented by a very long, narrow, continuous coarse thin band, its length clearly several times the mannequin's shoulder width. It is not a rope, nor a visual substitute assembled from several independent cloth pieces. Use a few wide thin segments or a coarse curved surface to maintain continuity, and use coarse control points to express sagging arcs, local twisting, gathered ends, and macro folds.",
+      "Initially the two ends are bunched on the left and right sides of the tabletop respectively, and the middle crosses the tabletop from behind the mannequin, with a section hidden by the torso. At grasp points the same band may be folded and gathered into a thicker end bundle, while unfolded parts keep the coarse proportions of a narrow thin band; the wide edges of the ends develop the necessary coarse folds or rolls with grasping, without fine soft wrinkles or detailed thin edges.",
+      "After the scarf is lifted, its middle still sags; do not fix the whole cloth into a stiff U loop. When wrapping around the neck, the relative positions of the segments must actually change, and contact and support must be established in sequence on the tabletop, behind the neck, on the shoulder tops, and in front of the neck. Throughout, keep the same single scarf and the same pair of ends; do not add cloth strips, do not pass through the solid neck column, and do not form knots without an action basis.",
+      "### [00:18.800–00:19.875] Release; both ends of the scarf drop and the action ends",
+      "The ends fall from beside the hands to the front of the mannequin, swing briefly, and then settle:"
+    ],
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP34",
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "A loose loop forms in front of the neck and is kept until the end of the film",
+    "criterion": "During 14.000–14.400 s, A clear light-colored soft loop appears around the lower front of the neck, with the upper half of the yellow column and dark cap visible. During 14.400–18.800 s, The loop settles. During 18.800–19.875 s and in the final frame, It remains at the neck root, with yellow neck visible above it.",
+    "time_scope": "14.000–14.400 s: Loop formation at about 14 s; 14.400–18.800 s: Loop adjustment; 18.800–19.875 s: Loop retention through final release and the final frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.5,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.0,
+          "end": 14.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约十四秒时颈前松环形成并清楚可见。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "布端释放及下落时颈根布环保持支撑。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.0,
+        14.4,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "At about fourteen seconds, a clear light-colored scarf loop appears around the lower front of the neck column. Express its soft volume with a small number of macro folds and changes in layer thickness, without restoring fine wrinkles or prints. The upper half of the yellow neck column and the dark top cap remain visible. This process is not tying a knot, and the cloth band must not pass through the neck body.",
+      "With the pulling, the loop in front of the neck tightens slightly, moves up, and settles, and the scarf establishes stable support on the shoulders. The left end band gradually spreads horizontally and then hangs down, while the cloth end on the other side remains gathered under the right palm block; the auxiliary color bands stay attached as the coarse band deforms, without drifting or swapping ends.",
+      "A soft loop remains at the neck root, with the yellow neck column visible above it. The left and right ends are not tied and are not lifted by the hands again. Finally, the camera keeps the original composition, both hands are open, the mannequin is still, and the scarf has settled; the final state is reached at frame 477 according to the established quantization rules.",
+      "### [00:14.400–00:18.800] The left hand returns to the left side and pulls down; the loop hugs the neck and both ends are adjusted",
+      "### [00:18.800–00:19.875] Release; both ends of the scarf drop and the action ends"
+    ],
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP21",
+      "CP23",
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "At the end of the film the frame-left end is shorter than the right end",
+    "criterion": "The frame-left end is shorter than the right end.",
+    "time_scope": "18.800–19.875 s: Evaluate the settled state after release, at final frame 477, rather than the transient shape during the fall; compare the two ends in that final state.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.3,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The end on the left side of the frame is shorter, hanging diagonally over the upper left chest, with the light pink and dark auxiliary wide bands near its tip.",
+      "A soft loop remains at the neck root, with the yellow neck column visible above it. The left and right ends are not tied and are not lifted by the hands again. Finally, the camera keeps the original composition, both hands are open, the mannequin is still, and the scarf has settled; the final state is reached at frame 477 according to the established quantization rules."
+    ],
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "At the end of the film the right end is longer and hangs along the outer right chest",
+    "criterion": "The frame-right end is longer than the left and runs down the outer right chest, mainly showing the light-colored main band.",
+    "time_scope": "18.800–19.875 s: Final settled state at frame 477.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.3,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The end on the right side of the frame is longer, extending down along the outer right chest to the bottom of the frame; the long section is mainly the light-colored main band, without restoring the original decorative print.",
+      "A soft loop remains at the neck root, with the yellow neck column visible above it. The left and right ends are not tied and are not lifted by the hands again. Finally, the camera keeps the original composition, both hands are open, the mannequin is still, and the scarf has settled; the final state is reached at frame 477 according to the established quantization rules."
+    ],
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "The robotic arms and hands are continuous frame by frame, with no jumps",
+    "criterion": "The following requirements and allowances apply throughout both 10.500–18.800 s and 18.800–19.875 s: The robotic hands and each arm segment move through joint-by-joint rotation with continuous position and pose, without sudden jumps or flips, and without replacing articulation with whole-arm translation at unchanged joint angles. Without a contact impact, speed does not change abruptly without cause; successive events do not form a mechanical pattern of stopping completely and restarting at every segment. Normal starts, slowing for turns, coherent fast motion, and coming to rest after release are allowed.",
+    "time_scope": "10.500–18.800 s: Continuous articulated motion; 18.800–19.875 s: Continuous release motion and coming to rest. The same continuity requirements and allowances apply throughout both selected intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.0,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速横越及转入后绕时比较关节链连续位置、姿态与速度。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.5,
+          "end": 18.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后绕、遮挡前后再现、返回左侧与下拉降臂时逐源帧比较关节链的位置、姿态及无接触冲量时的速度连续性。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两手各自开指、解除握持至停稳的相邻姿态与速度收敛。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.5,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The same entity persists throughout occlusion, leaving the frame, and reappearing. Segment boundaries are only action phases; position, pose, and velocity (when not subject to impact) are continuous, and each segment must not mechanically stop and restart. Contact impulses may change velocity but must not make position or pose jump. Check intermediate states of the actual interpolation curves to prevent automatic Bezier overshoot; collisions must not be bypassed by teleporting, swapping models, shrinking the subject, adding cuts, or hiding objects early.",
+      "Each robotic arm is composed of a few light-colored cylindrical arm segments with spherical or coarse bending joints, preserving the necessary linked motion of shoulder, elbow, and wrist and the original range of motion. The black end discs may be merged into the coarse joint blocks; delete narrow ring lines, metal wrist rings, fine seams, highlights, small wrist panels, and small brackets with no event function. Do not replace segment-by-segment bending and rotation with rigid translation of the whole arm.",
+      "The left hand crosses over via coordinated robotic-arm joint motion, not through a new hand suddenly appearing, scaling of the subject, or a cut."
+    ],
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP36_3",
+      "CP36_4"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "Arm links, wrists, palms, and fingers do not enter the mannequin, tabletop, or central equipment",
+    "criterion": "The following requirements apply throughout both 0.000–3.100 s and 6.400–19.875 s, including descent in 0.000–2.200 s and crossing, wrapping and return in 10.500–18.800 s: The collaborative arm links, joints, wrists, palms and finger rods stay outside the solid interiors of the mannequin torso, neck and yellow panel, fixed brown arms, tabletop slab and central equipment. Surface contact and the normal arm-base assembly connections are allowed.",
+    "time_scope": "0.000–3.100 s: arm clearance throughout the selected interval; 6.400–19.875 s: arm clearance throughout the selected interval; 0.000–2.200 s: descent within 0.000–3.100 s; 10.500–18.800 s: crossing, wrapping and return within 6.400–19.875 s. The same solid-interior clearance requirements and permitted contacts and assembly connections apply throughout both selected intervals, including the two stated subintervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.9,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.0,
+          "end": 3.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "接近桌面至闭指抓握、离桌时比较手指与桌面实体边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速横越颈前时比较臂节、腕掌与颈部及中央设备实体边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.5,
+          "end": 14.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左手抬起并绕向颈后、中央设备遮挡前后转折时，逐源帧比较手、前臂与颈柱及中央设备的实体边界，区分投影遮挡与穿入。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.4,
+          "end": 18.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左手由颈后返回左侧、转向下拉及双臂降至肩前时，逐源帧比较腕掌、臂节与颈肩、固定棕臂及中央设备的实体边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两手开指释放时比较手指与固定棕臂及肩前实体边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.2,
+        3.1,
+        6.4,
+        10.5,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "At about two seconds, the hands' coarse opening/closing parts have entered the vicinity of the cloth bundles. The tabletop continues to support the scarf, and the middle remains hidden behind the mannequin. The mannequin and its fixed arms do not move; the robotic arms' descent paths must not pass through the mannequin's own brown arm proxies.",
+      "From start to finish, the two mechanical hands each remain associated with their own original scarf end, and the mannequin, neck post, and brown fixed arm do not move. During 10.500–14.400 seconds, as the left hand crosses over and wraps back around, the hand, forearm, and scarf pass along the outside of the neck post, with the front section in front of the neck and the rear section wrapped around to the back of the neck; crossing the neck post on screen does not mean passing straight through the neck in three dimensions. When the two hands approach each other, they still maintain a physical clearance and do not swap end identities.",
+      "Each robotic arm is composed of a few light-colored cylindrical arm segments with spherical or coarse bending joints, preserving the necessary linked motion of shoulder, elbow, and wrist and the original range of motion. The black end discs may be merged into the coarse joint blocks; delete narrow ring lines, metal wrist rings, fine seams, highlights, small wrist panels, and small brackets with no event function. Do not replace segment-by-segment bending and rotation with rigid translation of the whole arm."
+    ],
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "The two hands keep a gap when they come close and do not penetrate each other",
+    "criterion": "When the two hands approach, they maintain physical clearance without penetrating each other. The opposite arm links also remain outside one another’s solid interiors. Front-to-back projected overlap and occlusion may occur while this physical separation is maintained.",
+    "time_scope": "10.500–18.800 s: Throughout the selected approach, wrap and return sequence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.0,
+          "end": 19.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 12.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速横越、双手最近接近及初始绕离时比较掌指与对侧臂链的真实间隙。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.5,
+        18.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "From start to finish, the two mechanical hands each remain associated with their own original scarf end, and the mannequin, neck post, and brown fixed arm do not move. During 10.500–14.400 seconds, as the left hand crosses over and wraps back around, the hand, forearm, and scarf pass along the outside of the neck post, with the front section in front of the neck and the rear section wrapped around to the back of the neck; crossing the neck post on screen does not mean passing straight through the neck in three dimensions. When the two hands approach each other, they still maintain a physical clearance and do not swap end identities.",
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "### [00:10.500–00:11.500] The left hand carries the original left end across the front of the neck to the upper right side",
+      "### [00:14.400–00:18.800] The left hand returns to the left side and pulls down; the loop hugs the neck and both ends are adjusted"
+    ],
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "The arm segments, the wrist, and the hand stay connected, and no part vanishes out of nowhere",
+    "criterion": "The following requirements apply throughout each of 2.200–8.800 s, 10.500–18.800 s and 18.800–19.875 s: Each articulated robotic arm remains a connected chain of arm segments, joints, wrist and palm. Its segments, joints, palm and finger rods persist through the motion without disconnected gaps or unexplained disappearance. Normal occlusion and continuous frame-edge exit or cropping, including a high hand crossing the top, are allowed.",
+    "time_scope": "2.200–8.800 s: connected arm-chain continuity; 10.500–18.800 s: connected arm-chain continuity; 18.800–19.875 s: connected arm-chain continuity. The same connected-chain and persistence requirements, with normal occlusion and continuous frame-edge exit or cropping allowed, apply throughout all three intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.7,
+          "end": 9.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速前颈横越和手腕转向时检查腕、掌与臂段连接及可见部件持续存在。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "释放与撤手的短转换中检查掌和指杆持续存在，区分遮挡与无故消失。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.2,
+        8.8,
+        10.5,
+        18.8,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each robotic arm is composed of a few light-colored cylindrical arm segments with spherical or coarse bending joints, preserving the necessary linked motion of shoulder, elbow, and wrist and the original range of motion. The black end discs may be merged into the coarse joint blocks; delete narrow ring lines, metal wrist rings, fine seams, highlights, small wrist panels, and small brackets with no event function. Do not replace segment-by-segment bending and rotation with rigid translation of the whole arm.",
+      "The robotic hands are represented by palm blocks and coarse opening/closing parts. To preserve the source action's four long front fingers, side thumb, and the states of closing around a cloth bundle and opening to face downward, each hand uses four coarse front finger rods and one side thumb block, with only the minimum pivots or bends needed to complete the coarse opening and closing. They are grasp-state proxies; do not model a complete, detailed palm-and-finger structure, segment-by-segment mechanical parts, thin rods, fingertip details, or metallic reflections. The whole hand must not be fixed as a closed fist block, nor should the original opening/closing relationship be changed into a two-finger gripper.",
+      "The same entity persists throughout occlusion, leaving the frame, and reappearing. Segment boundaries are only action phases; position, pose, and velocity (when not subject to impact) are continuous, and each segment must not mechanically stop and restart. Contact impulses may change velocity but must not make position or pose jump. Check intermediate states of the actual interpolation curves to prevent automatic Bezier overshoot; collisions must not be bypassed by teleporting, swapping models, shrinking the subject, adding cuts, or hiding objects early.",
+      "The frame is wide enough to show both robotic hands spread out to the two sides and most of the robotic arm segments. A hand or cloth end raised extremely high may briefly cross the top edge; do not widen the frame to fully contain them. Throughout, the camera does not cut, dolly/zoom, or orbit; position, height, viewing angle, composition, and background perspective remain stable. Timeline segments only indicate action phases, not cuts."
+    ],
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP46_raise_place",
+      "CP46_wrap_return",
+      "CP46_release"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "During the crossing over and the wrap-around the cloth band travels outside the neck column and does not pass through the neck",
+    "criterion": "The scarf travels along the outside of the neck column and yellow shoulder/chest panel, with permitted conforming surface contact. It does not pass through their solid interiors. Cloth in front of the neck, behind it or at its outer occlusion outline may overlap in projection.",
+    "time_scope": "10.500–14.400 s: Front crossing and rear wrap.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.0,
+          "end": 14.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前颈横越的快速翻转中检查布带是否沿颈柱及黄色肩胸板外侧运动。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.9,
+          "end": 14.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后绕结束与回拉开始的接触转换前后检查颈柱外缘布路，区分投影遮挡与实体穿入。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 12.875,
+          "end": 13.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐源帧310–329快速转带的缺帧，核验颈柱前后外侧边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.5,
+        14.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "From start to finish, the two mechanical hands each remain associated with their own original scarf end, and the mannequin, neck post, and brown fixed arm do not move. During 10.500–14.400 seconds, as the left hand crosses over and wraps back around, the hand, forearm, and scarf pass along the outside of the neck post, with the front section in front of the neck and the rear section wrapped around to the back of the neck; crossing the neck post on screen does not mean passing straight through the neck in three dimensions. When the two hands approach each other, they still maintain a physical clearance and do not swap end identities.",
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "At about fourteen seconds, a clear light-colored scarf loop appears around the lower front of the neck column. Express its soft volume with a small number of macro folds and changes in layer thickness, without restoring fine wrinkles or prints. The upper half of the yellow neck column and the dark top cap remain visible. This process is not tying a knot, and the cloth band must not pass through the neck body."
+    ],
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "During the lift, the draping, and the release the cloth band does not penetrate the mannequin or the brown arms",
+    "criterion": "The following requirements apply throughout both 2.200–10.500 s and 14.400–19.875 s: The scarf stays on or outside the surfaces of the torso, neck, yellow panel and fixed brown arms. Conforming shoulder contact and cloth hanging in front of an arm are allowed; the cloth and these solids do not penetrate one another.",
+    "time_scope": "2.200–10.500 s: lift and drape; 14.400–19.875 s: return and release. The same scarf-surface placement and nonpenetration requirements, including permitted conforming shoulder contact and cloth hanging in front of an arm, apply throughout both intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.7,
+          "end": 11.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.9,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.9,
+          "end": 8.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "肩颈支撑建立前后检查布边沿肩颈外缘落下，区分表面接触与穿入躯干、颈部或黄色板。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "释放后的快速展开下落中检查布带与躯干及固定棕色臂的表面边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.2,
+        10.5,
+        14.4,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "After the scarf is lifted, its middle still sags; do not fix the whole cloth into a stiff U loop. When wrapping around the neck, the relative positions of the segments must actually change, and contact and support must be established in sequence on the tabletop, behind the neck, on the shoulder tops, and in front of the neck. Throughout, keep the same single scarf and the same pair of ends; do not add cloth strips, do not pass through the solid neck column, and do not form knots without an action basis.",
+      "### [00:02.200–00:03.100] Close the coarse opening/closing parts to grasp both ends and remove tabletop support",
+      "### [00:08.800–00:10.500] Both ends descend, forming the initial drape",
+      "### [00:14.400–00:18.800] The left hand returns to the left side and pulls down; the loop hugs the neck and both ends are adjusted",
+      "### [00:18.800–00:19.875] Release; both ends of the scarf drop and the action ends"
+    ],
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP39",
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "The cloth band does not interpenetrate the collaborative arms, hands or central equipment",
+    "criterion": "The following requirements apply throughout each of 2.200–10.500 s, 10.500–14.400 s and 14.400–19.875 s: The scarf remains a separate band from the collaborative arms, hands, hoses, wires and central equipment. It may make surface contact during grasping or bend along a real surface, but does not interpenetrate the collaborative arms, hands or central equipment.",
+    "time_scope": "2.200–10.500 s: scarf separation and noninterpenetration; 10.500–14.400 s: scarf separation and noninterpenetration; 14.400–19.875 s: scarf separation and noninterpenetration. Across these intervals, lifting through settling, the same separation and noninterpenetration requirements apply, with surface contact during grasping or bending along a real surface allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.7,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.2,
+          "end": 3.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "闭指抓取及布端离桌的接触转换中检查布带与手部实体边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前颈快速横越和翻带时检查布带与协作臂及手部的间隙。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "松手和布端快速下落的接触解除中检查布带与手部、机械臂及邻近设备边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.2,
+        10.5,
+        14.4,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "When grasping, the coarse opening/closing parts close toward the palm block, with the cloth end located within their enclosing and contact range; when releasing, the opening/closing parts open and face downward. The cloth end must not hang beside an open hand, nor leave contact before release.",
+      "The thicker black hoses and thinner purple-black wires behind the two arms are represented by coarse curved tubes, preserving the connection from the equipment to the robotic arms, their arcs, and the occupancy of their loops, and changing curvature as the joints flex and extend. They remain independent of the scarf at all times and must not be mistaken for extra cloth strips or merged with the scarf. Delete cable-bundle surface texture and small connectors; do not guess invisible internal connections.",
+      "### [00:02.200–00:03.100] Close the coarse opening/closing parts to grasp both ends and remove tabletop support",
+      "### [00:18.800–00:19.875] Release; both ends of the scarf drop and the action ends"
+    ],
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "The mannequin and fixed environment retain position and orientation throughout",
+    "criterion": "The following requirements apply throughout both 0.000–2.200 s and 10.500–18.800 s: The mannequin's torso, neck column and top cap, yellow wide panel, brown fixed arms, table slab, background screens, central column, and equipment blocks retain their position and orientation. Relative to the frame and other fixed boundaries they do not translate, rotate, tilt, or move aside as a whole in response to the robotic hands or pulling on the scarf. Normal occlusion changes only the visible portion.",
+    "time_scope": "0.000–2.200 s: fixed mannequin and environment position and orientation; 10.500–18.800 s: fixed mannequin and environment position and orientation. The same position, orientation and fixed-boundary requirements apply throughout both intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 19.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.2,
+        10.5,
+        18.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The mannequin and its own two arms remain static throughout; they do not move with the robotic hands, nor rotate due to being pulled by the scarf.",
+      "First establish a world-space layout that satisfies both composition and motion, then create the animation. The scene uses consistent length and time units, and specifies ground height, solid dimensions, local forward directions, rotation pivots, real openings, and fixed obstacles; where values are missing, choose compatible implementation values yourself and record them, without claiming they are measurements from the source media. Record screen left/right separately from world coordinates. Do not change solid dimensions, move the entire environment, or re-pose the camera frame by frame for the sake of a single frame's composition.",
+      "The scene is located above an indoor lab bench. The entire film has only one fixed shot, looking slightly down at the front of the mannequin. The mannequin is centered, with the neck in the upper-middle part of the frame; the shoulders are fairly wide, and the chest and waist narrow downward. The lower edge of the torso and the lower ends of the mannequin's own two forearms are cropped by the bottom of the frame.",
+      "The tabletop is represented by a light-colored flat slab spanning the lower part of the frame, preserving its support height and front-to-back extent. Behind the table is a set of folding screens enclosing toward the left and right, represented by light-colored thick boards and the necessary coarse vertical frames, maintaining the original angled placement of the panels, the gaps between panels, the enclosing layout, and the perspective compression. Delete the fine woven strips, dense small holes, surface wood grain, and decoration; do not replace the screens with a single solid-color wall. The back edge of the tabletop is continuously occluded by the robotic arms, the mannequin, and the scarf. Do not add people, furniture, or decoration in the background.",
+      "Behind the mannequin's neck, keep a continuous vertical column proxy extending from behind the neck to beyond the top of the frame. Use a gray rectangular column or coarse cylinder; at the upper part, keep the rough occupancy of the horizontal equipment block and black attachments, and represent the outward-curving wires with coarse lines. The visible mounting plate behind the neck is represented by a gray thin plate."
+    ],
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "The mannequin, fixed brown arms, robotic hands and environment retain rigid dimensions",
+    "criterion": "The following requirements apply throughout both 0.000–6.400 s and 10.500–19.875 s. The mannequin, fixed brown arms, robotic hands, central equipment, tabletop and screen panels retain their rigid dimensions and proportions. Joint articulation changes orientation. Projection changes from turning are allowed; the scarf may gather and unfold without changing rigid subjects to fake compression.",
+    "time_scope": "0.000–6.400 s: Rigid dimensions and proportions remain unchanged; 10.500–19.875 s: Rigid dimensions and proportions remain unchanged. Throughout both selected intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.0,
+          "end": 1.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐下降和抬升期间快速改变轴向投影的缺失源帧，为仍保留的刚性转动关系提供连续端面与朝向证据。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.75,
+          "end": 5.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐下降和抬升期间快速改变轴向投影的缺失源帧，为仍保留的刚性转动关系提供连续端面与朝向证据。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        6.4,
+        10.5,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "First establish a world-space layout that satisfies both composition and motion, then create the animation. The scene uses consistent length and time units, and specifies ground height, solid dimensions, local forward directions, rotation pivots, real openings, and fixed obstacles; where values are missing, choose compatible implementation values yourself and record them, without claiming they are measurements from the source media. Record screen left/right separately from world coordinates. Do not change solid dimensions, move the entire environment, or re-pose the camera frame by frame for the sake of a single frame's composition.",
+      "Before contact, both parties first approach along continuous trajectories; only after contact is established do the results of being pushed, rotated, placed, or released occur. While contact is maintained, solve the positions and poses of the two solids jointly, avoiding mutual penetration caused by interpolating each independently; after contact is released, keep the departure direction and velocity continuous. Existing damage or flexible changes apply only to components permitted at this level; do not scale an entire vehicle, an entire person, or an entire object to fake compression.",
+      "Each robotic arm is composed of a few light-colored cylindrical arm segments with spherical or coarse bending joints, preserving the necessary linked motion of shoulder, elbow, and wrist and the original range of motion. The black end discs may be merged into the coarse joint blocks; delete narrow ring lines, metal wrist rings, fine seams, highlights, small wrist panels, and small brackets with no event function. Do not replace segment-by-segment bending and rotation with rigid translation of the whole arm.",
+      "The left hand crosses over via coordinated robotic-arm joint motion, not through a new hand suddenly appearing, scaling of the subject, or a cut.",
+      "Initially the two ends are bunched on the left and right sides of the tabletop respectively, and the middle crosses the tabletop from behind the mannequin, with a section hidden by the torso. At grasp points the same band may be folded and gathered into a thicker end bundle, while unfolded parts keep the coarse proportions of a narrow thin band; the wide edges of the ends develop the necessary coarse folds or rolls with grasping, without fine soft wrinkles or detailed thin edges."
+    ],
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "Visible scarf layers do not interpenetrate",
+    "criterion": "The following requirements apply throughout both 0.000–6.400 s and 10.500–19.875 s. The scarf front and back layers do not interpenetrate. They may touch, fold, overlap and occlude one another while retaining the thickness and continuity of the single band.",
+    "time_scope": "0.000–6.400 s: Scarf front and back layers do not interpenetrate; 10.500–19.875 s: Scarf front and back layers do not interpenetrate. Throughout both selected intervals, including wrapping, pulling and release.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 19.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.5,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速横越中的粗布带翻折改变可见层序，需比较相邻表面状态以区分正常遮挡和穿面换层。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.8,
+          "end": 19.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "解除端部约束后的短下落、翻卷及摆动改变布端折层，需比较释放边界及相邻层序。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.875,
+          "end": 13.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐源帧310–329之间的布层快速翻转轨迹，区分连续遮挡与穿层。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        6.4,
+        10.5,
+        19.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scarf first forms a U arc from the two grasp points and gravity, then establishes contact behind the neck/on the shoulder tops, and finally closes into a loose loop through continuous wrapping on the outside. The whole band has thickness and continuous length, and is not instantly replaced from a straight band with a finished ring; the clearance inside the loop exceeds the neck column's occupancy, and the front and back cloth layers do not interpenetrate. After the hands let go, the end constraints are released first, the ends drop and are supported by the neck and shoulders, and short swings gradually settle.",
+      "The scarf is represented by a very long, narrow, continuous coarse thin band, its length clearly several times the mannequin's shoulder width. It is not a rope, nor a visual substitute assembled from several independent cloth pieces. Use a few wide thin segments or a coarse curved surface to maintain continuity, and use coarse control points to express sagging arcs, local twisting, gathered ends, and macro folds.",
+      "Initially the two ends are bunched on the left and right sides of the tabletop respectively, and the middle crosses the tabletop from behind the mannequin, with a section hidden by the torso. At grasp points the same band may be folded and gathered into a thicker end bundle, while unfolded parts keep the coarse proportions of a narrow thin band; the wide edges of the ends develop the necessary coarse folds or rolls with grasping, without fine soft wrinkles or detailed thin edges."
+    ],
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  }
+]

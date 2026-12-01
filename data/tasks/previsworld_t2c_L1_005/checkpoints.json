@@ -1,0 +1,63 @@
+[
+  {
+    "id": "CP12",
+    "title": "Solo dancer’s body-root position at the later left-side tap",
+    "criterion": "During the later smaller left-side tap, H01’s fixed body root is not dragged to the distant tapping-foot position.",
+    "dimension": "query",
+    "time_scope": "11.000–11.250 s: the later smaller left-side tap.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.5,
+          "end": 11.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.125,
+          "end": 11.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后左小侧点短接地对应的根部小幅侧移：24fps检查根部是否保持小幅移动、未被语义点地位置拖远。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.0,
+          "end": 11.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐265、266、269帧，核验后段小侧移与11.125、11.166667秒邻态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.0,
+        11.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**Geometric execution:** 11.125–11.208 the center only shifts slightly during the left side tap; keep the smaller step size and do not enlarge the movement.",
+      "The right foot supports; the left leg opens low from the forward-crossed position toward its own left side, screen right, the left knee gradually straightening, and at about 11.125–11.208 seconds the ball of the left foot lightly taps the ground, with a step smaller than the large side tap in the earlier segment. The left arm keeps extending on its own left side to near shoulder height, elbow soft, the wrist first slightly bent and then drooping, fingers apart; the right palm slides from the chest down along the front of the abdomen toward the right waist. The pelvis pushes toward the direction of the left tapping foot, the chest lengthens in the opposite direction, and the head looks at the camera smiling. The root only shifts slightly sideways, and the fringe first swings out with the left hip and then falls back.",
+      "H01 is only one fixed, headless, limbless closed body with unequal width and depth and front-back asymmetry, local −Y as front, with only location and yaw; its size is fixed throughout the film, scale=(1,1,1), rotation.x/y=0. Implementation starting values are height 1.65m, width 0.42m, depth 0.30m; the source has no absolute height, so these must not be treated as measurements. The overall translation produced by the small steps around the middle of the frame and the front/back crossings, and the overall turn in the final segment, are actually executed; knees, pelvic hip sways, opposing shoulder extension, hand gestures, and head direction must not be turned into proxy deformation or cyclic bobbing. At no point in the film are both feet off the ground at once; the proxy's bottom stays on the floor, and no jumps are added.",
+      "During seconds 8–9.3, the local hip sway near the original footprint with feet nearly together should not add macro-level travel; a side touch with the far foot must not drag the whole proxy outward either. The original local chest-and-shoulder rotation and head looking back are not directly treated as whole-body yaw; overall yaw is used only for clear body/pelvis turns. In the end, the left foot is raised but not yet set down and the turn-back is incomplete; this is the semantic final state—do not add a landing step or a frontal bow."
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  }
+]

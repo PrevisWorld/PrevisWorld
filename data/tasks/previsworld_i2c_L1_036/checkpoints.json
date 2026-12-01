@@ -1,0 +1,125 @@
+{
+  "case": "case0059",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0059_CP001",
+      "title": "Readable functional occupancy and proximity",
+      "criterion": "Under the prescribed lighting and framing, keep the upper pump occupancy, projecting spout block, H01-to-P02 proximity, and BG01 occlusion relationship readable. Do not require fingertip contact, soil-grain relief, a detailed shelter frame, or bucket-interior visibility. Proxy proximity cannot establish a passed grip check.",
+      "time_scope": "Entire video; operator-to-handle proximity whenever H01 is present.",
+      "query_quotes": [
+        "In each stable segment, check the screen positions of the pump head, spout anchor point, operating area, basin opening, both plant envelopes, and upper-edge occlusion band.",
+        "Check the overall proximity relationship between proxy and handle, but this cannot prove finger-pad contact.",
+        "This level does not pursue cinematic lighting; rendering serves only spatial legibility."
+      ],
+      "rubric_id": "L1_C0059_RB001"
+    },
+    {
+      "id": "L1_C0059_CP002",
+      "title": "Continuous upper-left return before renewed operation",
+      "criterion": "H01 re-enters continuously from off-screen upper left during 11.500-11.900 seconds and arrives near P02's outer end by approximately 11.900 seconds. It remains positioned for operation during 11.900-12.050 seconds, with arrival preceding the renewed handle cycle. The return is not a sudden appearance at the handle, and no fingertip-first or actual grip-contact pass is inferred.",
+      "time_scope": "Return approach and pre-operation arrival.",
+      "query_quotes": [
+        "H01 moves continuously from off-screen upper left back toward the outer end of P02, without duplication or resizing.",
+        "Implementation choice: approach during 11.500-11.900 seconds, establish gripping semantics during 11.900-12.050 seconds, and begin the first pumping cycle at 12.050 seconds."
+      ],
+      "rubric_id": "L1_C0059_RB002"
+    },
+    {
+      "id": "L1_C0059_CP003",
+      "title": "Reference-constrained opening block composition",
+      "criterion": "At time zero, preserve the pump-left, basin-lower-right arrangement and relative proportions in the oblique high-angle close framing. Keep the pump head near the upper edge, H01 cropped above and near the handle's free end, and the basin cropped at its right and near sides. Keep both plant blocks left of the pump, with the larger one forward and the smaller one behind and to its right, and retain the upper-edge occlusion band. Anatomical pinching is unobservable.",
+      "time_scope": "Time-zero composition and operator occupancy.",
+      "query_quotes": [
+        "The main relationships visible in the input image are: the pump is left of center, with its head near the upper edge; the partial hand enters from above and to the left and is cropped by the upper edge; the basin is in the lower-right foreground, with its right and near sides cropped by the frame; two plants are to the left of the pump, one in front of the other, with the front plant larger and the rear plant behind it to the right; along the upper edge are a shelter structure and cropped, occluded animal parts, with a fence and a bucket at the upper right.",
+        "Camera A is fixed, starting in the oblique high-angle close shot from the input image: the pump is left of center, H01 is cropped by the upper edge, and the basin is partially cropped at the lower right.",
+        "Already-gripping H01 in the opening segment is near P02's free end -> P02 swings twice relative to the fixed pump head -> release semantics -> H01 exits upper left -> P02 remains at the released position."
+      ],
+      "rubric_id": "L1_C0059_RB003"
+    },
+    {
+      "id": "L1_C0059_CP004",
+      "title": "Coherent three-dimensional blocks and continuous ground",
+      "criterion": "Maintain genuine three-dimensional primitive volumes for retained entities, with coherent rigid geometry and no accidental breaks, duplicate fragments, self-intersections, exploded meshes, stretched bridges, or spikes. Preserve continuous ground support through the foreground and background without particulate soil detail. Do not substitute detailed assemblies for the required blocks.",
+      "time_scope": "All visible scene geometry throughout the video.",
+      "query_quotes": [
+        "L0 is a spatial/photographic reference with three-dimensional volume and real parallax.",
+        "Other functional entities default to one primitive (cuboid, rounded cuboid, or cylinder; different front and rear bevels may indicate direction), at the same level of abstraction as the person proxies.",
+        "G01 ground: a single planar support body large enough to cover the three camera positions.",
+        "Do not build soil grains, pebbles, shallow channels, pits, soil mounds, or impressions."
+      ],
+      "rubric_id": "L1_C0059_RB004"
+    },
+    {
+      "id": "L1_C0059_CP005",
+      "title": "Fixed pump occupancy and broad low base",
+      "criterion": "Preserve the upper pump occupancy within P01's single upright cuboid and the distinct low P04 base with a near-ground footprint noticeably wider than the pump body. Match their overall reference-derived proportions and frame occupancy without handmade shell layers, oval contours, uneven perimeter relief, or surface undulations.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "P01 fixed pump body: a single upright rectangular cuboid combining the fixed occupancy of the pump head, column, root, and footplate.",
+        "P04 low base: a single low rectangular cuboid supporting P01 and contacting the ground, preserving a near-ground footprint noticeably wider than the pump body.",
+        "It remains fixed throughout 0-16 seconds; it cannot be merged into the tall, narrow pump body, as this would lose the near-ground frame occupancy in the first frame and the support relationship of the pump fixed to a low base.",
+        "Remove the irregular oval contour, small stones, short steps, and surface undulations."
+      ],
+      "rubric_id": "L1_C0059_RB005"
+    },
+    {
+      "id": "L1_C0059_CP006",
+      "title": "Upper-edge occluder leaves the operator passage clear",
+      "criterion": "BG01 remains a background upper-edge band and leaves the visible upper-left approach and withdrawal passage to P02's free end open. H01's visible approach, operating following, and withdrawal occur in front of or spatially clear of BG01, rather than traversing its solid occupancy. Ordinary screen-space overlap with a background volume is permitted and is not itself evidence of collision.",
+      "time_scope": "Opening operator appearance and withdrawal, followed by the return and continuing operation.",
+      "query_quotes": [
+        "Do not move background objects in front of the main subjects",
+        "BG01 main upper-edge occluder: a single fixed rectangular cuboid preserving only the main occlusion band and cropping relationship formed by the shelter structure along the upper edge.",
+        "Do not add arrays of poles to reconstruct the shelter structure, expand the off-screen scene, or extend this block into the existing main-subject passage or pump-to-basin gap in the image.",
+        "The proxy approaches the operating area from off-screen upper left, follows near the free end of P02 using location/yaw during operation, and remains off-screen after exiting; do not delete or duplicate it."
+      ],
+      "rubric_id": "L1_C0059_RB005"
+    },
+    {
+      "id": "L1_C0059_CP007",
+      "title": "Open basin with bottom and four boundaries",
+      "criterion": "Construct B01 from one bottom support cuboid and four upright boundary cuboids. Retain a genuine open interior, visible bottom, enclosing sides, and support; do not fill the opening with a solid volume or omit a boundary. Thin irregular shell and rim detail are not required.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "B01 receiving basin: a single functional entity consisting of a bottom support block and four upright boundary blocks forming an open receiving area; all five blocks are rectangular cuboids.",
+        "Throughout 0-16 seconds, the camera looks into the interior through the basin opening: the bottom block provides a visible bottom, and the four side blocks define the container interior and final overflow positions; filling it with a solid block would close the viewing opening, removing the bottom would lose support, and removing any side would turn the receiving area into a laterally open space."
+      ],
+      "rubric_id": "L1_C0059_RB006"
+    },
+    {
+      "id": "L1_C0059_CP008",
+      "title": "Plant-block size, depth, and mutual occlusion",
+      "criterion": "Keep two independent fixed plant cuboids: the larger one at the front left, ahead and left of the smaller one behind and to its right. Preserve their reference-derived envelopes and mutual front-to-back occlusion without leaves, trunks, or branches.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "V01, V02 two plant occupancies: one fixed rectangular cuboid per plant, preserving the two independent envelopes and their mutual occlusion, larger at the front left and smaller at the rear right as in the image.",
+        "These are two position anchors explicitly counted in the source and used for the starting composition and subsequent wider composition; do not separate them into trunks, crowns, leaves, branches, or leaflets."
+      ],
+      "rubric_id": "L1_C0059_RB007"
+    },
+    {
+      "id": "L1_C0059_CP009",
+      "title": "Three genuinely stationary perspective holds",
+      "criterion": "The rendered viewpoint remains stationary during A's 0-4.350-second hold, B's 6.100-8.600-second hold, and C's 9.400-16-second hold. Fixed landmarks retain stable projection within each hold, with no orbit, sway, push, pull, handheld jitter, pan, or continuous drift. Operator and handle animation may continue without moving the viewpoint.",
+      "time_scope": "The three stable photography intervals.",
+      "query_quotes": [
+        "Use three fixed perspective cameras A, B, and C.",
+        "Use only the following photography-weight schedule: A only for 0-4.350 seconds; softly dissolve from A to B during 4.350-6.100 seconds; B only for 6.100-8.600 seconds; softly dissolve from B to C during 8.600-9.400 seconds; C only from 9.400 seconds to the end.",
+        "Do not add orbiting, swaying, sudden pushes or pulls, handheld movement, or continuous drift during stable segments."
+      ],
+      "rubric_id": "L1_C0059_RB008"
+    },
+    {
+      "id": "L1_C0059_CP010",
+      "title": "Exactly two timed soft image dissolves",
+      "criterion": "The video changes composition only through a soft A-to-B image dissolve during 4.350-6.100 seconds and a soft B-to-C image dissolve during 8.600-9.400 seconds. Each transition progresses smoothly and monotonically between stationary endpoint views, with any temporary double-image appearance behaving as blending rather than a moving-camera push. There are no hard cuts or additional composition transitions.",
+      "time_scope": "Entire transition schedule, including absence of extra transitions.",
+      "query_quotes": [
+        "Use only the following photography-weight schedule: A only for 0-4.350 seconds; softly dissolve from A to B during 4.350-6.100 seconds; B only for 6.100-8.600 seconds; softly dissolve from B to C during 8.600-9.400 seconds; C only from 9.400 seconds to the end.",
+        "Use smooth, monotonic transitions for dissolve weights. Do not add hard cuts or replace the two dissolves with moving push-in shots."
+      ],
+      "rubric_id": "L1_C0059_RB008"
+    }
+  ]
+}

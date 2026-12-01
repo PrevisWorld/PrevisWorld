@@ -1,0 +1,1120 @@
+[
+  {
+    "id": "CP05",
+    "title": "橙色腰圈的驱动、刚性与遮挡",
+    "criterion": "各列出区间（0.360–0.920秒、1.960–4.120秒、4.680–5.240秒）均适用：单个粗刚性橙环R在P1原腰位连续旋转，远弧经体侧，前后弧与固定主体按深度遮挡。真实髋摆驱动和手臂与管圈的边界属于语义，不凭粗环存在验证人体动作。",
+    "time_scope": "0.360–0.920秒: 高位俯视转圈；1.960–4.120秒: 低位推向腰圈；4.680–5.240秒: 门外框景。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.46,
+          "end": 5.74,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.36,
+          "end": 0.92,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐俯拍10–11、13–14、16–17、19–20帧及门外115–116、118–119、121–122、124帧，核对环自身角度推进。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.68,
+          "end": 5.24,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐俯拍10–11、13–14、16–17、19–20帧及门外115–116、118–119、121–122、124帧，核对环自身角度推进。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.36,
+        0.92,
+        1.96,
+        4.12,
+        4.68,
+        5.24
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "绕腰圈的驱动、刚性与遮挡",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "橙色管圈下滑、入画与触地旋摆",
+    "criterion": "5.240–5.880秒：R从原腰位连续向下移动，未瞬移或删除；5.880–6.840秒：切地面先空，R自上入画，约6秒外缘首次触地，倾斜旋摆近远弧交替升降至切走。两段（5.240–5.880秒、5.880–6.840秒）共同适用：经真实膝/小腿的接触为语义，实际粗环与主体净空不能靠互穿规避。",
+    "time_scope": "5.240–5.880秒: 停身后圈下降；5.880–6.840秒: 圈触地旋晃。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.74,
+          "end": 7.34,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.755,
+          "end": 6.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "落地切镜的空地起态、橙环自上入画及外缘首次触地。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.75,
+          "end": 6.84,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐末个地面源帧163（6.791667秒）及相邻切点帧，检查切走前旋晃。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.24,
+        5.88,
+        6.84
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "腰圈动作阶段与触地过程",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "粗耳机身份与头颈位置",
+    "criterion": "各列出区间（1.400–1.960秒、6.840–7.800秒、7.800–8.520秒、19.680–21.320秒）均适用：P1对应同一个粗硬弧形耳机H；6.840–7.800秒：正面胸上摘机镜主核该层粗形，H从头侧规划位置连续下移至颈/锁骨，7.800–8.520秒：保颈位，19.680–21.320秒：仍同H挂颈。1.400–1.960秒：初始耳戴阶段保同副身份；各列出区间（1.400–1.960秒、6.840–7.800秒、7.800–8.520秒、19.680–21.320秒）均适用：各规定阶段分别核对状态与数量，正常既定取景裁切允许，不要求每帧全显。头/耳/手/精细罩垫零几何或语义，不创建头体证明接触。",
+    "time_scope": "1.400–1.960秒: 初始耳戴的侧脸近景阶段；6.840–7.800秒: 正面胸上摘机主阶段；7.800–8.520秒: 摘后颈挂；19.680–21.320秒: 颈挂再现。各规定阶段分别检查状态与数量，同副身份在上述窗口内持续保持，并比较各阶段的对应。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.9,
+          "end": 2.46,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.34,
+          "end": 9.02,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.18,
+          "end": 21.82,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.4,
+        1.96,
+        6.84,
+        7.8,
+        8.52,
+        19.68,
+        21.32
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "H 详细结构与摘后状态",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "粗耳机与主体兼容边界",
+    "criterion": "粗H沿原头侧规划位置下移时，与P1保留主体的实心边界相容，允许合理外接触/遮挡；卷发与耳部边界及头梁真实身体接触无法由无头无发代理证明。",
+    "time_scope": "6.840–7.800秒：对应摘耳机时粗H下移的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.34,
+          "end": 8.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.958333333333333,
+          "end": 7.458333333333333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "粗H下移时与保留主体的实心边界相容及合理外接触/遮挡。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.84,
+        7.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "摘 H 时杯与发的边界",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "门外明暗与粗柜框景",
+    "criterion": "4.680–5.880秒：通过白敞门看亮舞区，暗邻房前景和亮舞房背景分层；门外两侧粗书柜围合体保持原固定框景。两段（4.680–5.880秒、13.480–14.600秒）共同适用：逐排书和文字零几何。 门外原小桌斜灯只保一粗锥体及位置锚点，4.680–5.880秒必要呈现；13.480–14.600秒：如局部入框，仅保同粗锥位置连续，允许未入镜，不增灯杆/基座细分。",
+    "time_scope": "4.680–5.880秒: 门外框景主核，斜灯须在此呈现；13.480–14.600秒: 沙发侧镜，仅在同灯局部入镜时比较与主核的位置连续性，允许未入镜或正常遮挡。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.18,
+          "end": 6.38,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.98,
+          "end": 15.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.68,
+        5.88,
+        13.48,
+        14.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "门外亮暗与书柜框景",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "平板原显露与允许手位移",
+    "criterion": "During 8.520–9.160 seconds, T remains the same independent, coarse tablet and is visible in its original position in the sofa-foot-end shot. The detailed rear corner camera module and the other hand’s finger movement are omitted or semantic; actual revelation by two feet is not scored.",
+    "time_scope": "8.520–9.160 seconds: the tablet reveal in the sofa-foot-end shot.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.02,
+          "end": 9.66,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.52,
+        9.16
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "脚端 T 的相机与移指",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "横向平板形体与沙发侧镜节目",
+    "criterion": "During both 8.520–9.160 seconds and 13.480–14.600 seconds, T retains the same thin, rounded-corner horizontal panel shape. During 8.520–9.160 seconds, T is held up in its original display position in the sofa-foot-end shot; occlusion is allowed, but T must be revealed. During 13.480–14.600 seconds, T remains in its original display position on P2’s chest in the low sofa-side shot, with coarse program-character proxies and large red-brick/gray wall surfaces visible and continuously cropped within its screen. In both intervals, actual supine posture, hand-held contact, and the program actors’ faces and limbs are not visual conditions.",
+    "time_scope": "8.520–9.160 seconds: tablet reveal in the sofa-foot-end shot; occlusion is allowed, but T must be revealed. 13.480–14.600 seconds: tablet form, chest display position, and on-screen program in the low sofa-side shot. Compare the same T shape across these intervals, with display positions appropriate to each shot.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.02,
+          "end": 9.66,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.98,
+          "end": 15.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.52,
+        9.16,
+        13.48,
+        14.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "T 形体与侧镜节目",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "球形自转与允许支持表达",
+    "criterion": "During both 9.160–10.240 seconds and 10.240–12.360 seconds, K retains a fixed spherical shape and actually rotates continuously. During 10.240–12.360 seconds, the coarse color bands representing the large black grooves rotate continuously with the whole ball. Single-finger support beneath the ball, the bent remaining fingers, and wrist adjustments are entirely semantic; a floating ball cannot prove support.",
+    "time_scope": "9.160–10.240 seconds: basketball and vertical-phone reveal. 10.240–12.360 seconds: continuing ball rotation and screen display, including rotation of the coarse groove-color bands with K. Ball rotation is checked throughout both intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.66,
+          "end": 12.86,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.24,
+          "end": 12.36,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps逐源帧核验高速 K 自转及粗色带随球旋转，区分真实旋转与低频采样造成的静止或方向混叠。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.16,
+        10.24,
+        12.36
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "K 的球形旋转与单指支持",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "竖手机至原脸旁规划位置",
+    "criterion": "During 9.160–10.240 seconds, M1 moves continuously upward from P3’s planned holding position on the other side to the original target position beside the face, with its vertical screen facing the near camera. Actual lifting by the other hand and contact with the head or face are semantic only.",
+    "time_scope": "9.160–10.240 seconds: basketball and vertical-phone reveal.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.66,
+          "end": 10.74,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.16,
+          "end": 10.24,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "M1连续上移的短事件，核验起始规划位置、上移轨迹与到达原脸旁目标位置的边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.16,
+        10.24
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "P3 举起竖 M1",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "粗植冠与后地色域层次",
+    "criterion": "During 9.160–10.240 seconds, the necessary coarse plant-canopy occlusion below and the rear floor-rug color region retain their original, distinguishable front-to-back layering. Sheer curtains have zero geometry, and their fine occlusion is semantic.",
+    "time_scope": "9.160–10.240 seconds: the ball-spinning reveal as the camera pulls back.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.66,
+          "end": 10.74,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.16,
+        10.24
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "P3 揭示镜的背景层",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "粗竖手机与持续屏内图形",
+    "criterion": "10.240–12.360秒与12.360–13.480秒各区间均适用：手机保持薄圆角粗长板与真实屏框，界面和外板装配相容；10.240–12.360秒控制图形持续展示；12.360–13.480秒深绿抽象封面和控制图形持续展示，12.360–13.480秒的近景封面/信息条大色域及表面边界稳定。药丸形前孔、精细框饰和可读文字不评分。",
+    "time_scope": "10.240–12.360秒: P3半身持续显示阶段；12.360–13.480秒: M1近景稳定性检查阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.74,
+          "end": 13.98,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.24,
+        12.36,
+        13.48
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "M1 设备与持续播放展示",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "粗横手机及允许持物表达",
+    "criterion": "P4倒立语义镜（15.600–18.200秒）及近景（18.200–19.680秒）中，M2保持薄圆角横粗板和真实窄屏框；上勾下托、掌拇四指结构和腕绳环均无几何，不把道具规划位置视为持握通过。",
+    "time_scope": "15.600–18.200秒: 倒立语义中的代理持机阶段；18.200–19.680秒: 横机近景阶段；两段分别检查规划持物位置，近景检查至19.680秒结束。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.1,
+          "end": 20.18,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.6,
+        18.2,
+        19.68
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "M2 机形与上勾下托",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "横向游戏手机的事件与屏内边界",
+    "criterion": "倒立镜（15.600–18.200秒）及M2近景（18.200–19.680秒）的游戏中，黄粗盒对象保留蓝功能支撑块及红白末端大色域；18.200–19.680秒的M2近景中，蓝功能支撑块交替摆动，近黄黑栏。两组中的道路/末端及其他图形严格限于M2真实屏内，18.200–19.680秒的近景显示/屏边随游戏动作连续稳定不闪变；正常手包边或既定裁切允许，不能整段缺失必要屏内容。",
+    "time_scope": "15.600–18.200秒: 倒立镜，游戏对象、蓝功能支撑块及真实屏界检查；18.200–19.680秒: M2近景，交替摆动及近栏状态，显示/屏边连续稳定性检查覆盖游戏动作。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.1,
+          "end": 20.18,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.2,
+          "end": 19.68,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近景内核两蓝支撑/红白末端交替、近栏白片出现后弹向灰桥的短事件顺序及显示/屏边连续稳定。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.6,
+        18.2,
+        19.68
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "M2 游戏事件和边界",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "TV屏内画面与边界",
+    "criterion": "倒立阶段（15.600–18.200秒）及22.760–23.000秒的末态保留TV粗框内画面；不指定未知动物。 两组既定取景（15.600–18.200秒与22.760–23.000秒）中TV被指定展示时，海、岩、尘及末态图形均截止于真实屏框；边界约束包含倒立与末高俯两必要组，正常实景TV裁切允许，不增其他镜头TV展示。",
+    "time_scope": "15.600–18.200秒: 倒立阶段的TV画面；22.760–23.000秒: 末高俯TV末态；两段分别检查。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.1,
+          "end": 18.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.26,
+          "end": 23.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.76,
+          "end": 23.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末高俯短镜内核暖岩末态与真实屏框边界，供与倒立阶段海/岩色域对照。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.6,
+        18.2,
+        22.76,
+        23.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "TV 海岩到暖岩的变化",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "TV 末尘云范围",
+    "criterion": "TV暖岩末态中有独立可辨粗尘团/面块范围，不需要体积雾或真实尘粒。",
+    "time_scope": "22.760–23.000秒：高俯视四人末态中的TV暖岩末画面阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 22.26,
+          "end": 23.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.76,
+          "end": 23.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末高俯短镜内核TV暖岩末态中独立可辨的粗尘团/面块范围。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        22.76,
+        23.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "TV 末尘云范围",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "炉体保留粗主轮廓",
+    "criterion": "15.600–18.200 seconds: primarily check the same white fireplace’s protruding wall base in the inverted shot; 22.760–23.000 seconds: the final shot retains the same fireplace, its protruding wall base, and coarse arch silhouette. Both stages must provide the specified presentation. Normal inversion, partial cropping, or occlusion is allowed; unobstructed visibility in every frame or an additional frontal close-up is not required. Double-door subdivisions, floral ornaments, steps/eaves, and side columns have zero geometry.",
+    "time_scope": "15.600–18.200 seconds: the main white-fireplace base check during the inverted slow push-in; 22.760–23.000 seconds: retention of the same fireplace, its protruding wall base, and coarse arch silhouette in the final high overhead shot. Check the presentation in each interval and compare retention of the same fireplace and its wall base.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.1,
+          "end": 18.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.26,
+          "end": 23.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.6,
+        18.2,
+        22.76,
+        23.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "白炉详细构造",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "球的原近手位置与画内保持",
+    "criterion": "During 22.080–22.760 seconds, K remains in the near-hand region within the frame, near P3’s planned hand position above the chest; actual two-handed tapping/catching and the supine pose are semantic only.",
+    "time_scope": "22.080–22.760 seconds: the lying-down ball-tapping stage in the original low shot at the blanket edge.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.58,
+          "end": 23.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.08,
+          "end": 22.76,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近手球轻抬、回落及恢复原受控位置的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        22.08,
+        22.76
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "双手轻拨并轻抬 K",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "舞区推近与甩镜",
+    "criterion": "During 1.960–4.120 seconds, the low shot by the door pushes forward and tilts upward from the original framing toward the waist and upper body, with genuine parallax in the window and chairs; the near arc of R occupies a wide foreground, and the final segment drops sharply and whips sideways to connect to the shoe shot.",
+    "time_scope": "1.960–4.120 seconds: the door-side push-in and upward tilt, genuine parallax, and near-hoop foreground stage, ending with the sharp drop and sideways whip into the shoe shot.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.46,
+          "end": 4.62,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.75,
+          "end": 4.12,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末短段急降横甩至接鞋镜前态的连续构图。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.96,
+        4.12
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "慢运镜与结尾人物构图",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP55",
+    "title": "舞区关键粗柜和植冠",
+    "criterion": "During 1.960–4.120 seconds, the necessary cabinet/speakers, merged into a few coarse silhouette bodies, and the key window-side canopy bodies are identifiable in their original positions and provide genuine occlusion; the key window-side canopy bodies provide parallax; during 0.000–5.880 seconds, the established dance-shot group retains these same coarse bodies. Cropping in shoe close-ups or waist-and-upper-body views is allowed. Do not subdivide cabinet compartments or legs, or build leaf arrays.",
+    "time_scope": "0.000–5.880 seconds: retention of the same coarse bodies’ identities and positions across the established dance-shot group; 1.960–4.120 seconds: the main cabinet/speaker and window-side canopy check during the low push-in by the door, within that shot group. Normal partial cropping is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.38,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.96,
+        4.12,
+        5.88
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "慢运镜与结尾人物构图",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP55"
+    ]
+  },
+  {
+    "id": "CP57",
+    "title": "起居地表身份",
+    "criterion": "22.760–23.000 seconds: primarily check the living-room rug’s coarse black-bordered floor color field in the final high overhead shot; do not build a fabric rug. It and the dance-area rectangular floor color field are distinct, independent regions. During 22.080–23.000 seconds, the same rug retains its identity as an actual floor surface; during 13.480–14.600 seconds, if partly shown, check only continuity of the same object, allowing cropping without requiring the entire rug. Camera inversion must not become physical inversion of the rug.",
+    "time_scope": "13.480–14.600 seconds: continuity of the same object only in portions already shown; 22.080–23.000 seconds: retention of the same floor-surface identity; 22.760–23.000 seconds: the final high overhead floor-surface check within 22.080–23.000 seconds. Use 0.360–0.920 seconds only as the dance-area rectangular floor-color-field comparison reference for distinguishing the two independent regions; partial-continuity checks cover only portions already shown.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.42,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.98,
+          "end": 18.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.58,
+          "end": 23.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.76,
+          "end": 23.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末高俯短镜中的双弧轮廓、内凹露地与两区域独立性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.36,
+        0.92,
+        13.48,
+        14.6,
+        15.6,
+        18.2,
+        22.08,
+        22.76,
+        23.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "起居双弧毯实际轮廓",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP57"
+    ]
+  },
+  {
+    "id": "CP56",
+    "title": "M2海岛粗背景",
+    "criterion": "At 18.200–19.680 seconds, the M2 game close-up retains a coarse sea background and islands with green tops as large color regions and coarse shapes, strictly within the screen. Normal established framing crops or bezel occlusion are allowed without omitting necessary screen content.",
+    "time_scope": "18.200–19.680 seconds: the main M2 game-background close-up. Normal established framing crops and bezel occlusion are allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.1,
+          "end": 20.18,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.6,
+        18.2,
+        19.68
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "M2 共有的游戏世界结构",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP56"
+    ]
+  },
+  {
+    "id": "CP52",
+    "title": "后续逐阶段慢运镜",
+    "criterion": "For each listed interval, independently check that its specified slow approach, slow translation, slight upward tilt and any specified slight shake remain continuous in the original direction.",
+    "time_scope": "9.160–14.600 seconds: independent stages of pulling back and trucking sideways with continuing slight stable drift at 9.160–12.360 seconds, a slight push-in on M1 at 12.360–13.480 seconds, and a slow pan in the sofa side shot at 13.480–14.600 seconds. 15.600–18.200 seconds: a slow push-in in the inverted shot. 19.680–21.320 seconds: a gradual push-in on the upright close-up of P1. 22.080–23.000 seconds: independent stages of a slight upward tilt in the low tilted wide angle at 22.080–22.760 seconds and gentle drift in the final high oblique overhead view at 22.760–23.000 seconds. Each specified slow-camera stage is checked independently for continuity in its original direction.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.3,
+          "end": 18.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.18,
+          "end": 23.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.76,
+          "end": 23.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末高俯短镜的缓移方向连贯与轻晃。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.8,
+        8.52,
+        9.16,
+        12.36,
+        13.48,
+        14.6,
+        15.6,
+        18.2,
+        19.68,
+        21.32,
+        22.08,
+        22.76,
+        23.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "慢运镜与结尾人物构图",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP52"
+    ]
+  },
+  {
+    "id": "CP53",
+    "title": "两末镜四身份构图",
+    "criterion": "At 22.080–22.760 seconds, the low blanket-edge shot preserves P3’s original near-side framing position; the face and supine pose are semantic only. At 22.760–23.000 seconds, the high oblique overhead final shot retains four independent fixed headless, limbless identities, P1–P4, with P3 and P4 on the double-arc blanket and P2 at the near end of the sofa with T. Across both intervals, the four identities persist without requiring all four to be visible in the low blanket-edge shot; normal framing crops and occlusion are allowed. Sitting, lying, raised knees and holding are semantic only, and proxies must not be toppled or deformed to express poses. At 22.760–23.000 seconds, the final state specified above is maintained through frame 552.",
+    "time_scope": "22.080–23.000 seconds: the two final compositions, with persistent fixed identities and semantic-only poses. 22.080–22.760 seconds: P3’s near-side framing in the low blanket-edge shot, subject to its original framing and occlusion. 22.760–23.000 seconds: the four identities and the final layout specified in this criterion in the high oblique overhead shot, maintained through frame 552.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.58,
+          "end": 23.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.76,
+          "end": 23.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末高俯短镜四身份的空间关系与末态保持至第552帧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        22.08,
+        22.76,
+        23.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "慢运镜与结尾人物构图",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP53"
+    ]
+  }
+]

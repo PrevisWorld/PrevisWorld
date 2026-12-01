@@ -1,0 +1,393 @@
+[
+ {
+  "id": "CP01",
+  "title": "Opening person's single-block identity and broad occupancy",
+  "dimension": "Person-block identity and scale",
+  "criterion": "One independent person occupies the opening portrait as a single broad, upright block. Its fixed overall width and depth preserve the opening subject's substantial frame occupancy without anatomical shaping.",
+  "time_scope": "Opening visible at 0 seconds",
+  "query_quotes": [
+   "Use one main body for each independent person.",
+   "For each complete person requiring a visible placeholder, use only one closed, broad, blunt solid with unequal width and depth and different front and rear bevels, with local -Y as forward."
+  ],
+  "rubric_id": "RB01",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP03",
+  "title": "Upright near-frontal opening block close-up",
+  "dimension": "Block heading and framing",
+  "criterion": "The opening person's block remains upright with its forward direction approximately toward the camera. Preserve the tight near-frontal composition, screen position, and frame occupancy by cropping the proxy's upper portion rather than reconstructing a head and upper chest.",
+  "time_scope": "Opening composition",
+  "query_quotes": [
+   "Normally, rotation.x/y=0, with only location and yaw around the world's vertical axis changing;",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state."
+  ],
+  "rubric_id": "RB01",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP04",
+  "title": "Minimal opening chair and enclosing-wall backdrop",
+  "dimension": "Functional interior geometry and layout",
+  "criterion": "Retain the principal wall behind the opening person as one continuous enclosing surface. Represent the chair's support/occluding mass with minimum coarse geometry behind the person block, preserving the exposed chair extent beside the person's image-left edge.",
+  "time_scope": "Opening interior composition",
+  "query_quotes": [
+   "For furniture, use support surfaces, bases, or necessary occluding surfaces, and omit slats, seams, and decoration.",
+   "Tables/chair backs must still be independent spatial components when they affect camera and person occlusion.",
+   "Do not retain one block for every small wall segment; merge continuous surfaces without openings."
+  ],
+  "rubric_id": "RB03",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP05",
+  "title": "Uninterrupted approach, follow, stop, and exchange",
+  "dimension": "Shot structure and timing",
+  "criterion": "The exterior approach, rightward follow, stop, and standing interaction remain in one uninterrupted shot, without shot breaks between these phases.",
+  "time_scope": "Exterior approach through final interaction",
+  "query_quotes": [
+   "Take the reference video `/workspace/reference/reference.mp4` as the basis for the scene content; the entire video consists of exactly one continuous shot, with no cuts, split-screen, duplication, fade-out, or added ending.",
+   "Phase changes do not add cuts."
+  ],
+  "rubric_id": "RB04",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "CP06",
+  "title": "Two persistent leader blocks with distinct heights",
+  "dimension": "Person-block identity",
+  "criterion": "The foreground pair consists of two persistent, independent person blocks. The leader identified in the reference as bareheaded is taller than the companion identified as helmeted. Preserve their fixed dimensions and identity-specific positions throughout the outdoor sequence.",
+  "time_scope": "Outdoor approach through final interaction",
+  "query_quotes": [
+   "Use one main body for each independent person.",
+   "Fix the mesh and dimensions at creation and apply scale. Maintain scale=(1,1,1) throughout the video.",
+   "Do not delete people because they move out of frame or become occluded, and do not add seated background patrons to the protagonist group."
+  ],
+  "rubric_id": "RB05",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP07",
+  "title": "Civilian's distinct narrow person block",
+  "dimension": "Person-block identity",
+  "criterion": "The civilian is one independent, fixed-dimension upright block with comparatively narrow overall occupancy, distinct from the leaders and their retained carried-equipment volumes. Preserve his entrance-side identity and position.",
+  "time_scope": "Civilian visible near the entrance",
+  "query_quotes": [
+   "Use one main body for each independent person.",
+   "For each complete person requiring a visible placeholder, use only one closed, broad, blunt solid with unequal width and depth and different front and rear bevels, with local -Y as forward.",
+   "with identities distinguished only by position, dimensions, silhouette, and gray-white tones with slight brightness differences."
+  ],
+  "rubric_id": "RB05",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP14",
+  "title": "Coarse carried-pack occupancy",
+  "dimension": "Functional equipment geometry and layout",
+  "criterion": "In frontal and lateral outdoor views, represent each leader's projecting carried pack by one coarse rigid solid where it changes identity frame occupancy or key occlusion. Preserve its upper-to-middle rear placement relative to the owning person block and its compatible movement with that block.",
+  "time_scope": "Outdoor frontal and lateral equipment views",
+  "query_quotes": [
+   "Attached objects such as backpacks receive one coarse solid only when they change identity frame occupancy, key occlusion, clearance, or have an independent carrying event; do not build straps or assemble limbs from props.",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies;"
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP15",
+  "title": "Single-primitive rifle proxies",
+  "dimension": "Functional equipment geometry",
+  "criterion": "Each carried rifle needed to preserve visible slung-equipment occupancy is represented by one elongated rigid primitive, retaining its overall length and axis rather than separate weapon components.",
+  "time_scope": "Rifles visible, especially lateral and standing views",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies;",
+   "Attached objects such as backpacks receive one coarse solid only when they change identity frame occupancy, key occlusion, clearance, or have an independent carrying event; do not build straps or assemble limbs from props."
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP16",
+  "title": "Vertical side placement of rifle blocks",
+  "dimension": "Functional equipment layout",
+  "criterion": "Retained rifle primitives hang approximately vertically beside their owning person blocks. Their upper ends project behind the blocks' upper portions and their lower ends extend toward the lower portions. Preserve relative offsets and front-to-back occlusion during movement and standing.",
+  "time_scope": "Slung rifles visible during outdoor movement and standing",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Attached objects such as backpacks receive one coarse solid only when they change identity frame occupancy, key occlusion, clearance, or have an independent carrying event; do not build straps or assemble limbs from props."
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP17",
+  "title": "Owner-relative motion of carried helmet and bag blocks",
+  "dimension": "Carried-prop support and motion",
+  "criterion": "The taller leader's additional helmet is a separate coarse primitive in front of the middle-to-lower portion of his person block. The several visible follower-carried helmets or bulky bags are coarse primitives low beside their owning blocks. Retained carry volumes maintain compatible owner-relative placement and continuous movement; anatomical grasp contact is not assessed.",
+  "time_scope": "Visible helmet and bag carries during the outdoor sequence",
+  "query_quotes": [
+   "Retain props according to verifiable events.",
+   "Attached objects such as backpacks receive one coarse solid only when they change identity frame occupancy, key occlusion, clearance, or have an independent carrying event; do not build straps or assemble limbs from props.",
+   "Record support states and actual body contact separately."
+  ],
+  "rubric_id": "RB08",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP21",
+  "title": "Approaching person-block count and formation",
+  "dimension": "Entity quantity and staging",
+  "criterion": "Roughly eight to ten additional person blocks accompany the two leader blocks, including partially occluded people, and are distributed behind them across both road flanks. In the frontal approach, the taller leader is on image left and the shorter leader beside him on image right.",
+  "time_scope": "Initial frontal outdoor approach",
+  "query_quotes": [
+   "Use one main body for each independent person.",
+   "Do not delete people because they move out of frame or become occluded, and do not add seated background patrons to the protagonist group.",
+   "Retain the corresponding proxies for every person or group identified and counted from what the reference video shows, as fixed in the director plan;"
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP22",
+  "title": "Frontal approach and rightward block route",
+  "dimension": "Block locomotion sequence",
+  "criterion": "The soldier blocks are already translating toward the camera in the first outdoor view and continue the frontal approach through approximately 5 seconds. During the approach, the taller leader's block heading angles toward the shorter companion. The leading pair then changes heading toward image right and follows a left-to-right route beside the building toward its entrance.",
+  "time_scope": "First outdoor view through arrival near the entrance",
+  "query_quotes": [
+   "Normally, rotation.x/y=0, with only location and yaw around the world's vertical axis changing;",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP24",
+  "title": "Shorter leader's early companion-directed block heading",
+  "dimension": "Directed block-heading animation",
+  "criterion": "Around 4 seconds, the shorter leader block turns its forward heading toward the taller companion on its image-left side. This is evaluated as block orientation under the original camera view, not as head or facial animation.",
+  "time_scope": "Approximately 3–4 seconds",
+  "query_quotes": [
+   "Normally, rotation.x/y=0, with only location and yaw around the world's vertical axis changing;",
+   "Retain the established camera viewpoint. Check proxy orientation only under the original cinematography; do not add arrows or noses or change camera positions to make orientation distinguishable."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP26",
+  "title": "Stopped leader blocks supported on the roadway",
+  "dimension": "Block support",
+  "criterion": "Both stopped leader blocks remain supported at their bases by the roadway below the raised entrance access volume, without floating or penetrating the road.",
+  "time_scope": "Standing entrance exchange",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Record support states and actual body contact separately."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP27",
+  "title": "Civilian's right-edge entrance",
+  "dimension": "Visibility event and timing",
+  "criterion": "One adult male civilian enters visibility at the right edge near 9 seconds and remains in the final interaction.",
+  "time_scope": "Near 9 seconds through the final frame",
+  "query_quotes": [
+   "Do not delete people because they move out of frame or become occluded, and do not add seated background patrons to the protagonist group.",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP33",
+  "title": "Late companion-directed heading and return",
+  "dimension": "Final block-heading sequence",
+  "criterion": "Around 15 seconds, the shorter leader block turns its heading left toward the taller companion, then returns its heading toward the civilian by approximately 16 seconds. Judge these changes only through block orientation under the original cinematography, without requiring head inclination or upper-body leaning.",
+  "time_scope": "Approximately 15 seconds through the final frame",
+  "query_quotes": [
+   "Normally, rotation.x/y=0, with only location and yaw around the world's vertical axis changing;",
+   "Retain the established camera viewpoint. Check proxy orientation only under the original cinematography; do not add arrows or noses or change camera positions to make orientation distinguishable.",
+   "If it is unobservable, record that truthfully."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP35",
+  "title": "Broad road and merged raised entrance access",
+  "dimension": "Ground geometry and circulation",
+  "criterion": "Retain the broad, nearly level roadway accommodating the accompanying group, its raised roadside margins, and the overall elevation change to the entrance walkway. Combine the two shallow step or curb levels into one overall raised access volume while preserving its extent, height relationship to the road, and alignment with the walkway leading directly to the main doorway.",
+  "time_scope": "Outdoor roadway and entrance approach",
+  "query_quotes": [
+   "For architecture, use the ground, main enclosing volumes, thick walls, major elevation changes, and actual doorways/passages.",
+   "Similar objects in stacks, rows, piles, or columns (including rows of columns / light fixtures / steps / roadside buildings, expanses of woodland, and a group of objects moving synchronously) are combined into one overall volume;"
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP39",
+  "title": "Long two-storey enclosing building block",
+  "dimension": "Architectural proportions",
+  "criterion": "Represent the building as a long rectangular enclosing volume with the reference's overall two-storey height and horizontal proportions, without repeated-window subdivisions.",
+  "time_scope": "Building visible during the outdoor sequence",
+  "query_quotes": [
+   "For architecture, use the ground, main enclosing volumes, thick walls, major elevation changes, and actual doorways/passages.",
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes."
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP41",
+  "title": "Minimal real rectangular entrance opening",
+  "dimension": "Functional entrance geometry",
+  "criterion": "Retain the deep entrance as a real rectangular opening in the main wall, with minimum rigid side and upper boundaries sufficient to preserve the camera-framed view into its depth. The opening connects to actual space beyond rather than a flat simulated doorway.",
+  "time_scope": "Entrance visible, approximately 9 seconds through the end",
+  "query_quotes": [
+   "actual doorways and window openings are retained only when a person / object / camera passes through them or the camera frames a view through them.",
+   "Retain overall roofs and key silhouettes that the camera will move around to view; openings must connect to real subsequent spaces."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP42",
+  "title": "Complete three-block entrance composition",
+  "dimension": "Entrance layout and framing",
+  "criterion": "The main entrance lies behind the civilian block and is approximately aligned with the walkway. During the standing exchange, the frame includes all three principal person blocks from their upper ends to their support bases, together with the raised entrance access volume and doorway.",
+  "time_scope": "Standing entrance exchange",
+  "query_quotes": [
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state.",
+   "Use one main body for each independent person."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP47",
+  "title": "Merged left-side tree masses and façade occlusion",
+  "dimension": "Functional vegetation massing and occlusion",
+  "criterion": "Represent the large tree masses overhanging the road's left side and partly obscuring the façade left of the entrance using a small number of coherent closed volumes or merged occlusion bands. Preserve their reference-side placement, broad overhang, and front-to-back occlusion as the camera follows the leaders.",
+  "time_scope": "Initial outdoor background and vegetation occlusion during the follow",
+  "query_quotes": [
+   "For plants, use a small number of coherent, closed canopy volumes without regular repetition, providing only necessary close foreground passes, occlusion, and background massing; do not build leaf or branch arrays.",
+   "For non-key vegetation and background buildings, retain only overall occlusion bands, without reconstructing individual trees, windows, houses, or decoration."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP48",
+  "title": "Continuous camera progression and timely settling",
+  "dimension": "Camera movement, framing, and occlusion",
+  "criterion": "The outdoor view begins low, wide, and frontal, showing the approaching group at full proxy height within the road and retained tree-mass setting. The camera continuously turns and tracks right with the leaders, changes to closer side-on walking framing with occasional cropping of the blocks' lower portions, and reveals the entrance. It settles into a substantially stable standing-interaction view by approximately 11 seconds and maintains that view through the final frame. Depth ordering and occlusion remain coherent, without unintended camera entry into opaque volumes or near-clipping holes.",
+  "time_scope": "Complete outdoor camera progression; stable interaction from approximately 11 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "Moving objects must not teleport, pass through walls, or change state during the wrong time interval; the camera must actually move around solid objects, and fake doorways must not be rendered."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP23",
+  "title": "Continuous reference-timed soldier-block movement",
+  "dimension": "Rigid-block motion and timing",
+  "criterion": "Animate the soldier blocks by continuous translation and whole-block yaw along the established approach and rightward routes. Preserve reference-matched movement starts, overall speed phases, and the transition to stopping near 11 seconds. Each block remains upright and fixed in shape and dimensions, without cyclic gait-like jitter.",
+  "time_scope": "Outdoor approach and rightward block movement until the stop near 11 seconds",
+  "query_quotes": [
+   "Normally, rotation.x/y=0, with only location and yaw around the world's vertical axis changing;",
+   "It must not stretch, compress, fold, change shape, or have cyclic gait/breathing jitter added;",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state.",
+   "Trajectories must be continuous within shots, without interpolation across hard-cut boundaries; do not remove original events lasting less than one second."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP25",
+  "title": "Timed stop and three-block arrangement",
+  "dimension": "Arrival timing and layout",
+  "criterion": "The two leader blocks decelerate as they reach the civilian and stop translating by approximately 11 seconds. During the standing exchange, the screen order is taller leader on the left, shorter leader in the middle, and civilian on the right. The civilian block occupies the right side of the merged raised entrance access volume and directs its heading toward the leaders to its left. Preserve the three-block positional arrangement during the exchange.",
+  "time_scope": "Arrival near 10–11 seconds and subsequent standing exchange",
+  "query_quotes": [
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies.",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state.",
+   "Check world left/right and screen left/right separately; do not determine screen-facing direction solely from yaw or world coordinates."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP29",
+  "title": "Civilian's front-visible oblique block heading",
+  "dimension": "Block orientation",
+  "criterion": "Throughout the standing exchange, the civilian remains one fixed upright block with an oblique heading toward the leaders to its left, keeping its front-facing surface substantially visible under the original camera view. Assess block heading and projected front visibility only. If the heading is unobservable at this abstraction, record that rather than changing the camera or adding orientation markers.",
+  "time_scope": "From the civilian's appearance near 9.1 seconds through the final frame",
+  "query_quotes": [
+   "For each complete person requiring a visible placeholder, use only one closed, broad, blunt solid with unequal width and depth and different front and rear bevels, with local -Y as forward.",
+   "Retain the established camera viewpoint. Check proxy orientation only under the original cinematography; do not add arrows or noses or change camera positions to make orientation distinguishable. If it is unobservable, record that truthfully."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP49",
+  "title": "Stable neutral white-block rendering and readability",
+  "dimension": "White-model appearance",
+  "criterion": "All retained person, equipment, and environmental volumes use the same family of neutral white/light-gray matte appearance under broad soft lighting. Blocks and their support/occlusion layers remain readable throughout the sequence. Visible surfaces and boundaries remain stable without unexplained flicker, z-fighting, abrupt boundary alternation, or overexposure that makes retained volumes disappear.",
+  "time_scope": "Entire visible rendered sequence",
+  "query_quotes": [
+   "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layering;",
+   "All geometry throughout the video must uniformly use the same family of neutral white / light-gray matte materials (pure white model): do not use colored, image-mapped, textured, text-bearing, emissive, transparent, glass, or metallic materials; the ground and background enclosure may use slightly darker light gray to distinguish layers.",
+   "Avoid overexposure that makes blocks disappear or black roofs that completely obscure the space;",
+   "Check the first and last frames, both sides of cut points, occlusion changes, close foreground passes, states before/during/after key actions, and decoding of the complete video."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP50",
+  "title": "Fixed-block integrity and retained-solid clearance",
+  "dimension": "Rigid-volume and motion integrity",
+  "criterion": "Each person remains a single intact block with fixed mesh dimensions and scale=(1,1,1) throughout the sequence. Retained equipment and environmental blocks preserve their rigid proportions and volume, without collapse, spikes, stretching, or bridges between separate solids. Retained independent solids respect intended support, attachment, and passage clearances and do not unintentionally pass through one another, the roadway, or walls outside intended contacts.",
+  "time_scope": "Entire visible sequence, especially initially visible accompanying person blocks and retained carried bags near 6 seconds",
+  "query_quotes": [
+   "Fix the mesh and dimensions at creation and apply scale. Maintain scale=(1,1,1) throughout the video.",
+   "It must not stretch, compress, fold, change shape, or have cyclic gait/breathing jitter added;",
+   "Moving objects must not teleport, pass through walls, or change state during the wrong time interval; the camera must actually move around solid objects, and fake doorways must not be rendered.",
+   "Reopen the saved project to verify meshes, person channels/dimensions, identity counts, actual output branches for each scene, passage clearance, support, and key states."
+  ],
+  "rubric_id": "RB20",
+  "scored": true,
+  "all_pass_filtered": false
+ }
+]

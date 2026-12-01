@@ -1,0 +1,440 @@
+{
+  "case": "case0035",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0035_CP001",
+      "title": "Undecorated functional lobby geometry",
+      "criterion": "The lobby, elevator surround and cabin are expressed through plain coarse rigid boundaries and the necessary sliding leaves. Continuous walls and floors remain visually undivided by decorative segmentation, panel seams, installation holes, signs, display or reader panels, light strips, small fixtures, cabin handrails and repair-patch subdivisions. Foreground occlusion comes from retained functional entities rather than temporary surrogate blocks for absent raised legs.",
+      "time_scope": "Throughout the video, including later wall reveals, the lift and the final roll",
+      "query_quotes": [
+        "Retain only the ground/main elevation changes, large enclosing walls, actual passages and openings, and important occluding volumes in the background.",
+        "Do not create geometry for wall-panel seams, mounting holes, light strips, signs, display windows, card-reader panels, recessed lights, detectors, speakers, surveillance cameras, cabin handrails, or small lights;",
+        "Do not create geometry or surface subdivisions for floor repair areas or bright reflections.",
+        "The original action effect of a raised leg extensively occluding the woman and floor cannot be reproduced with limbless proxies; do not add temporary occlusion blocks.",
+        "joining multiple small parts does not count as merging."
+      ],
+      "rubric_id": "L1_C0035_RB001"
+    },
+    {
+      "id": "L1_C0035_CP002",
+      "title": "Single-volume, non-anatomical person proxies",
+      "criterion": "Each visible person reads as one solid, broad, blunt volume with unequal width and depth and differently beveled front and rear. Neither body has a distinct or sculpted head, face, neck, shoulder/waist/hip anatomy, hands, limbs or feet. Clothing, hair, belts, holsters, pouches, knee pads and boots do not appear as additional or sculpted personal-detail geometry.",
+      "time_scope": "Throughout the video, assessed across visible views of both people",
+      "query_quotes": [
+        "Each complete person requiring a visible placeholder uses only one closed, broad, blunt volume with unequal width and depth and different front and rear bevels",
+        "No head, face, neck, shoulder/waist/hip shaping, hands, limbs, legs, feet, clothing, skeleton, IK, or hidden appendages.",
+        "Do not model clothing, hair bundles, necklaces, belts, waist pouches, holsters, knee pads, or boots;"
+      ],
+      "rubric_id": "L1_C0035_RB001"
+    },
+    {
+      "id": "L1_C0035_CP003",
+      "title": "Two persistent subjects with the required size hierarchy",
+      "criterion": "Across visible appearances, the subject group consistently comprises only the same two person proxies. The man's body is taller, wider and thicker than the woman's after accounting for perspective. Returns following occlusion or leaving the frame preserve each body's contour and relative-size role, without a visible replacement, effect duplicate, onlooker or additional active subject. This does not certify the existence or identity of hidden objects.",
+      "time_scope": "Throughout visible appearances and observable reappearances",
+      "query_quotes": [
+        "The character group consists of exactly two adults: the woman `person_woman` and the man `person_man`.",
+        "the man is taller, wider, and thicker than the woman.",
+        "Both identities persist throughout the video. Do not delete, replace, or duplicate them when the woman leaves the frame, the man is occluded, or both roll onto the floor.",
+        "There are no onlookers, background crowds, or other active subjects."
+      ],
+      "rubric_id": "L1_C0035_RB001"
+    },
+    {
+      "id": "L1_C0035_CP004",
+      "title": "Uniform neutral matte clay appearance",
+      "criterion": "The retained person bodies, baton, sliding leaves, floor and enclosing surfaces share a plain neutral white/light-gray matte appearance. Slight gray-white brightness differences and a slightly darker light-gray floor or enclosure may distinguish layers, but colors do not identify people. Visible surfaces have no realistic or patterned textures, metallic/glass-like reflections, see-through effects, luminous accents, cinematic grading, film grain or strong stylized outlines.",
+      "time_scope": "Throughout the rendered scene",
+      "query_quotes": [
+        "all people and entities uniformly use neutral white / light gray matte, with identities distinguished only by position, size, contour, and slight differences in gray-white brightness.",
+        "Do not bake in cinematic grading, film grain, realistic textures, strong outlines, strong depth of field, or cheap game-style highlights.",
+        "the ground and background enclosure may use slightly darker light gray to distinguish layers.",
+        "Entity surfaces and lighting must follow S0, without identity colors, textures, transparent surfaces, or reflection duplicates;"
+      ],
+      "rubric_id": "L1_C0035_RB002"
+    },
+    {
+      "id": "L1_C0035_CP005",
+      "title": "Soft lighting and readable contact layers",
+      "criterion": "Stable, broad, soft illumination keeps the bodies, doorway depth, floor-contact regions and foreground/midground/background occlusion layers readable throughout the shot. Exposure does not wash blocks into the background or turn the ceiling/enclosure into an obscuring black mass. Spatial detail remains readable without visible depth-of-field or motion blur concealing proximity, clearance or landing, and without harsh game-style highlights.",
+      "time_scope": "Throughout the shot, including rapid exchanges, landing and ground motion",
+      "query_quotes": [
+        "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layers.",
+        "use stable, broad, soft overhead lighting and auxiliary lighting, disable depth of field, motion blur, and volumetric effects, and do not use blur to conceal contact problems.",
+        "Avoid overexposure that makes blocks disappear or black roofs that obscure the space completely;",
+        "rendering serves only spatial legibility."
+      ],
+      "rubric_id": "L1_C0035_RB002"
+    },
+    {
+      "id": "L1_C0035_CP006",
+      "title": "Side-border persistence through later phases",
+      "criterion": "The equal black vertical borders established in the opening persist unchanged through every later camera and action phase and the final frame. Each remains approximately one eighth of the full image width, leaving the same central scene aperture; neither border shifts, changes width or disappears during an orbit, approach, rise or whip.",
+      "time_scope": "Persistence from the opening composition through the final frame",
+      "query_quotes": [
+        "Maintain equally wide black vertical borders on both sides throughout the video, each approximately one eighth of the total image width;",
+        "leaving a central visible 3D scene area of 960x720."
+      ],
+      "rubric_id": "L1_C0035_RB002"
+    },
+    {
+      "id": "L1_C0035_CP007",
+      "title": "Clean frame without overlays or added fight effects",
+      "criterion": "The image remains free of platform/account watermarks, subtitles, scrolling comments, stickers, IDs, arrows, trajectories, coordinates, grids and debug UI. Ignored overlays are not replaced by blank covering bars or blocks. The lobby interaction has no added blood, wounds, sparks, broken glass, wall damage or smoke.",
+      "time_scope": "Throughout the video",
+      "query_quotes": [
+        "No text, IDs, arrows, trajectories, coordinates, grid lines, or debug UI may appear in the image.",
+        "Ignore irrelevant overlays such as platform watermarks, accounts, added subtitles, scrolling comments, and stickers.",
+        "Do not model, texture, or composite them, and do not cover them with blank bars or color blocks.",
+        "Do not add blood, wounds, sparks, broken glass, wall damage, smoke, slow motion, subtitles, or new events, and do not append a display of victory or defeat."
+      ],
+      "rubric_id": "L1_C0035_RB002"
+    },
+    {
+      "id": "L1_C0035_CP008",
+      "title": "Continuous supporting floor",
+      "criterion": "A continuous floor supports block movement and the prescribed ground transitions. Ground contact is established by actual geometry rather than a surface marking or a visually implied contact.",
+      "time_scope": "Whenever visible throughout the video",
+      "query_quotes": [
+        "The architecture group retains only the continuous load-bearing floor, low ceiling, main enclosing walls, a real elevator opening, elevator cabin boundaries, and two independent sliding door leaves.",
+        "Both use the same fixed blocks, laid down rigidly as whole bodies; correct center heights frame by frame so that the geometry does not penetrate the floor, scale, or change shape, and complete continuous lateral ground movement and whole-body rotation."
+      ],
+      "rubric_id": "L1_C0035_RB003"
+    },
+    {
+      "id": "L1_C0035_CP009",
+      "title": "Visible clearance against walls and sliding leaves",
+      "criterion": "At observable wall or sliding-leaf encounters, the person blocks and baton remain in reachable connected space with visible clearance or nonpenetrating boundary contact. They do not cut into solid walls or leaves or emerge through a closed boundary. Observable camera progression goes around solid architectural boundaries rather than clipping through them, with occlusion and reappearance consistent with the connected lobby/cabin enclosure. Hidden trajectory or collision states are not certified.",
+      "time_scope": "Whenever architectural boundary encounters are observable throughout the shot",
+      "query_quotes": [
+        "Moving objects must not teleport, pass through walls, or change state at the wrong time; the camera must actually move around solid objects, and fake doorways must not be rendered.",
+        "Check actual interpenetration between proxies and between proxies and doors, walls, and floor;"
+      ],
+      "rubric_id": "L1_C0035_RB003"
+    },
+    {
+      "id": "L1_C0035_CP010",
+      "title": "Real elevator opening and connected cabin",
+      "criterion": "Thick main-wall boundaries define a real elevator opening with two independent sliding leaves and a central gap. The cabin has genuine standing depth and a supporting floor connected to the lobby, so the man can continuously pass through the open doorway.",
+      "time_scope": "Whenever visible throughout the video",
+      "query_quotes": [
+        "The architecture group retains only the continuous load-bearing floor, low ceiling, main enclosing walls, a real elevator opening, elevator cabin boundaries, and two independent sliding door leaves.",
+        "The elevator door leaves are `elevator_leaf_left` and `elevator_leaf_right`, each moving only along its own horizontal slide track.",
+        "Represent the door frame with the necessary thick walls around the opening, without adding a decorative frame over them.",
+        "The lobby and cabin have physically connected floors and spaces; when the doors open, the cabin must be visible and the man must be able to pass through."
+      ],
+      "rubric_id": "L1_C0035_RB004"
+    },
+    {
+      "id": "L1_C0035_CP011",
+      "title": "Level cabin-to-lobby threshold",
+      "criterion": "When the open threshold is visible during the man's exit, the cabin and lobby floors meet at the same elevation at primitive granularity, forming a level supporting route through the doorway rather than a step or elevation-changing ramp.",
+      "time_scope": "During the man's cabin-to-lobby exit, assessed where the threshold and adjoining floors are visible",
+      "query_quotes": [
+        "The cabin floor is level with the lobby; do not add unsupported steps.",
+        "The man continuously passes from the cabin through the real doorway into the lobby, first moving forward across the threshold, then bringing the entire proxy into the lobby, and standing stably by 2.5 seconds."
+      ],
+      "rubric_id": "L1_C0035_RB004"
+    },
+    {
+      "id": "L1_C0035_CP012",
+      "title": "Single-shot real camera movement",
+      "criterion": "Real forward, backward, lateral, orbital and vertical camera movement forms one continuous close-action shot with a natural wide viewing angle. Brief action-driven tilts and rapid whips remain directionally readable, without hidden cuts, passage through people or sustained erratic shaking.",
+      "time_scope": "0–23.5 seconds",
+      "query_quotes": [
+        "The entire video is one continuous moving shot, with no cuts, hidden cuts, or split frames.",
+        "Do not substitute subject scaling for moving forward, backward, laterally, around, or vertically.",
+        "Preserve brief tilts, rapid whip movements, and limited handheld inertia caused by the action; do not use sustained irregular shaking or exaggerated fisheye.",
+        "the camera must actually move around solid objects, and fake doorways must not be rendered.",
+        "and a video-track duration of **23.5 seconds**."
+      ],
+      "rubric_id": "L1_C0035_RB005"
+    },
+    {
+      "id": "L1_C0035_CP013",
+      "title": "Door opening and gradual reveal of the man",
+      "criterion": "Starting from a narrow gap, both elevator leaves actually slide apart and reach the fully open state by the segment's end. The woman moves forward and toward screen right, clearing the view of the man, who remains inside the cabin facing her. The camera slowly pushes from behind her toward the elevator; the door state must not jump.",
+      "time_scope": "0–1.1 seconds",
+      "query_quotes": [
+        "Slowly push forward from a close shot behind the woman, probing slightly toward the elevator as the view clears.",
+        "The woman is in the right foreground and the elevator slightly left of center; door movement and the woman moving aside gradually open the line of sight to the man.",
+        "The preconditions are that the woman partially blocks the elevator, the man is inside the cabin, and the doors have only a narrow gap.",
+        "Both door leaves actually slide apart to the left and right, fully opening by 1.1 seconds.",
+        "At the same time, the woman moves forward and toward screen right, while the man remains in the cabin facing her."
+      ],
+      "rubric_id": "L1_C0035_RB006"
+    },
+    {
+      "id": "L1_C0035_CP014",
+      "title": "Establishing two-person positions",
+      "criterion": "The woman reenters from screen right, faces the man with her rear side toward the camera, and takes position through continuous block movement and heading changes. The baton gradually becomes visible along its continuous path with her. A slight backward and lateral camera move establishes the man on the left and woman on the right, with both blocks' full heights visible and the elevator still open behind them.",
+      "time_scope": "2.5–4.4 seconds",
+      "query_quotes": [
+        "Move slightly backward and laterally to establish a two-person shot with the man on the left and the woman on the right, widening enough to observe the full height of both proxies and their relative positions; the elevator remains open behind them.",
+        "the woman reenters from screen right, with her back or rear side toward the camera, faces the man, and establishes a wider defensive stance.",
+        "The unique baton held in the woman's right hand gradually becomes visible through movement near her guard; do not add a new weapon-drawing event.",
+        "Use proxy positions, yaw, and the baton's continuous path to present the process of taking position; bent knees, raised fists, and shoulder-arm movements are semantic events."
+      ],
+      "rubric_id": "L1_C0035_RB006"
+    },
+    {
+      "id": "L1_C0035_CP015",
+      "title": "Asynchronous probing and lateral tracking",
+      "criterion": "The man on the left makes brief forward-backward movements while the woman on the right makes separate short-distance position and heading adjustments with the baton nearby. Their probing is asynchronous rather than mechanically repetitive. The camera tracks sideways and pulls back slightly, retaining substantial block coverage while the right-wall region becomes more visible through real parallax.",
+      "time_scope": "4.4–6 seconds",
+      "query_quotes": [
+        "Track slowly sideways and pull back slightly, keeping the man on the left and the woman on the right, with the entire upper-body region and substantial lower-body frame coverage.",
+        "The original right-side door region becomes increasingly visible through real parallax, but remains a fixed solid main wall.",
+        "Express their mutual probing with asynchronous short-distance movements and yaw;",
+        "mechanical oscillation must not be added as a substitute."
+      ],
+      "rubric_id": "L1_C0035_RB006"
+    },
+    {
+      "id": "L1_C0035_CP016",
+      "title": "Rear-cabin starting depth of the man",
+      "criterion": "As door opening and the woman's clearance reveal the cabin, the man's starting block is located toward the rear of the actual cabin center, behind the doorway rather than staged at the threshold for an earlier reveal. This is checked under the prescribed camera movement without adding an early reveal.",
+      "time_scope": "Initial state and the 0–1.1-second opening phase, as the cabin becomes visible",
+      "query_quotes": [
+        "The man initially stands toward the rear of the actual cabin center; do not increase his visibility by moving him into the lobby early or opening the doors early."
+      ],
+      "rubric_id": "L1_C0035_RB006"
+    },
+    {
+      "id": "L1_C0035_CP017",
+      "title": "First rapid close approach and separation",
+      "criterion": "The man rapidly steps into the interaction while both blocks approach, turn, move around each other and separate continuously. The baton rotates continuously with the woman through the exchange. These paths must remain distinguishable without treating block proximity as proof of an attack or block.",
+      "time_scope": "6–7.5 seconds",
+      "query_quotes": [
+        "The man suddenly steps in and initiates a lateral arm attack;",
+        "Both proxies rapidly approach, turn, move around each other, and separate again, with the baton rotating continuously with the woman.",
+        "The attack, block, and arm contact themselves are semantic and cannot be treated as completed based on rigid-body proximity."
+      ],
+      "rubric_id": "L1_C0035_RB007"
+    },
+    {
+      "id": "L1_C0035_CP018",
+      "title": "Actual foreground orbit and timed elevator closure",
+      "criterion": "During 6–7.5 seconds, the camera accelerates along the woman's side, sweeps behind the man's broad foreground block, then genuinely orbits to the side originally facing the woman's front. Before-and-after positions remain distinguishable without a cut or blurred occlusion. After the man has completely cleared the doorway, both elevator leaves slide shut within 6.35–7.40 seconds, reaching the closed state by 7.40 seconds. Visible door appearances before that closing window retain the open state, and subsequent visible appearances retain the closed state; no door-directed cut is introduced to show the closure.",
+      "time_scope": "Orbit during 6–7.5 seconds; closure within 6.35–7.40 seconds; closed-state hold thereafter whenever visible",
+      "query_quotes": [
+        "Accelerate into a close side view along the woman's side, then sweep behind the man; his broad, thick proxy briefly occupies the foreground, after which the camera orbits to the side originally facing the woman's front.",
+        "This must be an actual orbit, with positions before and after contact distinguishable, without inserted cuts or blurred occlusion.",
+        "The elevator-closing implementation window is 6.35-7.40 seconds: after confirming that the man has completely cleared the doorway, both leaves actually slide shut, without the camera specifically cutting toward the doors; they remain closed from 7.40 seconds onward."
+      ],
+      "rubric_id": "L1_C0035_RB007"
+    },
+    {
+      "id": "L1_C0035_CP019",
+      "title": "Man's continuous side-to-rear route",
+      "criterion": "The man continuously moves along the woman's side to her side-rear while she changes heading to resist. Their blocks do not interpenetrate, and the baton continues moving with her without interruption. The camera orbits into a close view with the woman in the foreground and the man to her side and rear.",
+      "time_scope": "9.1–10.6 seconds",
+      "query_quotes": [
+        "Continue orbiting closely, moving from the pair's side to a close shot of the upper-body region; the woman's proxy occupies the foreground and the man is to her side and rear.",
+        "The man moves closely along the woman's side to her side-rear; the woman twists to resist, and the unique baton continues moving with her without interruption.",
+        "Use relative positions and yaw to express the process of moving to the side-rear, without interpenetration between the proxies;"
+      ],
+      "rubric_id": "L1_C0035_RB008"
+    },
+    {
+      "id": "L1_C0035_CP020",
+      "title": "Close orbit before the transfer-phase pullback",
+      "criterion": "During the transfer phase, an actual close orbit around both proxies precedes the slight camera retreat into the readable medium-wide two-person view. The orbit-to-retreat progression remains continuous. In the resulting composition, the continuous solid main-wall region corresponding to the original right-side door area appears on one side behind the pair. Do not restore door details or add rendered region markings.",
+      "time_scope": "10.6–12.4 seconds; no additional internal transition time is specified",
+      "query_quotes": [
+        "First orbit around both people with the close-quarters action, then pull back slightly into a readable medium-wide two-person shot; the elevator returns to the background and is now closed, with the original right-side door region on one side behind them."
+      ],
+      "rubric_id": "L1_C0035_RB008"
+    },
+    {
+      "id": "L1_C0035_CP021",
+      "title": "Baton release, man's turn and continuous reaction framing",
+      "criterion": "The baton transitions continuously from movement with the man to independent spinning flight and descent during the exchange. As the released baton departs, the man's block makes a visible continuous heading change, rather than postponing all turning to the later pursuit phase. The low two-person camera follows slightly upward and corrects rapidly, keeping the attack-target region, weapon separation and the pair's response in one continuous composition without an inserted weapon close-up.",
+      "time_scope": "12.4–14.3 seconds, including the turn associated with release",
+      "query_quotes": [
+        "Maintain a relatively low two-person shot, with the man on the left and the woman on the right; follow the kick target slightly upward and correct rapidly, keeping the attack target region, weapon separation, and the man's reaction in the same continuous composition, without inserting a weapon close-up.",
+        "The implementation choice triggers release at 13.70 seconds, transitioning the baton from movement with the man to independent spinning flight and fall; the woman retracts her leg and the man turns."
+      ],
+      "rubric_id": "L1_C0035_RB009"
+    },
+    {
+      "id": "L1_C0035_CP022",
+      "title": "Timed baton contact, bounce, slide and settling",
+      "criterion": "The baton visibly continues spinning downward from flight to first floor contact at approximately 14.50 seconds. A brief rebound and subsequent floor slide are both shown, followed by a stationary post-state reached by 15.20 seconds. Contact occurs in the midground near the elevator-right architectural region and adjacent wall region, visibly separate from the main ground-grappling area. The airborne approach, contact and subsequent motion form one continuous landing sequence.",
+      "time_scope": "14.3–15.7 seconds; first contact approximately 14.50 seconds and settled by 15.20 seconds",
+      "query_quotes": [
+        "The baton continues spinning downward.",
+        "The implementation choice is first floor contact at approximately 14.50 seconds, followed by a brief bounce and slide, settling by 15.20 seconds.",
+        "Actually show the airborne state, first floor contact, brief subsequent motion, and stationary post-state.",
+        "The implementation choice for the baton landing target is approximately (x=2.25,y=0.85,z=floor contact height), on the midground floor in the direction of the boundary between the original dark-framed door region and the illuminated wall region to the right of the elevator.",
+        "The main ground-grappling area is slightly toward the rear of the lobby center, approximately (x=-0.1,y=2.8), maintaining a visible spatial separation from the baton landing area."
+      ],
+      "rubric_id": "L1_C0035_RB009"
+    },
+    {
+      "id": "L1_C0035_CP023",
+      "title": "Settled baton remains at its actual landing site",
+      "criterion": "Whenever visible from 15.20 seconds onward, the settled baton remains motionless at its actual landing site relative to the fixed lobby, with no visible pickup or repositioning. Across any visible departures and reappearances, its location remains consistent with that same site. Changes in its screen position, including projection toward the top of the frame, are consistent with camera travel rather than renewed baton motion. The baton need not remain continuously in frame.",
+      "time_scope": "From 15.20 seconds through the final frame, assessed whenever visible and across observable reappearances",
+      "query_quotes": [
+        "The final position is governed by the evaluated actual landing; once the baton has settled, do not move it again to accommodate its screen position.",
+        "From 15.20 seconds onward, the baton stays at a fixed world position, with no one picking it up through the last frame.",
+        "The settled baton maintains its world position and may project toward the top of the frame solely because of the camera orbit.",
+        "when the settled baton is visible in the background or near the top of the frame, it remains in its original location."
+      ],
+      "rubric_id": "L1_C0035_RB009"
+    },
+    {
+      "id": "L1_C0035_CP024",
+      "title": "Turning pursuit and route to the man's side-rear",
+      "criterion": "The man's block turns in pursuit while the woman's block turns to evade and continuously moves around to his side-rear. A slightly wider low view briefly includes substantial coverage of both blocks and the baton landing area together.",
+      "time_scope": "14.3–15.7 seconds",
+      "query_quotes": [
+        "Pull back slightly while maintaining a relatively low viewing height, briefly including substantial lower-body frame coverage of both people and the midground baton landing area at the same time.",
+        "The man then spins and swings a leg in pursuit; the woman turns to evade and moves around to his side-rear.",
+        "The proxies execute movement around each other and turning,"
+      ],
+      "rubric_id": "L1_C0035_RB010"
+    },
+    {
+      "id": "L1_C0035_CP025",
+      "title": "Separate continuous rear-following motion",
+      "criterion": "The woman moves closely behind the man and follows as he advances and turns. Both retain separate continuous position and heading changes; the woman is not rigidly attached to his back. The close orbit first emphasizes the man's front side, then reveals her position behind him without completely hiding the following process.",
+      "time_scope": "15.7–17.2 seconds",
+      "query_quotes": [
+        "Orbit closely to the pair's side-front, first using the man's front side as the main close-shot subject, then revealing the woman's relative position behind him; do not hide the woman completely to omit the process of following.",
+        "The woman moves closely behind the man and establishes a waist-abdomen hold.",
+        "The man steps forward and twists to try to break free; the woman is carried along in continuous following motion while maintaining control, then shifts control upward toward the shoulders.",
+        "Both proxies have separate continuous position and yaw changes; the woman is not rigidly stuck to the man's back."
+      ],
+      "rubric_id": "L1_C0035_RB010"
+    },
+    {
+      "id": "L1_C0035_CP026",
+      "title": "Continuous lift and movement toward the man's front",
+      "criterion": "The woman's block continuously leaves the floor and moves from the man's rear/upper side around toward his front. The blocks remain upright during this lift window, retaining their fixed shapes; the visible event is whole-block elevation and travel, not an inverted anatomical figure.",
+      "time_scope": "17.2–18.5 seconds",
+      "query_quotes": [
+        "The man first lowers and then powers upward to stand, lifting the woman off the floor and moving her around his shoulders and back to the front of his body into a brief inverted position.",
+        "At the rigid-body level, actually execute the woman's continuous movement off the floor and around to the man's upper side;",
+        "The character proxies remain upright; inversion, separated legs, a lowered head, and support from the man's arms, shoulders, and back are not expressed by this geometry."
+      ],
+      "rubric_id": "L1_C0035_RB010"
+    },
+    {
+      "id": "L1_C0035_CP027",
+      "title": "Lift-phase close orbit and depth ordering",
+      "criterion": "The camera rapidly approaches and orbits from a relatively low position, with the woman's block in the near foreground and the man's block behind her. Background changes follow the actual orbit. This framing does not establish anatomical load-bearing support.",
+      "time_scope": "17.2–18.5 seconds",
+      "query_quotes": [
+        "Orbit rapidly closer from a relatively low position; preserve the cinematographic structure of the woman in the near foreground and the man behind her, rapid approach, and the background changing sides.",
+        "Without real supporting components, do not record proximity between the bodies or the woman's suspension as passing load-bearing checks; weight transfer and support in this segment are explicitly insufficiently represented."
+      ],
+      "rubric_id": "L1_C0035_RB010"
+    },
+    {
+      "id": "L1_C0035_CP028",
+      "title": "Modest lift height within the unchanged enclosure",
+      "criterion": "At the elevated state, the woman's upright block has modest floor clearance consistent with its bottom face being approximately 0.25 meters above the floor. Her unchanged full volume fits below the existing low ceiling throughout the lift, without excessive elevation or ceiling penetration.",
+      "time_scope": "17.2–18.5 seconds",
+      "query_quotes": [
+        "the implementation choice for lift height is for the proxy's bottom face to be approximately 0.25 meters above the floor, within the existing clear height."
+      ],
+      "rubric_id": "L1_C0035_RB010"
+    },
+    {
+      "id": "L1_C0035_CP029",
+      "title": "Landing-before-pursuit event order",
+      "criterion": "The baton's landing sequence reaches its stationary post-state before the subsequent pursuit exchange: the man turns in pursuit, and the woman turns to evade and moves toward his side-rear. The visible progression preserves this landing-then-pursuit order within the phase. No additional exact pursuit-onset time or anatomical leg-swing geometry is required.",
+      "time_scope": "Relative ordering within the 14.3–15.7-second landing and pursuit phase",
+      "query_quotes": [
+        "Actually show the airborne state, first floor contact, brief subsequent motion, and stationary post-state.",
+        "The man then spins and swings a leg in pursuit; the woman turns to evade and moves around to his side-rear.",
+        "The proxies execute movement around each other and turning,"
+      ],
+      "rubric_id": "L1_C0035_RB010"
+    },
+    {
+      "id": "L1_C0035_CP030",
+      "title": "Continuous descent and rigid-body landing",
+      "criterion": "The pair descend continuously from the preceding lifted state, with the woman brought toward the floor first and the man subsequently toppling. Laying down uses whole-block rotation of unchanged shapes, with center heights maintaining floor clearance. The camera descends rapidly and tilts slightly into a near-floor view, keeping landing readable rather than concealing it with blur.",
+      "time_scope": "18.5–19.8 seconds",
+      "query_quotes": [
+        "Descend rapidly with the falling motion and tilt slightly, transitioning to near-floor observation; the pair may briefly occlude each other, but must not go completely out of focus or use blur to conceal landing.",
+        "Descend continuously from the previous segment's airborne state, with the woman brought toward the floor first, followed by the man losing his upright posture and toppling.",
+        "Both use the same fixed blocks, laid down rigidly as whole bodies; correct center heights frame by frame so that the geometry does not penetrate the floor, scale, or change shape, and complete continuous lateral ground movement and whole-body rotation."
+      ],
+      "rubric_id": "L1_C0035_RB011"
+    },
+    {
+      "id": "L1_C0035_CP031",
+      "title": "Continuous transition to upper block occupancy",
+      "criterion": "By the phase's end, the man's block is laid on the floor in a side-turned orientation. The woman's block is upright above him, with its bottom face supported by his block's top surface. This occupancy follows continuously from the descent rather than appearing through a state jump; it is not evidence of anatomical kneeling support.",
+      "time_scope": "End of the 18.5–19.8-second phase",
+      "query_quotes": [
+        "By 19.80 seconds, the man is lying partly on his side and back; the woman occupies a control position above him, with her proxy still upright and its bottom face supported by the top surface of the man's lying proxy.",
+        "This is only a kneeling-support occupancy, not an added stomping action, and does not mean that palm or knee-pad support has been achieved.",
+        "the starting occupancy must not teleport into the final state;"
+      ],
+      "rubric_id": "L1_C0035_RB013"
+    },
+    {
+      "id": "L1_C0035_CP032",
+      "title": "Continuous route past the man and laying down",
+      "criterion": "From the upper occupancy, the woman's block moves continuously past the vicinity of the man's front end, then rigidly lays down on adjacent floor with continuous floor contact during the transition; her starting occupancy must not jump directly to the final ground configuration. The man remains on the floor without an added rising action.",
+      "time_scope": "19.8–21.2 seconds",
+      "query_quotes": [
+        "In implementation, first move the woman's proxy continuously past the vicinity of the man's front end, then lay the whole upright block down onto adjacent floor; the selected transition window is 20.60-21.20 seconds, with continuous floor contact.",
+        "the starting occupancy must not teleport into the final state;",
+        "The man remains on the floor, with no added rising action."
+      ],
+      "rubric_id": "L1_C0035_RB014"
+    },
+    {
+      "id": "L1_C0035_CP033",
+      "title": "Lateral ground travel within the landing sequence",
+      "criterion": "Both person blocks undergo visible continuous lateral travel within the descent-to-ground sequence, in addition to vertical lowering and whole-block reorientation. This sideways progression leads into the prescribed phase-end ground/support configuration rather than completing the landing entirely through a vertical drop and rotation in place. No particular screen direction or travel distance is required.",
+      "time_scope": "The initial descent, toppling and ground-transition phase",
+      "query_quotes": [
+        "Descend continuously from the previous segment's airborne state, with the woman brought toward the floor first, followed by the man losing his upright posture and toppling.",
+        "and complete continuous lateral ground movement and whole-body rotation."
+      ],
+      "rubric_id": "L1_C0035_RB011"
+    },
+    {
+      "id": "L1_C0035_CP034",
+      "title": "Adjacent floor-block configuration",
+      "criterion": "Both fixed blocks remain laid down on the floor in adjacent relative orientations, with the man's long axis extending toward the other side from the woman's region. Small continuous ground-position and heading changes preserve their proximity without interpenetration. This coarse configuration does not establish a fitted leg lock.",
+      "time_scope": "21.2–22.7 seconds",
+      "query_quotes": [
+        "the man extends along the floor toward the other side and struggles.",
+        "The geometry expresses only the two proxies lying down, their adjacent orientations, and small continuous ground position/yaw changes; do not create nonexistent space between legs or use proxy interpenetration to imitate entanglement.",
+        "Leg clamping, pressure direction, wrist grip, and struggling of the other hand and legs are all unobservable and cannot pass acceptance as an actually fitted leg lock."
+      ],
+      "rubric_id": "L1_C0035_RB015"
+    },
+    {
+      "id": "L1_C0035_CP035",
+      "title": "Oblique overhead view of both block regions",
+      "criterion": "The camera continues rising into a clearly oblique overhead orbit. The composition shows the woman's block region, the man's upper-end region and their close spatial relationship together rather than isolating an unrelated fragment.",
+      "time_scope": "21.2–22.7 seconds",
+      "query_quotes": [
+        "Continue rising into a clearly oblique overhead view and orbit around the pair, trying to include the woman's region, the region corresponding to the man's upper body, and their proximity at the same time;"
+      ],
+      "rubric_id": "L1_C0035_RB012"
+    },
+    {
+      "id": "L1_C0035_CP036",
+      "title": "Downward whip and ongoing final roll",
+      "criterion": "From the overhead view, the camera rapidly follows the sideways roll and whips downward toward the pair with a continuous readable direction and tilt. The final rendered frame shows both blocks still in the ongoing ground roll, neither returned upright, without stabilization, a victory or defeat display, or a fade-out.",
+      "time_scope": "22.7–23.5 seconds and the final frame",
+      "query_quotes": [
+        "From the overhead view, rapidly follow another sideways roll and whip downward toward the body region, preserving a clear direction, rapid viewpoint change, and tilt; end the image on the positions of both people still entangled, without stabilizing or fading out.",
+        "Last frame 705 at 23.466667 seconds must already be in the continuous state of this roll, without returning to standing or displaying victory or defeat;",
+        "End-state requirements: neither person has returned to standing, and both remain in the continuous state of the final sideways roll;"
+      ],
+      "rubric_id": "L1_C0035_RB012"
+    }
+  ]
+}

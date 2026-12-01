@@ -1,0 +1,540 @@
+[
+ {
+  "id": "CP01",
+  "title": "Opening passenger-vehicle block",
+  "dimension": "Minimal-block geometry",
+  "criterion": "The opening passenger vehicle is one rounded-cuboid body occupying its overall visible envelope. Front and rear bevel differences retain its forward direction. No separate cabin, hood, glazing, pillars or mirror are required.",
+  "time_scope": "Opening road view, before the road-to-indoor cut",
+  "query_quotes": [
+   "For vehicles, use one rounded cuboid body (different front and rear bevels indicate the vehicle's forward direction, at the same level of abstraction as person proxies), without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components."
+  ],
+  "rubric_id": "RB01",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "CP05",
+  "title": "Road ground and coarse roadside mass",
+  "dimension": "Environment geometry and layout",
+  "criterion": "A road-ground surface lies beneath the opening vehicle proxy. The roadside vegetation is reduced to an overall background occlusion band beyond the road, rather than separate curb, verge and individual tree geometry.",
+  "time_scope": "Opening road view",
+  "query_quotes": [
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "For non-key vegetation and background buildings, retain only overall occlusion bands, without reconstructing individual trees, windows, houses, or decoration."
+  ],
+  "rubric_id": "RB02",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP07",
+  "title": "Opening vehicle-block composition",
+  "dimension": "Camera and framing",
+  "criterion": "The opening retains a low front-three-quarter viewpoint emphasizing the vehicle block's forward and near-front region. The block fills most of the image, with its upper body envelope cropped by the upper boundary and its rearward extent cropped by the right boundary.",
+  "time_scope": "Opening road view",
+  "query_quotes": [
+   "Retain the established camera viewpoint.",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state."
+  ],
+  "rubric_id": "RB03",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP09",
+  "title": "Central battery and paired end-assembly proxies",
+  "dimension": "Entity arrangement",
+  "criterion": "The battery-tray block occupies the central space between two end assemblies. Four plain wheel cylinders form two transverse pairs, one pair at each longitudinal end. Each of the two distinct compact drive-unit blocks lies between the wheels of its corresponding pair.",
+  "time_scope": "Indoor platform stages, where the arrangement is visible",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "When wheel rotation is visible in the original video or wheel-ground/wheel-lifting events are involved, add only the necessary plain cylindrical wheels/pivot points, without using this as a reason to restore the vehicle's detailed overall form."
+  ],
+  "rubric_id": "RB04",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP10",
+  "title": "Broad shallow tray-support block",
+  "dimension": "Minimal-block geometry",
+  "criterion": "The battery tray is one broad, low receiving/support block occupying the central tray footprint. Raised perimeter walls, projecting flange geometry and internal bay dividers are not required.",
+  "time_scope": "Tray visible, especially before module seating and covering",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "do not sculpt shape contours or segmented sloped surfaces, and do not retain local protrusions or recesses, small panels, or trim from the original shape."
+  ],
+  "rubric_id": "RB05",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP12",
+  "title": "Plain platform-wheel cylinders",
+  "dimension": "Minimal-block geometry",
+  "criterion": "The exposed platform wheels are plain cylindrical proxies preserving their visible outer envelopes and positions. Separate spokes, projecting hubs, recessed rim barrels and tread grooves are not required.",
+  "time_scope": "Platform wheels visible in indoor assembly and final views",
+  "query_quotes": [
+   "When wheel rotation is visible in the original video or wheel-ground/wheel-lifting events are involved, add only the necessary plain cylindrical wheels/pivot points, without using this as a reason to restore the vehicle's detailed overall form."
+  ],
+  "rubric_id": "RB06",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP13",
+  "title": "Compact drive-unit blocks",
+  "dimension": "Minimal-block geometry",
+  "criterion": "Both drive units remain distinct compact primitive blocks at their corresponding end-assembly positions. Irregular cast-housing profiles, ribs, bosses, stepped mounts and projecting connectors are omitted.",
+  "time_scope": "Drive units visible during the indoor assembly and completed chassis stages",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "do not sculpt shape contours or segmented sloped surfaces, and do not retain local protrusions or recesses, small panels, or trim from the original shape."
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP14",
+  "title": "Coarse module and placement-segment bodies",
+  "dimension": "Minimal-block geometry",
+  "criterion": "An independently placed module is one shallow rectangular block with an elongated plan footprint approximately twice as long as wide. Modules represented together use one coarse block for their placement segment. Divided top sections and end-cap construction are not required.",
+  "time_scope": "Modules exposed during suspension, descent, and uncovered seating",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "only an item individually picked up, put down, or serving as an event subject receives its own block; for similar objects undergoing events one by one, combine multiple adjacent objects into a segment, with no more than 12 segments across the entire video."
+  ],
+  "rubric_id": "RB08",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP15",
+  "title": "Two-row module arrangement in coarse segments",
+  "dimension": "Quantity and layout",
+  "criterion": "Module-placement blocks represent the twelve-module, two-row-by-six arrangement within the tray footprint, with the source modules' long direction transverse to the platform's left-to-right longitudinal axis. Adjacent modules acting together are merged into coarse placement segments; twelve separately outlined boxes and regular fine gaps are not required. Preserve the layout and distinct receiving positions needed for the separate placements.",
+  "time_scope": "Completed uncovered module array",
+  "query_quotes": [
+   "Similar objects in stacks, rows, piles, or columns (including rows of columns / light fixtures / steps / roadside buildings, expanses of woodland, and a group of objects moving synchronously) are combined into one overall volume",
+   "only an item individually picked up, put down, or serving as an event subject receives its own block; for similar objects undergoing events one by one, combine multiple adjacent objects into a segment, with no more than 12 segments across the entire video."
+  ],
+  "rubric_id": "RB08",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP17",
+  "title": "Staggered block seating and uncovered hold",
+  "dimension": "Event timing",
+  "criterion": "The last elevated module-placement blocks toward screen right settle after those toward screen left. By 8 seconds, all twelve represented modules are seated at a common top level, and the complete uncovered module mass remains visible before the cover reveal advances.",
+  "time_scope": "Insertion sequence through the uncovered completed-array hold",
+  "query_quotes": [
+   "For every key event, specify: participants and objects → preconditions → reachable positions/support or contact conditions → initiator and sequence → necessary transition → resulting state → hold window.",
+   "Retain numerical values provided by the case task's finished-video specification and those established from what the reference video shows; explicitly label values neither specified by the case task's finished-video specification nor directly observable in the reference video as implementation choices, with all such values fixed in the director plan."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP18",
+  "title": "Tray-block clearance and final wheel support",
+  "dimension": "Support and spatial relationships",
+  "criterion": "During the early side-view demonstration, the tray block is suspended above the hall floor. In the final side view, the battery block remains substantially shallower than the wheel diameter and hangs between the wheels above the floor. The clearly visible supporting wheel cylinders meet the floor without an unintended gap or deep penetration.",
+  "time_scope": "Early indoor side demonstration and final side view",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "When wheel rotation is visible in the original video or wheel-ground/wheel-lifting events are involved, add only the necessary plain cylindrical wheels/pivot points, without using this as a reason to restore the vehicle's detailed overall form."
+  ],
+  "rubric_id": "RB04",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP20",
+  "title": "Side-to-overhead cut",
+  "dimension": "Shot timing",
+  "criterion": "A cut changes the indoor side view to the overhead assembly view between the supplied 5-second and 6-second samples.",
+  "time_scope": "Between the 5-second and 6-second samples",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "CP21",
+  "title": "Stable overhead assembly composition",
+  "dimension": "Camera and framing",
+  "criterion": "The middle shot is high and nearly top-down, exposing the module array and both end drive units. The platform's longitudinal axis is approximately horizontal, the battery occupies the image center, and the four wheels occupy the platform's outer corner positions. Framing remains essentially fixed during the assembly and reveal events.",
+  "time_scope": "Middle overhead shot, approximately 6–19 seconds",
+  "query_quotes": [
+   "Retain the established camera viewpoint.",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP22",
+  "title": "Broad thin battery-cover block",
+  "dimension": "Minimal-block geometry",
+  "criterion": "A distinct broad, thin primitive cover spans almost the entire module-receiving region at its assembled position above the tray. Locally shaped edges, surface ribs, seams and fastener rows are not required.",
+  "time_scope": "Battery cover visible before floor-panel occlusion",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "do not sculpt shape contours or segmented sloped surfaces, and do not retain local protrusions or recesses, small panels, or trim from the original shape."
+  ],
+  "rubric_id": "RB11",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP24",
+  "title": "Cover reveal at its assembled position",
+  "dimension": "Reveal placement",
+  "criterion": "The battery cover appears locally at its assembled position rather than descending as a separate falling lid.",
+  "time_scope": "Battery-cover appearance transition",
+  "query_quotes": [
+   "if the reference video shows only a final state, as fixed in the director plan, do not arbitrarily add opening/closing, waving, or new plot developments.",
+   "Moving objects must not teleport, pass through walls, or change state during the wrong time interval; the camera must actually move around solid objects, and fake doorways must not be rendered."
+  ],
+  "rubric_id": "RB11",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP25",
+  "title": "Left suspension/support block",
+  "dimension": "Support and spatial relationships",
+  "criterion": "One primitive represents the revealed left suspension/support group, spanning the coarse support footprint between the left drive-unit position and the two left wheel positions. Its placement preserves the assembly's coarse wheel-to-drive support connectivity without individual rails, fork-like arms or hub components.",
+  "time_scope": "Left suspension revealed and visible through subsequent stages",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP26",
+  "title": "Right suspension/support block and installed drive unit",
+  "dimension": "Support and spatial relationships",
+  "criterion": "One primitive represents the revealed right suspension/support group, occupying its coarse end-assembly footprint and spanning toward both right wheel positions. The drive-unit block is seated against its support block. Separate open rails, rounded component tops and shaped arms are not required.",
+  "time_scope": "Right suspension revealed and visible through subsequent stages",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP27",
+  "title": "Suspension-block reveal schedule and persistence",
+  "dimension": "Timing and spatial continuity",
+  "criterion": "The left suspension/support block progresses from partial visibility around 11 seconds to complete visibility by 12 seconds. The right progresses from partial visibility around 13 seconds to complete visibility by 14 seconds. Both remain present thereafter, preserving coarse support contacts and compatible alignment with their wheel centers and drive-unit blocks.",
+  "time_scope": "Suspension reveals from 11 seconds through the completed chassis and final view",
+  "query_quotes": [
+   "For every key event, specify: participants and objects → preconditions → reachable positions/support or contact conditions → initiator and sequence → necessary transition → resulting state → hold window.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP28",
+  "title": "Broad central floor block",
+  "dimension": "Minimal-block geometry",
+  "criterion": "A distinct broad, thin chassis-floor block spans the battery region above the cover. Pressed ribs, grooves, recesses, perforations and raised mounting tabs are omitted.",
+  "time_scope": "Central floor visible during late assembly and the completed chassis",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP30",
+  "title": "Coarse left chassis-extension block",
+  "dimension": "Minimal-block structural geometry",
+  "criterion": "An additional primitive chassis-extension block appears around and beyond the left axle assembly, occupying the overall left-extension envelope. Its rails and crossmembers are merged; their open spacing and individual construction are not required.",
+  "time_scope": "Left chassis extension visible during late assembly and the completed chassis",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP32",
+  "title": "Coarse right chassis-extension block",
+  "dimension": "Minimal-block structural geometry",
+  "criterion": "An additional primitive chassis-extension block appears around and beyond the right axle, occupying the overall right-extension envelope. Separate shaped rails, upright brackets and rectangular cutouts are not required.",
+  "time_scope": "Right chassis extension visible by 18 seconds and in the completed and final views",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction)",
+   "for mechanical demonstrations, use one block per synchronously moving group, without fasteners or small internal parts."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP34",
+  "title": "End-block connections to the central floor",
+  "dimension": "Structural contact",
+  "criterion": "Both coarse chassis end-frame blocks meet the central floor block at coherent support/connection interfaces rather than appearing detached. Detailed brackets or rail joints are not required.",
+  "time_scope": "Revealed end frames and central floor in the completed chassis",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP35",
+  "title": "Partial floor-block reveal and completed cover occlusion",
+  "dimension": "Reveal timing and occlusion",
+  "criterion": "At 16 seconds, the floor-block reveal has advanced from screen left across only part of the battery cover, obscuring its left portion while leaving the right portion exposed. By 17 seconds, the floor spans substantially the entire battery region and obscures the cover from the overhead camera.",
+  "time_scope": "16-to-17-second floor reveal and its completed overhead state",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "For every key event, specify: participants and objects → preconditions → reachable positions/support or contact conditions → initiator and sequence → necessary transition → resulting state → hold window."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP36",
+  "title": "Completed chassis visibility and ending state",
+  "dimension": "Completion timing",
+  "criterion": "The right end-frame structure is fully revealed by 18 seconds. The completed chassis configuration is held without another assembly change between 18 and 19 seconds, and the ending remains an exposed completed skateboard chassis with no passenger body installed above it.",
+  "time_scope": "18-second completion, 18–19-second hold, and ending",
+  "query_quotes": [
+   "For every key event, specify: participants and objects → preconditions → reachable positions/support or contact conditions → initiator and sequence → necessary transition → resulting state → hold window.",
+   "if the reference video shows only a final state, as fixed in the director plan, do not arbitrarily add opening/closing, waving, or new plot developments."
+  ],
+  "rubric_id": "RB16",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP37",
+  "title": "Final side-view cut and framing",
+  "dimension": "Camera and shot timing",
+  "criterion": "A cut changes the overhead view to the final indoor side view between the supplied 19-second and final 19.97-second samples. The final view is low and predominantly side-on, with the chassis spanning nearly the full image width in the lower half and both near-side wheels clearly visible.",
+  "time_scope": "19-second overhead sample through the final sampled frame",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP39",
+  "title": "Central hall-wall block and adjacent divider",
+  "dimension": "Architectural geometry and layout",
+  "criterion": "A tall central enclosing wall and a substantial vertical divider immediately to its right preserve the separation from the adjoining bay region. The wall is a continuous plain mass rather than repeated ribs, panel joints or subdivided inset framing.",
+  "time_scope": "Final indoor side view",
+  "query_quotes": [
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "Do not retain one block for every small wall segment; merge continuous surfaces without openings.",
+   "actual doorways and window openings are retained only when a person / object / camera passes through them or the camera frames a view through them."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP40",
+  "title": "Uniform neutral white-model treatment and final opacity",
+  "dimension": "White-model appearance",
+  "criterion": "All retained scene surfaces use the same family of neutral white/light-gray matte treatment rather than realistic automotive, vegetation or environmental surfacing. Principal layers remain readable without requiring a separate gray assignment for each component or architectural subdivision. Final solid chassis surfaces are opaque after their reveal transitions finish.",
+  "time_scope": "Visible rendered scene and final assembled state",
+  "query_quotes": [
+   "All geometry throughout the video must uniformly use the same family of neutral white / light-gray matte materials (pure white model): do not use colored, image-mapped, textured, text-bearing, emissive, transparent, glass, or metallic materials; the ground and background enclosure may use slightly darker light gray to distinguish layers.",
+   "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layering"
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "CP43",
+  "title": "Camera clearance and intact visible boundaries",
+  "dimension": "Camera integrity",
+  "criterion": "The camera remains outside opaque geometry and preserves intact visible object boundaries without unintended near-clipping holes.",
+  "time_scope": "All supplied viewpoints",
+  "query_quotes": [
+   "the camera must actually move around solid objects, and fake doorways must not be rendered.",
+   "Retain the established camera viewpoint."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "CP06",
+  "title": "Opening vehicle-block heading and road travel",
+  "dimension": "Motion and orientation",
+  "criterion": "The opening passenger-vehicle block presents its forward end toward screen left and travels forward along the road. Its forward direction is indicated by front/rear bevel differences, without a separately modeled nose or automotive subparts.",
+  "time_scope": "Opening road event",
+  "query_quotes": [
+   "For vehicles, use one rounded cuboid body (different front and rear bevels indicate the vehicle's forward direction, at the same level of abstraction as person proxies), without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components.",
+   "Check world left/right and screen left/right separately; do not determine screen-facing direction solely from yaw or world coordinates."
+  ],
+  "rubric_id": "RB03",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP08",
+  "title": "Opening vehicle-block shot and road-to-indoor cut",
+  "dimension": "Shot timing",
+  "criterion": "The video begins with the reference's brief road-travel shot, using one rounded-cuboid passenger-vehicle block, and cuts to the indoor exposed-platform view at approximately 0.36 seconds.",
+  "time_scope": "Beginning of the video through the road-to-indoor cut at approximately 0.36 seconds",
+  "query_quotes": [
+   "For vehicles, use one rounded cuboid body",
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning."
+  ],
+  "rubric_id": "RB03",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "CP16",
+  "title": "Module-block descent and supported seating",
+  "dimension": "Motion and contact",
+  "criterion": "Multiple unseated module-placement blocks or coarse placement segments begin at different heights above their corresponding receiving positions. They descend along predominantly vertical paths without tipping, retain their horizontal block orientation, and finish supported by the tray block at the intended receiving positions. Individually distinct placement events remain distinct; detailed tray bays and individually outlined modules within grouped segments are not required.",
+  "time_scope": "Module suspension and descent through completion of seating",
+  "query_quotes": [
+   "only an item individually picked up, put down, or serving as an event subject receives its own block; for similar objects undergoing events one by one, combine multiple adjacent objects into a segment, with no more than 12 segments across the entire video.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Actually execute opening/closing, arrival, departure, placement, object turning, and occupancy changes that can be expressed with rigid bodies."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP19",
+  "title": "Early indoor side-on viewpoint and tracking composition",
+  "dimension": "Camera and framing",
+  "criterion": "The early indoor shot views the assembly from near wheel-center height, presenting the tray predominantly side-on rather than exposing a broad top view, with a large near wheel at screen left and the tray extending right. Camera travel along the platform makes the stationary left wheel assembly and tray drift left, leaving the initially prominent near wheel mostly beyond the left boundary by 5 seconds. The highest suspended modules are partially cropped by the upper image boundary.",
+  "time_scope": "Early indoor tracking shot, approximately 0.36–5.14 seconds",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP23",
+  "title": "Synchronized cover-block reveal and opaque hold",
+  "dimension": "Reveal timing and occlusion",
+  "criterion": "The broad, thin cover block is revealed locally at its assembled position from screen left toward screen right above the seated module mass, leaving right-side module-block tops visible at 10 seconds. Its visible boundary advances together with the corresponding revealed surface; a complete cover outline must not appear independently ahead of that surface. No separate perimeter component is required. By 11 seconds, the entire cover block is visible and obscures the module tops. The completed cover remains opaque until the later floor-block reveal obscures it.",
+  "time_scope": "Battery-cover reveal, approximately 9–11 seconds, through the completed-cover hold",
+  "query_quotes": [
+   "Other functional entities default to one primitive",
+   "For every key event, specify: participants and objects → preconditions → reachable positions/support or contact conditions → initiator and sequence → necessary transition → resulting state → hold window.",
+   "do not use colored, image-mapped, textured, text-bearing, emissive, transparent, glass, or metallic materials"
+  ],
+  "rubric_id": "RB11",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP38",
+  "title": "Coarse curved hall enclosure and adjoining bay",
+  "dimension": "Architectural geometry",
+  "criterion": "The final background retains the large hall's tall curved wall-and-roof enclosure silhouette, including the adjoining bay immediately right of the central plain wall and its substantial divider. Coarse enclosing volumes preserve the overall roof-to-wall envelope and separation of the bay regions. Panel grids, curved mullion arrays, horizontal crossbars and wall ribbing are omitted.",
+  "time_scope": "Final indoor side view, after the last cut through 19.967 seconds",
+  "query_quotes": [
+   "For architecture, use the ground, main enclosing volumes, thick walls, major elevation changes, and actual doorways/passages.",
+   "Retain overall roofs and key silhouettes that the camera will move around to view; openings must connect to real subsequent spaces.",
+   "Do not retain one block for every small wall segment; merge continuous surfaces without openings."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP41",
+  "title": "Primitive integrity and major architectural junctions",
+  "dimension": "Structural integrity",
+  "criterion": "Retained primitive blocks, wheel cylinders and major architectural volumes remain intact and coherent. Intended support and assembly connections have no unexplained breaks or detached fragments, and independent solids have no unintended penetration outside their intended support or connection interfaces. In the final hall, the plain central wall and its adjacent right divider meet coherently without unintended overlap beyond their junction. Visible proxies have no unintended spikes, stretched filaments, exploded sheets or bridges between intentionally separated volumes.",
+  "time_scope": "Visible components and architectural solids throughout the video, including the final indoor side view",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Moving objects must not teleport, pass through walls, or change state during the wrong time interval; the camera must actually move around solid objects, and fake doorways must not be rendered.",
+   "Reopen the saved project to verify meshes, person channels/dimensions, identity counts, actual output branches for each scene, passage clearance, support, and key states."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP42",
+  "title": "Rigid proxy identity, grouped layout and cross-view occlusion",
+  "dimension": "Temporal and spatial continuity",
+  "criterion": "The wheel cylinders, module-placement segments, tray-support block, drive-unit blocks, cover block and chassis/support blocks retain their rigid proportions and identities through movement and camera changes. Retained entity counts and the twelve-module quantity represented by the coarse placement segments remain consistent across shots, with prescribed reveals and covering changing visibility rather than identity or represented quantity. Side and overhead views preserve the battery-between-axles layout and the same foreground-to-background ordering of the structural layers.",
+  "time_scope": "Indoor motion, reveal stages, and side/overhead view changes",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Similar objects in stacks, rows, piles, or columns (including rows of columns / light fixtures / steps / roadside buildings, expanses of woodland, and a group of objects moving synchronously) are combined into one overall volume;",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP44",
+  "title": "Early-loading and held-state block stability",
+  "dimension": "Appearance continuity",
+  "criterion": "During early module loading and held assembly states, visible primitive boundaries and rendered shading remain stable without flicker, z-fighting or unexplained abrupt brightness changes unrelated to moving blocks, camera motion or prescribed reveals. In particular, the tray-support block has no unexplained surface-brightness jump around 1.10 seconds. This check applies to retained coarse surfaces and boundaries, not auxiliary divisions belonging to omitted detailed parts.",
+  "time_scope": "Early indoor module loading, including around 1.10 seconds, and held states including 8–9, 11–15, and 18–19 seconds",
+  "query_quotes": [
+   "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layering;",
+   "Final cinematic lighting belongs to the later video-generation stage and art-direction references; rendering here serves only spatial recognition.",
+   "Check the first and last frames, both sides of cut points, occlusion changes, close foreground passes, states before/during/after key actions, and decoding of the complete video."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": true
+ },
+ {
+  "id": "H01",
+  "title": "Two leftmost module-placement events",
+  "dimension": "Motion and events",
+  "criterion": "The early leftmost module-loading sequence shows the reference's two distinct descent-and-seating events in their reference order, rather than collapsing the sequence into a single downward placement.",
+  "time_scope": "Early indoor module loading, after the opening cut through approximately 5.14 seconds",
+  "query_quotes": [
+   "only an item individually picked up, put down, or serving as an event subject receives its own block; for similar objects undergoing events one by one, combine multiple adjacent objects into a segment, with no more than 12 segments across the entire video.",
+   "If the reference video shows a process, as fixed in the director plan, you must not provide only the already-completed state;",
+   "Trajectories must be continuous within shots, without interpolation across hard-cut boundaries; do not remove original events lasting less than one second."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ }
+]

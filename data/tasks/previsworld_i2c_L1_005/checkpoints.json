@@ -1,0 +1,229 @@
+{
+  "case": "case0007",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0007_CP001",
+      "title": "Motion preserves optical clarity and stable illumination",
+      "criterion": "Where exposed, the working plate, small rod, wheel-ground boundaries, and terrain depth layers remain optically readable during motion. Their edges are not obscured by defocus effects or motion-smearing trails, and the illumination and focus appearance remain stable rather than changing to simulate approach or conceal geometric transitions.",
+      "time_scope": "Entire rendered shot.",
+      "query_quotes": [
+        "Disable depth of field and motion blur.",
+        "Lighting must only fulfill S0's spatial readability requirements; do not use exposure, contrast, or focus changes as substitutes for motion or occlusion.",
+        "Lighting and output management remain unchanged."
+      ],
+      "rubric_id": "L1_C0007_RB001"
+    },
+    {
+      "id": "L1_C0007_CP002",
+      "title": "Stable tractor and single shared primitive plough",
+      "criterion": "The same tractor and exactly one attached plough persist throughout. The raised primitive and working plate remain parts of that same implement.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "There is only one tractor, one plough assembly, and one driver throughout.",
+        "`PLOUGH_01`: The sole plough group, reusing the same group of four primitives throughout; do not create a second implement."
+      ],
+      "rubric_id": "L1_C0007_RB002"
+    },
+    {
+      "id": "L1_C0007_CP003",
+      "title": "Initial tractor framing and wheel proportions",
+      "criterion": "At time zero, the tractor rear is above center and slightly right, with its front extending upper-right and its upper portion cropped. The near right rear wheel projects noticeably larger than the far rear wheel, and a smaller narrow wheel is partially visible farther forward on the right.",
+      "time_scope": "Initial frame at 0 seconds.",
+      "query_quotes": [
+        "The input image constrains the first frame: the tractor's rear is above center toward the right, its front extends toward the upper right, and its upper section is already cropped; the projected size of the near right rear wheel is clearly larger than that of the far left rear wheel, with part of a small front wheel at the right front."
+      ],
+      "rubric_id": "L1_C0007_RB003"
+    },
+    {
+      "id": "L1_C0007_CP004",
+      "title": "Initial primitive plough arrangement",
+      "criterion": "At time zero, the merged frame spans center-left toward the tractor's center rear, the elongated raised primitive extends diagonally upper-left, and the working plate enters the lower-center soil with part of it already covered by lifted soil.",
+      "time_scope": "Initial frame at 0 seconds.",
+      "query_quotes": [
+        "The plough connects to the vehicle rear from left of center, the raised part extends toward the upper left, and the working plate below center is partially occluded by soil being lifted.",
+        "`PLOUGH_FRAME` is a cuboid extending from the rear vehicle attachment point to the working area, merging the towing connection, plough frame crossbeam, and supports that do not carry independent events;",
+        "`PLOUGH_RAISED` is an elongated primitive raised diagonally toward the upper left;"
+      ],
+      "rubric_id": "L1_C0007_RB004"
+    },
+    {
+      "id": "L1_C0007_CP005",
+      "title": "Sky remains outside the frame",
+      "criterion": "The sky does not enter the image at any time.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "Nonessential trees, plants, and distant small objects have zero geometry; fill the upper edge of the image with the field and necessary terrain volumes, with no sky in frame."
+      ],
+      "rubric_id": "L1_C0007_RB005"
+    },
+    {
+      "id": "L1_C0007_CP006",
+      "title": "Landed soil retains its world-fixed site and later covering",
+      "criterion": "After landing, soil segments settle at fixed world-space sites rather than travelling with the tractor or camera. During 10–12 seconds, earlier sites enter the lower foreground and subsequent falling soil passes above and partly covers the established lower-right landing location. During 12–14 seconds, foreground segments approach the lower edge, with some leaving through framing rather than sliding or disappearing in place.",
+      "time_scope": "Each landing onward, with foreground passage during 10–14 seconds.",
+      "query_quotes": [
+        "Its vacated original location exposes the lower furrow floor and left wall; the post-state is that the segment stops moving relative to the world, may be covered by subsequent segments, and is not dragged away with the vehicle.",
+        "Previously landed soil segments remain in the world and enter the lower foreground as the camera advances.",
+        "The actual paths of subsequent soil segments must preserve the causal sequence of passing above this landing location and covering it;",
+        "Existing foreground soil segments move closer to the lower edge, with some leaving frame;"
+      ],
+      "rubric_id": "L1_C0007_RB006"
+    },
+    {
+      "id": "L1_C0007_CP007",
+      "title": "Merged rear attachment and plough connection",
+      "criterion": "The tractor rear connects to the working plough through the single merged frame cuboid. Its vehicle end attaches to the tractor body and its working end connects to the working plate and raised primitive, replacing separate rear housing, hitch links and tie rods.",
+      "time_scope": "Throughout, whenever the rear hitch assembly is visible.",
+      "query_quotes": [
+        "`PLOUGH_FRAME` is a cuboid extending from the rear vehicle attachment point to the working area, merging the towing connection, plough frame crossbeam, and supports that do not carry independent events;",
+        "The vehicle end of the plough frame connection block attaches to the rear of the vehicle body, and its working end attaches to the support ends of the working plate and raised part."
+      ],
+      "rubric_id": "L1_C0007_RB007"
+    },
+    {
+      "id": "L1_C0007_CP008",
+      "title": "Elongated diagonal raised primitive",
+      "criterion": "The raised plough part is one elongated primitive retaining its overall diagonal orientation toward the upper left.",
+      "time_scope": "Throughout, wherever the raised plate is visible.",
+      "query_quotes": [
+        "`PLOUGH_RAISED` is an elongated primitive raised diagonally toward the upper left;"
+      ],
+      "rubric_id": "L1_C0007_RB008"
+    },
+    {
+      "id": "L1_C0007_CP009",
+      "title": "Ordered rod exposure and renewed close-shot visibility",
+      "criterion": "During 4.5–5.5 seconds, the small rod is exposed with the working plate before a newly lifted segment partially occludes the working area. During subsequent tight tracking, passing soil locally changes the rod's coverage and reveals it again; the rod is not permanently hidden or exposed through visibility switching.",
+      "time_scope": "Initial close-shot exposure at 4.5–5.5 seconds and recurring exposure through 14 seconds.",
+      "query_quotes": [
+        "The working plate and small rod extending diagonally toward the lower left are exposed first, then partially occluded by a newly lifted soil segment.",
+        "Adjacent soil segments continuously lift, turn sideways, and land, repeatedly changing the occlusion of the working plate and small rod, while the deep furrow on the left remains readable.",
+        "The triggers are soil segments passing along their contact side, not component visibility switches."
+      ],
+      "rubric_id": "L1_C0007_RB009"
+    },
+    {
+      "id": "L1_C0007_CP010",
+      "title": "Real repeated plate coverage with timed upper-edge exposure",
+      "criterion": "Actual moving soil segments repeatedly cover and reveal portions of the same working plate throughout continuous ploughing. During 2.5–4.5 seconds specifically, successive rising, turning, and falling segments intermittently reveal the plate's upper edge. Coverage follows soil motion rather than component visibility switches; the plate retains its identity and returns to exposure instead of remaining permanently buried.",
+      "time_scope": "Repeated coverage throughout the shot, with upper-edge exposure during 2.5–4.5 seconds.",
+      "query_quotes": [
+        "Soil segments rise, rigidly turn sideways, and fall, intermittently exposing the upper edge of the working plate;",
+        "The triggers are soil segments passing along their contact side, not component visibility switches.",
+        "Each passing segment creates local occlusion, followed by restored exposure after rightward turning and landing;",
+        "New soil segments lift from the working area and fall toward image right, sometimes occluding the middle and lower working plate before falling away; they must not permanently bury the working plate."
+      ],
+      "rubric_id": "L1_C0007_RB009"
+    },
+    {
+      "id": "L1_C0007_CP011",
+      "title": "SOIL_08 changes from stronger plate coverage to re-exposure",
+      "criterion": "During 7.5–8.5 seconds, the actual SOIL_08 primitive transitions from its supported original location into lifting and rightward turning. It initially covers more of the working plate, then progressively reveals the plate as it turns toward image right. The coverage and restoration are produced by that segment's motion, without rendered straw proxies or visibility switching.",
+      "time_scope": "Ordered coverage-to-re-exposure sequence during 7.5–8.5 seconds.",
+      "query_quotes": [
+        "Designate `SOIL_08` as the soil segment carrying more straw: it transitions from support at its original location into lifting and turning toward image right, initially occluding more of the working plate, then gradually exposing it as it turns right.",
+        "The straw belongs to `SOIL_08`; during this window it rises with the soil, covers its upper part, sweeps across the working plate's upper edge, and begins separating.",
+        "Straw has zero geometry, so this covering and sweeping cannot be directly verified from the final video's blocks.",
+        "The triggers are soil segments passing along their contact side, not component visibility switches."
+      ],
+      "rubric_id": "L1_C0007_RB009"
+    },
+    {
+      "id": "L1_C0007_CP012",
+      "title": "Localized occlusion and re-exposure of the middle and lower portions of the working plate at 10–12 seconds",
+      "criterion": "During 10–12 seconds, the middle and lower portions of the working plate undergo localized occlusion caused by soil segments actually passing by; the occluding soil segments then fall away, revealing the corresponding previously obscured plate surfaces again. This intermittent sequence of occlusion, falling away, and re-exposure should be reasonably discernible in the footage. No fixed number of occurrences, exact occlusion proportion, or continuous occlusion throughout the entire phase is required.",
+      "time_scope": "Localized occlusion of the middle and lower portions of the working plate and subsequent re-exposure during the close-up at 10–12 seconds.",
+      "query_quotes": [
+        "### 10-12 seconds | Continuous close shot, with earlier landing locations moving into the lower foreground",
+        "New soil segments lift from the working area and fall toward image right, sometimes occluding the middle and lower working plate before falling away; they must not permanently bury the working plate."
+      ],
+      "rubric_id": "L1_C0007_RB009"
+    },
+    {
+      "id": "L1_C0007_CP013",
+      "title": "Center-left plate and rod in tight tracking",
+      "criterion": "From 5.5 seconds onward, keep the working plate and small rod at center-left, with the merged plough frame above toward the left, rather than heavily bottom-cropping the working plate.",
+      "time_scope": "Entire tight-tracking interval, 5.5–14 seconds.",
+      "query_quotes": [
+        "The working plate is left of center, the merged plough frame is above toward the left, and the right rear wheel and its overall cylindrical volume remain at the upper right.",
+        "after 5.5 seconds the working plate and small rod continuously serve as the camera subjects.",
+        "The camera maintains its tracking distance and low angle, with the merged plough frame above toward the left, the working plate and small rod left of center, and part of the right rear wheel always at the upper right."
+      ],
+      "rubric_id": "L1_C0007_RB010"
+    },
+    {
+      "id": "L1_C0007_CP014",
+      "title": "Upper-right rear-wheel cylinder in tight tracking",
+      "criterion": "During 5.5–7.5 seconds, the right rear-wheel cylinder remains readable at the upper right. Throughout 5.5–14 seconds, part of the large right rear wheel remains at the upper right.",
+      "time_scope": "Wheel retention throughout 5.5–14 seconds; explicit cylinder readability during 5.5–7.5 seconds.",
+      "query_quotes": [
+        "The working plate is left of center, the merged plough frame is above toward the left, and the right rear wheel and its overall cylindrical volume remain at the upper right.",
+        "The camera maintains its tracking distance and low angle, with the merged plough frame above toward the left, the working plate and small rod left of center, and part of the right rear wheel always at the upper right.",
+        "Finally, use necessary Cycles representative frames to confirm actual block readability, ground contact, occlusion, and main height differences."
+      ],
+      "rubric_id": "L1_C0007_RB010"
+    },
+    {
+      "id": "L1_C0007_CP015",
+      "title": "Timed upper-left cropping of the raised part",
+      "criterion": "During 4.5–5.5 seconds, the raised primitive begins to be cropped at the upper-left edge as the camera approaches. During 5.5–7.5 seconds, only its visible remnant remains there. The crop follows projection at the frame edge, not a component visibility switch or implement replacement.",
+      "time_scope": "Close-up entry at 4.5–5.5 seconds and raised-part remnant at 5.5–7.5 seconds.",
+      "query_quotes": [
+        "The upper vehicle body and background are greatly reduced, and the raised part begins to be visibly cropped at the upper left.",
+        "only a visible remnant of the raised part remains at the upper left, without adding other views.",
+        "after 4.5 seconds it partly leaves frame only because the camera approaches, and must not be deleted or replaced by another implement."
+      ],
+      "rubric_id": "L1_C0007_RB010"
+    },
+    {
+      "id": "L1_C0007_CP016",
+      "title": "Close-up entry enlarges the upper-right wheel and reduces upper scenery",
+      "criterion": "During 4.5–5.5 seconds, the merged plough frame and working plate occupy the left-center area, with the working plate retained as a readable subject rather than pushed into a heavily bottom-cropped foreground position. Concurrently, the right rear wheel grows in projected size and approaches the upper-right boundary, while the visible upper vehicle body and background are greatly reduced.",
+      "time_scope": "Close-up entry interval, 4.5–5.5 seconds.",
+      "query_quotes": [
+        "The camera shortens the distance more noticeably, with the working plate and merged plough frame occupying the left-center area, and the right rear wheel growing larger and nearing the upper-right boundary.",
+        "The upper vehicle body and background are greatly reduced, and the raised part begins to be visibly cropped at the upper left."
+      ],
+      "rubric_id": "L1_C0007_RB010"
+    },
+    {
+      "id": "L1_C0007_CP017",
+      "title": "Uncut strip opens progressively into the furrow",
+      "criterion": "Where the waiting soil strip is visible, not-yet-contacted segments remain at their original supported positions and form a continuous surface flush with the adjacent unturned field. Removal of each segment progressively reveals the lower furrow floor and left sidewall at its vacated location; the still-uncut strip ahead remains closed rather than displaying the entire future trench.",
+      "time_scope": "Visible pre-contact and post-removal ground states throughout the shot.",
+      "query_quotes": [
+        "Before working, the twelve soil segments are arranged along a continuous soil strip awaiting cutting, with their top surfaces flush with the adjacent unturned ground and the lower furrow floor beneath them.",
+        "Expose the furrow floor and sidewall beneath a segment only after removing that segment; do not expose the entire future trench ahead of the vehicle in advance.",
+        "The precondition is that the segment belongs to the uncut soil strip, remains at its original world location, and has ground support; the first segment is already partially lifted in the first frame.",
+        "Its vacated original location exposes the lower furrow floor and left wall;"
+      ],
+      "rubric_id": "L1_C0007_RB011"
+    },
+    {
+      "id": "L1_C0007_CP018",
+      "title": "Soil clears the working plate and respects supporting surfaces",
+      "criterion": "Visible soil segments follow continuous lifting, turning, and descending paths around the working plate's contact side. Apart from intended surface contact, their motion respects the plate's solid boundary rather than passing through it. Ground exit and landing likewise respect the terrain surfaces, with landed segments resting on the ridge or furrow edge rather than visibly penetrating or passing through the ground.",
+      "time_scope": "Each visible segment's lifting, turning, descent, and landing throughout the shot.",
+      "query_quotes": [
+        "Express lifting and rightward turning through primitive orientation and the path of soil segments passing around its contact side; do not let soil segments pass through the working plate.",
+        "Soil segments may rigidly roll around their own centers, but must not deform into detailed soil strips, break into additional small pieces, pass through the plate, or pass through the ground.",
+        "The working plate reaching its contact location triggers the segment's motion: it first rises from the contact side, then rigidly turns toward image right, then descends, contacts the right-side ridge or furrow edge, and stabilizes."
+      ],
+      "rubric_id": "L1_C0007_RB011"
+    },
+    {
+      "id": "L1_C0007_CP019",
+      "title": "Scheduled soil cycles and unfinished final turnover",
+      "criterion": "Following the parcel already active at the opening, successive parcels begin lifting at the scheduled output times: 0.45, 1.70, 2.95, 4.20, 5.45, 6.70, 7.50, 8.75, 10.00, 11.25, and 12.50 seconds, allowing the stated frame sampling. Visible cycles preserve approximately 0.45 seconds of rising, followed by approximately 0.45 seconds of rightward turning and approximately 1.00 second of descent and stabilization, with overlapping working activity. The parcel activated at 7.50 seconds visibly lands on the right-side ridge or furrow edge during 8.5–10 seconds. At the final sampled frame, the parcel activated at 12.50 seconds remains in an active turnover transition rather than already being settled or frozen.",
+      "time_scope": "Scheduled soil-cycle phases throughout the output, SOIL_08 landing during 8.5–10 seconds, and the ongoing final cycle at 419/30 seconds.",
+      "query_quotes": [
+        "Use the following implementation choices for activation times of the twelve segments, in seconds: `SOIL_01=-0.80`, `SOIL_02=0.45`, `SOIL_03=1.70`, `SOIL_04=2.95`, `SOIL_05=4.20`, `SOIL_06=5.45`, `SOIL_07=6.70`, `SOIL_08=7.50`, `SOIL_09=8.75`, `SOIL_10=10.00`, `SOIL_11=11.25`, `SOIL_12=12.50`.",
+        "From activation, each segment rises for approximately 0.45 seconds, then turns right for approximately 0.45 seconds, then descends and stabilizes for approximately 1.00 seconds; segment windows overlap, with no gaps in ploughing.",
+        "`SOIL_08` and subsequent soil segments fall onto the new ridge on the right, while the working plate and small rod continue to be repeatedly exposed.",
+        "The final segment's transition continues beyond 14 seconds, so a new soil segment is still undergoing soil turning at frame 420."
+      ],
+      "rubric_id": "L1_C0007_RB011"
+    }
+  ]
+}

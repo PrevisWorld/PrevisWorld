@@ -1,0 +1,151 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_015",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP15",
+        "CP39"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.833,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.233,
+            "end": 11.467,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.267,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.6,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.067,
+            "end": 12.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps观察末跳起始前的离地边界，用于比较进入末次腾空的主体location横移连续；事件位于首个raw段的前置padding，不检查具体右脚蹬离。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 12.433,
+            "end": 12.767,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验开腿前短窗口内主体location持续下降并横移，排除悬停；不检查复合转体、斜轴恢复或衣发滞后。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.9,
+            "end": 13.033,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验末跳下降到达前方落区的关键边界，并与13.033秒后固定落点比较；不检查鞋腿接触顺序或纵劈叉姿态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.333,
+          9.733,
+          10.967,
+          12.1,
+          12.433,
+          12.767,
+          13.033,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_015_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP33"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 8.933,
+            "end": 10.733,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.567,
+            "end": 9.633,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验短起跳至已离地边界的主体location高度连续，不检查具体腿足支点。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.933,
+            "end": 10.233,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验主滚转后半对应的连续下降，覆盖10.200–10.233秒到达落地区的关键边界；仅检查主体location，不检查滚转姿态、剪腿、胸背面向或衣摆。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          9.433,
+          9.633,
+          10.233
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_015_TG002"
+    }
+  ]
+}

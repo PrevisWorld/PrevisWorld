@@ -1,0 +1,1935 @@
+[
+  {
+    "id": "CP01",
+    "title": "低矮底盘粗框与中央真实开口",
+    "dimension": "底盘结构",
+    "criterion": "5.520–11.880秒和17.760–21.000秒各区间均适用：同一无车壳无座舱的低矮长矩形底盘，以一个固定粗框包络保持低矮比例、轮轴支撑及已合入附件的整体占位。中央有一个真实大容纳口，能显露传动圆片与轴的位置。",
+    "time_scope": "5.520–11.880秒: 重点近景；17.760–21.000秒: 末段宽镜。跨镜比较保持关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.02,
+          "end": 12.38,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.26,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.52,
+        11.88,
+        17.76,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "CAR1 底盘固定结构用一个低矮粗框包络",
+      "中央保留一个真实大开口，5.520–11.880 秒齿轮近景和17.760秒后全景需看见传动圆片与轴的位置",
+      "远端两个固定圆头壳体合入CAR1固定包络，原数量为两个，不生成内部结构。"
+    ],
+    "observation_limits": "检查粗框边界、宏观支承和真实开口的投影显露；不评已合入包络的附件独立数量或制造细部。",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "四轮独立身份与实心粗片",
+    "dimension": "轮片结构",
+    "criterion": "11.880–15.340秒和17.760–21.000秒各区间均适用：底盘持续保留W_ROLL_NEAR、W_ROLL_FAR、W_FLAT_NEAR、W_FLAT_FAR四个独立轮身份。每轮为8–12段实心粗厚圆片，轮径和厚度保持固定，四轮统一淡红灰，跨镜头保持身份与尺寸。",
+    "time_scope": "11.880–15.340秒: 四轮身份与尺寸；17.760–21.000秒: 四轮身份与尺寸。跨镜比较身份与尺寸。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.38,
+          "end": 15.84,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.26,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.88,
+        15.34,
+        17.76,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每轮一个无胎纹、无凹轮毂、无辐条、无镂窗的8–12段粗厚圆片，每片创建后固定轮径和厚度，滚筒端轮片较宽",
+      "轮轴到达轮片内侧中心表面并以同心约束连接，轮片保持实心，不为静态连接增开孔。",
+      "四只底盘轮统一淡红灰"
+    ],
+    "observation_limits": "按可见轮片轮廓及跨镜对应检查数量、尺度、轴心和连接；正常裁切不作为缺轮。胎纹、白标、轮毂和辐条等省略细节不评分。",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "平板端两轮稳定承托",
+    "dimension": "静止轮支撑",
+    "criterion": "平板端两只粗轮持续稳定压在右侧平板上，无明显滚动，近侧接触位置可见且稳定；两轮不前进、跳起或陷入平板。",
+    "time_scope": "17.760–21.000秒：平板端两轮稳定承托",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.26,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.64,
+          "end": 17.88,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末宽镜切入边界的近侧轮落板位置与承托连续性。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 20.88,
+          "end": 21.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末帧前两轮仍稳定压板，无跳起或陷入。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.76,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "右侧两轮稳定压在平板上且无明显滚动",
+      "右端两轮始终稳压平板。"
+    ],
+    "observation_limits": "按粗轮与平板可见边界检查宏观承托、位置和明显滚动，不评胎纹或局部接触微结构。",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "四根滚筒与粗圆柱形态",
+    "dimension": "滚筒与承托",
+    "criterion": "0.000–1.320秒、11.880–15.340秒、17.760–21.000秒各区间均适用：滚筒端轮下保留R1–R4四根粗滚筒；每根为8–12段粗圆柱，直径明显小于轮径。滚筒端轮不悬空、穿透或跳离，滚筒不合并成单台面。",
+    "time_scope": "0.000–1.320秒: 四根滚筒数量、形态与轮的稳定状态；11.880–15.340秒: 四根滚筒数量、形态与轮的稳定状态；17.760–21.000秒: 四根滚筒数量、形态与轮的稳定状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.82,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.38,
+          "end": 15.84,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.26,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.12,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "开场轮下双筒承托已成立，轮不悬空或穿透。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.76,
+          "end": 12.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "切入近轮特写时两处轮筒接触与狭缝保持。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 15.22,
+          "end": 15.46,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近轮特写切出边界的可见轮筒承托不跳离。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 17.64,
+          "end": 17.88,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "切入末宽镜时两轮与各自双筒的承托对应保持。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 20.88,
+          "end": 21.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两点承托持续至末帧，不跳离或合并成单台面。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.32,
+        11.88,
+        15.34,
+        17.76,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每只滚筒端轮下各两根平行滚筒，总计 R1–R4 四根",
+      "每对两筒间有真实狭缝，轮下两侧分别接触两筒上缘，接触维持到末帧；不可把两筒合成一块台面。"
+    ],
+    "observation_limits": "本项检查四筒几何、筒间狭缝和两点宏观承托；不以近圆对称外观静止推定实际停转。",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "试验台粗支承与落桌",
+    "dimension": "试验台结构",
+    "criterion": "同一试验台长于底盘，以少量粗支承体托住滚筒，以一块粗长方平板托住另一端两轮；试验台足底真实落在工作面，承托高度和支承连接保持稳定。",
+    "time_scope": "17.760–21.000秒：末段宽镜展示完整平台，检查承托高度、连接及落桌关系的稳定。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.26,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.76,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "一套更长的滚筒/平板试验台",
+      "滚筒绕轴连续转，安装支撑整合为试验台的少量粗支承体，不恢复端套、小销、分段线或滚筒面短色块。",
+      "试验台平板区一个粗长方平台支承右端两轮，其足底真实落在工作面；外周孔梁、板缝和小槽不拆件。"
+    ],
+    "observation_limits": "按试验台粗体与工作面的可见边界检查宏观支承，不评孔梁、板缝、销、短槽等已省略结构。",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "无齿圆片排列与粗轴连接",
+    "dimension": "中部传动结构",
+    "criterion": "5.500–11.875秒、18.860–21.000秒各区间均适用：中部传动采用四个单层无齿圆片G_BIG、G_ADJ、G_LOW_A、G_LOW_B，保持右侧大圆片、邻近小片及低处小片的相对排列；四片是本例粗模实施选择。两根并列粗轴与一根右向传动粗杆保持稳定轴向和端部连接，固定轴套合入粗轴。",
+    "time_scope": "5.500–11.875秒: 第二镜齿轮特写；18.860–21.000秒: 末段宽镜。跨镜比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.0,
+          "end": 12.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.36,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.5,
+        11.875,
+        18.86,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "本次实施选择四个中部传动圆片 G_BIG、G_ADJ、G_LOW_A、G_LOW_B",
+      "各只开一个最小中央通孔；封死会让实际穿片轴与圆片实体重叠，禁止其他开窗，轴套并入所属粗轴。",
+      "并列轴设两根粗杆，另设一根右向传动粗杆"
+    ],
+    "observation_limits": "仅检查粗片、粗轴的位置、粗体形状、必要穿孔和宏观连接；不指定右向粗杆的未给终点，不评精确齿合、齿数、齿比或被省略的万向节接触。",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "三短筒身份及两段近景显露",
+    "dimension": "独立数量与裁切",
+    "criterion": "在5.520–11.880秒和17.760–21.000秒两个区间内，C1、C2、C3始终为三个完整独立低边短柱，5.520–11.880秒紧景只清楚显示其中两段，17.760–21.000秒宽镜显露完整三段，由同一组三短筒的实际裁切或遮挡形成。两个区间均要求：三个身份不能删减或并成一个长筒，每个短筒使用统一低饱和灰橙材质。",
+    "time_scope": "5.520–11.880秒: 第二镜紧景；17.760–21.000秒: 第五镜宽景。跨镜比较显露差异。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.02,
+          "end": 12.38,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.26,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.52,
+        11.88,
+        17.76,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "上排三个短筒 C1/C2/C3 各一个完整低边短柱，不能把原三段并成一个长筒；中部紧镜只清楚显示其中两段，宽镜显露完整三段，按同一物体的实际裁切/遮挡实现。"
+    ],
+    "observation_limits": "以紧景两段、宽景三段的实际投影及跨镜对应判断；不把正常遮挡当作对象删除，不评橙环、齿边或制造分节。",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP09",
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "粗拨杆、底座与固定基点转动",
+    "dimension": "操纵件结构",
+    "criterion": "1.320–1.520秒、3.680–4.160秒、5.520–11.880秒、17.760–18.860秒各列出区间均适用：LEVER1为一个连续粗杆，球头和套筒合入简包络；BASE1为一粗底座。杆围绕固定基点改变倾向。",
+    "time_scope": "1.320–1.520秒: 拨杆可见阶段；3.680–4.160秒: 拨杆可见阶段；5.520–11.880秒: 拨杆可见阶段；17.760–18.860秒: 拨杆可见阶段。所列拨杆可见时段，跨段比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.82,
+          "end": 2.02,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.18,
+          "end": 4.66,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.02,
+          "end": 12.38,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.26,
+          "end": 19.36,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.32,
+          "end": 1.52,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次短拨时的杆倾向变化与底端接合",
+          "scope_role": ""
+        },
+        {
+          "start": 3.68,
+          "end": 4.16,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "重复短拨、扶直与倾回时的固定基点和底端接合",
+          "scope_role": ""
+        },
+        {
+          "start": 6.68,
+          "end": 7.12,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速压低时的杆倾向变化与底端接合",
+          "scope_role": ""
+        },
+        {
+          "start": 8.28,
+          "end": 8.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂扶直时的固定基点和底端接合",
+          "scope_role": ""
+        },
+        {
+          "start": 8.7,
+          "end": 9.22,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "再次倾回时的杆倾向变化与底端接合",
+          "scope_role": ""
+        },
+        {
+          "start": 17.76,
+          "end": 18.205,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次短拨时的杆倾向变化与底端接合",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.32,
+        1.52,
+        3.68,
+        4.16,
+        5.52,
+        11.88,
+        17.76,
+        18.86
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "拨杆 LEVER1 为一个粗杆，球头、套筒并入连续简包络，底端绕固定基点转动。",
+      "BASE1 一个粗底座，保留转轴可达与净空，不建两排筒节、小叉和孔。"
+    ],
+    "observation_limits": "检查拨杆与底座的真实粗体、固定基点和运动净空；不评省略的手部接触或精密转节。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "电器盒粗包络遮挡",
+    "dimension": "电器粗结构",
+    "criterion": "0.000–5.520秒、11.880–15.340秒各列出区间均适用：BOX1单独保持为一个固定粗箱，保留0.000–5.520秒的第一镜左上/左侧和11.880–15.340秒的第三镜左侧的主要遮挡轮廓；固定顶部附件合入整体包络。电器盒不随轴系转动。",
+    "time_scope": "0.000–5.520秒: 第一镜电器盒可见阶段；11.880–15.340秒: 第三镜电器盒可见阶段。对照两镜中的固定包络与遮挡轮廓。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.02,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.38,
+          "end": 15.84,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.52,
+        11.88,
+        15.34
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "静态电器盒 BOX1 单独用一粗箱保留第三镜左侧和第一镜左上的主要遮挡轮廓，顶部两枚固定插头合入整体包络"
+    ],
+    "observation_limits": "只评BOX1粗箱占位、遮挡轮廓和固定状态，不评合并插头数量、软线归属或它们的遮挡。",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "外架固定附件粗包络与相对位置",
+    "dimension": "外架结构",
+    "criterion": "在15.340–17.760秒、18.860–21.000秒各列出区间的可见阶段，以下要求共同适用：外架FRAME1的固定斜梁、机壳、套筒及连接端合入各自粗包络，底座与立架相对位置稳定。",
+    "time_scope": "15.340–17.760秒: 第四镜外架可见阶段；18.860–21.000秒: 第五镜外架可见阶段。比较两镜中的相对位置。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.84,
+          "end": 18.26,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.36,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.34,
+        17.76,
+        18.86,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "外架 FRAME1 用一个粗长底座和 TOWER1、TOWER2 两个相隔的粗立架体表达",
+      "两立架之间的间距与中心传动连接的显露空间保持。"
+    ],
+    "observation_limits": "检查两个立架、粗底座及整体包络形成的真实间距和显露空间，不评分被合并的细件或柔线。",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "独立外轮身份、位置与支撑",
+    "dimension": "外架轮身份",
+    "criterion": "在15.340–17.760秒、18.860–21.000秒各列出区间的可见阶段，以下要求共同适用：W_EXTERNAL是一个较扁而宽的独立粗轮片，统一淡黄灰，位置低于立架顶，由外架粗支承托住；它与四只底盘轮保持不同身份。外轮与所属粗支承的相对关系稳定，不发生大幅摆转。",
+    "time_scope": "15.340–17.760秒: 第四镜独立外轮可见阶段；18.860–21.000秒: 第五镜独立外轮可见阶段。跨镜比较身份、位置与支撑。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.84,
+          "end": 18.26,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.36,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.34,
+        17.76,
+        18.86,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "外架另有 W_EXTERNAL 一个较扁而宽的粗轮片，其轴向斜上、位置低于立架顶。",
+      "它由外架粗支承托住，只表现轻微机械振动，没有大幅摆转，是独立外架轮，绝不是底盘的第五轮。"
+    ],
+    "observation_limits": "按外轮粗体姿态、宏观支承与可见振动检查；不要求它像滚筒端轮一样持续绕轴旋转，不评轮毂、叉臂和细轴细节。",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP16",
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "四道传动条的配对、端接与边界",
+    "dimension": "传动刚体运动",
+    "criterion": "在11.880–15.340秒、15.340–17.760秒、18.860–21.000秒各列出区间的可见部分中，四道粗长条按上下配对从底盘轮轴侧横跨到外架，保持端部接合。15.340–17.760秒专镜中，四道可辨，端接不脱开。各列出区间的可见部分中，直条粗形稳定，不明显弯曲或伸缩，投影长度变化与转向、透视一致；长条与邻近底盘、立架和机壳保留独立表面边界，不发生明显非预期互穿，允许既定端接、开口通过和装配搭接。",
+    "time_scope": "11.880–15.340秒: 第三镜长条可见部分；15.340–17.760秒: 第四镜长条可见阶段；18.860–21.000秒: 第五镜长条可见部分。重点15.340–17.760秒，并与第三镜及第五镜的可见部分比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.38,
+          "end": 18.26,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.36,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.34,
+          "end": 17.76,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对四道粗长条的细小快速整体摆动、上下间距变化及运动中两端接合不脱开。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.88,
+        15.34,
+        17.76,
+        18.86,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "TRANSFER_A_UP、TRANSFER_A_DOWN、TRANSFER_B_UP、TRANSFER_B_DOWN 共四个粗长条组成两组上下配对传动，横跨底盘轮轴侧和外架之间。",
+      "本次实施选择每道一个定长粗刚体，保持端部接合，执行可实现的整体小幅摆动与上下相对变化",
+      "可保持端部的整体轻摆需要求值检查。",
+      "15.340–17.760秒专镜要同时读到四道、两端接合以及上下间距的轻微变化；不能合为一条或添加重影。",
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。",
+      "正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。"
+    ],
+    "observation_limits": "以专镜显露的四道、端接和中间运动核对；允许透视造成投影长度变化。正常遮挡、既有开口通过和规定端接不算互穿，不要求省略的局部连接、隐藏驱动或柔性变形。",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "第一镜轮筒裁切与周边布局",
+    "dimension": "第一镜摄影",
+    "criterion": "第一镜从轮轴侧斜上方看装置：近轮在左下放大并被左画框裁切，远轮完整居右上；轮筒在下，底盘粗框斜穿中部，传动组及电器盒在左上/左侧。",
+    "time_scope": "0.000–1.320秒：第一镜开场布局阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.82,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.32
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "第一镜从轮轴侧斜上方，近轮在左/下部分被裁切，远轮完整居右上；轮筒在下，灰色车架斜穿中部，四传动段朝前景外延伸，齿轮组与电器盒在左上/左侧。"
+    ],
+    "observation_limits": "仅检查实际保留粗体在既定相机下的裁切、占幅和相对布局，不评省略对象的局部遮挡。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "第一镜拨杆姿态序列",
+    "dimension": "拨杆刚体动作",
+    "criterion": "在0.000–1.520秒，第一镜LEVER1初态向左上倾斜；短促转至近直立，明显竖起，到位后保持较直位置；在1.520–3.680秒继续保持较直位置。在3.680–5.520秒，再次拨动时向左上倾回，达到新斜位并保持。在0.000–1.520秒、1.520–3.680秒、3.680–5.520秒各列出区间均适用：不将操作振颤变成底盘前进或跳起。",
+    "time_scope": "0.000–1.520秒: 初始斜位、首次转直与随后保持；1.520–3.680秒: 较直杆位保持；3.680–5.520秒: 再次拨动、回斜与新斜位保持。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.02,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.32,
+          "end": 1.52,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短促转至近直立及竖起到位。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.68,
+          "end": 4.16,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "下压、扶回直立及回斜位的连续方向变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.52,
+        3.68,
+        5.52
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "杆由左上斜位作一次短促转动到近直立，约 1.400 秒明显竖起，随后保持较直位置",
+      "杆先短促下压而偏斜，约 3.920 至 4.000 秒间扶回较直立，随后向左上倾回，在 4.080 秒附近形成新斜位并保持至段末。"
+    ],
+    "observation_limits": "按连续画面核对拨杆整体到位、停留及固定基点；不评手部抓握、施力或精密转节。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "固定部件与平板端两轮状态",
+    "dimension": "机械运行",
+    "criterion": "在0.000–1.520秒、1.520–3.680秒、3.680–5.520秒、5.520–11.880秒、11.880–12.380秒、15.340–15.840秒、17.760–21.000秒各列出区间，对本镜应可见实体均适用：固定底盘、支架、电器盒和轮边支撑不随转动部件旋转；平板端两轮保持原位，无明显滚动。",
+    "time_scope": "0.000–1.520秒: 第一镜初始及首次拨杆前后的固定件与平板端轮状态；1.520–3.680秒: 第一镜较直杆位保持时的固定件与平板端轮状态；3.680–5.520秒: 第一镜再次拨杆、回斜及保持时的固定件与平板端轮状态；5.520–11.880秒: 第二镜固定件与平板端轮状态；11.880–12.380秒: 第三镜切入后的固定件与平板端轮状态；15.340–15.840秒: 第四镜切入后的固定件与平板端轮状态；17.760–21.000秒: 第五镜末次操作前后及末段固定件与平板端轮状态。比较原操作阶段、切点前后及末段的固定状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 12.88,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.84,
+          "end": 16.34,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.26,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.32,
+          "end": 1.52,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次短促拨杆时可辨转动部件不整组停转。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.68,
+          "end": 4.16,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "再次短促拨杆的方向变化前后运行连续。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.395,
+          "end": 5.645,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一、第二镜切点两侧的可辨运动与固定件状态衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.68,
+          "end": 7.12,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短促压杆前后可辨部件持续运行。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.28,
+          "end": 9.22,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "重新扶杆及倾回的短时变化中可辨部件持续运行。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.755,
+          "end": 12.005,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二、第三镜切点两侧的可辨运动与固定件状态衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.215,
+          "end": 15.465,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第三、第四镜切点两侧的可辨运动与固定件状态衔接。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 17.635,
+          "end": 17.885,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第四、第五镜切点两侧的可辨运动与固定件状态衔接。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 17.76,
+          "end": 18.08,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次短促拨杆中可辨轮筒轴片持续运行。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.88,
+          "end": 12.38,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐第三镜11.880–12.380秒全部源帧，核验滚筒相位与运动接续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.52,
+        3.68,
+        5.52,
+        11.88,
+        12.38,
+        15.34,
+        15.84,
+        17.76,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "四滚筒、传动圆片和粗轴持续绕各自轴转动",
+      "粗圆片/并列轴继续旋转，右向传动轴较快；固定框架与支承不转。",
+      "粗大小圆片、三个短筒中的可见部分以及右向粗轴保持各自转动节奏",
+      "前两轮持续绕各自固定轮轴旋转，右侧两轮稳定压在平板上且无明显滚动；不能删为一对轮或让车前进。",
+      "确认 Action slot 与对象正确绑定，不能只因存在动画曲线就声称动作生效"
+    ],
+    "observation_limits": "仅核对已有轮廓或棱面能辨明的运动；对称外观或帧采样混叠造成方向、速度不可读时，不要求补标记，也不据此判停转。不评精细啮合或传动比。",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "第二镜开放传动组布局",
+    "dimension": "第二镜摄影",
+    "criterion": "粗圆片、并列轴和短筒占中下部；左上显露一只平板端轮，右上露另一轮局部，拨杆位于右上缘。粗框中央真实大开口使轴与圆片的位置可见。",
+    "time_scope": "5.520–6.680秒：第二镜入镜初段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.02,
+          "end": 7.18,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.395,
+          "end": 5.645,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二镜硬切边界前后及入镜初段的视角和布局。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.52,
+        6.68
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "第二镜更近、更俯看开放传动组，圆片、并列轴和上排短筒占中下部，左上露一只平板端轮，右上露另一轮局部，拨杆在右上缘"
+    ],
+    "observation_limits": "只评真实保留的粗体布局、开口与摄影显露，不评软线、插头细节或手部的省略遮挡。",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "第二镜压低扶起再倾回",
+    "dimension": "拨杆刚体时序",
+    "criterion": "第二镜初态LEVER1较直立；压向右上低斜位，已压低，保持；重新抬扶，短暂趋近直立；再次向右上斜倒，保持稳定斜位。杆底持续接合BASE1，姿态变化围绕固定基点完成。",
+    "time_scope": "5.520–11.880秒：第二镜全段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.02,
+          "end": 12.38,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.68,
+          "end": 7.12,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "压向右上低斜位、约6.880秒到达及转入保持的边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.28,
+          "end": 8.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "重新抬扶及约8.460秒短暂趋近直立。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.7,
+          "end": 9.22,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "再次斜倒并到达稳定斜位的边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.52,
+        11.88
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "LEVER1 从较直立快速压向右上低斜位，6.880 秒附近已压低",
+      "8.460 秒附近建立抓握并抬/扶 LEVER1 短暂趋近直立。",
+      "第二镜，LEVER1 再次向右上斜倒，到本段末停在稳定斜位"
+    ],
+    "observation_limits": "只评拨杆实际姿态、到达时刻、保持与固定底端，不评抓握、退出、再次接触或手部遮挡。",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "第三镜完整大轮与承托布局",
+    "dimension": "第三镜摄影",
+    "criterion": "硬切至滚筒端近轮外侧较低斜视，大轮完整居中且占大半画高，顶部在画内；两根滚筒从下方左右承托，前粗支承横贯下缘。电器盒在左，另一底盘轮在后上，四传动段从后方横过，外架及独立轮局部位于右后。",
+    "time_scope": "11.880–15.340秒：第三镜。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.38,
+          "end": 15.84,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.755,
+          "end": 12.005,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第三镜硬切前后邻帧及入镜轮廓与布局。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.88,
+        15.34
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "第三镜较低斜看滚筒端近轮外侧，大轮完整居中占大半画高，下方两滚筒左右托轮，前支承横贯下缘；左侧电器盒，另一底盘轮在后上，外架/独立轮在右后局部"
+    ],
+    "observation_limits": "检查本镜实际保留粗体的完整轮廓、占幅、粗承托和相对位置，不评制造细梁或省略对象的遮挡。",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "第三镜轮筒承托与运动连续",
+    "dimension": "轮筒方向与接触",
+    "criterion": "近轮与下方左右两滚筒保持连续的可辨运动，轮下两侧持续受到两筒上缘承托，不悬空、明显穿透或跳离。",
+    "time_scope": "11.880–15.340秒：第三镜全段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.38,
+          "end": 15.84,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.88,
+          "end": 15.34,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐第三镜11.880–15.340秒全部源帧，核验近轮及左右滚筒连续运动并排除8fps相位混叠。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.88,
+        15.34
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "大轮面按画面所见逆时针方向持续转动；原白色短条绕轮心运动的语义转为本轮真实旋转约束，不新增白标。",
+      "各自轮轴/滚筒轴绕转连续，轮不得悬空、穿透或跳离。",
+      "原轮面白色短矩形跟踪标记省略，必须保留轮片真实连续转动与第三镜画面逆时针方向，以低边轮廓和实际帧投影验收"
+    ],
+    "observation_limits": "只核已有粗轮廓可辨的运动和两侧宏观承托；对称外观或采样混叠不作为停转证据，不要求新增方向标记。不评白标、胎纹、手部或精密接触。",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "第四镜四条传动与外架显露",
+    "dimension": "第四镜摄影",
+    "criterion": "硬切较高斜俯近景，左轮轴粗支承、右外架、中部四道长条清楚分为两组上下配对；上左同时显露轮筒，下左近轮只露裁切弧面，独立轮在后上局部。两个粗立架及合并机壳、底座保持原空间位置，不额外出现装置。",
+    "time_scope": "15.340–17.760秒：第四镜。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.84,
+          "end": 18.26,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.215,
+          "end": 15.465,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第四镜硬切前后邻帧及入镜显露、裁切和布局。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.34,
+        17.76
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "第四镜更高俯看传动连接，左轮轴支承、右外架、中央四道长条，上左露旋转轮筒、下左近轮裁成弧面，独立轮在后上局部。"
+    ],
+    "observation_limits": "本项核对第四镜实际粗体的显露、裁切和布局；不评省略的柔线、手或制造细件。",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "第五镜装置左右布局与稳定全貌",
+    "dimension": "第五镜摄影",
+    "criterion": "17.760秒附近硬切较宽斜俯全貌：底盘与平台横铺主体，平板端两轮在右、开放传动组在中右；双立架和四长条向左延伸，独立轮在最左低处。三个短筒按宽镜显露，灰色无纹背景留白。维持该全貌、灯光和背景，不加淡出、黑场或结尾文字。",
+    "time_scope": "17.760–21.000秒：第五镜全段，至末帧。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.26,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.625,
+          "end": 17.885,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对第五镜硬切前后构图。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 20.875,
+          "end": 21.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对末帧全貌保持和直接结束。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.76,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "滚筒端两轮在中左、平板端两轮在右、粗传动组中右、双立架与四长条伸向左、独立轮在最左低处。",
+      "第五镜斜俯全貌，底盘/平台横铺主体，中左为滚筒端，右为平板端，独立双立架和长传动连接伸向左，独立轮在最左低处；均匀灰背景留白。",
+      "第五镜维持稳定全貌至第504帧。",
+      "最后仍运转，不增加停机、淡出、黑场或结尾文字。"
+    ],
+    "observation_limits": "核对宽镜中实际粗体的完整布局、持续构图和画面结束方式；不评省略对象的撤离或显露结果。",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "末段滚筒端轮运动、平板承托与杆位",
+    "dimension": "机械终态",
+    "criterion": "可辨的滚筒端轮运动延续至末帧，不出现清楚可辨的停机终态。平板端两轮稳定承托，拨杆保持最终姿态。",
+    "time_scope": "18.860–21.000秒：末段滚筒端轮运动、平板端两轮承托与最终杆位，至末帧。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.36,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.625,
+          "end": 21.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较结束前连续运动状态，核对运动延续至末帧而非停机。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.86,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "第五镜维持稳定全貌至第504帧。",
+      "滚筒端两轮、四滚筒、粗轴和传动圆片持续旋转；四传动长条保持允许的小幅运动，右端两轮稳定在平板。",
+      "最后仍运转，不增加停机、淡出、黑场或结尾文字。",
+      "影片在21.000秒工作中结束，所有轮筒承托和杆位保持到最后一帧，不能用停机终态代替。"
+    ],
+    "observation_limits": "比较末段连续帧内可辨的运动与显露占位，单张末帧不用于判断停机；对称外观或采样混叠不作为停转证据。不评手部或软线语义。",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "末段拨杆停住、调整与最终保持",
+    "dimension": "最终刚体操作",
+    "criterion": "在17.760–18.620秒，第五镜中LEVER1停住并稍作调整；在18.620–18.860秒与18.860–21.000秒均仍留在调整后姿态，并保持至末帧。在17.760–18.620秒、18.620–18.860秒、18.860–21.000秒各列出区间均适用：杆底、底座与机械承托位置连续，不发生无依据跳变。",
+    "time_scope": "17.760–18.620秒: 停住并稍作调整；18.620–18.860秒: 调整后保持；18.860–21.000秒: 最终保持至末帧。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.26,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.76,
+          "end": 18.205,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对右下短拨、约18.080秒到位及到位后相邻状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.1666666667,
+          "end": 18.62,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐18.166667–18.620秒全部源帧，核验主要拨动后稍作调整。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.76,
+        18.62,
+        18.86,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "LEVER1 向画面右下短促拨动，18.080 秒完成主要变化，随后停住并稍作调整。",
+      "LEVER1 留在调整后姿态",
+      "所有机械实体、杆底与承托位置保持连续，不因操作者退出而跳变。"
+    ],
+    "observation_limits": "仅检查可见拨杆的真实转动、到位、最终保持和固定底端，不评松手、撤臂或遮挡显露。",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "五镜切点、微漂和机械身份",
+    "dimension": "摄影与连续性",
+    "criterion": "全片共504帧，只在第133、286、369、427帧硬切；不以动作分段增加切镜。在5.375–5.645秒、11.750–12.005秒、15.208–15.465秒、17.625–17.885秒各列出区间，以下跨镜要求均适用：四底盘轮、四滚筒、双立架、独立外轮和已规定传动实体跨镜保持数量、身份、形状和归属。",
+    "time_scope": "0.000–21.000秒：504帧与仅四次指定硬切，不以动作分段增加切镜；5.375–5.645秒: 第133帧硬切前后的跨镜接续；11.750–12.005秒: 第286帧硬切前后的跨镜接续；15.208–15.465秒: 第369帧硬切前后的跨镜接续；17.625–17.885秒: 第427帧硬切前后的跨镜接续。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.375,
+          "end": 5.645,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对指定硬切前后帧及可见机械数量、身份、形状和归属。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.75,
+          "end": 12.005,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对指定硬切前后帧及可见机械数量、身份、形状和归属。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.208,
+          "end": 15.465,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对指定硬切前后帧及可见机械数量、身份、形状和归属。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.625,
+          "end": 17.885,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对指定硬切前后帧及可见机械数量、身份、形状和归属。",
+          "scope_role": ""
+        },
+        {
+          "start": 0,
+          "end": 21,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "该CP要求全片只有四次硬切；补齐0–21秒全部源帧，核验未采样间隙中的切镜数量。其他CP采样保留原范围。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.375,
+        5.645,
+        11.75,
+        12.005,
+        15.208,
+        15.465,
+        17.625,
+        17.885,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "五个镜头都保持近距离透视、基本固定但有轻微构图漂动；只允许既定四次硬切，从第133、286、369、427帧启用后镜，分别对应5.520、11.880、15.340、17.760秒附近。",
+      "小幅全画面漂动由相机执行，不能转成底盘前进或悬架大跳。"
+    ],
+    "observation_limits": "按完整视频核对五镜、指定帧切点、微小相机漂动与可见机械身份连续；正常裁切不等于删除。",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP30_SHOT1",
+    "title": "第一镜近距离透视与底盘原位",
+    "dimension": "摄影与连续性",
+    "criterion": "近距离透视、基本固定，不加环绕、快速推拉或叠化。底盘始终原位留在试验台上；相机漂动不变为车体前进或悬架大跳。",
+    "time_scope": "0.000–5.520秒：第一镜全段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.02,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.52
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "五个镜头都保持近距离透视、基本固定但有轻微构图漂动；只允许既定四次硬切，从第133、286、369、427帧启用后镜，分别对应5.520、11.880、15.340、17.760秒附近。",
+      "小幅全画面漂动由相机执行，不能转成底盘前进或悬架大跳。"
+    ],
+    "observation_limits": "按完整视频核对五镜、指定帧切点、微小相机漂动与可见机械身份连续；正常裁切不等于删除。",
+    "rubric_id": "RB17",
+    "source_checkpoint_id": "CP30",
+    "source_l3_checkpoint_ids": [
+      "CP30_SHOT1"
+    ]
+  },
+  {
+    "id": "CP30_SHOT2",
+    "title": "第二镜近距离透视与底盘原位",
+    "dimension": "摄影与连续性",
+    "criterion": "近距离透视、基本固定，不加环绕、快速推拉或叠化。底盘始终原位留在试验台上；相机漂动不变为车体前进或悬架大跳。",
+    "time_scope": "5.520–11.880秒：第二镜全段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.02,
+          "end": 12.38,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.52,
+        11.88
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "五个镜头都保持近距离透视、基本固定但有轻微构图漂动；只允许既定四次硬切，从第133、286、369、427帧启用后镜，分别对应5.520、11.880、15.340、17.760秒附近。",
+      "小幅全画面漂动由相机执行，不能转成底盘前进或悬架大跳。"
+    ],
+    "observation_limits": "按完整视频核对五镜、指定帧切点、微小相机漂动与可见机械身份连续；正常裁切不等于删除。",
+    "rubric_id": "RB17",
+    "source_checkpoint_id": "CP30",
+    "source_l3_checkpoint_ids": [
+      "CP30_SHOT2"
+    ]
+  },
+  {
+    "id": "CP30_SHOT3",
+    "title": "第三镜近距离透视与底盘原位",
+    "dimension": "摄影与连续性",
+    "criterion": "近距离透视、基本固定，不加环绕、快速推拉或叠化。底盘始终原位留在试验台上；相机漂动不变为车体前进或悬架大跳。",
+    "time_scope": "11.880–15.340秒：第三镜全段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.38,
+          "end": 15.84,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.88,
+        15.34
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "五个镜头都保持近距离透视、基本固定但有轻微构图漂动；只允许既定四次硬切，从第133、286、369、427帧启用后镜，分别对应5.520、11.880、15.340、17.760秒附近。",
+      "小幅全画面漂动由相机执行，不能转成底盘前进或悬架大跳。"
+    ],
+    "observation_limits": "按完整视频核对五镜、指定帧切点、微小相机漂动与可见机械身份连续；正常裁切不等于删除。",
+    "rubric_id": "RB17",
+    "source_checkpoint_id": "CP30",
+    "source_l3_checkpoint_ids": [
+      "CP30_SHOT3"
+    ]
+  },
+  {
+    "id": "CP30_SHOT4",
+    "title": "第四镜近距离透视与底盘原位",
+    "dimension": "摄影与连续性",
+    "criterion": "近距离透视、基本固定，不加环绕、快速推拉或叠化。底盘始终原位留在试验台上；相机漂动不变为车体前进或悬架大跳。",
+    "time_scope": "15.340–17.760秒：第四镜全段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.84,
+          "end": 18.26,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.34,
+        17.76
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "五个镜头都保持近距离透视、基本固定但有轻微构图漂动；只允许既定四次硬切，从第133、286、369、427帧启用后镜，分别对应5.520、11.880、15.340、17.760秒附近。",
+      "小幅全画面漂动由相机执行，不能转成底盘前进或悬架大跳。"
+    ],
+    "observation_limits": "按完整视频核对五镜、指定帧切点、微小相机漂动与可见机械身份连续；正常裁切不等于删除。",
+    "rubric_id": "RB17",
+    "source_checkpoint_id": "CP30",
+    "source_l3_checkpoint_ids": [
+      "CP30_SHOT4"
+    ]
+  },
+  {
+    "id": "CP30_SHOT5",
+    "title": "五镜切点、微漂和机械身份",
+    "dimension": "摄影与连续性",
+    "criterion": "近距离透视、基本固定并有轻微相机构图漂动，不加环绕、快速推拉或叠化。底盘始终原位留在试验台上；相机漂动不变为车体前进或悬架大跳。",
+    "time_scope": "17.760–21.000秒：第五镜全段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.26,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.76,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "五个镜头都保持近距离透视、基本固定但有轻微构图漂动；只允许既定四次硬切，从第133、286、369、427帧启用后镜，分别对应5.520、11.880、15.340、17.760秒附近。",
+      "小幅全画面漂动由相机执行，不能转成底盘前进或悬架大跳。"
+    ],
+    "observation_limits": "按完整视频核对五镜、指定帧切点、微小相机漂动与可见机械身份连续；正常裁切不等于删除。",
+    "rubric_id": "RB17",
+    "source_checkpoint_id": "CP30",
+    "source_l3_checkpoint_ids": [
+      "CP30_SHOT5"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "稳定哑光分色与粗运动可读性",
+    "dimension": "材质与动态可读性",
+    "criterion": "在0.000–4.160秒、6.680–9.220秒、11.880–12.880秒、15.340–18.620秒、20.000–21.000秒各列出区间均检查以下共同要求：全场使用中性简单哑光与稳定低饱和辅助色：桌面、背景、主体及支架浅灰，中部传动圆片和长条较深灰，四底盘轮淡红灰，独立轮淡黄灰，齿轮粗片用相邻灰阶，三个短筒统一灰橙。每实体一种稳定材料，宽柔光保持粗体、真实开口、前后层次及轮筒承托可读；快速拨杆、轮片和长条保持清楚实边，不用景深或运动模糊遮蔽实际粗体边界。",
+    "time_scope": "0.000–4.160秒: 第一镜动作前后与快速拨杆时的分色及粗体可读性；6.680–9.220秒: 第二镜快速拨杆与圆片运转时的分色及粗体可读性；11.880–12.880秒: 第三镜轮筒近景的分色及粗体可读性；15.340–18.620秒: 第四镜长条运动至第五镜末次拨杆的分色及粗体可读性；20.000–21.000秒: 第五镜末段的稳定分色及粗体可读性。跨五镜的所列时段，涵盖各次动作前后与快速运动阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.66,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.18,
+          "end": 9.72,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.38,
+          "end": 13.38,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.84,
+          "end": 19.12,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.5,
+          "end": 21.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.32,
+          "end": 1.52,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查首次短拨中拨杆粗体实边的可读性。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.68,
+          "end": 4.16,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查重复压拨、扶直及回斜过程中拨杆粗体实边的可读性。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.68,
+          "end": 7.12,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查快速压斜过程中拨杆粗体实边的可读性。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.125,
+          "end": 8.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查快转粗圆片的实际粗体边界是否清楚。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.28,
+          "end": 8.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短暂扶杆过程中拨杆粗体实边的可读性。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.7,
+          "end": 9.22,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查再次倾回过程中拨杆粗体实边的可读性。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.34,
+          "end": 15.715,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第四镜起段快速摆动中长条粗体实边的可读性。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.385,
+          "end": 17.76,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第四镜末段快速摆动中长条粗体实边的可读性。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.76,
+          "end": 18.205,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查末次短拨至到位后相邻状态中拨杆粗体实边的可读性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        4.16,
+        6.68,
+        9.22,
+        11.88,
+        12.88,
+        15.34,
+        18.62,
+        20.0,
+        21.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "全场使用中性简单哑光材质和少量稳定低饱和辅助色。",
+      "每个实体使用一种稳定材料，不恢复密集环带、轮毂分色、销点或刻度。",
+      "基础宽柔光读清粗体、真实开口、前后层次与轮筒承托"
+    ],
+    "observation_limits": "本项只评粗体边界、材质、辅助色及照明的可读性；不评省略的细部或恢复结果。",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  }
+]

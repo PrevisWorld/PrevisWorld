@@ -1,0 +1,194 @@
+{
+  "case": "case0072",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0072_CP001",
+      "title": "Uniform neutral matte appearance with stable entity tones",
+      "criterion": "All visible scene primitives and the background enclosure read as one neutral white/light-gray matte family, with only slight, stable gray-white tonal distinctions between entities and layers. Surfaces appear untextured, opaque, non-emissive, and free of colored identity zones, realistic plant markings, glass, or metallic appearance. No independent appearance-lightening event is depicted for the old flower. Shading variations caused by legitimate opening and changing occlusion remain permissible. This condition evaluates rendered appearance rather than unseen material assignments or shader values.",
+      "time_scope": "Entire rendered shot",
+      "query_quotes": [
+        "All geometry throughout the video must use the same family of neutral white / light gray matte materials (pure plain clay model): do not use colors, texture maps, textures, text, emission, transparency, glass, or metal materials; the ground and background enclosure may use slightly darker light gray to distinguish layers.",
+        "No identity colors, textures, or appearance regions are specified.",
+        "Do not add a moving lower-edge component, change materials or exposure throughout the video, or pass off rigid-body displacement of the old flower as local drooping; actual local soft changes and appearance lightening are not geometry pass items at this level."
+      ],
+      "rubric_id": "L1_C0072_RB001"
+    },
+    {
+      "id": "L1_C0072_CP002",
+      "title": "Final diagonal pair and prescribed new-flower extent",
+      "criterion": "In the last rendered frame, the new flower is fully spread toward the viewer, higher and farther left than the old flower, with a projected diameter approximately four-fifths to nine-tenths of the old flower's. The two corollas remain distinguishable as independent flower faces rather than intersecting into one shared face.",
+      "time_scope": "Frame 540 and its final display interval",
+      "query_quotes": [
+        "Reach the final state at frame 540: the new flower faces the viewer, is higher and farther left, and has an expanded projected diameter of four-fifths to nine-tenths of the old flower's; its center direction body projects from the flower base toward the viewer and toward the upper right of the image.",
+        "The two flowers retain independent identities, do not intersect into a shared flower face, do not move the old flower out of the way, and do not enlarge the new flower's projection by changing the camera position.",
+        "Frame 540's exact sampling time is 539/30 seconds; do not generate an additional frame 541."
+      ],
+      "rubric_id": "L1_C0072_RB002"
+    },
+    {
+      "id": "L1_C0072_CP003",
+      "title": "Stationary old flower and non-opening plant structure",
+      "criterion": "Apart from the prescribed new-flower opening and center movement, the plant remains stationary. The old corolla keeps its original position, projected extent and open rigid state without closing, shedding, wilting or whole-body drooping. Supports, closed-bud placeholders, shoot tip, foliage masses and background show no secondary motion or whole-plant swaying, translation or rotation.",
+      "time_scope": "Entire shot",
+      "query_quotes": [
+        "`FLOWER_OLD`: One basic corolla placeholder, initially open and positioned on the right, maintaining a fixed position, fixed dimensions, and open state throughout.",
+        "It must not close, shed petals, or wilt significantly.",
+        "The same background, supports, branch-and-foliage placeholders, closed small buds, and old flower on the right persist throughout.",
+        "The small buds remain closed, and the entire plant has no wind movement, translation, rotation, or swaying.",
+        "In this case they serve only to preserve explicit counts, positions, and stable closed identities; do not add secondary motion."
+      ],
+      "rubric_id": "L1_C0072_RB003"
+    },
+    {
+      "id": "L1_C0072_CP004",
+      "title": "Surrounding occluders and open background gaps",
+      "criterion": "Merged plant occluders surround the left and lower-left, the area below the flowers, and the right and upper edges. Preserve the larger open area on the left and smaller background gaps between plant components. The background is one simple enclosing surface, not a reconstructed room.",
+      "time_scope": "Plant and background composition",
+      "query_quotes": [
+        "Preserve the larger negative space on the left, the background gaps between the flowers and the merged branch-and-foliage volumes, and cropping at the edges of the active area.",
+        "Use only one continuous enclosing surface for the background; do not reconstruct a room.",
+        "four merged primitive groups: `FOLIAGE_L` represents the main leaf volume on the left and lower left, `FOLIAGE_LOW` represents the main leaf volume below the two flowers and behind the new flower's pedicel, `FOLIAGE_R` represents the main leaf volume along the right edge, and `FOLIAGE_TOP` represents the main leaf volume along the upper edge."
+      ],
+      "rubric_id": "L1_C0072_RB004"
+    },
+    {
+      "id": "L1_C0072_CP005",
+      "title": "Slender initial block cluster and stable lower extent",
+      "criterion": "The initial new-flower block cluster forms a narrow, elongated, tightly grouped placeholder with a slight screen-right lean and a base connected to its support. During 0–1.667 seconds, its base and lower projected extent remain almost unchanged while the upper end begins to loosen.",
+      "time_scope": "Second 0 and the initial 0–1.667 s stage",
+      "query_quotes": [
+        "The participants are the new flower and its fixed support; the precondition is a narrow, elongated, tightly wrapped placeholder tilted slightly right, with a small actual spatial aperture already at the upper end and the flower-center direction body already present but mostly occluded.",
+        "The flower base and support are already in contact.",
+        "Starting at frame 1, the event block corresponding to the tip first loosens slightly outward with very slow rigid-body rotation, slightly widening the upper gap while leaving the overall projected extent of the base and lower part almost unchanged."
+      ],
+      "rubric_id": "L1_C0072_RB005"
+    },
+    {
+      "id": "L1_C0072_CP006",
+      "title": "Initially open spatial bud-tip aperture",
+      "criterion": "At second 0, the upper end of the new flower's block cluster already contains a small actual spatial aperture rather than forming a completely sealed volume.",
+      "time_scope": "Second 0",
+      "query_quotes": [
+        "The participants are the new flower and its fixed support; the precondition is a narrow, elongated, tightly wrapped placeholder tilted slightly right, with a small actual spatial aperture already at the upper end and the flower-center direction body already present but mostly occluded."
+      ],
+      "rubric_id": "L1_C0072_RB005"
+    },
+    {
+      "id": "L1_C0072_CP008",
+      "title": "Early first center-tip reveal",
+      "criterion": "During 1.667–4.5 seconds, the tip of the already-present new center-direction cylinder first becomes visible inside the widening aperture, representing the first center-cluster reveal without requiring individually modeled stigmas.",
+      "time_scope": "First reveal during the 1.667–4.5 s stage",
+      "query_quotes": [
+        "The tip of the new flower's center direction body is seen first inside the aperture, expressing the source requirement for the stigma cluster to be revealed first; it is not an object generated at this moment."
+      ],
+      "rubric_id": "L1_C0072_RB006"
+    },
+    {
+      "id": "L1_C0072_CP009",
+      "title": "Supported left buds and merged backdrop overlap",
+      "criterion": "The left main support preserves its diagonal upward-left route and supports the upper-left closed bud. The smaller closed bud remains around middle left, connected through its short support branch. The merged left occluder preserves the backdrop overlap behind the smaller bud. These support contacts remain stable throughout.",
+      "time_scope": "Left accessory-bud assembly during 0–18 s; upper-left attachment at second 0",
+      "query_quotes": [
+        "Match the positions, scales, depth relationships, occlusion, and cropping of the entities in the image using primitives; do not require access to the original video or other source frames, and do not reconstruct canceled details from the image.",
+        "The larger upper-left bud connects to the left main support.",
+        "three short branches connecting the small left-middle bud, right-edge bud, and lower-right bud respectively, `STEM_L_MID`, `STEM_R_EDGE`, and `STEM_R_LOW`.",
+        "`FOLIAGE_L` represents the main leaf volume on the left and lower left",
+        "Each small bud contacts its support endpoint."
+      ],
+      "rubric_id": "L1_C0072_RB007"
+    },
+    {
+      "id": "L1_C0072_CP010",
+      "title": "Restricted upper-right shoot-tip exposure",
+      "criterion": "Only a small, partially exposed shoot-tip placeholder is visible among the upper-right merged occluders. Do not expand it into a conspicuous complete bud body or expose a substantial lower body.",
+      "time_scope": "Upper-right occluders and shoot-tip exposure",
+      "query_quotes": [
+        "The shoot tip partially visible between the upper-right leaves; use only one small placeholder to represent the visible extent, without expanding it into a complete prominent bud.",
+        "The connection end of the partially visible upper-right shoot tip is buried in the adjacent merged branch-and-foliage occluder; do not invent unseen new branch clusters."
+      ],
+      "rubric_id": "L1_C0072_RB007"
+    },
+    {
+      "id": "L1_C0072_CP011",
+      "title": "Shoot tip visibly emerges from its adjacent occluder",
+      "criterion": "The exposed upper-right shoot-tip placeholder visually emerges directly from the adjacent merged branch-and-foliage mass, with its connection end concealed at that mass. There is no visible air gap making the tip float, and no invented exposed branch cluster is added to support it.",
+      "time_scope": "Initial reference relationship and its stationary continuation",
+      "query_quotes": [
+        "The connection end of the partially visible upper-right shoot tip is buried in the adjacent merged branch-and-foliage occluder; do not invent unseen new branch clusters."
+      ],
+      "rubric_id": "L1_C0072_RB007"
+    },
+    {
+      "id": "L1_C0072_CP012",
+      "title": "Functional flower and right-bud support routes",
+      "criterion": "A plain support segment preserves the diagonal upward-right route to the new flower. Retained right-side support primitives preserve the route behind the flowers and merged plant occluders and the connections to the right-side buds.",
+      "time_scope": "Visible functional support architecture",
+      "query_quotes": [
+        "Match the positions, scales, depth relationships, occlusion, and cropping of the entities in the image using primitives; do not require access to the original video or other source frames, and do not reconstruct canceled details from the image.",
+        "The implementation whitelist consists of six fixed support segments: left main support `STEM_L_MAIN`, branch to the new flower `STEM_NEW`, right main support to the old flower `STEM_R_MAIN`, and three short branches connecting the small left-middle bud, right-edge bud, and lower-right bud respectively, `STEM_L_MID`, `STEM_R_EDGE`, and `STEM_R_LOW`.",
+        "Each segment is only one basic cylinder; do not create bark, thickness variations, node shapes, or sectional appearance regions."
+      ],
+      "rubric_id": "L1_C0072_RB008"
+    },
+    {
+      "id": "L1_C0072_CP013",
+      "title": "Intact primitives and continuous support contacts",
+      "criterion": "Flower blocks, center bodies, bud proxies, support segments, and merged occluders remain intact without unintended fragments or duplicate parts. Each flower base remains connected to its own support, each center to its own flower base, and each closed bud to its support endpoint. Intended opening gaps do not become detachments or floating components.",
+      "time_scope": "Visible plant integrity and support during 0–18 s",
+      "query_quotes": [
+        "The new and old flower bases each connect to their corresponding support, with no jumping, detachment, or passing in and out of the connection throughout 0-18 seconds.",
+        "Each flower-center direction body stays connected to its own flower base; the new flower's event blocks open around the same fixed flower base and must not separate and float.",
+        "Each small bud contacts its support endpoint.",
+        "Do not add subjects or delete subjects that become occluded."
+      ],
+      "rubric_id": "L1_C0072_RB008"
+    },
+    {
+      "id": "L1_C0072_CP014",
+      "title": "Lower occluding volumes and pedicel overlap",
+      "criterion": "Merged left/lower-left and lower plant volumes preserve active-edge cropping and placement below both flowers, including the mass beneath the old flower and behind the new flower's pedicel. The lower-center mass retains its coarse diagonal upper-right orientation without requiring individual leaf contours.",
+      "time_scope": "Lower plant-volume arrangement",
+      "query_quotes": [
+        "`FOLIAGE_L` represents the main leaf volume on the left and lower left, `FOLIAGE_LOW` represents the main leaf volume below the two flowers and behind the new flower's pedicel",
+        "Each group uses only one primitive, with scale, orientation, depth, and edge cropping registered to the image; leave the necessary negative space and background gaps between groups rather than merging them into a solid wall sealing off the entire background.",
+        "Match the positions, scales, depth relationships, occlusion, and cropping of the entities in the image using primitives; do not require access to the original video or other source frames, and do not reconstruct canceled details from the image."
+      ],
+      "rubric_id": "L1_C0072_RB009"
+    },
+    {
+      "id": "L1_C0072_CP015",
+      "title": "Reference-scaled upper and right occluders with persistent cropping",
+      "criterion": "At second 0, the single merged upper and right plant volumes correspond to the reference's overall upper-edge and right-edge masses in approximate projected size, coverage, and coarse orientation. Both retain their cropped appearance where portions cross the active-image boundary. Their placement and boundary cropping remain fixed throughout the shot. This comparison concerns merged primitive masses, not individual leaf outlines, tips, or local leaf cropping.",
+      "time_scope": "Reference-constrained layout at second 0; stationary placement and cropping throughout",
+      "query_quotes": [
+        "`FOLIAGE_R` represents the main leaf volume along the right edge, and `FOLIAGE_TOP` represents the main leaf volume along the upper edge.",
+        "Each group uses only one primitive, with scale, orientation, depth, and edge cropping registered to the image; leave the necessary negative space and background gaps between groups rather than merging them into a solid wall sealing off the entire background.",
+        "Match the positions, scales, depth relationships, occlusion, and cropping of the entities in the image using primitives; do not require access to the original video or other source frames, and do not reconstruct canceled details from the image.",
+        "The same background, supports, branch-and-foliage placeholders, closed small buds, and old flower on the right persist throughout. The small buds remain closed, and the entire plant has no wind movement, translation, rotation, or swaying."
+      ],
+      "rubric_id": "L1_C0072_RB009"
+    },
+    {
+      "id": "L1_C0072_CP016",
+      "title": "Early onset of slight foreground block overlap",
+      "criterion": "During 1.667–4.5 seconds, the new flower's right event block approaches the old flower's upper-left edge and begins slight actual foreground depth occlusion.",
+      "time_scope": "Overlap onset during the 1.667–4.5 s stage",
+      "query_quotes": [
+        "The right event block approaches the old flower's upper-left edge and begins to form slight actual depth occlusion."
+      ],
+      "rubric_id": "L1_C0072_RB010"
+    },
+    {
+      "id": "L1_C0072_CP017",
+      "title": "Further upper-block lift and projected extension",
+      "criterion": "During 8–12 seconds, the upper event block lifts and opens farther, increasing the upper projected extent without physically lengthening, reshaping, or scaling the block.",
+      "time_scope": "Upper-block change in the 8–12 s stage",
+      "query_quotes": [
+        "The new flower's event blocks continue their staggered rotation and opening, gradually forming a funnel-shaped spatial layout open toward the viewer; the upper part lifts open, the left and right sides expand, and the lower part rotates from inside to outside.",
+        "Their fixed dimensions remain unchanged; do not scale them uniformly."
+      ],
+      "rubric_id": "L1_C0072_RB011"
+    }
+  ]
+}

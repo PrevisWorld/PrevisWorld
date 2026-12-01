@@ -1,0 +1,687 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L3/previsworld_t2c_L3_044",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP01",
+        "CP30",
+        "CP51",
+        "CP52",
+        "CP53"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 1.98,
+            "end": 12.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          2.48,
+          11.6
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP02",
+        "CP32",
+        "CP54",
+        "CP55",
+        "CP56"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 12.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.375,
+            "end": 2.48,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐qwen38指出2.416667–2.458333秒末段蹲姿展示源帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.125,
+            "end": 3.32,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐3.200秒起身开始前后源帧，判别摄像变化与起身动作。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.48,
+          7.8,
+          11.6
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP09",
+        "CP10",
+        "CP41",
+        "CP62",
+        "CP63"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 2.82,
+            "end": 11.14,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.82,
+            "end": 10.22,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          3.32,
+          9.72,
+          10.64
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP11",
+        "CP12",
+        "CP13",
+        "CP21",
+        "CP33"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 7.3,
+            "end": 10.22,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.8,
+            "end": 8.72,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "入筒取衣时的实体框架净空、上端抓握接触建立及抓握后提至肩旁，逐源帧核验接触前后和先后关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.16,
+            "end": 9.72,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "双手展开白衣后收至单手，另一手解除衣物接触并张指伸向糕点，需24fps保持释放前后状态及接触顺序。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 2.98,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.98,
+            "end": 8.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.22,
+            "end": 12.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 21.98,
+            "end": 24.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.42,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.475,
+            "end": 7.725,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "7.600秒黄白布料近乎充满及7.640–7.720秒移边揭露，24fps保留遮挡前后和同室背景边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.92,
+            "end": 28.32,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "0.400秒外套遮黑转场，完整保留28.040多数覆盖、28.120近黑、28.240–28.280全黑及28.320新室出现。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.72,
+            "end": 10.292,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps resolves palm/finger contact establishment and initial extraction of the middle pastry; 8fps covers subsequent gradual aperture opening and camera traversal.",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.48,
+          6.48,
+          7.8,
+          8.72,
+          9.16,
+          9.72,
+          10.64,
+          11.6,
+          22.48,
+          23.8,
+          27.92,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP14",
+        "CP20",
+        "CP34",
+        "CP42",
+        "CP46"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 7.3,
+            "end": 10.22,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.1,
+            "end": 28.82,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.6,
+            "end": 12.48,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "为opus55、glm-5.3-flash及gpt-6.1-sol未决小手动作提供整个躺姿阶段的源帧，保留原动作截止。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          7.8,
+          9.72,
+          11.6,
+          21.76,
+          22.48,
+          23.8,
+          28.32
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP15",
+        "CP16",
+        "CP17",
+        "CP18",
+        "CP19"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 13.5,
+            "end": 22.98,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.0,
+            "end": 16.24,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps 逐源帧核验收腿后足部支撑建立先于抬髋起身，保留支撑建立及抬髋起始的相邻状态；本段未指定这两个事件的准确内部时刻。；24fps 保留右手接近三角握环、建立接触及转入持续握持控制的逐源帧状态；接触建立未给出更精确的阶段内部时刻，阶段末状态与 16.240 s 边界邻近基础帧衔接。",
+            "scope_role": ""
+          },
+          {
+            "start": 21.375,
+            "end": 21.76,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐opus55指出清洁头临床及床边桌间源帧，判别家具净空。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          14.0,
+          16.24,
+          18.48,
+          21.76,
+          22.48
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP23",
+        "CP25",
+        "CP45",
+        "CP50"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 22.935,
+            "end": 28.82,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.435,
+            "end": 23.685,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "约23.560秒长卷发首次显露",
+            "scope_role": ""
+          },
+          {
+            "start": 24.72,
+            "end": 25.96,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐拾取阶段源帧，以跟踪可见左腕手连接及弯曲；初始接触保持允许遮挡。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.56,
+            "end": 26.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "手指释放遥控器至随后下落",
+            "scope_role": ""
+          },
+          {
+            "start": 27.92,
+            "end": 28.32,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "完整0.400秒扫衣遮镜事件需24fps，包含多数遮挡、近黑、全布遮黑及新房间出现前后边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          23.435,
+          24.72,
+          26.56,
+          26.8,
+          27.92,
+          28.32
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP24",
+        "CP35",
+        "CP37",
+        "CP44",
+        "CP65"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 23.3,
+            "end": 28.82,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.875,
+            "end": 27.041667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐deepseek-flash指出源帧646–647，核验快速回转中的手腕臂连接。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          23.8,
+          24.72,
+          26.8,
+          27.92,
+          28.32
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP26",
+        "CP27",
+        "CP28",
+        "CP64"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 27.82,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.7,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          28.32,
+          29.2,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP29"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.98,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.4,
+            "end": 1.48,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Resolve the extreme lens-and-rim close-up around 1.440 s and its short ordering before circular-channel entry, retaining the 1.480 s boundary neighbors.",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.44,
+          1.48
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG010"
+    },
+    {
+      "group_id": "TG011",
+      "checkpoint_ids": [
+        "CP48"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 21.26,
+            "end": 22.98,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 22.0,
+            "end": 22.445,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "22.320秒掠杯后撤手的短事件按明确时点±0.125秒加密，保持杯口上方手的前态及撤离后杯直立不动；不把触杯作为必需条件。；补齐529–532和掠杯前态源帧，核验手与目标杯口的关系；已有22.195–22.445秒撤手dense保留。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          21.76,
+          22.48
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG011"
+    },
+    {
+      "group_id": "TG012",
+      "checkpoint_ids": [
+        "CP57",
+        "CP58",
+        "CP59",
+        "CP60",
+        "CP61"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 2.82,
+            "end": 8.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          3.32,
+          7.8
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_044_TG012"
+    }
+  ]
+}

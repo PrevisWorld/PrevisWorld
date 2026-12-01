@@ -1,0 +1,2894 @@
+[
+  {
+    "id": "CP01",
+    "title": "Coarse two-cavity fixture and continuous structure across shots",
+    "dimension": "Fixture geometry",
+    "criterion": "Across all listed intervals (0.750–1.800 s, 13.350–14.050 s, 14.350–16.300 s, and 18.650–20.042 s), the following requirements apply: Each fixture is a thick coarse block with two real coarse circular receiving cavities along its length. The cavities retain the same structure when empty and across shots.",
+    "time_scope": "0.750–1.800 s: nut placement; 13.350–14.050 s: discharge pause; 14.350–16.300 s: first post-discharge empty-cavity display; 18.650–20.042 s: second post-discharge empty-cavity display. Compare the nut-placement and discharge-pause views with both post-discharge empty-cavity displays.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.25,
+          "end": 2.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.85,
+          "end": 16.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.15,
+          "end": 20.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.75,
+        1.8,
+        13.35,
+        14.05,
+        14.35,
+        16.3,
+        18.65,
+        20.042
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The main disc is a horizontal, thick coarse circular plate; the lower base and the column are merged into one continuous coarse support body. Each fixture is an independent thick rectangular block, its length a little more than twice its width, and each block has two real coarse circular receiving cavities along its length; do not make four corner holes, concentric steps, or a central fine slot. So that different fixtures rotate in along the arc rather than changing content in place, the implementation choice is to arrange 12 identically shaped fixtures with stable IDs around the outer circumference of the main disc, recording this count as the implementation choice where no total is given; usually one block in the foreground is clear and one to two on the far side are partially visible. Each fixture indexes together with the disc, and stops, is lifted, or carries the corresponding parts only when specified by the main text; the same ID must not be recreated because of a cut, internal parts must not be swapped, and assembled parts must not disappear."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP02",
+    "title": "Distinction between coarse nuts and thin coarse rings",
+    "dimension": "Part geometry",
+    "criterion": "During 0.750–1.800 s, the following nut requirement applies: Each nut is one coarse short cylinder, optionally with a coarse hexagonal outline, and only one central hole. During 7.458–8.900 s, the following washer requirements apply: Each washer is a wide, thin coarse circular ring with real single-layer thickness and only one central hole. Partial occlusion by the feed rail does not change the washer's overall coarse ring shape.",
+    "time_scope": "0.750–1.800 s: nut placement; 7.458–8.900 s: washer-station display and downward approach.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.25,
+          "end": 2.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.958,
+          "end": 9.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.75,
+        1.8,
+        7.458,
+        8.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- Each nut is one coarse short cylinder, may use a coarse hexagonal outline, and has only one central hole; each washer is one wide, thin coarse ring with only one central hole. Each bolt is one coarse rod proxy, without splitting head and shank and without modeling threads. The wide washer's diameter is about 1.5 times to nearly 2 times the width of the bolt's upper end, and the height of the bolt exposed in the fixture is about 1–2 times the upper-end width. Each completed assembly still consists of one bolt, one washer, and one nut; the three have existing independent identities and move together after joining; when tipping over, rolling, and exiting the frame, parts do not separate, fuse, or get deleted.",
+      "The two grippers pause briefly at the low position; the coarse arms enter the single central hole of each washer, then the jaws expand to establish an internal hold. The two wide, thin coarse rings still lie flat against the staging supports, retaining their true thickness. The following discs queue along the same slot, with the low side rail occluding part of their outer circles; a partially occluded washer must not be made into a square plate. The fine occlusion from the air hose and elbow fitting is not modeled, and the small red indicator dot is not modeled."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "Coarse washer proportions, assembly position, and nut reveal",
+    "dimension": "Part geometry",
+    "criterion": "Across all listed intervals (10.125–12.750 s, 13.350–15.050 s, and 17.650–18.650 s), the following structural requirements apply to the assemblies when visible: Across all listed intervals, when the assembly is visible, The washer diameter is about 1.5 times to nearly 2 times the bolt's upper-end width, and the washer sits near the bottom of the assembly. In the post-socket-lift reveal within 10.125–12.750 s and the post-lift reveals within 13.350–15.050 s and 17.650–18.650 s, the independent nut below the washer is visible.",
+    "time_scope": "10.125–12.750 s: bolt station, in-fixture view and post-socket-lift reveal; 13.350–15.050 s: first lifting round, post-lift reveal and discharge return; 17.650–18.650 s: second lifting round and post-lift reveal. Compare the in-fixture view with the post-lift reveals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.625,
+          "end": 15.55,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.15,
+          "end": 19.15,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.05,
+          "end": 14.35,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首轮翻倒时短暂可见的独立螺母及螺栓、垫圈比例。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.2,
+          "end": 18.65,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二轮翻倒落槽时短暂可见的独立螺母及螺栓、垫圈比例。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.125,
+        12.75,
+        13.35,
+        15.05,
+        17.65,
+        18.65
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- Each nut is one coarse short cylinder, may use a coarse hexagonal outline, and has only one central hole; each washer is one wide, thin coarse ring with only one central hole. Each bolt is one coarse rod proxy, without splitting head and shank and without modeling threads. The wide washer's diameter is about 1.5 times to nearly 2 times the width of the bolt's upper end, and the height of the bolt exposed in the fixture is about 1–2 times the upper-end width. Each completed assembly still consists of one bolt, one washer, and one nut; the three have existing independent identities and move together after joining; when tipping over, rolling, and exiting the frame, parts do not separate, fuse, or get deleted.",
+      "In this round both lift pins rise together; by about 17.73 seconds both wide coarse rings have left the cavity mouths, and the nut and short lift pin beneath each become visible. Both assemblies stay upright until about 18.2 seconds; do not replay the first round's near piece falling first. Near the end of the segment, P01 first enters from the right-rear/upper-right background into the area already occluded by the mounting plate; looking down at the equipment, the lower-rear part and the head, neck and shoulders appearing in sequence are SEMANTIC_ONLY; the identity proxy only makes an overall approach and limited reveal after occlusion, without adding local geometry."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "Coarse twin nut grippers and their vertical and front-back travel",
+    "dimension": "Nut mechanism",
+    "criterion": "Across all listed intervals (0.000–0.750 s, 0.750–1.750 s, 1.750–2.400 s, 2.400–3.600 s, 3.600–4.950 s, 4.950–6.250 s, and 6.250–7.458 s), the following structural and coordinated-motion requirements apply, with motions evaluated when they occur: The two nut-station grippers correspond to the fixture's two positions. Each consists of one coarse cylinder body and two coarse short arms. Both grippers are mounted on a shared coarse crossplate, rising and lowering together and translating along a front-back path. Fixed guide attachments are merged into continuous coarse supports. During lowering, lifting, and front-back transfer within 0.750–1.750 s, 1.750–2.400 s, 2.400–3.600 s, 4.950–6.250 s, and 6.250–7.458 s, the moving coarse cylinder bodies and crossplate keep distinct visible boundaries and necessary clearance from the fixed nut feed channel, its two-position slide, and the continuous coarse supports. Across all listed intervals, the following support, passage, and representation requirements apply: The lateral slide preserves its intended support and open travel space; moving bodies do not pass through unrelated solid boundaries. Preserve normal channel containment, the approved inner-hole arm passage, and reasonable assembly overlaps; do not restore separate guide rods, guide-hole arrays, or precision guiding parts.",
+    "time_scope": "0.000–0.750 s: high wait, disc indexing and slide replenishment; 0.750–1.750 s: first lowering, low hold and release; 1.750–2.400 s: empty lift and front-back transfer to the feed positions; 2.400–3.600 s: pickup, lift and retreat toward the turntable; 3.600–4.950 s: high wait with independent slide reciprocation and disc indexing; 4.950–6.250 s: second lowering, release and empty lift; 6.250–7.458 s: front-back transfer to the feed positions, pickup and lift before the cut. Compare moving and fixed structures. Boundary and clearance requirements apply during lowering, lifting, and front-back transfer.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.958,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.875,
+          "end": 1.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首轮下降到位时夹爪粗体与固定供料机构的边界和间隙。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.475,
+          "end": 1.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首轮粗臂闭合及空夹爪离开时的可见边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.075,
+          "end": 2.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次快速前移及下降时夹爪粗体与供料通道、滑板的运动间隙。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.4,
+          "end": 3.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次低位粗臂张开及许可内孔通过关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.2,
+          "end": 3.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次提起并后退时夹爪粗体和横板的可见边界与间隙。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.675,
+          "end": 3.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "横向滑板快速移动时的支承、通道容纳及开放行程。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.075,
+          "end": 5.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次下降到位时夹爪粗体与固定机构的边界和间隙。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.675,
+          "end": 6.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次粗臂闭合及空夹爪提起时的可见边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.25,
+          "end": 6.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次前移和下降时夹爪粗体、横板与供料机构的运动间隙。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.6,
+          "end": 7.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次低位粗臂张开及许可内孔通过关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.275,
+          "end": 7.458,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次提起至切镜前夹爪粗体与供料通道的边界和间隙。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.75,
+        1.75,
+        2.4,
+        3.6,
+        4.95,
+        6.25,
+        7.458
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- Two grippers at the nut station and another two grippers at the washer station each correspond to the two positions of one fixture. Each keeps one coarse cylinder body and two coarse short arms that can open and close relative to each other; the two arms are approved only for inner-hole expansion holding and release during 00:00.750–00:01.750, 00:02.400–00:03.600, 00:04.950–00:06.250, 00:06.250–00:07.467, and 00:07.467–00:08.900, with no added fingertip micro-shapes, hole arrays, or side bolts. Each pair of grippers is mounted on one coarse crossplate, which rises and lowers as a whole and translates along a front-back path. Fixed guide attachments are merged into their respective continuous coarse supports, without restoring guide rods, adjustment rods, and joints one by one. The mechanical gripper arms are not a human body and must actually open and close; human hands are not modeled.",
+      "Maintain the proportions, entity boundaries, connections, containment, support, passage, and occlusion relationships required by the current representation, and avoid unintended interpenetration, self-intersection, penetration, or geometric anomalies that break these relationships.",
+      "Normal occlusion, passing through holes, container containment, and reasonable overlaps needed to compose the same model are not directly judged as interpenetration."
+    ],
+    "observation_limits": "Inspect visible coarse cylinder bodies, arms, the shared crossplate, feeding channel and slide, and merged supports throughout the station travel. Check macroscopic path clearance and legitimate support/containment, without requiring separate guide rods, manufacturing holes, flexible hoses, human hands, hidden topology, or precision expansion contact.",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "Sequential dispensing from one nut row to two positions",
+    "dimension": "Nut mechanism",
+    "criterion": "One coarse channel slanting in from the lower left retains real passage space and low side edges. It sequentially feeds the two positions of an independent lateral coarse slide, then returns the two nuts to the pickup location. The two positions retain independent empty/full states, and incoming parts replenish them from the same queue; the two channel edges are not treated as two rows of parts.",
+    "time_scope": "1.750–4.950 s: Nut-station pickup and replenishment sequence, comparing the two slide positions before pickup, during sequential replenishment and after return.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.25,
+          "end": 5.45,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.675,
+          "end": 3.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "滑板短促横移及另一位置接收第二枚螺母",
+          "scope_role": ""
+        },
+        {
+          "start": 4.25,
+          "end": 4.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "独立空满状态未决，需要4.250–4.750 s补实际源帧跟踪一满一空的补料中间态。",
+          "scope_role": "evidence_completion"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.75,
+        4.25,
+        4.75,
+        4.95
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The nut feed is only one coarse channel slanting in from the lower left, and the washer feed is also only one wider coarse channel entering from the lower left; each keeps real passage space and low side edges, and the two edges must not be mistakenly modeled as two rows of parts. Each connects to one lateral two-position dispensing slide; each slide is an independent coarse long plate with two positions that can support incoming parts. Positions are defined by surface coordinates; only where an incoming part actually sinks in to be received is one simple shallow recess used, with no micro-holes or red locating dots. Each segment guarantees independent empty/full states for the two staging positions and replenishment with new parts; for queues with no given total part count, enough coarse parts with stable IDs are preset, with the implementation choice of usually six parts per channel in frame, the queue continuing off-screen; parts must not simply pop into existence. The nut slide and the disc are independent mechanisms and can move simultaneously."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "Release and fixture support in both nut placements",
+    "dimension": "Nut pickup and placement",
+    "criterion": "During both 0.750–1.800 s and 4.950–6.250 s, The shared crossplate lowers the twin grippers at the same speed. During 0.750–1.800 s, the following first-placement requirements apply: In the first placement, both nuts enter their respective cavities and remain low until release, with the nuts staying in the fixture. The empty grippers withdraw, revealing the coarse central holes. During 4.950–6.250 s, In the second placement, the nuts enter the new pair of cavities, remain there until release, and the grippers rise and return empty to the high position. During both listed placement intervals, Released nuts are not carried away.",
+    "time_scope": "0.750–1.800 s: first nut placement: entry, low hold, release and empty withdrawal; 4.950–6.250 s: second nut placement: entry, low hold, release and empty rise.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.25,
+          "end": 2.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.45,
+          "end": 6.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.875,
+          "end": 1.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次螺母进入各自凹槽",
+          "scope_role": ""
+        },
+        {
+          "start": 1.6,
+          "end": 1.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次粗臂闭合释放及空夹爪退出",
+          "scope_role": ""
+        },
+        {
+          "start": 5.075,
+          "end": 5.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次螺母进入新的一对凹槽",
+          "scope_role": ""
+        },
+        {
+          "start": 5.8,
+          "end": 6.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次释放及空夹爪上升",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.75,
+        1.8,
+        4.95,
+        6.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The shared crossplate descends quickly, and the two grippers lower at the same speed, delivering the two nuts into the left and right receiving cavities respectively at about 1 seconds. They hold the low position until about 1.6 seconds; the two coarse arms close in to release the expansion hold, and the two nuts are supported and kept by the fixture; in the final part the empty grippers begin to rise. The semantics of the air hoses bending with the crossplate are retained, but the tubing is not modeled; the released nuts must not be carried away.",
+      "The two grippers descend from the high position and at about 5.2 seconds enter the two cavities of the new fixture respectively, holding until about 5.8 seconds, then closing the coarse arms to release. The two nuts remain on the support faces of their respective cavities, with the coarse central hole still visible. At about 6.0 seconds the crossplate rises quickly, and by 6.2 seconds the empty grippers are back at the high position; the two new parts in the foreground remain waiting in their respective staging positions throughout."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "Nut pickup at two positions and transport at the high position",
+    "dimension": "Nut pickup and placement",
+    "criterion": "During 1.750–3.650 s: The empty grippers translate straight toward the two foreground positions, moving quickly and aligning with and entering the new nuts' central holes, while the fixture and turntable remain temporarily stationary. During 1.750–3.650 s: The grippers then retreat until each waits high with one nut. During 6.250–7.458 s: In the final pickup, the grippers descend to the feed positions, lift, and both nuts have left the feed track. Ownership and identities remain stable throughout both listed intervals (1.750–3.650 s and 6.250–7.458 s).",
+    "time_scope": "1.750–3.650 s: First pickup through retreat and high waiting, including stationary-fixture transfer; 6.250–7.458 s: Final pickup through departure from the feed track to the cut.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.25,
+          "end": 4.15,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.75,
+          "end": 7.958,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.275,
+          "end": 2.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次对准并进入螺母中心孔",
+          "scope_role": ""
+        },
+        {
+          "start": 2.4,
+          "end": 3.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次低位停顿期间粗臂间隙扩大",
+          "scope_role": ""
+        },
+        {
+          "start": 3.075,
+          "end": 3.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次两枚螺母随夹爪提升",
+          "scope_role": ""
+        },
+        {
+          "start": 7.175,
+          "end": 7.425,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次两枚螺母提升并离开供料轨道",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.75,
+        3.65,
+        6.25,
+        7.458
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "At about 1.8 seconds the empty grippers leave the cavity openings, and the coarse holes of the two nuts in the fixture become visible again. The twin grippers first rise, then move together toward the two dispensing positions on the camera side, shifting quickly in a straight line at about 2.2 seconds; near 2.4 seconds they align respectively with the left and right staging positions and lower into the single hole of each new nut. The fixture and turntable are temporarily stationary; the flexible tubing sweeping across the foreground is SEMANTIC_ONLY.",
+      "The twin grippers pause briefly low at the foreground feed positions; the gap between the two coarse arms goes from narrow to wide, entering the coarse holes and establishing the holding state. At about 3.2 seconds they lift the two nuts together, and the two pickup positions are briefly empty; subsequent nuts are fed in from the end of the same slanted channel and wobble slightly. The twin grippers then retreat toward the turntable side away from the camera, and by about 3.6 seconds each stops high carrying one nut; the two nuts always move with their respective grippers and must not swap identities.",
+      "The empty grippers move toward the foreground again and at about 6.6 seconds descend to the two material positions, pausing at the low position and supporting the two new nuts from within. At about 7.3 seconds they begin to lift; by 7.4 seconds both nuts have left the feed track, and the following nuts feed in and sway slightly. The air hose pressing down is recorded only as SEMANTIC_ONLY. The hard cut at frame 180 occurs before this pick-up has finished; the next placement is not added."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "Independent parallel motion of the nut slide and disc",
+    "dimension": "Nut-station timing",
+    "criterion": "The slide translates toward the lower right of the frame. The disc indexes in the same rotational direction: the loaded fixture leaves toward the left and an empty fixture enters along an arc from the right, stopping. The slide returns both feed positions to the pickup location, with portions of these two independent motions occurring simultaneously.",
+    "time_scope": "3.650–4.950 s: Twin-gripper high-hold stage spanning slide replenishment and return alongside disc indexing and stopping, with partial temporal overlap between slide translation and disc rotation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.15,
+          "end": 5.45,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.675,
+          "end": 3.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "滑板短促横移及另一暂存位置接料",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.65,
+        4.95
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Both grippers wait at the high position holding parts. At about 3.8 seconds the feed slide plate, carrying the first nut, quickly moves away toward the lower right of the frame, bringing the other staging position into line with the end of the inclined chute, which then receives the second nut. From about 4.0 to 4.7 seconds the turntable indexes in the same rotational direction: the fixture with nuts already installed leaves toward the upper left, and the next empty fixture enters along an arc from the lower right, coming to rest at about 4.8 seconds. The slide plate also returns the two refilled material positions to the pick-up location; the two motions occur simultaneously but in independent channels."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "Initial held nuts, fixture stop around 0.5 seconds, and feed layout",
+    "dimension": "Initial held nuts, fixture stop around 0.5 seconds, and parallel replenishment",
+    "criterion": "Each gripper already holds one nut with its hole facing up, high below the gripper arms. Disc indexing sends the near fixture along an arc toward the left while the next fixture enters from the right beneath the grippers and stops. The foreground feed retains a single row and two pickup positions. The machine frame stays fixed, and the disc and slide remain distinct mechanisms.",
+    "time_scope": "0.000–0.750 s: Initial high-hold stage and fixture indexing, stopping around 0.5 s. Compare the single-row feed with the two pickup positions, and distinguish the disc and slide against the fixed frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "初始短段内治具索引停止及滑板补料返回，24fps。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.5,
+        0.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "At the start, the two grippers each already hold one nut, with the two central holes facing up, the coarse parts positioned high below the gripper arms. The disc is indexing; the near fixture leaves along the arc toward the upper left, and the next one rotates in from the lower right to beneath the two grippers, coming to rest at about 0.5 seconds. The foreground dispensing slide refills and delivers back another two nuts awaiting pickup, maintaining the distinction between single-row incoming feed and two-position dispensing. The machine frame is fixed; the disc/slide motions are independent."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP05",
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "No next nut placement before the cut",
+    "dimension": "Final nut replenishment",
+    "criterion": "Do not add the next placement.",
+    "time_scope": "7.300–7.458 s: After the final nut pickup begins and through the cut at frame 180; no next placement is added.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.8,
+          "end": 7.958,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.3,
+          "end": 7.458,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "最后一对螺母提离后至切镜前的短暂补料与轻微晃动，24fps。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.3,
+        7.458
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The empty grippers move toward the foreground again and at about 6.6 seconds descend to the two material positions, pausing at the low position and supporting the two new nuts from within. At about 7.3 seconds they begin to lift; by 7.4 seconds both nuts have left the feed track, and the following nuts feed in and sway slightly. The air hose pressing down is recorded only as SEMANTIC_ONLY. The hard cut at frame 180 occurs before this pick-up has finished; the next placement is not added."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "Coarse twin-gripper washer mechanism",
+    "dimension": "Washer mechanism",
+    "criterion": "The washer station has another two coarse grippers, each retaining a coarse cylinder body. They are mounted on a shared coarse crossplate for vertical and front-back movement; the two-position relationship remains stable. The moving coarse cylinder bodies and crossplate keep distinct visible boundaries and necessary clearance from the fixed washer feed channel, its two-position slide, and the continuous coarse supports. The lateral slide preserves its intended support and open travel space; moving bodies do not pass through unrelated solid boundaries. Preserve normal channel containment, the approved inner-hole arm passage, and reasonable assembly overlaps; do not restore separate guide rods, guide-hole arrays, or precision guiding parts.",
+    "time_scope": "7.458–10.125 s: Washer-station sequence across lowering and hole alignment, the low pause, lifting and front-back retreat, then high holding and lateral-slide travel; compare moving parts with the fixed structures across these phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.958,
+          "end": 10.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.875,
+          "end": 8.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "粗臂入孔与张开时的可见边界及允许的内孔通行，24fps。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.775,
+          "end": 9.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "提离与前后回撤边界处的粗缸体、横板及固定结构净空，24fps。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.4,
+          "end": 10.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "高位等待期间横向滑板短程运动的支承与开放行程，24fps。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.458,
+        10.125
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- Two grippers at the nut station and another two grippers at the washer station each correspond to the two positions of one fixture. Each keeps one coarse cylinder body and two coarse short arms that can open and close relative to each other; the two arms are approved only for inner-hole expansion holding and release during 00:00.750–00:01.750, 00:02.400–00:03.600, 00:04.950–00:06.250, 00:06.250–00:07.467, and 00:07.467–00:08.900, with no added fingertip micro-shapes, hole arrays, or side bolts. Each pair of grippers is mounted on one coarse crossplate, which rises and lowers as a whole and translates along a front-back path. Fixed guide attachments are merged into their respective continuous coarse supports, without restoring guide rods, adjustment rods, and joints one by one. The mechanical gripper arms are not a human body and must actually open and close; human hands are not modeled.",
+      "The two grippers pause briefly at the low position; the coarse arms enter the single central hole of each washer, then the jaws expand to establish an internal hold. The two wide, thin coarse rings still lie flat against the staging supports, retaining their true thickness. The following discs queue along the same slot, with the low side rail occluding part of their outer circles; a partially occluded washer must not be made into a square plate. The fine occlusion from the air hose and elbow fitting is not modeled, and the small red indicator dot is not modeled.",
+      "Maintain the proportions, entity boundaries, connections, containment, support, passage, and occlusion relationships required by the current representation, and avoid unintended interpenetration, self-intersection, penetration, or geometric anomalies that break these relationships.",
+      "Normal occlusion, passing through holes, container containment, and reasonable overlaps needed to compose the same model are not directly judged as interpenetration."
+    ],
+    "observation_limits": "Inspect visible coarse cylinder bodies, arms, the shared crossplate, feeding channel and slide, and merged supports throughout the station travel. Check macroscopic path clearance and legitimate support/containment, without requiring separate guide rods, manufacturing holes, flexible hoses, human hands, hidden topology, or precision expansion contact.",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP47",
+      "CP12",
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "Initial washer states, coarse-hole entry, and single-layer rings",
+    "dimension": "Initial washer states at two positions, coarse-hole pickup, and horizontal lift-off",
+    "criterion": "Each fixture position already holds one wide washer and each of the two foreground staging positions holds another washer, with four distinct identities. The twin grippers begin empty and high, descend toward the foreground to align with the central holes of the two washers to be picked up, and the fixture remains still. The coarse arms enter the central holes while both coarse rings still lie horizontally against the staging supports. The coarse rings retain single-layer thickness.",
+    "time_scope": "7.458–9.400 s: Initial washer and empty high-gripper states, followed by foreground descent, central-hole entry and the low supported phase. Assess the rings' single-layer thickness through the listed interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.958,
+          "end": 9.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.875,
+          "end": 8.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "低位粗臂入孔与张开，以及垫圈仍水平受支承的状态，24fps。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.775,
+          "end": 9.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "提离接触边界及同步水平携环上升回撤，24fps。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.458,
+        9.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "At the cut, each of the fixture's two positions already holds a wide washer, while two other washers wait in the two staging positions of the foreground slide plate; these are each pre-existing states, and the same washer is not duplicated into two positions. The dual washer grippers are empty and at the high position; they then move toward the foreground and descend, the coarse arms gradually aligning with the central holes of the two washers. The fixture does not move with the grippers; the flexible bundle that originally ran diagonally across the frame has zero geometry, and its local occlusion is recorded as a representation shortfall.",
+      "The two grippers pause briefly at the low position; the coarse arms enter the single central hole of each washer, then the jaws expand to establish an internal hold. The two wide, thin coarse rings still lie flat against the staging supports, retaining their true thickness. The following discs queue along the same slot, with the low side rail occluding part of their outer circles; a partially occluded washer must not be made into a square plate. The fine occlusion from the air hose and elbow fitting is not modeled, and the small red indicator dot is not modeled.",
+      "The two grippers lift in sync, each carrying one horizontal washer away from its staging position, then retract toward the turntable side. The two coarse rings each keep their single-layer thickness and gripper ownership. The frontmost next washer in the inclined chute slides forward briefly, its leading edge tipping up before settling flat into the near empty position, actually executed as rigid body tilt → settle flat, while the other staging position still leaves a gap. Do not merely show the refill as already completed."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "High washer holding, disc indexing, and no lowering before the cut",
+    "dimension": "Washer dispensing timing",
+    "criterion": "During 9.400–10.125 s, the grippers wait high holding the washers. Disc indexing sends the washer-loaded fixture toward the left and brings a new fixture along an arc from the right. At the cut at frame 244 the grippers still hold the washers high; do not add a lowering action.",
+    "time_scope": "8.900–9.400 s: Post-pickup transition reference; 9.400–10.125 s: Disc indexing while the grippers wait high holding the washers, still held high at the cut at frame 244 with no lowering.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.4,
+          "end": 10.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.9,
+          "end": 9.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：首次补料的前缘倾起与落平。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.4,
+          "end": 10.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：再次分料、另一位置接片及垫圈倾起后落平。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 10.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：切前双夹爪高持状态与10.125秒切镜边界。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.9,
+        9.4,
+        10.125
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two grippers lift in sync, each carrying one horizontal washer away from its staging position, then retract toward the turntable side. The two coarse rings each keep their single-layer thickness and gripper ownership. The frontmost next washer in the inclined chute slides forward briefly, its leading edge tipping up before settling flat into the near empty position, actually executed as rigid body tilt → settle flat, while the other staging position still leaves a gap. Do not merely show the refill as already completed.",
+      "The two grippers wait at the high position holding two washers. The turntable indexes in the same rotational direction: the fixture already holding washers leaves toward the upper left, and a new fixture rotates in along an arc from the lower right; at the same time the foreground slide plate carries the earlier-arriving washer away toward the lower right, the other position receives the next washer, and the incoming washer again briefly tips up and then settles flat. At the hard cut at frame 244 the two grippers are still holding the washers suspended high; placing this pair into the new fixture is not shown, and the lowering is not added."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "Twin coarse sockets and carriage clearance",
+    "dimension": "Bolt mechanism",
+    "criterion": "Two independent coarse cylindrical sockets share one coarse carriage for vertical motion and movement to the front right. A few coarse columns and beams around them preserve open clearance instead of sealing the work area into a large solid box.",
+    "time_scope": "10.125–12.750 s: Bolt-station sequence spanning low-position work, upward motion and front-right transfer; compare the coarse structure and open clearance across these phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.625,
+          "end": 13.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.125,
+        12.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The bolt station has two independent coarse cylindrical sockets sharing one coarse carriage for rising/lowering and shifting to the front right; each rotates only about its own vertical axis, and the outer coarse carriage does not spin with them. The lower end of each socket keeps only one simple coarse cavity receiving the bolt's upper end. On the right is one high narrow feed channel; the seven or eight adjacent bolts in frame are implemented as eight by choice, in a single row only; shanks stay vertical below the channel. One lateral narrow dispensing slide bar separates two bolts to front and rear pickup positions. The fixed foreground air cylinder and non-independent attachments are merged into one slender coarse envelope and must not move with the twin sockets. The near thick crossblock at the top is kept as one real occluding body; the rear frame is merged into a few coarse columns/beams, leaving clearance for socket motion; do not seal the work area with a large solid box."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "Stable carriage during low socket work",
+    "dimension": "Actual axial rotation of the twin sockets without carriage self-rotation",
+    "criterion": "Both low sockets remain in their working positions with stable coarse forms. Their supporting carriage keeps its visible orientation relative to the machine frame without independently spinning.",
+    "time_scope": "10.125–11.200 s: Low-position socket work from the opening cut until before lift-off. Compare the exposed carriage orientation with the fixed machine frame across this stage; exclude subsequent upward motion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.625,
+          "end": 11.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.125,
+        11.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The bolt station has two independent coarse cylindrical sockets sharing one coarse carriage for rising/lowering and shifting to the front right; each rotates only about its own vertical axis, and the outer coarse carriage does not spin with them. The lower end of each socket keeps only one simple coarse cavity receiving the bolt's upper end. On the right is one high narrow feed channel; the seven or eight adjacent bolts in frame are implemented as eight by choice, in a single row only; shanks stay vertical below the channel. One lateral narrow dispensing slide bar separates two bolts to front and rear pickup positions. The fixed foreground air cylinder and non-independent attachments are merged into one slender coarse envelope and must not move with the twin sockets. The near thick crossblock at the top is kept as one real occluding body; the rear frame is merged into a few coarse columns/beams, leaving clearance for socket motion; do not seal the work area with a large solid box.",
+      "Coarse mechanical arms and coarse parts can prove gripper opening/closing, parts moving together, seating after release, ejector-pin support, sweeper-plate collision, and the order of dropping into the chute. Thread engagement, slight inner-hole expansion tightening, and precise socket engagement belong to REPRESENTATION_LIMITS, and can only be described through macroscopic arrival/connection states and evaluation records, without claiming that real microscopic contact has been verified. The self-rotation of the fixed cylinders must also be checked by evaluation; when the circumference with few segments is insufficient for visual identification, record it as unobservable, without adding grooves or marks.",
+      "At the cut, the two sockets have already reached the upper ends of the fixture's two bolts, the coarse receiving cavities covering the upper ends so that only part of the coarse shank and the cavity mouth are exposed. At the low position the two sockets each briefly rotate about their own vertical axis, stabilizing at about 10.9 seconds; the outer coarse carrier does not spin. Bolts wait in a single row on the right; at about 10.8 seconds the feed slide bar moves briefly, bringing one bolt to the other staging position. The fixed long air cylinder in the foreground does not move with the sockets; spinning is not to be demonstrated with grooves, markings or material animation."
+    ],
+    "observation_limits": "Judge the exposed carriage relative to machine-frame anchors. Symmetric socket appearances need not reveal axial turning; precision engagement is outside scope.",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "Coarse sockets cover the bolt upper ends at the low position",
+    "dimension": "Local bolt visibility",
+    "criterion": "Each socket's lower coarse cavity covers its bolt's upper end. ",
+    "time_scope": "10.125–11.200 s: Low-position phase, from the opening cut until before lift-off.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.625,
+          "end": 11.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 10.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：10.125秒切入低位时的粗腔遮盖与杆部、夹具腔口可见边界。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 11.075,
+          "end": 11.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：11.200秒起升边界，区分起升前遮盖与起升后露出。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.125,
+        11.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "At the cut, the two sockets have already reached the upper ends of the fixture's two bolts, the coarse receiving cavities covering the upper ends so that only part of the coarse shank and the cavity mouth are exposed. At the low position the two sockets each briefly rotate about their own vertical axis, stabilizing at about 10.9 seconds; the outer coarse carrier does not spin. Bolts wait in a single row on the right; at about 10.8 seconds the feed slide bar moves briefly, bringing one bolt to the other staging position. The fixed long air cylinder in the foreground does not move with the sockets; spinning is not to be demonstrated with grooves, markings or material animation.",
+      "Necessary openings for GEOMETRY_DECISIONS: the two cavities of each fixture receive two lowered nuts during 00:00.750–00:01.750 and 00:04.950–00:06.250, and let two ejector pins actually rise out during 00:13.350–00:13.600 and 00:17.650–00:18.200; closing them would block placement or ejection. The single central hole of a nut/washer receives the two coarse arms during the corresponding gripping windows, and lets the coarse bolt pass through in the completed assembly state; closing it would cause interpenetration; no other holes are approved beyond this. The coarse cavities at the lower ends of the two sockets receive the bolt upper ends only during 00:10.133–00:11.200 and 00:11.750–00:12.767, establishing occlusion and extraction relations; closing them would make the head-covering motion penetrate a solid socket. The two-position feed channels and the lower-right output chute keep real continuous passage space and must not be sealed into solid blocks."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "Single-row queue of coarse bolts",
+    "dimension": "Bolt feed",
+    "criterion": "The high narrow feed channel on the right shows adjacent coarse bolts using the implementation choice of eight in frame, always in a single row. Retain the feed support relationship.",
+    "time_scope": "10.125–12.750 s: Single-row queue of coarse bolts",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.625,
+          "end": 13.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.125,
+        12.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The bolt station has two independent coarse cylindrical sockets sharing one coarse carriage for rising/lowering and shifting to the front right; each rotates only about its own vertical axis, and the outer coarse carriage does not spin with them. The lower end of each socket keeps only one simple coarse cavity receiving the bolt's upper end. On the right is one high narrow feed channel; the seven or eight adjacent bolts in frame are implemented as eight by choice, in a single row only; shanks stay vertical below the channel. One lateral narrow dispensing slide bar separates two bolts to front and rear pickup positions. The fixed foreground air cylinder and non-independent attachments are merged into one slender coarse envelope and must not move with the twin sockets. The near thick crossblock at the top is kept as one real occluding body; the rear frame is merged into a few coarse columns/beams, leaving clearance for socket motion; do not seal the work area with a large solid box."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "Two upright assemblies and socket approach to the front-right pickup positions",
+    "dimension": "Bolt feed",
+    "criterion": "The fixture retains two upright assemblies. The twin sockets move toward the two separated bolts awaiting pickup at the front right and descend with their carriage onto the bolt upper ends. In the final part the sockets remain at the feed location; do not add the next processing step.",
+    "time_scope": "11.750–12.750 s: Two upright assemblies in the fixture; the twin sockets move to the two front-right pickup positions, descend with the carriage onto the bolt upper ends, and remain at the feed location before the cut. No next processing step is added.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.25,
+          "end": 13.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.275,
+          "end": 12.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：检查套筒下降到两螺栓上端及送料支承向套筒交接、止挡让位的关键边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.525,
+          "end": 12.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：核验下降接触后的套筒支承接管与送料止挡让位先后关系，直至取料镜头结束。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.75,
+        12.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The turntable starts, rotating the fixture holding the two vertical assemblies away along an arc, while the next fixture carrying washers gradually rotates in. The dual sockets leave the space above the fixture and move toward the two already separated bolts awaiting pick-up at the front right. At about 12.2 seconds the two bolts show their downward-pointing coarse shanks at the front and back material positions; at about 12.4 seconds the dual sockets and carrier descend onto their upper ends, the feed bar/stop plate keeping support until the sockets take over, then giving way. In the final part the sockets are still at the feed location with downward coarse shanks visible; hard cut at frame 307, and the next, unshown processing step is not added."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Downward shanks remain visible at both pickup positions",
+    "dimension": "Local bolt visibility",
+    "criterion": "At about 12.200 s, downward coarse shanks are exposed at both the front and rear pickup positions. In the final part of 12.200–12.750 s, the sockets remain at the feed location and the downward coarse shanks are visible.",
+    "time_scope": "12.200–12.750 s: Downward coarse shanks at both pickup positions around 12.200 s; sockets at the feed location with downward shanks visible in the final part before the cut at 12.750 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.7,
+          "end": 13.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.2,
+          "end": 12.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：检查前后两取料位向下粗螺杆显露的短事件。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.625,
+          "end": 12.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：检查切镜前套筒仍在送料位置且两根向下粗螺杆保持可见。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.2,
+        12.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The turntable starts, rotating the fixture holding the two vertical assemblies away along an arc, while the next fixture carrying washers gradually rotates in. The dual sockets leave the space above the fixture and move toward the two already separated bolts awaiting pick-up at the front right. At about 12.2 seconds the two bolts show their downward-pointing coarse shanks at the front and back material positions; at about 12.4 seconds the dual sockets and carrier descend onto their upper ends, the feed bar/stop plate keeping support until the sockets take over, then giving way. In the final part the sockets are still at the feed location with downward coarse shanks visible; hard cut at frame 307, and the next, unshown processing step is not added."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Coarse envelope of the fixed foreground bolt-station air cylinder",
+    "dimension": "Coarse envelope of the fixed foreground bolt-station air cylinder",
+    "criterion": "The fixed foreground air cylinder and its non-independent attachments are merged into one slender coarse envelope. This coarse body remains fixed relative to the machine frame and does not move with the sockets.",
+    "time_scope": "10.125–12.750 s: Coarse envelope of the fixed foreground bolt-station air cylinder",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.625,
+          "end": 13.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.125,
+        12.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The bolt station has two independent coarse cylindrical sockets sharing one coarse carriage for rising/lowering and shifting to the front right; each rotates only about its own vertical axis, and the outer coarse carriage does not spin with them. The lower end of each socket keeps only one simple coarse cavity receiving the bolt's upper end. On the right is one high narrow feed channel; the seven or eight adjacent bolts in frame are implemented as eight by choice, in a single row only; shanks stay vertical below the channel. One lateral narrow dispensing slide bar separates two bolts to front and rear pickup positions. The fixed foreground air cylinder and non-independent attachments are merged into one slender coarse envelope and must not move with the twin sockets. The near thick crossblock at the top is kept as one real occluding body; the rear frame is merged into a few coarse columns/beams, leaving clearance for socket motion; do not seal the work area with a large solid box.",
+      "At the cut, the two sockets have already reached the upper ends of the fixture's two bolts, the coarse receiving cavities covering the upper ends so that only part of the coarse shank and the cavity mouth are exposed. At the low position the two sockets each briefly rotate about their own vertical axis, stabilizing at about 10.9 seconds; the outer coarse carrier does not spin. Bolts wait in a single row on the right; at about 10.8 seconds the feed slide bar moves briefly, bringing one bolt to the other staging position. The fixed long air cylinder in the foreground does not move with the sockets; spinning is not to be demonstrated with grooves, markings or material animation."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Supported vertical bolt shanks and no part pop-in",
+    "dimension": "Brief slide-bar motion separates two bolts around 10.8 seconds",
+    "criterion": "The coarse shanks remain vertical and actually supported. Do not replace dispensing with parts popping into existence.",
+    "time_scope": "10.125–11.200 s: Bolt-station low-position stage; assess vertical shanks, actual support, and absence of unexplained part pop-in.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.625,
+          "end": 11.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.6,
+          "end": 11.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：短促滑条运动及携带螺栓到另一待取位置的边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.125,
+        10.8,
+        11.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The bolt station has two independent coarse cylindrical sockets sharing one coarse carriage for rising/lowering and shifting to the front right; each rotates only about its own vertical axis, and the outer coarse carriage does not spin with them. The lower end of each socket keeps only one simple coarse cavity receiving the bolt's upper end. On the right is one high narrow feed channel; the seven or eight adjacent bolts in frame are implemented as eight by choice, in a single row only; shanks stay vertical below the channel. One lateral narrow dispensing slide bar separates two bolts to front and rear pickup positions. The fixed foreground air cylinder and non-independent attachments are merged into one slender coarse envelope and must not move with the twin sockets. The near thick crossblock at the top is kept as one real occluding body; the rear frame is merged into a few coarse columns/beams, leaving clearance for socket motion; do not seal the work area with a large solid box.",
+      "At the cut, the two sockets have already reached the upper ends of the fixture's two bolts, the coarse receiving cavities covering the upper ends so that only part of the coarse shank and the cavity mouth are exposed. At the low position the two sockets each briefly rotate about their own vertical axis, stabilizing at about 10.9 seconds; the outer coarse carrier does not spin. Bolts wait in a single row on the right; at about 10.8 seconds the feed slide bar moves briefly, bringing one bolt to the other staging position. The fixed long air cylinder in the foreground does not move with the sockets; spinning is not to be demonstrated with grooves, markings or material animation."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "Both upright assemblies remain supported in the fixture",
+    "dimension": "Bolt-station operation",
+    "criterion": "Both assemblies stand upright at the two fixture positions with unchanged spacing and fixture support; they are not carried away by the empty sockets.",
+    "time_scope": "11.200–11.750 s: Both assemblies remain upright at the two fixture positions with unchanged spacing and fixture support, without being carried away by the empty sockets.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.7,
+          "end": 12.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.2,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：双套筒及共用载架同步脱离总成至完全暴露的短促过程与边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.2,
+        11.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two sockets and the shared coarse carrier leave upward together; at about 11.5 seconds the two assemblies are fully exposed: in each, the coarse bolt, the wide washer and the nut below remain connected, each standing in the dual-position fixture, with unchanged spacing, supported by the fixture. The slight following motion of the air hose is SEMANTIC_ONLY; the incoming parts on the right remain in a single row, and the assemblies are not carried away with the empty sockets."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "Coarse sweep-plate drive and lower-right chute",
+    "dimension": "Discharge mechanism",
+    "criterion": "A wide, thin, vertical coarse sweep plate is retained during 12.750–13.350 s. During 14.050–15.050 s and 18.200–19.300 s, the sweep plate reciprocates linearly in sync with one horizontal coarse drive envelope formed by merging the connecting seat and two co-moving rods, allowing the brief pause at the right end before each leftward return stroke. Across all three listed intervals, the lower-right chute has a sloped support surface and necessary coarse side edges on both sides, forming continuous discharge space.",
+    "time_scope": "12.750–13.350 s: Coarse sweep-plate and chute geometry; 14.050–15.050 s: Synchronized linear sweep-and-return cycle, including the right-end pause and leftward return, with chute geometry; 18.200–19.300 s: Synchronized linear sweep-and-return cycle, including the right-end pause and leftward return, with chute geometry.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.25,
+          "end": 15.55,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.7,
+          "end": 19.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.05,
+          "end": 14.35,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第一轮快速右扫中扫板与合并驱动体的同步直线运动。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.35,
+          "end": 15.05,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第一轮停顿后快速左返及到达待机位的运动边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.2,
+          "end": 18.65,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第二轮快速右扫中扫板与合并驱动体的同步直线运动。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.65,
+          "end": 19.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第二轮停顿后左返及恢复待机位的运动边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.75,
+        13.35,
+        14.05,
+        15.05,
+        18.2,
+        19.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The output station keeps one wide, thin vertical coarse sweeper plate, waiting on the left side of the fixture; the connecting seat and two co-moving parallel round rods are merged into one horizontal coarse drive envelope, and the fixed pneumatic housing on the right is one coarse block. The sweeper plate and the horizontal envelope reciprocate linearly in sync and must not rotate with the disc. Each of the fixture's two hole centers has one independent short ejector pin, which rises and lowers only during the two ejection rounds in this example; the pins must be able to rise out of the cavities and drop back. The lower-right output chute keeps one sloped support surface and the necessary coarse side edges on both sides; after an assembly tips over, it leaves along the chute toward the lower off-screen area and must not pass through solid chute walls."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "Coarse frame depth, passage gap, and no duplicate heads",
+    "dimension": "Background structure",
+    "criterion": "Across all listed intervals (12.750–13.350 s, 15.050–16.300 s, 17.150–17.650 s, and 18.650–20.042 s), the following requirements apply: Do not create duplicate heads. The columns, beams, and upper thick crossblock retain front-back layering and the gap for the man to pass through using the fewest continuous coarse bodies; do not merge them into one block that closes the work area.",
+    "time_scope": "12.750–13.350 s; 15.050–16.300 s; 17.150–17.650 s; 18.650–20.042 s: Layered coarse columns, beams and upper crossblock with the man's passage gap, without duplicate heads.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.25,
+          "end": 13.85,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.55,
+          "end": 20.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.05,
+          "end": 16.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：前景等待时后台双头短行程往复，辨别独立运动与共动上部包络。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.15,
+          "end": 17.65,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：后台双头下降到低位的短促运动阶段。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.75,
+        13.35,
+        15.05,
+        16.3,
+        17.15,
+        17.65,
+        18.65
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The two heads in the output background must continue their own periodic rising and lowering, as two independently observable moving bodies. In implementation, keep their identity correspondence with the twin-socket group of the same machine, without creating a duplicate set of heads; the upper drive attachments that co-move throughout are each merged into one coarse envelope. Real columns, beams, and the upper thick crossblock keep the original front-back layering and the gap the man passes through with the fewest continuous coarse bodies, without restoring thin rods, fasteners, and tube bundles one by one. The main disc, each head, the slides, and the sweeper plate have independent motion channels."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP26",
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "First-round near-assembly tipping and fixture-top contact",
+    "dimension": "First-round arrival, near assembly tipping first, far assembly rising later, and supported pause",
+    "criterion": "At the cut, the fixture carries two complete assemblies and the sweep plate is on the left. The near assembly tips slightly right beside the cavity, with its upper end pointing slightly right and the wide coarse ring at the other end standing obliquely, while remaining in contact with the fixture top surface. During the pause at 13.600–14.050 s, the turntable and sweep plate remain stationary.",
+    "time_scope": "12.750–13.350 s: Initial two-assembly fixture and left sweep-plate state; 13.350–13.600 s: Near-assembly tipping; 13.600–14.050 s: Near assembly beside the cavity in fixture-top contact, with the turntable and sweep plate stationary.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.25,
+          "end": 14.55,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.35,
+          "end": 13.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查近件先升、远件后升及近件倾倒接触夹具顶面的短事件和接触边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.75,
+        14.05
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "At the cut, the fixture carrying two complete assemblies is still indexing slightly, then comes to rest; both the near and far assemblies are vertical, the wide coarse rings near the cavity mouths, and the sweep plate is to their left. The two machine heads behind continue rising and lowering independently, and the real frame above the sweep plate retains its original occlusion layering. The lower-right inclined chute already exists and does not appear only when parts drop.",
+      "The two ejector pins act in a different order. At about 13.4 seconds the near part is pushed up first and, freed from the cavity mouth constraint, topples toward the camera side and slightly to the right, landing on the fixture top surface; its upper end points forward and to the right, with the wide coarse ring at the other end, in an upright-oblique posture. Slightly later the far part is pushed up high but stays vertical, exposing the nut below the washer and the short ejector pin. The different order and postures of the two parts must actually be executed; they must not topple simultaneously in the same direction.",
+      "The near part lies beside the cavity in contact with the fixture top surface, while the far part stands on the raised ejector pin, holding an asymmetric brief pause. The turntable and sweep plate do not move; the receiving cavities, side walls and coarse ring boundaries are visible; the lying part does not float. The two machine heads behind still rise and lower on their own cycles, and the following motion of the flexible lines is retained semantically."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "First-round sweep contact and continuous fall into the chute",
+    "dimension": "First-round discharge",
+    "criterion": "During 14.050–14.350 s: The horizontal coarse drive body retracts rightward, carrying the sweep plate across the fixture. During 14.050–14.350 s: It pushes the near, lying assembly to roll and slide. Within 14.050–15.050 s, the two assemblies subsequently leave along the lower-right chute. Throughout 14.050–15.050 s: Sweep-plate contact precedes release of fixture support and continuous falling; the assemblies neither pass through the plate nor suddenly vanish before leaving the visible area along the chute; normal departure out of view is allowed.",
+    "time_scope": "14.050–15.050 s: First-round sweep and fall, followed by departure along the chute; 14.050–14.350 s: First-round sweep and fall.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.55,
+          "end": 15.55,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.05,
+          "end": 14.833333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查扫板接触、滚滑、脱离夹具支撑、坠入滑槽及沿槽离开可见区的连续短事件和边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.833333,
+          "end": 15.05,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验沿滑槽离开可见区的末段及离场边界，区分正常出画与突然消失。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.05,
+        14.35,
+        15.05
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The coarse horizontal drive body retracts to the right, carrying the sweep plate quickly across the fixture. The sweep plate first strikes the standing far part, toppling it to the right, while pushing the near lying part to roll and slide; from about 14.13 to 14.27 seconds the two assemblies, in different tilted postures, pass over the right edge of the fixture and the turntable rim, tumbling as they fall to the lower right into the inclined chute. Sweep plate contact comes first, then fixture support is released, then continuous falling; they must not pass through the sweep plate or suddenly vanish, and the connection of each three-part assembly is maintained."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "Both leftward return strokes and running final state with empty cavities",
+    "dimension": "Discharge reset",
+    "criterion": "In both listed intervals (14.350–16.300 s and 18.650–20.042 s): After each sweep-off, the sweep plate returns leftward; both cavities empty. During 14.350–16.300 s: The first return is rapid; during 18.650–20.042 s, the second is still on its return stroke. At the clip end within 18.650–20.042 s: the empty fixture and disc surface wait stationary, and the chute is fixed; the equipment is still running.",
+    "time_scope": "14.350–16.300 s: First leftward return and subsequent empty-cavity phase; 18.650–20.042 s: Second leftward return and subsequent empty-cavity phase through the running clip end. Assess the stationary empty fixture and disc surface, unchanged chute, and continuing equipment operation at the clip end.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.85,
+          "end": 16.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.15,
+          "end": 20.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.35,
+          "end": 15.055,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查首轮右端短停、快速返左、到达左端及顶销回落至空腔出现的短事件和边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.65,
+          "end": 19.225,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第二轮右端短停、返左、到达左端及顶销回落的短事件和边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.225,
+          "end": 19.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验第二轮返左到达待机位及顶销回落的末段和到位边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.35,
+        16.3,
+        18.65
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two assemblies leave the visible area along the inclined chute and retain their identities off-screen. The sweep plate pauses briefly at the right end and then extends back to the left, making a fast return stroke at about 14.6 seconds and reaching its left standby position at about 14.93 seconds. The two ejector pins lower back into the cavities, and the two empty cavities are exposed again; the turntable pauses temporarily, and the two machine heads behind continue moving.",
+      "The sweep plate pauses at the right end, then returns left; at about 18.93 seconds it is on the return stroke, and then it comes back to standby on the left. Both lift pins retract and both cavities stay empty. P01 moves left from the right rear, passing behind the machine head, appearing only intermittently between the actual columns, coarse blocks and crossbeams; the separate projections of the head and sleeved arm are REPRESENTATION_LIMITS. Keep the discharge composition; do not switch to following the person.",
+      "The sweep plate is already on the left, the horizontal-drive coarse body is extended, the empty fixture and disc surface wait at rest, and the chute position is unchanged. The machine heads at the back continue their own up-down cycle; add no shutdown action. At about 19.33 seconds, the original action of P01's partial head and hanging hand briefly appearing in the left gap is kept as SEMANTIC_ONLY; afterward its identity proxy continues moving further out to the left, and by the last frame a side edge is still cropped by the left frame edge. Keep the slight handheld drift and existing occlusion. Frame 481, starting at 20.000000 seconds, carries this running end state; the clip length is 20.041666667 seconds, ending directly with the machinery still running."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "Second-round arc exchange with the sweep plate stationary",
+    "dimension": "Discharge indexing",
+    "criterion": "The disc indexes: the empty fixture leaves leftward along the near-side arc, and a fixture enters from the right rear to the front of the sweep plate. The sweep plate and horizontal cylinder remain at left standby and do not rotate with the disc. ",
+    "time_scope": "16.300–17.650 s: Second-round arc exchange and subsequent wait.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.8,
+          "end": 18.15,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.3,
+        17.65
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The disc indexes quickly; the empty fixture leaves to the left along the near-side arc, and the next fixture, carrying two complete assemblies, rotates in from the right rear to the front of the sweep plate. At about 16.73 seconds it is still moving; at about 17.0 seconds it is in position. The sweep plate and the horizontal cylinder stay at their original standby positions and must not rotate with the disc.",
+      "Both newly arrived assemblies, near and far, stand upright in the twin cavities, supported by the fixture, with the upper end of the coarse rod facing up and the wide coarse ring near the cavity mouth. The background machine heads descend to a lower position, and the sweep plate stays on the left; the camera drifts only slightly, and the composition still centers on the fixture and the sweep plate."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "No first-round early near-assembly tipping in the second round",
+    "dimension": "Second-round discharge",
+    "criterion": "Do not repeat the first-round near assembly’s early tipping.",
+    "time_scope": "17.650–18.200 s: Second-round pre-sweep phase; do not repeat the first round's early tipping of the near assembly.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.15,
+          "end": 18.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.65,
+          "end": 17.855,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：两顶针同步顶升及粗环离开孔口、下方螺母和顶针显露的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.65,
+        18.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "In this round both lift pins rise together; by about 17.73 seconds both wide coarse rings have left the cavity mouths, and the nut and short lift pin beneath each become visible. Both assemblies stay upright until about 18.2 seconds; do not replay the first round's near piece falling first. Near the end of the segment, P01 first enters from the right-rear/upper-right background into the area already occluded by the mounting plate; looking down at the equipment, the lower-rear part and the head, neck and shoulders appearing in sequence are SEMANTIC_ONLY; the identity proxy only makes an overall approach and limited reveal after occlusion, without adding local geometry."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "Second continuous sweep-off and both assemblies falling into the chute",
+    "dimension": "Second-round discharge",
+    "criterion": "The sweep plate retracts rightward and knocks over both upright assemblies. They tip and tumble rightward and pass over the disc rim one after the other into the lower-right chute, leaving both cavities empty. Contact and loss of support form a continuous sequence.",
+    "time_scope": "18.200–18.650 s: Second-round sweep-off and departure into the chute.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.7,
+          "end": 19.15,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.2,
+          "end": 18.65,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：连续扫触、失去支撑、翻倒及先后跨缘落槽的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.2,
+        18.65
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "At about 18.26 seconds the sweep plate retracts to the right, knocking over both upright assemblies in succession so that they topple to the right and tumble; from about 18.33 to 18.47 seconds they pass over the disc edge one after the other and fall into the lower-right chute, after which the twin cavities are empty. P01 continues walking left in the back, and as a whole is repeatedly occluded after passing the vertical machine head; at about 18.6 seconds one hand reaches downward near the rear crossbeam; keep the object, timing and purpose, but do not specify left or right hand or fill in the contact after occlusion. The camera tilts slightly upward, more of the upper drive coarse body enters the frame, and the foreground fixture sits lower."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "Three-part connections during visible assembly tipping and chute entry",
+    "dimension": "Three-part connections during visible assembly tipping and chute entry",
+    "criterion": "Across all listed intervals (13.350–13.600 s, 14.050–15.050 s, and 18.200–18.650 s), the following requirements apply: Each assembly always consists of the existing one coarse bolt, one coarse washer, and one coarse nut, connected and moving together. Parts do not separate, fuse into one block, get deleted, or exchange identities.",
+    "time_scope": "13.350–13.600 s: First-round initial tipping; 14.050–15.050 s: First-round sweep-off and chute departure; 18.200–18.650 s: Second-round sweep-off and chute departure.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.85,
+          "end": 15.55,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.7,
+          "end": 19.15,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.35,
+          "end": 13.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第一轮初次顶出翻倒时三件粗体的连接与共同运动。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.05,
+          "end": 14.35,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第一轮扫触、失去支撑及跨缘落槽时三件粗体保持连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.583,
+          "end": 14.709,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第一轮槽内短暂露出三件粗体，检查遮挡后的连接关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.2,
+          "end": 18.65,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第二轮连续扫落和短时跌落中三件粗体保持连接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.35,
+        13.6,
+        14.05,
+        15.05,
+        18.2,
+        18.65
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- Each nut is one coarse short cylinder, may use a coarse hexagonal outline, and has only one central hole; each washer is one wide, thin coarse ring with only one central hole. Each bolt is one coarse rod proxy, without splitting head and shank and without modeling threads. The wide washer's diameter is about 1.5 times to nearly 2 times the width of the bolt's upper end, and the height of the bolt exposed in the fixture is about 1–2 times the upper-end width. Each completed assembly still consists of one bolt, one washer, and one nut; the three have existing independent identities and move together after joining; when tipping over, rolling, and exiting the frame, parts do not separate, fuse, or get deleted.",
+      "The coarse horizontal drive body retracts to the right, carrying the sweep plate quickly across the fixture. The sweep plate first strikes the standing far part, toppling it to the right, while pushing the near lying part to roll and slide; from about 14.13 to 14.27 seconds the two assemblies, in different tilted postures, pass over the right edge of the fixture and the turntable rim, tumbling as they fall to the lower right into the inclined chute. Sweep plate contact comes first, then fixture support is released, then continuous falling; they must not pass through the sweep plate or suddenly vanish, and the connection of each three-part assembly is maintained.",
+      "The two assemblies leave the visible area along the inclined chute and retain their identities off-screen. The sweep plate pauses briefly at the right end and then extends back to the left, making a fast return stroke at about 14.6 seconds and reaching its left standby position at about 14.93 seconds. The two ejector pins lower back into the cavities, and the two empty cavities are exposed again; the turntable pauses temporarily, and the two machine heads behind continue moving.",
+      "At about 18.26 seconds the sweep plate retracts to the right, knocking over both upright assemblies in succession so that they topple to the right and tumble; from about 18.33 to 18.47 seconds they pass over the disc edge one after the other and fall into the lower-right chute, after which the twin cavities are empty. P01 continues walking left in the back, and as a whole is repeatedly occluded after passing the vertical machine head; at about 18.6 seconds one hand reaches downward near the rear crossbeam; keep the object, timing and purpose, but do not specify left or right hand or fill in the contact after occlusion. The camera tilts slightly upward, more of the upper drive coarse body enters the frame, and the foreground fixture sits lower."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "Continuous visible fixture and part shapes and states",
+    "dimension": "Continuous visible fixture and part shapes and states",
+    "criterion": "Across all listed intervals (7.333–7.583 s, 10.000–10.250 s, 11.750–12.875 s, 13.350–15.050 s, and 16.300–18.650 s), the following requirements apply where the corresponding indexing, cuts, reveals, or exposed parts are visible: The machine, fixtures, and independent parts retain corresponding counts, ownership, coarse shapes, and scales during visible indexing, transport, changes in occlusion, and across cuts. Fixtures exchange along arcs with the disc. Installed parts do not disappear, swap, or change their connections because of a cut; state changes follow the specified events.",
+    "time_scope": "7.333–7.583 s: Visible indexing and state correspondence across the first cut; 10.000–10.250 s: Visible indexing and state correspondence across the second cut; 11.750–12.875 s: Transport and state correspondence across the discharge-shot cut; 13.350–15.050 s: First-round discharge continuity; 16.300–18.650 s: Second-round indexing and discharge continuity. Corresponding states before and after cuts and through both discharge sequences remain coherent.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.833,
+          "end": 8.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.5,
+          "end": 10.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.25,
+          "end": 15.55,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.8,
+          "end": 19.15,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.333,
+          "end": 7.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第一次切换前后粗体数量、归属和状态的对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 10.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第二次切换前后粗体数量、归属和状态的对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.625,
+          "end": 12.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第三次切换前后夹具及已装零件的对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.35,
+          "end": 13.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第一轮顶出翻倒的关键状态转换。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.05,
+          "end": 14.35,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第一轮扫触、失去支撑及跨缘落槽的状态连续性。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.583,
+          "end": 14.709,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：槽内短暂露出的三件粗体及约14.6秒扫板快速回程，核对遮挡后的身份、连接和状态对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.605,
+          "end": 17.855,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第二轮同步顶起和粗环离孔的关键状态边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.2,
+          "end": 18.65,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：第二轮扫落及夹具变为空载的状态连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.333,
+        7.583,
+        10.0,
+        10.25,
+        11.75,
+        12.875,
+        13.35,
+        15.05,
+        16.3,
+        18.65
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The main disc is a horizontal, thick coarse circular plate; the lower base and the column are merged into one continuous coarse support body. Each fixture is an independent thick rectangular block, its length a little more than twice its width, and each block has two real coarse circular receiving cavities along its length; do not make four corner holes, concentric steps, or a central fine slot. So that different fixtures rotate in along the arc rather than changing content in place, the implementation choice is to arrange 12 identically shaped fixtures with stable IDs around the outer circumference of the main disc, recording this count as the implementation choice where no total is given; usually one block in the foreground is clear and one to two on the far side are partially visible. Each fixture indexes together with the disc, and stops, is lifted, or carries the corresponding parts only when specified by the main text; the same ID must not be recreated because of a cut, internal parts must not be swapped, and assembled parts must not disappear.",
+      "- Each nut is one coarse short cylinder, may use a coarse hexagonal outline, and has only one central hole; each washer is one wide, thin coarse ring with only one central hole. Each bolt is one coarse rod proxy, without splitting head and shank and without modeling threads. The wide washer's diameter is about 1.5 times to nearly 2 times the width of the bolt's upper end, and the height of the bolt exposed in the fixture is about 1–2 times the upper-end width. Each completed assembly still consists of one bolt, one washer, and one nut; the three have existing independent identities and move together after joining; when tipping over, rolling, and exiting the frame, parts do not separate, fuse, or get deleted.",
+      "Before and after motion, turning, occlusion, entering/exiting the frame, and camera changes, objects should maintain the specified correspondences of identity, count, ownership, shape, and state; appearance attributes that need to be retained should also be stable, and justified changes occur as described. For example, entities appearing or disappearing for no reason, drift in shape or scale, confused attachment relationships, and unjustified state jumps are some of the manifestations of temporal consistency failure. Judge based on the attributes that should be retained in the current representation; do not require an appearance upgrade because simple shapes, uniform materials, or omitted textures are used. Distinguish changes in the object itself from on-screen changes caused by camera movement, perspective, or time handling explicitly specified in the main text."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP39B",
+    "title": "Visible fixture exchange and assembly correspondence",
+    "dimension": "Actual twelve fixtures and persistent off-screen object correspondence",
+    "criterion": "Across all listed intervals (0.000–0.750 s, 3.600–4.950 s, 7.250–8.000 s, 9.400–10.125 s, 10.125–11.750 s, 11.750–13.350 s, 13.350–15.050 s, 16.300–17.150 s, and 17.650–19.300 s), the following requirements apply where the corresponding indexing, cuts, reveals, or exposed parts are visible: Visible fixtures exchange along arcs with the disc during indexing. Part-to-fixture associations and exposed assembly states remain coherent across the prescribed cuts and reveals, without a stationary visible fixture merely swapping contents. During the discharge intervals (13.350–15.050 s and 17.650–19.300 s), exposed bolt, washer and nut portions of completed assemblies retain their connected relative placement, without unexplained separation, duplication or disappearance.",
+    "time_scope": "0.000–0.750 s: Visible fixture exchanges and assembly reveals; 3.600–4.950 s: Visible fixture exchanges and assembly reveals; 7.250–8.000 s: Visible fixture exchanges and assembly reveals; 9.400–10.125 s: Visible fixture exchanges and assembly reveals; 10.125–11.750 s: Visible fixture exchanges and assembly reveals; 11.750–13.350 s: Visible fixture exchanges and assembly reveals; 13.350–15.050 s: Visible fixture exchanges and assembly reveals; 16.300–17.150 s: Visible fixture exchanges and assembly reveals; 17.650–19.300 s: Visible fixture exchanges and assembly reveals. Corresponding states before and after the prescribed cuts and through both discharge sequences remain coherent.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.1,
+          "end": 5.45,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.75,
+          "end": 8.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.9,
+          "end": 15.55,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.8,
+          "end": 19.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.375,
+          "end": 7.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较切镜前后的可见夹具与零件归属。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.083,
+          "end": 10.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较切镜前后的可见夹具与装配状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.708,
+          "end": 12.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较出料切镜前后的可见夹具与组件对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.35,
+          "end": 13.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查首次顶升与倾倒中的组件连接和身份连续性。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.05,
+          "end": 14.35,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查首次扫落及槽口进入中的连接组件，排查分离、复制或消失。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.583,
+          "end": 14.709,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：槽内短暂露出的组件，核对遮挡后的三件连接与身份对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.65,
+          "end": 17.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第二次顶升时新露出组件的连接连续性。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.2,
+          "end": 18.65,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第二次扫落、翻滚及槽口进入中的组件连接和身份连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.75,
+        3.6,
+        4.95,
+        7.25,
+        8.0,
+        9.4,
+        10.125,
+        11.75,
+        13.35,
+        15.05,
+        16.3,
+        17.15,
+        17.65,
+        19.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The main disc is a horizontal, thick coarse circular plate; the lower base and the column are merged into one continuous coarse support body. Each fixture is an independent thick rectangular block, its length a little more than twice its width, and each block has two real coarse circular receiving cavities along its length; do not make four corner holes, concentric steps, or a central fine slot. So that different fixtures rotate in along the arc rather than changing content in place, the implementation choice is to arrange 12 identically shaped fixtures with stable IDs around the outer circumference of the main disc, recording this count as the implementation choice where no total is given; usually one block in the foreground is clear and one to two on the far side are partially visible. Each fixture indexes together with the disc, and stops, is lifted, or carries the corresponding parts only when specified by the main text; the same ID must not be recreated because of a cut, internal parts must not be swapped, and assembled parts must not disappear.",
+      "- Each nut is one coarse short cylinder, may use a coarse hexagonal outline, and has only one central hole; each washer is one wide, thin coarse ring with only one central hole. Each bolt is one coarse rod proxy, without splitting head and shank and without modeling threads. The wide washer's diameter is about 1.5 times to nearly 2 times the width of the bolt's upper end, and the height of the bolt exposed in the fixture is about 1–2 times the upper-end width. Each completed assembly still consists of one bolt, one washer, and one nut; the three have existing independent identities and move together after joining; when tipping over, rolling, and exiting the frame, parts do not separate, fuse, or get deleted.",
+      "The two assemblies leave the visible area along the inclined chute and retain their identities off-screen. The sweep plate pauses briefly at the right end and then extends back to the left, making a fast return stroke at about 14.6 seconds and reaching its left standby position at about 14.93 seconds. The two ejector pins lower back into the cavities, and the two empty cavities are exposed again; the turntable pauses temporarily, and the two machine heads behind continue moving."
+    ],
+    "observation_limits": "Allow prescribed cuts, cropping and occlusion. Judge exposed fixture exchanges and connected assembly portions; no additional off-screen reveal is required.",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP39",
+      "CP31",
+      "CP13",
+      "CP20",
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "No shutdown in the final segment",
+    "dimension": "Twin heads continue their own vertical cycles throughout the discharge shot",
+    "criterion": "During the final segment at 19.300–20.042 s, do not add a shutdown.",
+    "time_scope": "12.750–13.600 s: Initial discharge reference; 13.600–16.300 s: Pause and empty-fixture wait reference; 16.300–17.150 s: Second-round indexing reference; 17.150–17.650 s: Second-round wait reference; 17.650–19.300 s: Second discharge reference; 19.300–20.042 s: Do not add a shutdown through the final frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.25,
+          "end": 20.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.15,
+          "end": 17.65,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第二轮等待期间两后机头到达低位的短时状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.75,
+        13.6,
+        16.3,
+        17.15,
+        17.65,
+        19.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- The two heads in the output background must continue their own periodic rising and lowering, as two independently observable moving bodies. In implementation, keep their identity correspondence with the twin-socket group of the same machine, without creating a duplicate set of heads; the upper drive attachments that co-move throughout are each merged into one coarse envelope. Real columns, beams, and the upper thick crossblock keep the original front-back layering and the gap the man passes through with the fewest continuous coarse bodies, without restoring thin rods, fasteners, and tube bundles one by one. The main disc, each head, the slides, and the sweeper plate have independent motion channels.",
+      "At the cut, the fixture carrying two complete assemblies is still indexing slightly, then comes to rest; both the near and far assemblies are vertical, the wide coarse rings near the cavity mouths, and the sweep plate is to their left. The two machine heads behind continue rising and lowering independently, and the real frame above the sweep plate retains its original occlusion layering. The lower-right inclined chute already exists and does not appear only when parts drop.",
+      "The near part lies beside the cavity in contact with the fixture top surface, while the far part stands on the raised ejector pin, holding an asymmetric brief pause. The turntable and sweep plate do not move; the receiving cavities, side walls and coarse ring boundaries are visible; the lying part does not float. The two machine heads behind still rise and lower on their own cycles, and the following motion of the flexible lines is retained semantically.",
+      "The two assemblies leave the visible area along the inclined chute and retain their identities off-screen. The sweep plate pauses briefly at the right end and then extends back to the left, making a fast return stroke at about 14.6 seconds and reaching its left standby position at about 14.93 seconds. The two ejector pins lower back into the cavities, and the two empty cavities are exposed again; the turntable pauses temporarily, and the two machine heads behind continue moving.",
+      "The sweep plate is on the left, the horizontal-drive coarse body is extended, and both receiving cavities of the fixture are empty; keep the relationship between the fixture thickness and the side walls. The two machine heads at the back are still making short reciprocating moves between the low and high positions and must not freeze into a still life. The foreground has not yet indexed; do not show the next pair of assemblies early.",
+      "Both newly arrived assemblies, near and far, stand upright in the twin cavities, supported by the fixture, with the upper end of the coarse rod facing up and the wide coarse ring near the cavity mouth. The background machine heads descend to a lower position, and the sweep plate stays on the left; the camera drifts only slightly, and the composition still centers on the fixture and the sweep plate.",
+      "The sweep plate is already on the left, the horizontal-drive coarse body is extended, the empty fixture and disc surface wait at rest, and the chute position is unchanged. The machine heads at the back continue their own up-down cycle; add no shutdown action. At about 19.33 seconds, the original action of P01's partial head and hanging hand briefly appearing in the left gap is kept as SEMANTIC_ONLY; afterward its identity proxy continues moving further out to the left, and by the last frame a side edge is still cropped by the left frame edge. Keep the slight handheld drift and existing occlusion. Frame 481, starting at 20.000000 seconds, carries this running end state; the clip length is 20.041666667 seconds, ending directly with the machinery still running."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "One fixed coarse person body and identity through occlusion",
+    "dimension": "Person passing behind the machine",
+    "criterion": "Across all listed intervals (17.650–18.200 s, 18.200–18.650 s, 18.650–19.300 s, and 19.300–20.042 s), the body and identity requirements for P01 apply: P01 is exactly one closed coarse body with fixed dimensions, no head or limbs, using only overall translation and turning about the vertical axis. It is not deleted or duplicated because of occlusion.",
+    "time_scope": "17.650–18.200 s; 18.200–18.650 s; 18.650–19.300 s; 19.300–20.042 s: P01's single fixed-size closed coarse body, permitted overall translation and vertical-axis turning, and identity retained through occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.15,
+          "end": 20.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.65,
+          "end": 18.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查粗人物体首次入场前后的连续有限显露，不检查局部人体或服装。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.2,
+          "end": 18.65,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：整体代理体经过机头后的反复遮挡边界，核对有限显露与同一身份的连续对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.65,
+          "end": 19.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：整体代理体在柱、机头和横梁间的间歇显露，区分正常遮挡与无故删除或复制。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.9,
+          "end": 20.041667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查末尾粗人物体连续移向左边缘且最终仍保留裁切侧边。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.65,
+        18.2,
+        18.65,
+        19.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- Exactly one adult man P01. One closed, fixed-size, headless and limbless coarse body with unequal width and depth and front-back asymmetry, fixed entity_id; only overall location and world vertical-axis yaw are allowed, scale=(1,1,1), rotation.x/y=0. Do not model a head, hands, clothing, a skeleton, or hidden limbs, and do not delete or duplicate the identity because it is occluded. After 17.650 seconds he enters from the right rear, walks left past the rear side of the heads, and at the end of the clip a side edge of the coarse body is still cropped by the left edge of the frame. Limit the visible frame share according to the original camera position and existing occluding bodies; do not add off-screen legs and feet, and do not change the camera position to make way for the proxy.",
+      "The sweep plate pauses at the right end, then returns left; at about 18.93 seconds it is on the return stroke, and then it comes back to standby on the left. Both lift pins retract and both cavities stay empty. P01 moves left from the right rear, passing behind the machine head, appearing only intermittently between the actual columns, coarse blocks and crossbeams; the separate projections of the head and sleeved arm are REPRESENTATION_LIMITS. Keep the discharge composition; do not switch to following the person."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP33",
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "Three station openings, composition, and depth occlusion",
+    "dimension": "Shot composition",
+    "criterion": "The shots are, in order: a slightly overhead nut-station close shot (0.000–0.750 s), a lower washer close shot (7.458–8.000 s), and a bolt-station shot (10.125–11.200 s). In all three listed intervals: The equipment almost fills the frame, with front-back occlusion retained among the heads and background.",
+    "time_scope": "0.000–0.750 s: Nut-station opening, slightly overhead close shot; 7.458–8.000 s: Washer-station opening, lower close shot; 10.125–11.200 s: Bolt-station opening. Compare the nut and washer viewpoints; assess frame occupancy and head/background depth occlusion within each opening phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.958,
+          "end": 8.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.625,
+          "end": 11.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.75,
+        7.458,
+        8.0,
+        10.125,
+        11.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The four shots hard-cut only at frames 180, 244, and 307, at about 7.458333, 10.125000, and 12.750000 seconds respectively; action headings still keep the source time-window names of 7.467, 10.133, and 12.767 seconds, while actual cut points use fixed integer frames. Shot one, frames 1–179, is a slightly overhead close shot of the nut station; shot two, frames 180–243, is a slightly lower close shot of the washer station; shot three, frames 244–306, is a close shot of the bolt station inside the frame structure; shot four, frames 307–481, is an output close shot near eye level with the disc edge while still seeing the fixture top faces. The equipment almost fills the frame; the front-back occlusion among the near upper thick crossblock, the heads, and the background is maintained, with no defocus and no orbiting camera shot.",
+      "Each shot keeps only slight handheld-style drift; adjacent action segments continue seamlessly, with no added hard cuts or generic push-ins. In the second half of the final output segment the camera tilts slightly upward, letting more of the upper heads enter and bringing the foreground fixture near the bottom edge; do not follow the man. The disc truly indexes in the same rotational direction: at the first three stations the near fixture usually leaves toward the upper left of the screen and the next one rotates in along the arc from the lower right; in the output segment the empty fixture leaves leftward along the near side and the next one rotates in from the right rear. The twin grippers first rise and then move to the foreground feed positions, and after holding parts retreat to the turntable side; the sockets travel to the front-right feed positions; the sweeper plate retracts rightward to sweep parts off and extends leftward back to standby. World trajectories must satisfy these directions in the original camera projection."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP37_DISCHARGE",
+    "title": "Discharge composition, depth occlusion, drift, and upward tilt",
+    "dimension": "Shot composition",
+    "criterion": "In all four listed intervals (12.750–13.350 s, 17.150–17.650 s, 18.200–18.650 s, and 19.300–20.042 s): The discharge close shot is near eye level with the disc rim while the fixture top remains visible. Front-back occlusion is retained among the near upper crossblock, heads, and background. Each shot has only slight handheld drift. During 18.200–18.650 s, with its resulting composition assessed at 19.300–20.042 s: A slight upward tilt places the foreground fixture lower; do not follow the man.",
+    "time_scope": "12.750–13.350 s: initial fourth-shot discharge composition; 17.150–17.650 s: pre-tilt discharge view; 18.200–18.650 s: upward tilt in the latter half of discharge; 19.300–20.042 s: resulting discharge composition through the final frame. Compare the pre-tilt view with the upward tilt and resulting composition. Assess composition, depth occlusion and drift in each selected phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.25,
+          "end": 13.85,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.65,
+          "end": 20.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.75,
+        13.35,
+        17.15,
+        17.65,
+        18.2,
+        18.65,
+        19.3,
+        20.042
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The four shots hard-cut only at frames 180, 244, and 307, at about 7.458333, 10.125000, and 12.750000 seconds respectively; action headings still keep the source time-window names of 7.467, 10.133, and 12.767 seconds, while actual cut points use fixed integer frames. Shot one, frames 1–179, is a slightly overhead close shot of the nut station; shot two, frames 180–243, is a slightly lower close shot of the washer station; shot three, frames 244–306, is a close shot of the bolt station inside the frame structure; shot four, frames 307–481, is an output close shot near eye level with the disc edge while still seeing the fixture top faces. The equipment almost fills the frame; the front-back occlusion among the near upper thick crossblock, the heads, and the background is maintained, with no defocus and no orbiting camera shot.",
+      "Each shot keeps only slight handheld-style drift; adjacent action segments continue seamlessly, with no added hard cuts or generic push-ins. In the second half of the final output segment the camera tilts slightly upward, letting more of the upper heads enter and bringing the foreground fixture near the bottom edge; do not follow the man. The disc truly indexes in the same rotational direction: at the first three stations the near fixture usually leaves toward the upper left of the screen and the next one rotates in along the arc from the lower right; in the output segment the empty fixture leaves leftward along the near side and the next one rotates in from the right rear. The twin grippers first rise and then move to the foreground feed positions, and after holding parts retreat to the turntable side; the sockets travel to the front-right feed positions; the sweeper plate retracts rightward to sweep parts off and extends leftward back to standby. World trajectories must satisfy these directions in the original camera projection."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB18",
+    "source_checkpoint_id": "CP37",
+    "source_l3_checkpoint_ids": [
+      "CP37_DISCHARGE"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Three integer-frame hard cuts and shot order",
+    "dimension": "Shot timing",
+    "criterion": "The only new shots show the washer (at the cut boundary within 7.333–7.583 s), bolt (at the cut boundary within 10.000–10.250 s), and discharge (at the cut boundary within 12.625–12.875 s) stations respectively.",
+    "time_scope": "7.333–7.583 s: cut boundary leading to the washer shot; 10.000–10.250 s: cut boundary leading to the bolt shot; 12.625–12.875 s: cut boundary leading to the discharge shot. These are the only new shots.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.833,
+          "end": 8.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.5,
+          "end": 10.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.125,
+          "end": 13.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.333,
+          "end": 7.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "垫圈镜头硬切前后状态",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 10.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "螺栓镜头硬切前后状态",
+          "scope_role": ""
+        },
+        {
+          "start": 12.625,
+          "end": 12.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "出料镜头硬切前后状态",
+          "scope_role": ""
+        },
+        {
+          "start": 0,
+          "end": 20.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "全片仅三处新镜头的唯一性不能由三个边界证明，八模型报告整段缺帧；此CP专门补0.000–20.042 s实际源帧检查额外剪切。其他CP保留局部采样。",
+          "scope_role": "evidence_completion"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0,
+        7.333,
+        7.583,
+        10.0,
+        10.25,
+        12.625,
+        12.875,
+        20.042
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The timeline below retains action timings in seconds and pauses; the 20.042 seconds in the closing heading is merely a millisecond display of the finished video's duration. Multiply an event's time in seconds by 24, round, and add one to locate the nearest frame between frame 1 and frame 481; cuts use integer frame boundaries. The three new shots begin at frames 180, 244, and 307 respectively, corresponding to about 7.458333, 10.125000, and 12.750000 seconds. Do not merely relabel the encoding frame rate, do not change the speed of the entire video, and do not pad the duration with duplicated frames. Do not add cuts between adjacent action segments."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP38_STATION_CONTINUITY",
+    "title": "Three integer-frame hard cuts and shot order",
+    "dimension": "Shot timing",
+    "criterion": "In each listed interval (0.750–7.459 s, 7.458–10.125 s, and 10.125–12.750 s): Do not add cuts between adjacent action segments.",
+    "time_scope": "0.750–7.459 s: continuity between adjacent action segments in the nut-station shot; 7.458–10.125 s: continuity between adjacent action segments in the washer-station shot; 10.125–12.750 s: continuity between adjacent action segments in the bolt-station shot. The prescribed station-boundary cuts remain allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.25,
+          "end": 13.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.625,
+          "end": 1.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "螺母放置至空夹爪抬升的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.275,
+          "end": 2.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "空夹爪到料位至扩张取料的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.475,
+          "end": 3.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "取料回缩至滑台往复与分度的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.825,
+          "end": 5.075,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "滑台往复与分度至第二次放置的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.125,
+          "end": 6.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次放置至再次取料的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.875,
+          "end": 8.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "垫圈下探至入孔取料的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.775,
+          "end": 9.025,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "垫圈取料至带料上升的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.275,
+          "end": 9.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "垫圈上升至高位持料与补料的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.075,
+          "end": 11.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "套筒低位至抬升的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.625,
+          "end": 11.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "套筒抬升至夹具转出与前往供料端的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.75,
+        7.458,
+        7.459,
+        10.125,
+        12.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The timeline below retains action timings in seconds and pauses; the 20.042 seconds in the closing heading is merely a millisecond display of the finished video's duration. Multiply an event's time in seconds by 24, round, and add one to locate the nearest frame between frame 1 and frame 481; cuts use integer frame boundaries. The three new shots begin at frames 180, 244, and 307 respectively, corresponding to about 7.458333, 10.125000, and 12.750000 seconds. Do not merely relabel the encoding frame rate, do not change the speed of the entire video, and do not pad the duration with duplicated frames. Do not add cuts between adjacent action segments."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB18",
+    "source_checkpoint_id": "CP38",
+    "source_l3_checkpoint_ids": [
+      "CP38_STATION_CONTINUITY"
+    ]
+  },
+  {
+    "id": "CP38_DISCHARGE_CONTINUITY",
+    "title": "Three integer-frame hard cuts and shot order",
+    "dimension": "Shot timing",
+    "criterion": "In each listed interval (12.750–15.050 s and 16.300–20.042 s): Do not add cuts between adjacent action segments.",
+    "time_scope": "12.750–15.050 s: continuity between adjacent action segments in the first discharge sequence; 16.300–20.042 s: continuity between adjacent action segments in the second discharge sequence, including the closing phase through the final frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.25,
+          "end": 15.55,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.8,
+          "end": 20.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.225,
+          "end": 13.475,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "出料停稳至近件抬起侧倒的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.475,
+          "end": 13.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近件侧倒至一倒一立停顿的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.925,
+          "end": 14.175,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "停顿至第一次扫落的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.225,
+          "end": 14.475,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一次扫落至扫板返回的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.025,
+          "end": 17.275,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二组分度到位至直立等待的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.525,
+          "end": 17.775,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "直立等待至第二次顶升的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.075,
+          "end": 18.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次顶升至扫落的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.525,
+          "end": 18.775,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次扫落至扫板返回的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.175,
+          "end": 19.425,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "扫板返回至空夹具末段等待的动作段边界前后逐源帧核对，识别不允许的硬切。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.75,
+        15.05,
+        16.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The timeline below retains action timings in seconds and pauses; the 20.042 seconds in the closing heading is merely a millisecond display of the finished video's duration. Multiply an event's time in seconds by 24, round, and add one to locate the nearest frame between frame 1 and frame 481; cuts use integer frame boundaries. The three new shots begin at frames 180, 244, and 307 respectively, corresponding to about 7.458333, 10.125000, and 12.750000 seconds. Do not merely relabel the encoding frame rate, do not change the speed of the entire video, and do not pad the duration with duplicated frames. Do not add cuts between adjacent action segments."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB18",
+    "source_checkpoint_id": "CP38",
+    "source_l3_checkpoint_ids": [
+      "CP38_DISCHARGE_CONTINUITY"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "Stable single-material auxiliary colors and soft light",
+    "dimension": "Overall presentation",
+    "criterion": "In all listed intervals (0.750–7.459 s; 7.458–10.125 s; 10.125–12.750 s; 12.750–15.050 s; 16.300–20.042 s), the following requirements apply: Visible coarse entities use neutral white to light gray and a few low-saturation auxiliary colors, with one stable matte material per entity. The sweep plate may be grayish brown, feed bowls cyan-blue, and P01 dark gray. Broad soft light from above and slightly left keeps the depth relationships of fixture top faces, rods, and heads readable.",
+    "time_scope": "0.750–7.459 s: Visible entities and lighting; 7.458–10.125 s: Visible entities and lighting; 10.125–12.750 s: Visible entities and lighting; 12.750–15.050 s: Visible entities and lighting; 16.300–20.042 s: Visible entities and lighting.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.25,
+          "end": 15.55,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.8,
+          "end": 20.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.75,
+        7.458,
+        7.459,
+        10.125,
+        12.75,
+        15.05,
+        16.3,
+        20.042
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Materials use neutral white to light gray and a few low-saturation identity colors; the sweeper plate may be grayish brown, the feed bowls may be cyan-blue, and P01 may be a uniform dark gray. Each entity has one stable material; do not use dense color dots to paint holes, screws, or clothing marks again; auxiliary colors are written into the actual Cycles Base Color. Basic wide soft light from above and slightly left clearly lights the layering of fixture top faces, rods, and heads; do not reproduce real metal/skin/fabric, and do not use textures, machining patterns, noise, reflection/refraction, volumes, depth of field, or motion blur."
+    ],
+    "observation_limits": "Inspect the actually visible coarse bodies, their motion, and their spatial relationships; do not assess omitted manufacturing details, flexible objects, human body parts, or precision interactions.",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  }
+]

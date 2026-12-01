@@ -1,0 +1,510 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_014",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP07",
+        "CP33",
+        "CP35",
+        "CP45"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.933,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.1,
+            "end": 12.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.7,
+            "end": 12.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.6,
+            "end": 11.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查P01到达原左腕／掌路线区的短事件，仅检查球的宏观位置和旋转，不检查掌面接管。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.1,
+            "end": 12.733,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.3,
+            "end": 12.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.433,
+          11.2,
+          11.6,
+          11.767,
+          11.8,
+          12.2,
+          12.233
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_014_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP08",
+        "CP09",
+        "CP11",
+        "CP37",
+        "CP38"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 4.267,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验0.000–4.267秒内约一个球直径范围的连续快速球路线、自身右→中→左→中迁移及节律轻微变化。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 4.767,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.57,
+            "end": 14.4,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.07,
+            "end": 13.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "逐源帧观察右肩/上臂路线区至右掌控制区的下降。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          3.5,
+          4.267,
+          13.07,
+          13.3,
+          13.8,
+          13.9
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_014_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP15"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 3.767,
+            "end": 6.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.75,
+            "end": 5.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐高循环内24fps源帧，区分小循环中心轨迹与单纯表面自转。",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.267,
+          6.4
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_014_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP19",
+        "CP21"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 6.4,
+            "end": 8.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.9,
+            "end": 7.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "P01由腹部球路区域短时上升至H01自身右侧面旁口／眼高度，核验上升起止和实际球心位移。；逐源帧观察左腕至肘的球路、球心位移和球体旋转。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.545,
+            "end": 7.767,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "逐源帧观察左腕至肘的球路、球心位移和球体旋转。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          6.9,
+          7.2,
+          7.767
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_014_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP23",
+        "CP25"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 7.567,
+            "end": 8.967,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.067,
+            "end": 8.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "覆盖约8.070秒的独立飞行起始及8.100–8.200秒朝H01自身右侧控制球路区域的短飞行，核验实际离开受控球路后的独立球心运动。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.967,
+            "end": 9.767,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.775,
+            "end": 9.267,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约8.900秒再现上升、约9.000秒短弧高点及下降进入右侧控制区域的连续球路；不检查手掌形态或缓冲动作。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          8.067,
+          8.467,
+          9.267
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_014_TG005"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP30",
+        "CP31"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.37,
+            "end": 10.53,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.87,
+            "end": 10.03,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查完整0.160秒外／前大腿路线区域到内侧／左支撑腿前方区域的宏观短路径。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.567,
+            "end": 10.867,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.067,
+            "end": 10.367,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查完整0.300秒短事件中从右侧大腿下方路线区域起始、独立飞行及朝腹部上升的连续球路与控制状态边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          9.87,
+          10.03,
+          10.067,
+          10.367
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_014_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP32"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.867,
+            "end": 11.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.375,
+            "end": 10.708333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐后腰卷球准备的源帧250–251、253–254、256，核验后侧起点及连续性。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 10.675,
+            "end": 11.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查10.800秒送出／独飞起点，以及10.900–11.000秒高点和11.100–11.200秒下降至左上臂／肘路线区的短链；不检查卷腕或臂面接触。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.367,
+          11.2
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_014_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP36"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 11.733,
+            "end": 13.233,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.233,
+            "end": 12.733,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查P01由掌背／腕背路线区向肘肩及肩后颈外侧返回的0.500秒快速宏观路线，覆盖12.570–12.670秒短过渡；只核验既有宏观位置和旋转判据。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          12.233,
+          12.733
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_014_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP39"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 13.4,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.9,
+            "end": 14.433,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验本级短独立抛飞的完整宏观球路，覆盖约14.000秒离开原右手区域、14.100–14.200秒高点、独立下降与约14.400秒返回区域；不检查手掌接触、底托缓冲或肢体细节。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          13.9,
+          14.433,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_014_TG010"
+    }
+  ]
+}

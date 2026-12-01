@@ -1,0 +1,87 @@
+{
+  "case": "case0001",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0001_CP001",
+      "title": "Initial turntable ellipse span and upper-surface readability",
+      "criterion": "At time zero, the turntable approximately spans the frame width and presents a readable top surface as a flattened ellipse in perspective, with the fixed base's front edge close to the bottom of the image, and the vehicle's upper surface is also readable under this composition.",
+      "time_scope": "Time zero.",
+      "query_quotes": [
+        "The turntable in the input image approximately spans the frame width, with its circular surface appearing as a flattened ellipse in perspective and the front edge of the fixed outer rim close to the bottom edge of the frame.",
+        "Place the camera at vehicle-body height to slightly above it, looking nearly horizontally and slightly downward so that the vehicle's upper surface and turntable top are readable, without excessively exaggerated wide-angle perspective."
+      ],
+      "rubric_id": "L1_C0001_RB001"
+    },
+    {
+      "id": "L1_C0001_CP002",
+      "title": "Uniform plain-clay visual treatment",
+      "criterion": "Every visible entity uses neutral white or light-gray matte clay shading, with only slight gray-white brightness differences and an optionally slightly darker light-gray floor or enclosure. Broad soft illumination from above and the front side keeps the volumes legible without overexposure. Surfaces remain untextured and opaque, without restored source colors, photographic reflections, metallic or glass treatment, emission, conspicuous glossy highlights, cinematic grading, grain, strong outlines, depth-of-field effects, or motion-blur effects.",
+      "time_scope": "Every frame of the complete video.",
+      "query_quotes": [
+        "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layers.",
+        "Do not bake in cinematic grading, film grain, realistic textures, strong outlines, strong depth of field, or cheap game-style highlights.",
+        "All geometry throughout the video must use the same family of neutral white / light gray matte materials (pure plain clay model): do not use colors, texture maps, textures, text, emission, transparency, glass, or metal materials; the ground and background enclosure may use slightly darker light gray to distinguish layers.",
+        "Avoid overexposure that makes blocks disappear",
+        "use a fixed seed and disable depth of field and motion blur.",
+        "Use stable, broad, soft basic lighting from above and the front side, with the light sources themselves out of frame and no visible light fixtures added."
+      ],
+      "rubric_id": "L1_C0001_RB002"
+    },
+    {
+      "id": "L1_C0001_CP003",
+      "title": "Visually stable lighting throughout the display",
+      "criterion": "Maintain a visually consistent broad, soft lighting arrangement throughout the shot. Overall illumination and soft-light direction remain stable, allowing shading and occlusion changes caused by the rotating vehicle, without visible lighting-setup switches, exposure jumps, or flashes.",
+      "time_scope": "Throughout the complete shot, including the 10–14-second phase.",
+      "query_quotes": [
+        "Use stable, broad, soft basic lighting from above and the front side, with the light sources themselves out of frame and no visible light fixtures added.",
+        "do not switch the camera position or lighting setup."
+      ],
+      "rubric_id": "L1_C0001_RB002"
+    },
+    {
+      "id": "L1_C0001_CP004",
+      "title": "Complete vehicle inclusion at every orientation",
+      "criterion": "The complete vehicle projection remains inside the frame at every orientation throughout the turn. Both longitudinal ends and the upper and lower boundaries remain visible and uncropped, including intermediate views where the projected width changes.",
+      "time_scope": "Every frame of the complete shot.",
+      "query_quotes": [
+        "The entire vehicle remains fully in frame throughout, without cropping either end or its upper or lower boundary.",
+        "Keep the entire vehicle in frame, without moving the camera to follow as the rear shifts right."
+      ],
+      "rubric_id": "L1_C0001_RB003"
+    },
+    {
+      "id": "L1_C0001_CP005",
+      "title": "Progressive narrowing toward the rear view",
+      "criterion": "During 0–3 seconds, the rear progressively turns toward the camera, the initially visible side's longitudinal projection shortens, and the front becomes less prominent. During 3–5.5 seconds, the overall projected vehicle width continues to narrow as that initial side recedes behind the rear silhouette.",
+      "time_scope": "The two consecutive approach phases before the direct-rear passage.",
+      "query_quotes": [
+        "The rear gradually turns toward the camera, the projected length of the initially visible side shortens, and the front becomes less visible.",
+        "The vehicle's visible width gradually narrows, its rear faces the camera, and the initial side recedes behind the rear silhouette."
+      ],
+      "rubric_id": "L1_C0001_RB004"
+    },
+    {
+      "id": "L1_C0001_CP006",
+      "title": "Timed centered direct-rear passage",
+      "criterion": "Within the 5.5–6.3-second passage, the vehicle reaches an almost direct-rear view at approximately 6 seconds, with the rear centered and most of the initial side hidden behind the rear silhouette. Immediately after passing that orientation, the other side begins to unfold toward screen left.",
+      "time_scope": "The direct-rear transition centered at approximately 6 seconds.",
+      "query_quotes": [
+        "At approximately 6 seconds, reach the center state with the vehicle rear almost directly facing the camera, the rear centered, and most of the initial side receding behind the rear silhouette.",
+        "After passing this state, the other side begins to unfold from the left side of the frame.",
+        "the direct-rear center state at approximately 6 seconds corresponds to frame 181."
+      ],
+      "rubric_id": "L1_C0001_RB004"
+    },
+    {
+      "id": "L1_C0001_CP007",
+      "title": "Front and rear distinguished by primitive bevels",
+      "criterion": "The vehicle's front and rear use different bevel treatments within the same rounded-cuboid block. When the relevant ends are exposed, this provides the permitted geometric distinction without additional end components, markings, or sculpted vehicle features.",
+      "time_scope": "Throughout the shot, wherever the relevant end geometry is exposed.",
+      "query_quotes": [
+        "Preserve the low, wide, long overall bounding dimensions corresponding to the input image, using differences in front and rear bevels to express the front and rear, without sculpting the vehicle contour or segmented curved surfaces."
+      ],
+      "rubric_id": "L1_C0001_RB005"
+    }
+  ]
+}

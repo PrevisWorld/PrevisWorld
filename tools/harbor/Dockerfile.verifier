@@ -1,0 +1,16 @@
+FROM python:3.12.16-slim-bookworm
+ENV DEBIAN_FRONTEND=noninteractive PATH=/usr/local/bin:/usr/bin:/bin
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    bash ca-certificates curl xz-utils build-essential pkg-config nasm \
+    libx264-dev libfreetype6-dev zlib1g-dev fonts-dejavu-core \
+    && rm -rf /var/lib/apt/lists/*
+COPY install_ffmpeg.sh /opt/install_ffmpeg.sh
+RUN bash /opt/install_ffmpeg.sh
+COPY evaluator/ /opt/evaluator/
+RUN python -m pip install --no-cache-dir Pillow==11.3.0 httpx==0.28.1 /opt/evaluator/*.whl
+COPY definition/ /tests/definition/
+COPY case_meta.json test.sh /tests/
+COPY LICENSE /usr/local/share/licenses/clay-harbor/BlenderWorld-LICENSE
+RUN chmod 755 /tests/test.sh && mkdir -p /workspace/exports /logs/verifier
+WORKDIR /workspace
+CMD ["sleep", "infinity"]

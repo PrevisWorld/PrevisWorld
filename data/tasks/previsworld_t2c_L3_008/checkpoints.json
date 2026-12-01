@@ -1,0 +1,2982 @@
+[
+  {
+    "id": "CP01",
+    "title": "抛瓶男子的上身比例与臂段形体",
+    "criterion": "0.233–0.850秒、2.350–3.550秒各区间均适用：成年抛瓶男子上身偏瘦结实、肩宽适中、腰较窄，颈部与修长的上臂、前臂保持成人比例。转身、抬臂和伸展时，头颈、肩部、上臂及前臂的连接连续，臂段保持相应长度和实体体积。",
+    "dimension": "人体比例与连接",
+    "time_scope": "0.233–0.850秒: 同向转身阶段；2.350–3.550秒: 上身主核验段，依次覆盖单瓶上提、外展、低回弧及脸前交错。两段内的抬臂与伸展均保留检查。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.35,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.85,
+          "end": 4.05,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.233,
+        0.85,
+        2.35,
+        3.55
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB21"
+  },
+  {
+    "id": "CP03",
+    "title": "抛瓶男子黑短袖的结构",
+    "criterion": "抛瓶男子穿黑色圆领短袖 T 恤，袖长到上臂中上段，衣身略宽松，前下摆过腰，肩袖连接连续。前下摆按台沿实际暴露部分核验；吧台遮住的下摆局部不要求额外显露，但不能以遮挡为由省掉必要衣装。",
+    "dimension": "服饰结构与随动",
+    "time_scope": "2.350–3.550秒：以早段抬臂与脸前交错为衣装主核验阶段，并覆盖窗口内的转身、抬臂和上身下降。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.85,
+          "end": 4.05,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.35,
+        3.55
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB21"
+  },
+  {
+    "id": "CP06",
+    "title": "长颈瓶的重叠侧缘与瓶嘴端",
+    "criterion": "3.233–3.550秒、9.067–9.300秒各区间均适用：多瓶成束重叠（3.233–3.550秒）、经过抛瓶男子脸前（3.233–3.550秒）或胸前回收交错（9.067–9.300秒）时，各瓶的主要侧缘和瓶嘴端仍可分别辨认。",
+    "dimension": "功能透明与可读性",
+    "time_scope": "3.233–3.550秒: 右瓶脸前掠过及左三瓶束外展；9.067–9.300秒: 胸前回收交错。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.733,
+          "end": 4.05,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.567,
+          "end": 9.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.233,
+          "end": 3.55,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "0.317秒脸前掠瓶及三瓶扇开，逐帧保留四瓶边缘、细嘴端与后方背景对照。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.067,
+          "end": 9.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "0.233秒胸前回收交错，逐帧保留9.166667秒附近瓶身与颈肩背景的功能空透对照。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.233,
+        3.55,
+        9.067,
+        9.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP07",
+    "title": "抛瓶工作吧台的实体结构与低位遮挡",
+    "criterion": "抛瓶男子身前的吧台有数个肩宽的浅灰水平台沿、可见顶面及实体厚度，下面连接细立柱和较暗的工作区域。低位手瓶进入遮挡和重新显露时，与固定吧台的前后关系相容。不要求隐藏腿脚和低位握指被额外揭示。",
+    "dimension": "场景与遮挡",
+    "time_scope": "0.850–2.350秒：主核验手瓶进入台沿下整理并重新显露的阶段；依次对照进入遮挡前、遮挡中及重新显露后，核验与吧台的前后关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.35,
+          "end": 2.85,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.85,
+        2.35
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP08",
+    "title": "抛瓶固定镜头与双高瓶的上画界关系",
+    "criterion": "吧台后抛瓶采用固定横画幅正面远中景，略向下看见台顶，人物头顶留有较大的抛瓶空间，相机位置与构图保持稳定。左手抛出的两只高瓶触及或局部越过上画界，随后回到画内。",
+    "dimension": "镜头与动作空间",
+    "time_scope": "8.367–9.300秒：双高瓶高抛至回收阶段的镜头稳定性；约8.6秒触界或局部越界，并与随后回到画内的状态对照。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.867,
+          "end": 9.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.475,
+          "end": 8.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双高瓶约8.6秒触及或局部越过上画界及随后下降，逐源帧核验上画界附近的裁切变化，并与随后回到画内的状态对照。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.367,
+        9.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB05"
+  },
+  {
+    "id": "CP09",
+    "title": "开场持瓶状态与手臂下随缓冲",
+    "criterion": "抛瓶男子右手前上方已有一只斜置、旋转的瓶。手臂顺下降小幅收回缓冲；接回后右手持一瓶，左手在下胸至腰前持三瓶。",
+    "dimension": "动作与交互",
+    "time_scope": "0.000–0.233秒：检查开场斜置旋转瓶、手臂顺下降小幅收回缓冲，以及接回后右手一瓶、左手在下胸至腰前持三瓶的状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "0.233秒开场短事件：既有自由瓶旋转下降、颈邻接回及下随出口完整按源24fps采样。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP10",
+    "title": "抛瓶男子持四瓶的同向转身",
+    "criterion": "抛瓶男子右手一瓶、左手三瓶持有，身体沿同一方向由侧朝画面左、经背向、侧朝画面右再回到正面，依次呈现转身的中间朝向。",
+    "dimension": "动作与交互",
+    "time_scope": "0.233–0.850秒：检查开场接回后的持瓶同向转身阶段，保留连续转身中各中间朝向的先后呈现。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.35,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.233,
+        0.85
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP11",
+    "title": "抛瓶男子低位整理后的起身与右移",
+    "criterion": "抛瓶男子低头、明显降低头肩，右手一瓶降到台沿下的工作高度，左手三瓶随身体稍降，完成低位整理；随后上身回升并向画面右中部移动，右手一瓶留在腰旁，左手三瓶持有。原有四瓶保持右手一瓶、左手三瓶的分组。",
+    "dimension": "动作与交互",
+    "time_scope": "0.850–1.800秒：检查低头下降、右手单瓶降到台沿下及左手三瓶随身体稍降的低位整理；1.800–2.350秒：检查上身回升与右移后的持瓶状态；对照0.850–2.350秒内台沿遮挡前后，检查左右分组是否保持。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.35,
+          "end": 2.85,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.85,
+        1.8,
+        2.35
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP12",
+    "title": "抛瓶男子头胸肩臂的跨阶段时间配合",
+    "criterion": "转身协调：在0.233–0.850秒、2.350–3.550秒、4.967–6.833秒、7.233–7.633秒、8.367–9.933秒、11.933–12.733秒、13.167–14.958秒各区间内按实际转向适用，头部观察方向、胸肩及骨盆相容跟转；0.233–0.850秒头先带动观察方向，胸肩和骨盆相继跟转，双臂与横向位置随转向协调变化，保留同向转身的中间背面朝向及后续各次规定转向。躯干降低、回升及横移协调：在0.850–2.350秒、2.850–4.367秒、5.167–12.733秒、13.167–14.958秒各区间内按实际降低、回升及横移适用，头胸肩配合相应屈髋膝降低或伸展回升，根部与骨盆支持对应的右移、左中部移重及回中央，非工作侧肩作相容平衡，各动作呈现起势、经过及回收。抬臂协调：在2.350–4.967秒、6.300–6.833秒、7.633–8.367秒、8.850–10.533秒、11.933–13.567秒、14.633–14.958秒各区间内按实际抬臂动作适用，肩、肘与前臂共同组织相应抬臂、伸展及回收，头部、胸肩与横向位置随规定抛接和绕臂变化；左手到肘旁先控制后取回平衡瓶（11.933–12.267秒）、右掌转瓶（12.733–13.567秒）及片尾迎瓶（14.633–14.958秒）保持相应身体协调。肘旁平衡时（10.533–11.933秒），保持持瓶。0.233–14.958秒内，台后腿脚及精确左右脚顺序不可辨，采用与根部路线和可见躯干升降相容的最小连续支撑。各组只在各自列定阶段核验实际发生的相应动作及其起势、经过和回收；14.633–14.958秒片尾迎瓶仅保持未完成的接近趋势，不要求接住或收势。必要头胸肩、双臂和横向变化须可辨；台沿对低位手瓶的局部遮挡不要求额外揭示或逐帧全臂无遮挡，也不免检必要的上身与动作。",
+    "dimension": "时间连续与多部位协调",
+    "time_scope": "0.233–14.958秒: 与根部路线和可见躯干升降相容的最小连续支撑；0.233–0.850秒: 头先带动、胸肩和骨盆相继跟转的转身协调阶段；2.350–3.550秒: 转身协调阶段；4.967–6.833秒: 转身协调阶段；7.233–7.633秒: 转身协调阶段；8.367–9.933秒: 转身协调阶段；11.933–12.733秒: 转身协调阶段；13.167–14.958秒: 转身协调阶段；0.850–2.350秒: 降低、回升及横移协调阶段；2.850–4.367秒: 降低、回升及横移协调阶段；5.167–12.733秒: 降低、回升及横移协调阶段；13.167–14.958秒: 降低、回升及横移协调阶段；2.350–4.967秒: 抬臂协调阶段；6.300–6.833秒: 抬臂协调阶段；7.633–8.367秒: 抬臂协调阶段；8.850–10.533秒: 抬臂协调阶段；11.933–13.567秒: 抬臂协调阶段；14.633–14.958秒: 抬臂协调阶段；10.533–11.933秒: 肘旁平衡时的持瓶保持；11.933–12.267秒: 先控制后取回的身体协调；12.733–13.567秒: 右掌转瓶配合；14.633–14.958秒: 片尾迎瓶配合。各组按所列区间内实际发生的对应动作核验起势、经过及回收；10.533–11.933秒保持持瓶；14.633–14.958秒片尾迎瓶保持未完成的接近趋势，不要求接住或收势。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.233,
+          "end": 3.55,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "脸前跨臂及左三瓶外展的短协调阶段",
+          "scope_role": ""
+        },
+        {
+          "start": 4.033,
+          "end": 4.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "起身上送双高瓶的短协调阶段",
+          "scope_role": ""
+        },
+        {
+          "start": 8.167,
+          "end": 8.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "先右接、左双抛、左接的快速协调链",
+          "scope_role": ""
+        },
+        {
+          "start": 11.933,
+          "end": 12.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左手从腰后靠近、首次承担控制、瓶底离承托及右肘展开组成0.334秒取回短事件，完整24fps保留先控后离的前态和出口。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.233,
+          "end": 0.85,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补初始转身起转附近源帧，核验头先带动与胸肩骨盆后随。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.233,
+        0.85,
+        2.35,
+        2.85,
+        3.55,
+        4.367,
+        4.967,
+        5.167,
+        6.3,
+        6.833,
+        7.233,
+        7.633,
+        8.367,
+        8.85,
+        9.933,
+        10.533,
+        11.933,
+        12.267,
+        12.733,
+        13.167,
+        13.567,
+        14.633,
+        14.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB18"
+  },
+  {
+    "id": "CP13",
+    "title": "早段右颈握单瓶的脸侧上翻与脸前跨越",
+    "criterion": "2.350–2.850秒内，抛瓶男子右手颈握单瓶，从腰侧提到脸侧、肩颈至太阳穴附近，前臂趋近竖直，瓶底至少一度高于握颈的手；3.233–3.550秒内，下一次上送时，右前臂跨过脸前，瓶经过鼻前，长轴近竖向。",
+    "dimension": "动作与交互",
+    "time_scope": "2.350–2.850秒: 脸侧上提与上翻阶段；3.233–3.550秒: 下一次上送的脸前跨越阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.85,
+          "end": 4.05,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.35,
+          "end": 2.85,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速腰侧提至脸侧、近竖前臂与瓶底一度高于手为0.5秒短阶段；保留快速高点和上翻前后构型。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.233,
+          "end": 3.55,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "0.317秒鼻前跨越与瓶轴斜转近竖，24fps保留掠过及朝向变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.35,
+        2.85,
+        3.233,
+        3.55
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP14",
+    "title": "余自由瓶的下降翻转与转直立",
+    "criterion": "余自由瓶下降，长轴连续翻转，由斜横转为嘴朝上、底朝下。",
+    "dimension": "自由瓶朝向转换",
+    "time_scope": "10.333–10.533秒：检查余自由瓶下降、长轴连续翻转以及由斜横转为嘴朝上、底朝下的前后变化。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.833,
+          "end": 11.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.333,
+          "end": 10.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "余自由瓶快速转直立并接近承接区",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.333,
+        10.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB20"
+  },
+  {
+    "id": "CP15",
+    "title": "脸前交错时左三瓶的肩高外展",
+    "criterion": "抛瓶男子右臂经过脸前，左上臂向自身左侧抬开，左手三瓶来到画面右侧约肩高的位置；三个瓶颈仍聚于掌中，瓶身向外扇开。外展的左掌指沿三个瓶颈外表面并握，三个瓶身在掌外保留各自实体边界。",
+    "dimension": "动作与交互",
+    "time_scope": "3.233–3.550秒：检查右臂经过脸前的交错与左三瓶外展同时发生的短阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.733,
+          "end": 4.05,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.233,
+          "end": 3.55,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短脸前交错中双臂同时性、三瓶肩高外展及并颈握连续状态，按24fps逐帧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.233,
+        3.55
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP16",
+    "title": "右单瓶由外侧低位经腰胸上送",
+    "criterion": "抛瓶男子右手颈握单瓶，从自身右侧低位经过腰前，再沿胸前向上送；右肘由较展到屈，瓶身在掌外沿低弧随手运动。",
+    "dimension": "动作与交互",
+    "time_scope": "2.850–3.233秒：右单瓶低位回弧上送的连续过程，依次对应外侧低位、腰前及胸前上送。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.35,
+          "end": 3.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.85,
+          "end": 3.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短低弧回收上送的外侧低位、腰前、胸前及肘由展到屈连续子阶段，按24fps逐帧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.85,
+        3.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP17",
+    "title": "右掌转瓶期间左三瓶的持续低束",
+    "criterion": "抛瓶男子右掌进行近水平单瓶托转，左手三瓶保持在腰前偏左的低束中。",
+    "dimension": "托转时的双侧控制分工",
+    "time_scope": "12.733–13.567秒：检查右掌近水平单瓶托转期间左三瓶腰前偏左低束的持续保持。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.233,
+          "end": 14.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.733,
+        13.567
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB15"
+  },
+  {
+    "id": "CP18",
+    "title": "抛瓶男子双侧指根与掌缘的连接形体",
+    "criterion": "抛瓶男子左右可见手指及拇指从所属掌缘连续伸出，指根保持连接和相应的局部实体体积。",
+    "dimension": "指根连接与局部形体",
+    "time_scope": "12.267–13.567秒：取回后的持三瓶与右掌托转阶段，对应实际可见的左右手指及拇指的指根与掌缘关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.767,
+          "end": 14.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.733,
+          "end": 13.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速掌指张曲及腕/前臂转向中的指根连接与局部体积，按24fps逐帧。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.167,
+          "end": 13.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "继续同一快速托转并升高外移、段末收回颈握的短延伸，保留指根与掌缘连接及体积的连续状态，按24fps逐帧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.267,
+        13.567
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB01"
+  },
+  {
+    "id": "CP19",
+    "title": "首轮双高抛与低短过瓶的先接次序",
+    "criterion": "抛瓶男子在台后中央附近显著降低头肩，双手带瓶进入低位并逐渐靠近；随后起身，两臂向前上送，右手原双瓶释放为两条独立高线，左手送出较低的短过瓶并保留另一瓶。低短过瓶先进入右手并随手上提，另两只高瓶仍自由飞行。掌指沿所控瓶颈或瓶身外表面活动，瓶体在实际握持面外保持独立边界。",
+    "dimension": "动作与交互",
+    "time_scope": "3.550–4.367秒：依次对应深蓄势、起身上送、首轮双高瓶释放及低短过瓶先接；先接时对照低瓶已接与高瓶仍自由飞行的状态。握持关系对应低位整理及起身上送阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.05,
+          "end": 4.867,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首轮双瓶释放",
+          "scope_role": ""
+        },
+        {
+          "start": 4.3,
+          "end": 4.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "低横过瓶先接回",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补源帧103及低短过瓶离控、入掌与截止前上提连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.55,
+        4.367
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB08"
+  },
+  {
+    "id": "CP20",
+    "title": "首双高瓶的画面左右排序延续",
+    "criterion": "抛瓶男子首轮双高抛中，较高长弧瓶位于画面左侧，较近的低弧瓶靠近画面中央；较近落瓶并入右手双瓶组后，余下的自由高瓶仍高于手持瓶组并处于瓶组偏画面左的位置。",
+    "dimension": "抛物轨迹的相对空间",
+    "time_scope": "4.033–4.750秒：首轮双高抛及较近落瓶并入右手双瓶组后的阶段，后态延续至4.750秒。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.533,
+          "end": 5.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双高瓶脱手排序",
+          "scope_role": ""
+        },
+        {
+          "start": 4.633,
+          "end": 4.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近侧高瓶接入后的相对高度",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.033,
+        4.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB08"
+  },
+  {
+    "id": "CP21",
+    "title": "首次头上并双与双瓶侧上方经过",
+    "criterion": "抛瓶男子接入近侧高瓶时，右肩抬起，右手在头顶附近保留已持瓶并收回新落瓶；随后右肘屈曲，右手双瓶从头顶前方向侧上方经过，两个瓶身沿掌外展开。",
+    "dimension": "动作与交互",
+    "time_scope": "4.367–4.967秒：检查右肩抬起、右手在头顶附近接入近侧高瓶并双，以及随后右肘屈曲、右手双瓶从头顶前方向侧上方经过的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.867,
+          "end": 5.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.633,
+          "end": 4.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "头上近侧瓶接回建立",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.367,
+        4.967
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP22",
+    "title": "左手释放原单瓶后迎接旧落瓶",
+    "criterion": "抛瓶男子左手先向上释放原有单瓶，再迎接另一只旧下降瓶，握住瓶颈并向下随收缓冲；新抛瓶仍在上升，右手保持原双瓶，形成右二、左一、自由一的分工。",
+    "dimension": "动作与交互",
+    "time_scope": "4.700–5.167秒：左手再抛原单瓶、随后迎接旧下降瓶及接回后的分组阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.2,
+          "end": 5.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.833,
+          "end": 4.967,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左手单瓶释放",
+          "scope_role": ""
+        },
+        {
+          "start": 5.033,
+          "end": 5.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "旧落瓶随后接回",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.7,
+        5.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP23",
+    "title": "余自由高瓶下降并进入遮挡",
+    "criterion": "余下的自由高瓶下降时，进入遮挡。",
+    "dimension": "肩侧瓶路",
+    "time_scope": "5.567–5.933秒：检查首轮抛接后余自由高瓶下降并进入遮挡的连续阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.067,
+          "end": 6.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.567,
+          "end": 5.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时肩臂侧下降至腰后遮挡，逐帧保留最后显露瓶缘及进入遮挡的局部前后状态",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.567,
+        5.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP24",
+    "title": "腰后收回后两手各双瓶的分组保持",
+    "criterion": "抛瓶男子将自由瓶收回腰后之后，左手在腰侧时持双瓶，右手保持原双瓶；两手各持二瓶。",
+    "dimension": "动作与交互",
+    "time_scope": "5.933–6.300秒：观察腰后收回自由瓶后，左手在腰侧持双瓶、右手保持原双瓶的状态，并对照低位回摆时两手各二的分组延续。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.433,
+          "end": 6.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.933,
+          "end": 6.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补5.958333–6.291667稀疏经过及左掌双瓶数量。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.933,
+        6.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP25",
+    "title": "右双瓶的大外下弧与胸前回摆",
+    "criterion": "抛瓶男子右手颈握双瓶，先由肩外沿自身右侧大弧下降到右髋低位，再经过腰胸前送出；右肘由较展到屈，双瓶随手保持颈握。",
+    "dimension": "动作与交互",
+    "time_scope": "5.167–6.300秒：右双瓶先沿体侧外下弧下降，随后胸前回摆；比较下降与回摆两阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.667,
+          "end": 6.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.167,
+        6.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB10"
+  },
+  {
+    "id": "CP26",
+    "title": "第二圈右双瓶由胸前绕向额顶",
+    "criterion": "抛瓶男子右手双瓶由胸前画面右侧，经脸前上方升至额顶，再绕向画面左上侧；右肩参与抬起，右肘高位屈曲，两瓶保持颈握并随弧分开厚底，左手双瓶留在低位。",
+    "dimension": "动作与交互",
+    "time_scope": "6.300–6.833秒：第二圈右双瓶由胸前升至额顶，再绕向侧上方。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.8,
+          "end": 7.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.3,
+        6.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB10"
+  },
+  {
+    "id": "CP27",
+    "title": "右双瓶释放、前上飞行与右空手回收",
+    "criterion": "6.833–7.633秒主段内，抛瓶男子右手双瓶由自身右侧低位运动；约7.533–7.633秒释放两瓶，两瓶独立向前上方双抛；6.833–7.633秒及7.633–7.933秒均适用：左手保持原双瓶。释放后（约7.533–7.633秒释放，7.633–7.933秒延伸对照同一两瓶的邻近飞行及空手后态）右空手开始向前回收。",
+    "dimension": "动作与交互",
+    "time_scope": "6.833–7.933秒：右双瓶运动、释放及邻近飞行与空手后态对照；6.833–7.633秒：右手双瓶由自身右侧低位运动，约7.533–7.633秒释放并独立向前上方双抛；7.633–7.933秒：对照同一两瓶的邻近飞行和释放后右空手开始向前回收的后态。6.833–7.633秒与7.633–7.933秒内，左手均保持原双瓶。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.333,
+          "end": 8.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.533,
+          "end": 7.758,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双背抛释放及截止后相邻显露/空掌边界以24fps核验，覆盖f183与f184，截止后的清楚双瓶仅作后态对照。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.833,
+        7.633,
+        7.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB11"
+  },
+  {
+    "id": "CP28",
+    "title": "双背抛后右空掌回到脸前上方迎接",
+    "criterion": "抛瓶男子右空手回到脸前上方，肘部屈曲，掌迎向较先下降的背抛瓶。",
+    "dimension": "动作与交互",
+    "time_scope": "7.633–8.167秒：双背抛后右空掌回前、迎接较先下降瓶的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.133,
+          "end": 8.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.633,
+        8.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB11"
+  },
+  {
+    "id": "CP29",
+    "title": "右接先于左双抛及两手分组保持",
+    "criterion": "抛瓶男子右手接回一只旧下降瓶，左手抛出原双瓶并接回另一只旧下降瓶；右手接回发生在左手双抛之前。新抛双瓶自由上升，两只旧单瓶各在一手，双手接瓶通道保持分立。左手掌指沿受控瓶的外表面活动，瓶体保留在实际握持面外的独立边界。",
+    "dimension": "动作与交互",
+    "time_scope": "8.167–8.850秒：检查右手旧瓶接回先于左手原双瓶抛出、左手旧瓶接回，以及接回后两只旧单瓶各在一手、新抛双瓶自由上升的状态；掌指与瓶体边界要求适用于左手释放与接回的可见部位。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.667,
+          "end": 9.35,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.167,
+          "end": 8.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右手先接",
+          "scope_role": ""
+        },
+        {
+          "start": 8.233,
+          "end": 8.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左手随后双抛",
+          "scope_role": ""
+        },
+        {
+          "start": 8.3,
+          "end": 8.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左手最后接回",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.167,
+        8.85
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB11"
+  },
+  {
+    "id": "CP30",
+    "title": "左手双高抛时男子的侧右朝向",
+    "criterion": "抛瓶男子躯干侧朝画面右。",
+    "dimension": "后段躯干朝向",
+    "time_scope": "8.367–8.850秒：左手双高抛后，双瓶上升至高点的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.867,
+          "end": 9.35,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.367,
+        8.85
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB12"
+  },
+  {
+    "id": "CP31",
+    "title": "前后新单瓶上抛与旧双瓶先左后右回收",
+    "criterion": "抛瓶男子的左前短单抛和右背单抛形成两条新瓶上行路线；旧下降瓶先进入左前手区接回，再进入右手回前的接瓶区。回收后两手各持一瓶、新两瓶仍自由，两肘收降形成分开的接瓶空间。",
+    "dimension": "动作与交互",
+    "time_scope": "8.850–9.300秒：检查左前短单抛、首次右背单抛的两条新瓶上行路线，旧双高瓶先左接、后右接，以及回收后两手各一瓶、新两瓶仍自由的分组阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.35,
+          "end": 9.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.933,
+          "end": 9.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左前短单抛释放",
+          "scope_role": ""
+        },
+        {
+          "start": 8.967,
+          "end": 9.033,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右背单抛释放",
+          "scope_role": ""
+        },
+        {
+          "start": 8.905,
+          "end": 9.155,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "9.03秒附近左手开始接旧高瓶，按事件点±0.125秒加密，辨清新单释放后旧瓶先进入左掌。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.067,
+          "end": 9.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "完整保留短回收阶段的24fps源帧，辨清右空手回前随后接另旧瓶及各手一、新两自由的后态；不把两次回收压成同一8fps状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.85,
+        9.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB12"
+  },
+  {
+    "id": "CP32",
+    "title": "二次单背抛附近的左并双、右单与余自由瓶",
+    "criterion": "抛瓶男子左手原单瓶保持在下颌附近，瓶身斜垂在掌外；随后左手保留旧单瓶并接入下降瓶，成双束下收，右手回前持一瓶，余下一瓶自由飞行，形成左二、右一、自由一的肘部承接准备。",
+    "dimension": "动作与交互",
+    "time_scope": "9.300–9.933秒：二次右手单背抛前左手原单瓶保持，随后分组接回及肘部承接准备的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.8,
+          "end": 10.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.667,
+          "end": 9.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次单瓶背抛释放",
+          "scope_role": ""
+        },
+        {
+          "start": 9.867,
+          "end": 9.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右手回前接瓶",
+          "scope_role": ""
+        },
+        {
+          "start": 9.733,
+          "end": 9.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次释放结束后的近邻前态接到左掌保留原单并纳入下降瓶，完整保留9.767–9.933短回收阶段的24fps；保留既有右接和第二次背抛密帧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.3,
+        9.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB12"
+  },
+  {
+    "id": "CP33",
+    "title": "落肘前右臂先伸后折、左双持有与稳住",
+    "criterion": "抛瓶男子右手保持单瓶，先向画面右前方伸到肩高附近，再由肩肘和前臂共同形成肘部前突、前臂向内回折、掌略向下收的构型，露出右肘附近朝上的承接区域。左手双瓶由胸侧回到腰部；自由瓶接近右肘时，胸肩及右肘稳住，右手原单瓶仍保持，左双瓶持续持有。",
+    "dimension": "动作与交互",
+    "time_scope": "9.933–10.533秒：检查右手持单瓶、右臂先伸后折形成右肘附近朝上承接区，左双瓶由胸侧回到腰部，以及自由瓶接近右肘时胸肩和右肘稳住、右单与左双持续持有的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.433,
+          "end": 11.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.467,
+          "end": 10.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "瓶底与右肘皮肤接触建立及缓冲",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.933,
+        10.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB13"
+  },
+  {
+    "id": "CP34",
+    "title": "左前及首次右背单抛瓶的端对端翻转",
+    "criterion": "抛瓶男子左手前方短单抛与首次右手背后单抛释放的两只新瓶端对端翻转，瓶嘴与瓶底交换上下并经过横斜方向。",
+    "dimension": "自由瓶朝向",
+    "time_scope": "8.933–9.933秒：检查左前短单抛与首次右背单抛各自释放后至接回前的可见自由飞行全阶段，前后比较瓶身朝向。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.433,
+          "end": 10.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.933,
+          "end": 9.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左前P03与首次右背P02在释放至接回的短暂自由阶段持续端对端翻转。嘴上、嘴下、横斜及短缩方向需要连续前后比较；历史短连续帧序列、相邻帧朝向记录和Q11逐帧自由段共同支持24fps保留快速旋转中间态及释放、接回邻状态。加密只用于两瓶快速自由飞行，不扩展到稳定握持或整段padding。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.933,
+        9.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB20"
+  },
+  {
+    "id": "CP35",
+    "title": "直立瓶与手臂的相对稳定及右手单瓶保持",
+    "criterion": "一只瓶嘴朝上、瓶底邻近承接轮廓，保持底与臂的相对稳定，仅作低幅修正；右手持原单瓶。",
+    "dimension": "肘部宏观支撑",
+    "time_scope": "10.533–11.933秒：检查直立瓶约一秒多的平衡保持阶段，前后比较瓶底与手臂的相对位置，并检查同期右手原单瓶持续持有。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.033,
+          "end": 12.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.533,
+        11.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB13"
+  },
+  {
+    "id": "CP36",
+    "title": "瓶厚平底的接触建立与持续承托",
+    "criterion": "约10.467–10.533秒，自由瓶的厚平瓶底接触承接区；10.533–11.933秒，随后瓶底由这一表面持续承托。",
+    "dimension": "肘部实际接触",
+    "time_scope": "10.400–11.933秒：瓶底接触建立及持续承托；约10.467–10.533秒：厚平瓶底与承接区建立接触；10.533–11.933秒：瓶底由同一表面持续承托。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.9,
+          "end": 12.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.4,
+          "end": 10.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂瓶底皮肤接触建立需连续比较接近前分离、实际接点建立和刚建立后承托；仅加密必要前后邻态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.4,
+        11.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB13"
+  },
+  {
+    "id": "CP37",
+    "title": "左手到右肘先控制平衡瓶再取回",
+    "criterion": "抛瓶男子左手携原双瓶从腰后沿身侧绕到右肘下并靠近平衡瓶侧面，先承担平衡瓶的控制，再使瓶底离开手臂，瓶体连续倾入左手三瓶束。所携及接走瓶体与可见头部保持分离的实体边界；双手近接时，掌指沿彼此外表面活动。",
+    "dimension": "取回控制顺序与连续性",
+    "time_scope": "11.933–12.267秒：左手到肘旁先控后取及收成三瓶束阶段；瓶体与可见头部边界要求适用于携瓶到肘旁及收成三瓶束时，掌指表面关系要求适用于双手近接时。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.433,
+          "end": 12.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.1,
+          "end": 12.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左掌先建立控制后取走支承瓶",
+          "scope_role": ""
+        },
+        {
+          "start": 12.058,
+          "end": 12.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "选取12.083333333333334秒接触前紧邻源帧，与12.100–12.233秒控制接替事件对照，核验左掌指先承担控制、瓶底再离开右臂的顺序。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.0,
+          "end": 12.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补源帧289，核验到肘旁、先控制后离臂。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.933,
+        12.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB14"
+  },
+  {
+    "id": "CP38",
+    "title": "取回后左三右一与男子起身回中央",
+    "criterion": "抛瓶男子左手三瓶在下胸至左腰颈握，瓶身向下略成扇形，右手仍持单瓶；人物起身并横移回中央，胸前转回正面。",
+    "dimension": "动作与交互",
+    "time_scope": "12.267–12.733秒：涵盖肘旁瓶取回后的分组结果，以及随后起身回中央、转回正面的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.767,
+          "end": 13.233,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.267,
+        12.733
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB14"
+  },
+  {
+    "id": "CP39",
+    "title": "右掌近水平单瓶旋扫及外侧下摆衔接",
+    "criterion": "抛瓶男子右肘在胸前侧屈、右掌向上，单瓶在掌指附近近水平滚转旋扫；瓶嘴向两侧扫动并经过朝镜头的短缩投影。瓶继续连续改变朝向，随后接入外侧下摆。",
+    "dimension": "动作与交互",
+    "time_scope": "12.733–13.567秒：肘旁瓶取回后的右掌托转阶段，涵盖近水平旋扫、后半段持续改变朝向并接入外侧下摆。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.233,
+          "end": 14.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.733,
+          "end": 13.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "单瓶快速掌指旋扫",
+          "scope_role": ""
+        },
+        {
+          "start": 13.167,
+          "end": 13.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后半延续同一快速近水平旋扫，包含短缩投影、掌指调整及段末由托转逐渐收回颈握的控制转换；与前半同样采用24fps。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.733,
+        13.567
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB15"
+  },
+  {
+    "id": "CP40",
+    "title": "旧双瓶回收及肘瓶平衡时男子的侧背朝向",
+    "criterion": "9.067–9.300秒，旧双高瓶先左后右回收时，抛瓶男子躯干侧朝画面右；10.533–11.933秒，右肘旁直立瓶平衡时，男子躯干呈略降低的侧背姿态。",
+    "dimension": "躯干阶段朝向",
+    "time_scope": "9.067–9.300秒: 旧双高瓶先左后右回收阶段；10.533–11.933秒: 右肘旁直立瓶平衡阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.567,
+          "end": 9.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.033,
+          "end": 12.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.067,
+        9.3,
+        10.533,
+        11.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB12"
+  },
+  {
+    "id": "CP41",
+    "title": "托转时右掌升到眼线以上并向外伸远",
+    "criterion": "抛瓶男子右肩抬开、右肘逐渐伸展，右掌从胸高升到眼线以上，并向自身右侧即画面左伸远。",
+    "dimension": "动作与交互",
+    "time_scope": "13.167–13.567秒：近水平托转后半段右掌高位外伸阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.667,
+          "end": 14.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.167,
+          "end": 13.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速托转手升高并外伸",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.167,
+        13.567
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB15"
+  },
+  {
+    "id": "CP42",
+    "title": "末段右单瓶外下大弧与身体侧倾移",
+    "criterion": "抛瓶男子右手颈握单瓶，沿自身右侧向外、向下走大弧至右髋低位，右肘伸展；左三瓶靠向腰后、左肘屈曲，身体向左中部侧倾，胸部与可见根部作小幅横向调整。",
+    "dimension": "动作与交互",
+    "time_scope": "13.567–14.167秒：末段托转结束后的右单瓶外下大弧及身体侧倾移阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.067,
+          "end": 14.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.567,
+        14.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB16"
+  },
+  {
+    "id": "CP43",
+    "title": "末次单自由瓶的身后显露上行与上身调整",
+    "criterion": "一只独立自由瓶从抛瓶男子身侧后方遮挡边缘显露，连续升向头前上方；上身作小幅调整。",
+    "dimension": "动作与交互",
+    "time_scope": "14.167–14.633秒：检查末次单抛自由瓶从身侧后方遮挡边缘显露上行至头前上方，以及上身小幅调整的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.667,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.167,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次独立自由瓶显露上行",
+          "scope_role": ""
+        },
+        {
+          "start": 14.233,
+          "end": 14.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "14.233–14.333秒自由瓶显露后的快速翻飞上行，逐源帧核验遮挡边缘至头前上方的连续路线。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.167,
+        14.633
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB16"
+  },
+  {
+    "id": "CP44",
+    "title": "末次自由瓶位于画内且高于头部的高点",
+    "criterion": "末次单抛的自由瓶高点位于抛瓶男子头顶上方，保持在画面内，呈现明显高于头部的高抛幅度。",
+    "dimension": "末抛相对高度",
+    "time_scope": "14.333–14.633秒：末次单抛自由瓶高点阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.833,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.333,
+        14.633
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB16"
+  },
+  {
+    "id": "CP45",
+    "title": "片尾右手原单瓶的持续持有",
+    "criterion": "抛瓶男子右手保持原单瓶，原瓶仍由其余手指和掌旁持有。",
+    "dimension": "片尾掌指姿态",
+    "time_scope": "14.633–14.958秒：检查片尾右手保持原单瓶、原瓶由其余手指和掌旁持有的阶段，延续至正式末帧。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.133,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.633,
+        14.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB17"
+  },
+  {
+    "id": "CP46",
+    "title": "片尾胸脸前右持瓶手迎向下降自由瓶",
+    "criterion": "抛瓶男子右手原单瓶在胸脸前，迎向仍独立下降的自由瓶；自由瓶与原持瓶保持独立轮廓。",
+    "dimension": "动作与交互",
+    "time_scope": "14.633–14.958秒：片尾右持瓶手在胸脸前迎瓶阶段；至正式末帧，自由瓶仍在接近右手，迎瓶尚未完成。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.133,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.633,
+          "end": 14.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末段自由瓶翻转下降与未完成迎接",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.633,
+        14.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB17"
+  },
+  {
+    "id": "CP47",
+    "title": "抛瓶男子托转合唇与等待高瓶的小幅张口",
+    "criterion": "12.733–13.167秒，抛瓶男子右掌托转时嘴部闭合或轻抿；4.367–4.700秒适用：抬头等待高瓶时，嘴部有温和小幅张口。各列出阶段的必要嘴形及变化须可辨，正常局部遮挡不要求额外展示隐藏口面。",
+    "dimension": "可见表情",
+    "time_scope": "12.733–13.167秒: 右掌托转时闭合或轻抿；4.367–4.700秒: 抬头等待高瓶时温和小幅张口。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.867,
+          "end": 5.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.033,
+          "end": 13.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.533,
+          "end": 11.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "肘旁平衡短侧望中的嘴部短暂微开又收，以24fps逐源帧观察微开状态与回收顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.367,
+        4.7,
+        10.533,
+        11.933,
+        12.733,
+        13.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB02"
+  },
+  {
+    "id": "CP48",
+    "title": "抛瓶男子左右腕掌的连续换向与厚度",
+    "criterion": "各列出区间均适用：抛瓶男子左右可见腕缘与整掌须与所属前臂保持相容方向及宽钝连接，掌体保持厚度，换向过程呈现连续中间姿态；必要腕掌连接须可辨，正常瓶体局部遮挡保留。",
+    "dimension": "腕掌关节活动",
+    "time_scope": "0.000–0.850秒: 腕掌方向、连接、厚度及换向连续性；1.800–3.550秒: 腕掌方向、连接、厚度及换向连续性；4.033–14.333秒: 腕掌方向、连接、厚度及换向连续性；14.633–15.000秒: 腕掌方向、连接、厚度及换向连续性；12.733–13.567秒: 右掌托转与高位外伸阶段。各列出区间共同适用腕掌要求。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.133,
+          "end": 0.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "开场张掌迎瓶到掌指闭合并下随的短时换态，需要相邻腕掌姿态核对连接与厚度连续性。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.35,
+          "end": 2.85,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右手持瓶快速上提、翻转再外展，核对快速上翻中的腕掌方向和连续中间姿态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右掌从双瓶释放迅速转为张掌迎低过瓶并闭合上提，保留释放、接近和握稳的必要腕掌相邻状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.633,
+          "end": 4.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "头顶附近保留原持瓶同时收落瓶的短事件，核对并握前后整掌厚度与腕缘连接，不要求辨认每根手指。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.833,
+          "end": 5.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左腕翻掌上抛后立即张掌迎接，再闭合下随，短时连续换向不能只取两端姿态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.167,
+          "end": 8.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右接、左双抛、左接连续短事件分别改变左右掌的迎接和持握状态，需要相邻腕掌姿态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.867,
+          "end": 9.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "重复背后回前后右掌张开再接瓶的短时换态，核对与前臂连接相容及掌体连续。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.733,
+          "end": 13.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速托转在13.167秒分段后继续同一旋转，腕与前臂持续共同换向；保留胸前托转到高位外伸的必要连续中间姿态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.933,
+          "end": 9.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左掌张开后短时转为回收，右手由背后回前并随屈肘收降，以相邻源帧核对腕掌方向、宽钝连接、掌体厚度和连续换向中间姿态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.85,
+        1.8,
+        3.55,
+        4.033,
+        12.733,
+        13.567,
+        14.333,
+        14.633,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB19"
+  },
+  {
+    "id": "CP49",
+    "title": "多轮自由长颈瓶的端对端翻转",
+    "criterion": "4.200–4.367秒，抛瓶男子首次双高瓶脱右掌后上升；5.167–5.933秒，左手再抛单瓶在高点嘴端朝上，并持续翻转下降；7.533–8.167秒，双背抛瓶越肩前飞至接手高度时改变朝向；8.367–9.300秒，新双高瓶在接近高点及回落的可见阶段持续端对端翻转；9.633–9.767秒，第二次右背单抛刚从腰后释放、经后肩上行时嘴底沿弧换位；14.333–14.958秒，片尾单瓶在高点前后从横置经嘴上转斜，下降时继续嘴下、横置、嘴上并再转斜横。",
+    "dimension": "自由道具旋转",
+    "time_scope": "4.200–4.367秒: 首次双高瓶释放上行；5.167–5.933秒: 左手再抛单瓶高点及下降；7.533–8.167秒: 双背抛瓶越肩前飞至接手高度；8.367–9.300秒: 新双高瓶接近高点及回落的可见阶段；9.633–9.767秒: 第二次右背单抛释放及后肩上行；14.333–14.958秒: 片尾单瓶高点前后及下降。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.7,
+          "end": 6.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.033,
+          "end": 10.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首双高瓶脱掌后的嘴底交换",
+          "scope_role": ""
+        },
+        {
+          "start": 7.533,
+          "end": 7.633,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双背抛后肩释放",
+          "scope_role": ""
+        },
+        {
+          "start": 7.633,
+          "end": 8.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双背抛越肩前飞时嘴下、横置、嘴上及接手高度前的连续朝向。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.667,
+          "end": 9.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次单背抛嘴底换位",
+          "scope_role": ""
+        },
+        {
+          "start": 14.333,
+          "end": 14.633,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "片尾高点前后横置、短暂嘴上及转斜的快速相邻状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.633,
+          "end": 14.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "片尾自由瓶连续翻转下降",
+          "scope_role": ""
+        },
+        {
+          "start": 4.267,
+          "end": 4.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次双高瓶释放后上升的快速嘴底换位。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.167,
+          "end": 5.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "单瓶高点附近短暂嘴端朝上及继续翻转的相邻状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.2,
+        4.367,
+        5.167,
+        5.933,
+        7.533,
+        8.167,
+        8.367,
+        9.3,
+        9.633,
+        9.767,
+        14.333,
+        14.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB20"
+  },
+  {
+    "id": "CP50",
+    "title": "抛瓶男子完整黑衣与手指肤色的表面边界",
+    "criterion": "0.233–0.850秒与11.933–12.267秒均适用：抛瓶男子完整黑色T恤衣面保持连续黑色，手指肤色与衣面的显露、遮挡沿身体外侧和衣缘衔接。",
+    "dimension": "皮肤与服饰表面",
+    "time_scope": "0.233–0.850秒: 转背；11.933–12.267秒: 取回肘瓶时左手从腰后回前。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.35,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.433,
+          "end": 12.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.233,
+        0.85,
+        11.933,
+        12.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB03"
+  },
+  {
+    "id": "CP51",
+    "title": "开场四只同形长颈瓶的结构与刚性对应",
+    "criterion": "既有自由瓶及左三瓶束中的四只同形瓶约前臂长，均有细长颈、斜肩、较宽直侧瓶身、圆润转角和平底。瓶嘴固定在颈端。正常瓶束局部遮挡不要求隐藏面始终显示。",
+    "dimension": "动作与交互",
+    "time_scope": "0.000–0.233秒：开场既有自由瓶与左三瓶束的接回阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP51_RIGIDITY",
+    "title": "连续掌指旋瓶及颈握转入转出时的瓶体与嘴端刚性",
+    "criterion": "以0.000–0.233秒开场接回阶段的四瓶结构为比较基准，12.267–14.167秒内，P02由颈握转入掌指近水平旋转，再回到颈握和外侧下摆时，细长瓶颈、肩线、宽直侧瓶身及厚平底保持同一刚性外形；白色短瓶嘴和极小黄色端点固定连接并随同一长轴连续转向。朝镜头的投影缩短不能表现为瓶体缩放、弯曲或嘴端消失，连续旋转子阶段分界处不能重置朝向。0.000–0.233秒与12.267–14.167秒均适用：左手三瓶束保持各自体积与颈端连接。正常瓶束局部遮挡以及腰后、台沿遮挡不要求隐藏面始终显示，正常遮挡导致的嘴端暂不可见不判作嘴端消失。",
+    "dimension": "动作与交互",
+    "time_scope": "0.000–0.233秒: 开场接回阶段，四瓶结构比较基准；12.267–14.167秒: 颈握转入掌指近水平连续旋转、转出回到颈握及外侧下摆，比较阶段间的刚性结构及连续旋转子阶段衔接时的朝向。后段与开场基准比较四瓶刚性结构。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.767,
+          "end": 14.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.733,
+          "end": 13.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速横向旋瓶包含朝镜头的投影缩短，24fps相邻朝向用于比较瓶体与白黄嘴端的同一刚性结构。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.167,
+          "end": 13.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "升过眼高并外移时延续同一次近水平旋转，24fps保留段界前后及瓶嘴扫动的相邻状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.233,
+        12.267,
+        14.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_checkpoint_id": "CP51"
+  },
+  {
+    "id": "CP51_RIGIDITY_GROUP_TOSSES",
+    "title": "成组抛接、绕头握持与腰后并瓶的结构连续性",
+    "criterion": "4.033–5.933秒内，双瓶高抛和第三瓶低横过时，各瓶保持独立刚性轮廓及固定白色嘴端；右手先接低瓶再并入近侧高瓶后，两瓶颈并握而瓶身分开，4.033–5.933秒与6.300–6.833秒均适用：绕头和重复额顶挥摆不互穿或变形。4.033–5.933秒内，左手先接P01，再在腰后将P04并入，接触前后不能靠缩瓶、嘴端脱落或物体提前吸附完成。腰后遮挡不要求隐藏面或收瓶指面始终显示，仍须保持接触前后的瓶体结构与连续接回路线。",
+    "dimension": "动作与交互",
+    "time_scope": "4.033–5.933秒: 成组抛接、绕头握持与腰后并瓶（主段），比较释放、接触及并握前后的结构连续性；6.300–6.833秒: 再次绕额顶的连续握持（延伸段），与主段绕头阶段比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.533,
+          "end": 7.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双瓶同步释放时核对独立实体及固定嘴端。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.3,
+          "end": 4.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "低横过瓶接触前后核对颈握和刚性轮廓。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.633,
+          "end": 4.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "并入高瓶时核对两瓶体积及颈端连续性。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.833,
+          "end": 4.967,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左手再释放时核对固定嘴端随瓶离掌。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.033,
+          "end": 5.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左接P01时比较接触前后同一轮廓。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.8,
+          "end": 5.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "腰后并瓶保留前后可见状态与两手各二，不要求隐藏握指显示。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补源帧103，核验低短过瓶接触前结构。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.3,
+          "end": 6.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补重复额顶近头经过中间帧，核验净空。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.75,
+          "end": 6.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖腰后接近边界至6.125–6.250左双瓶清楚再显露，比较接前接后瓶体结构，不扩大接回主段截止。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.033,
+        5.933,
+        6.3,
+        6.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_checkpoint_id": "CP51"
+  },
+  {
+    "id": "CP51_RIGIDITY_BACK_TOSSES",
+    "title": "双瓶背抛与两次单瓶背抛的独立刚性和朝向连续",
+    "criterion": "右手双瓶绕背释放、越肩翻飞与先后接回时，瓶颈、瓶底和固定白黄嘴端保持各自刚性轮廓、间隔和连续朝向。后续左前抛与右背抛并行、第二次右单瓶背抛及交叉接回不得将四实体合并、变形、缩放或替换成同一普通抛接循环；肩后和腰后路径不能以穿身代替绕行。腰后遮挡和高抛阶段的画面上界局部裁切不要求隐藏面始终显示，仍须保持四瓶身份及遮挡、裁切前后的结构、路径和朝向连续。",
+    "dimension": "动作与交互",
+    "time_scope": "7.233–9.933秒：覆盖双瓶背抛及后续两次单瓶背抛，包括左前抛与右背抛并行阶段；比较各次握持、释放、越肩翻飞与先后接回前后的结构及朝向连续性。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.733,
+          "end": 10.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.533,
+          "end": 7.633,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双瓶背后释放核对各瓶固定嘴端和独立出手状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.167,
+          "end": 8.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "先右接保持接触前后轮廓。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.233,
+          "end": 8.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左双抛不与接旧瓶合并为一次动作。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.3,
+          "end": 8.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左接旧背抛瓶时保留新抛双瓶。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.933,
+          "end": 9.033,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前抛与背抛相邻释放窗口核对两条独立新轨迹。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.067,
+          "end": 9.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "旧双瓶先后接回窗口核对四瓶体积和固定嘴端，不指定不可辨精确接触帧。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.667,
+          "end": 9.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次右单瓶背抛必须保留独立释放及嘴底交换朝向。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.767,
+          "end": 9.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左右先后接回形成左二右一并留一瓶自由。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.533,
+          "end": 7.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补7.666667、7.708333及肩侧连续源帧，核验两瓶间隔与朝向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.233,
+        9.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_checkpoint_id": "CP51"
+  },
+  {
+    "id": "CP51_RIGIDITY_ARM_SUPPORT",
+    "title": "右肘瓶底支承及左手取回中的结构与支承稳定",
+    "criterion": "P04由自由翻转下降转为嘴朝上、厚平底承在右肘附近皮肤上，瓶体与固定白黄嘴端不弯曲、不缩放、不插入手臂。支承中瓶底相对皮肤稳定并可小幅修正，不能改为抓颈、肩夹、漂浮或随任意臂动摆动的附件。左手先取得控制再移离瓶底，取回成三瓶束后保持各瓶体积和嘴端连接。",
+    "dimension": "动作与交互",
+    "time_scope": "9.933–12.733秒：覆盖自由下降中的承接准备、落臂、稳定支承、左手取回及取回成束结果；比较落臂接触前后、稳定支承与落臂状态，以及取得控制、离臂与成束前后的结构。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.433,
+          "end": 13.233,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.467,
+          "end": 10.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "落臂接触前后核对厚平底、皮肤承托及嘴端连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.1,
+          "end": 12.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左手取回先控制后离臂，核对瓶体未穿手臂或已有双瓶。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.0,
+          "end": 12.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补源帧289，核验左手控制建立和瓶底离臂先后。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.933,
+        12.733
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_checkpoint_id": "CP51"
+  },
+  {
+    "id": "CP51_RIGIDITY_ENDING",
+    "title": "末次自由瓶翻飞与未完成迎手的双瓶轮廓",
+    "criterion": "P04保持瓶体与白黄嘴端刚性和连续长轴朝向，绕身体向前上方的通道有真实间隔；P04与右手原持P02保持两个独立轮廓，嘴端不因快速旋转抹去；不提前合成双瓶握稳、四瓶全收或指尖稳定平衡。",
+    "dimension": "动作与交互",
+    "time_scope": "14.167–15.000秒：覆盖末次单瓶释放、上升翻飞、经过高点及下降迎手阶段，比较释放前后和翻飞各阶段的结构与连续朝向，以及下降瓶与右手原持瓶的独立轮廓；片尾仍为未完成迎手。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.667,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.167,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次短释放比较腰后数量与显露后的固定嘴端，不推断隐藏握指。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.333,
+          "end": 14.633,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补346–347及349–350头肩快速经过，核验绕行净空。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.167,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_checkpoint_id": "CP51"
+  },
+  {
+    "id": "CP52",
+    "title": "抛瓶男子转身主核中的短棕发结构与随头对应",
+    "criterion": "0.233–0.850秒连续多朝向转身主核中，抛瓶男子的深棕短发侧后较短，顶部略长；0.233–0.850秒、0.850–2.350秒、2.350–3.550秒、4.033–5.933秒、6.300–10.333秒、10.533–12.733秒及13.167–15.000秒均适用：发型轮廓保持附着于头部并随同一头部转向。轮廓紧凑，转头无明显甩发，短发整体跟头而没有大幅摆动。",
+    "dimension": "动作与交互",
+    "time_scope": "0.233–0.850秒: 连续多朝向转身主核，顶部较长及短侧后结构在该阶段依次可辨；0.850–2.350秒: 转头、转身和后仰前、中、后的同一头部与发型轮廓比较（延伸段）；2.350–3.550秒: 转头、转身和后仰前、中、后的同一头部与发型轮廓比较（延伸段）；4.033–5.933秒: 转头、转身和后仰前、中、后的同一头部与发型轮廓比较（延伸段）；6.300–10.333秒: 转头、转身和后仰前、中、后的同一头部与发型轮廓比较（延伸段）；10.533–12.733秒: 转头、转身和后仰前、中、后的同一头部与发型轮廓比较（延伸段）；13.167–15.000秒: 转头、转身和后仰前、中、后的同一头部与发型轮廓比较（延伸段）。各延伸段与0.233–0.850秒主核比较同一头部与发型轮廓。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.233,
+        0.85,
+        2.35,
+        3.55,
+        4.033,
+        5.933,
+        6.3,
+        10.333,
+        10.533,
+        12.733,
+        13.167,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系，避免破坏这些关系的非预期互穿、自穿、穿透或几何异常。例如，物体穿入本应阻挡的实体、运动途中穿过封闭边界、无故陷入支撑面，都是需要据此识别的问题。正常遮挡、穿过孔洞、容器包含及组成同一模型所需的合理搭接，不直接判作穿模。检查围绕任务所需的空间关系展开，不要求为此补齐真实对象的全部厚度、内部结构或表面细节。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06"
+  }
+]

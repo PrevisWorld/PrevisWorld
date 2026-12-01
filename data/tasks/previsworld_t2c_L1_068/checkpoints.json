@@ -1,0 +1,1477 @@
+[
+  {
+    "id": "CP02",
+    "title": "Coarse ground layers and depth",
+    "criterion": "Across all six listed grassland-approach intervals, the coarse grassland has terrain depth; retained near-grass masses provide coarse depth rather than individual blades.",
+    "time_scope": "0.000–2.700 s: grassland terrain and near-grass depth; 2.700–3.500 s: grassland terrain and near-grass depth; 3.500–5.500 s: grassland terrain and near-grass depth; 5.500–8.900 s: grassland terrain and near-grass depth; 8.900–9.700 s: grassland terrain and near-grass depth; 9.700–10.333 s: grassland terrain and near-grass depth. Covers all six segments of the grassland approach, from 0.000 to 10.333 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.7,
+        3.5,
+        5.5,
+        8.9,
+        9.7,
+        10.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Terrain geometry",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "P1 persistent proxy identity",
+    "criterion": "Across all seven listed intervals and their cross-view comparison, P1 retains the same identity through front, side, back and occlusion changes by the fixed person proxy and stable identity color.",
+    "time_scope": "0.000–2.700 s: frontal grassland run; 2.700–3.500 s: frontal grassland run; 3.500–5.500 s: frontal grassland run; 5.500–8.900 s: frontal grassland run; 13.600–15.233 s: near-side tracking; 15.233–16.400 s: side-to-back orbit; 16.400–17.500 s: rear following. Compare the frontal grassland run with near-side tracking, the side-to-back orbit, and rear following.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.1,
+          "end": 18.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.6,
+          "end": 15.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近侧追踪中反复短暂遮挡及原位置重现，检查人物代理身份与颜色的遮前遮后对应。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.7,
+        3.5,
+        5.5,
+        8.9,
+        13.6,
+        15.233,
+        16.4,
+        17.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Character identity and face",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "Crowd depth and trench yielding",
+    "criterion": "Across both listed intervals, foreground and midground contain distinguishable soldier proxies with staggered depth. During 16.400–17.500 s, the left-wall soldier group makes way with small yaw/position changes.",
+    "time_scope": "5.500–8.900 s: grassland crowd passage; 16.400–17.500 s: trench crowd view. Compare the grassland crowd passage with the trench crowd view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.0,
+          "end": 9.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.9,
+          "end": 18.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.5,
+        8.9,
+        16.4,
+        17.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Crowd layout",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "Applicable rifle grasp and carrier association",
+    "criterion": "Across all three listed intervals, each carried coarse rifle retains its own carrier association.",
+    "time_scope": "3.500–5.500 s: grassland crossings; 10.333–11.900 s: foreground carrier passage; 16.400–17.500 s: trench queue view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.0,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.833,
+          "end": 12.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.9,
+          "end": 18.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.333,
+          "end": 10.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查前景粗枪先入画及所属持枪者显露时的归属连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.5,
+        5.5,
+        10.333,
+        11.9,
+        16.4,
+        17.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Rifle interaction",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "P1 framing and smoke reveal",
+    "criterion": "At the opening of 0.000–2.700 s, P1 is slightly right of the active-picture center, initially smoke-occluded then clear. During 5.500–8.900 s, its fixed proxy retains the original near-full-body framing extent with only slight lower-boundary cropping.",
+    "time_scope": "0.000–2.700 s: Opening smoke-occluded-to-clear reveal; 5.500–8.900 s: Later near-full-body framing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.0,
+          "end": 9.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.7,
+        5.5,
+        8.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Protagonist framing",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "Old left-plume macro progression",
+    "criterion": "During 0.000–2.700 s, the existing far-left plume progresses from forked coarse spikes toward loose cloud masses. During 3.500–5.500 s, its left-rear old plume has a dispersing base.",
+    "time_scope": "0.000–5.500 s: Overall observation span for the old far-left plume; 0.000–2.700 s: Opening progression from forked coarse spikes toward loose cloud masses; 3.500–5.500 s: Later phase with a dispersing base.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.7,
+        3.5,
+        5.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Smoke form and stages",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "New left yellow-to-jet event",
+    "criterion": "A short yellow state at the farther-back left point immediately precedes a dark-gray radial coarse jet. Unequal-height coarse branches curve and scatter outward.",
+    "time_scope": "2.700–3.500 s: New left-rear blast: onset at about 2.800 s, followed by the outward-scattering branch stage by about 3.300 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.2,
+          "end": 4.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.7,
+          "end": 3.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查短暂黄色状态及紧随其后的同点喷流建立顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.7,
+        2.8,
+        3.3,
+        3.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Blast timing and geometry",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "Large right-plume occlusion and dispersal",
+    "criterion": "During 3.500–5.500 s, The closer right-rear plume spurts coarse spikes and expands beyond the active-picture top, with its light base dust and darker plume occluding the right background.",
+    "time_scope": "3.500–5.500 s: Right-rear plume spike eruption, expansion beyond the picture top and right-background occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.0,
+          "end": 9.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.5,
+          "end": 4.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补84、87、90间源帧及短促尖刺喷出，连续核验扩张出框前过程。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.5,
+        5.5,
+        8.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Smoke extent and stages",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "约9秒左后爆点黄闪及喷流顺序",
+    "criterion": "During 8.900–9.700 s, a brief yellow patch left-rear of P1 precedes a broad dark-gray forked jet at that same point.",
+    "time_scope": "8.900–9.700 s: P1-left-rear yellow patch followed by its broad dark-gray forked jet at about 9.000 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.0,
+          "end": 10.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.9,
+          "end": 9.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查约9秒短暂黄色状态先于同点宽分叉喷流的起始顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.5,
+        8.9,
+        9.0,
+        9.7
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Blast sequence",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Distant grassland boundary",
+    "criterion": "In each of 0.000–2.700 s, 8.900–9.700 s, and 9.700–10.333 s, compared across these intervals, The open grassland’s visible distant ground/sky boundary remains coherent with the scene layout through normal foreground occlusions and framing changes.",
+    "time_scope": "0.000–2.700 s: Grassland approach: opening view; 8.900–9.700 s: Grassland approach: right-turn view; 9.700–10.333 s: Grassland approach: trench-edge approach view. Compare these views; the visible-boundary coherence requirement applies in each interval through normal foreground occlusions and framing changes.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.4,
+          "end": 10.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.7,
+        8.9,
+        9.7,
+        10.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Terrain framing",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "Coarse trench relief and narrow passage",
+    "criterion": "Across all listed intervals of 8.900–20.000 s, light high trench banks meet green grass along a clear boundary, with main coarse stone bumps. the trench has a long narrow floor below the banks.",
+    "time_scope": "8.900–9.700 s: Trench approach and interior views; 9.700–10.333 s: Trench approach and interior views; 10.333–10.700 s: Trench approach and interior views; 10.700–11.900 s: Trench approach and interior views; 11.900–12.800 s: Trench approach and interior views; 12.800–13.600 s: Trench approach and interior views; 13.600–15.233 s: Trench approach and interior views; 15.233–16.400 s: Trench approach and interior views; 16.400–17.500 s: Trench approach and interior views; 17.500–20.000 s: Trench approach and interior views. 8.900–20.000 s: Trench approach and interior views across the listed intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.4,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.9,
+        9.7,
+        10.333,
+        10.7,
+        11.9,
+        12.8,
+        13.6,
+        15.233,
+        16.4,
+        17.5,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Trench geometry",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "P1 right turn and applicable bank ascent",
+    "criterion": "During 8.900–9.700 s, P1’s route and yaw turn right toward the trench bank. During 9.700–10.333 s, P1 moves up the actual right-side slope to the bank edge.",
+    "time_scope": "8.900–9.700 s: Rightward route/yaw turn; 9.700–10.333 s: Bank-slope ascent; 10.333–10.700 s: Continued trench-edge approach context before descent.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.4,
+          "end": 11.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.9,
+        9.7,
+        10.333,
+        10.7
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Trench entry locomotion",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "Bank-stage trench/crowd reveal",
+    "criterion": "the bank-stage view reveals dense trench soldiers and the trench floor below the bank as P1 reaches the slope edge.",
+    "time_scope": "9.700–10.333 s: Bank-stage view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.2,
+          "end": 10.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.7,
+          "end": 10.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂坡缘阶段壕内人群及低处壕底显露",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.7,
+        10.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Trench framing and timing",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "Close horizontal foreground rifle entry",
+    "criterion": "An extremely close rifle enters horizontally from screen right.",
+    "time_scope": "10.333–10.700 s: An extremely close horizontal rifle enters from screen right.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.833,
+          "end": 11.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.333,
+          "end": 10.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂前景枪先入画及随后持枪者和负载块显露遮挡",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.333,
+        10.7
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Foreground event order",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "Applicable initial trench descent",
+    "criterion": "P1’s route descends from the bank into the trench slope.",
+    "time_scope": "10.700–11.900 s: Initial descent before the sliding phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.2,
+          "end": 12.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.7,
+        11.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Trench entry motion",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "Coarse ground dust and falling particles",
+    "criterion": "Light coarse dust remains at P1’s ground-action region and scattered black coarse particles continue falling there.",
+    "time_scope": "11.900–12.800 s: Ground-action passage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.4,
+          "end": 13.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.075,
+          "end": 12.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约12.2秒地面动作处浅尘及散落黑色粗粒的短时响应。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.9,
+        12.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Crawling ground response",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Neighboring load carrier’s advance",
+    "criterion": "The neighboring retained large-load soldier proxy advances beside P1 on the trench floor.",
+    "time_scope": "11.900–12.800 s: During the ground-bracing passage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.4,
+          "end": 13.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.9,
+        12.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Nearby trench movement",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "Applicable passer and brief back-contact scope",
+    "criterion": "The retained coarse-load soldier passes alongside P1 and then leaves that neighboring region.",
+    "time_scope": "12.800–13.600 s: Short passing sequence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.3,
+          "end": 14.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.8,
+          "end": 13.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "邻近负重士兵经过及离开邻近区域的短事件完整序列。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.8,
+        13.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Trench interaction",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "Repeated proxy covers and P1 reappearance",
+    "criterion": "Nearby person/load proxies repeatedly cover large portions of the active picture. When they clear, the same P1 proxy reappears with the white trench wall behind.",
+    "time_scope": "13.600–15.233 s: Close side-tracking passage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.1,
+          "end": 15.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.6,
+          "end": 15.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Repeated brief person/load proxy covers and P1 reappearance between covers.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.6,
+        15.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Foreground occlusion",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "P1 upper-region framing in genuine camera orbit",
+    "criterion": "the camera’s close side-to-back orbit shows P1’s upper semantic region beside the white trench wall.",
+    "time_scope": "15.233–16.400 s: Close side-to-back orbit.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.733,
+          "end": 16.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.233,
+        16.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Camera scale trend",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Coarse dirt-state continuity",
+    "criterion": "During both 15.233–16.400 s and 16.400–17.500 s, the main light dirt state remains on P1’s coarse person body. During 16.400–17.500 s, that dirt state remains continuous in the rear-follow view.",
+    "time_scope": "15.233–16.400 s: Close side-to-back orbit; 16.400–17.500 s: Rear-follow view. Dirt-state continuity between the two stages.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.733,
+          "end": 18.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.233,
+        16.4,
+        17.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Character appearance continuity",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Responsive queue yielding through ending",
+    "criterion": "During 16.400–17.500 s, nearby left-wall queue members shift position/yaw aside to let P1 pass. At the final moment of 17.500–20.000 s, yielding neighbors still move aside.",
+    "time_scope": "16.400–17.500 s: Queue passage; 17.500–20.000 s: Continued yielding at the final moment of the later trench advance. Assess yielding across the applicable views despite normal foreground occlusion; uninterrupted visibility is not required.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.9,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.5,
+          "end": 20.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Yielding neighbors still moving aside at the final moment.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.4,
+        17.5,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Crowd interaction",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "Coarse defense-wall outline",
+    "criterion": "The defense ahead forms a coarse sandbag-wall outline.",
+    "time_scope": "17.500–20.000 s: Defense-wall outline during the forward approach.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.0,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.5,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Final fortification",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "Continuous tracking, parallax and route",
+    "criterion": "During 0.000–11.900 s, One continuous wide-format shot follows P1. during 0.000–8.900 s, It retreats facing P1 with slight vertical bobbing and changing subject placement, and near/far ground parallax. during 8.900–11.900 s, It tracks right and descends into the trench, rapidly down/right during 10.700–11.900 s. Across all listed intervals of 0.000–11.900 s, Foreground occlusions do not interrupt the shot; P1’s route and scene layout stay spatially continuous.",
+    "time_scope": "0.000–11.900 s: Continuous wide-format shot across the successive phases; 0.000–8.900 s: Retreat facing P1 across the successive segments; 0.000–2.700 s: Retreat facing P1; 2.700–3.500 s: Retreat facing P1; 3.500–5.500 s: Retreat facing P1; 5.500–8.900 s: Retreat facing P1; 8.900–11.900 s: Rightward tracking and trench descent across the successive segments; 8.900–9.700 s: Rightward tracking; 9.700–10.333 s: Rightward tracking; 10.333–10.700 s: Rightward tracking and beginning descent; 10.700–11.900 s: Rapid down/right phase. Continuity across the successive phases and their adjoining transition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 12.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 2.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Foreground rifle/pack occlusion sequence and subject reappearance for continuous tracking and route correspondence.",
+          "scope_role": ""
+        },
+        {
+          "start": 5.5,
+          "end": 8.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Repeated foreground occlusion and reappearance for tracking-shot and scene-layout continuity.",
+          "scope_role": ""
+        },
+        {
+          "start": 10.333,
+          "end": 11.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Close foreground rifle entry, soldier/pack occlusion and gap visibility during the rapid down/right camera movement.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.7,
+        3.5,
+        5.5,
+        8.9,
+        9.7,
+        10.333,
+        10.7,
+        11.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Camera continuity",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP48_EXT",
+    "title": "Continuous tracking, parallax and route",
+    "criterion": "Throughout 11.900–13.600 s, including both 11.900–12.800 s and 12.800–13.600 s, the following requirements apply jointly: One continuous wide-format shot follows P1. Foreground occlusions do not interrupt the shot; P1’s route and scene layout stay spatially continuous.",
+    "time_scope": "11.900–13.600 s: Connecting trench passage; 11.900–12.800 s: First connecting trench segment; then 12.800–13.600 s: Second connecting trench segment. Route and scene-layout continuity across the two segments.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.4,
+          "end": 14.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.8,
+          "end": 13.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Brief foreground occlusion and clearing boundary for route and scene-layout continuity.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.9,
+        12.8,
+        13.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Camera continuity",
+    "rubric_id": "RB20",
+    "source_checkpoint_id": "CP48",
+    "source_l3_checkpoint_ids": [
+      "CP48_EXT"
+    ]
+  },
+  {
+    "id": "CP48_REAR",
+    "title": "Continuous tracking, parallax and route",
+    "criterion": "Throughout 13.600–20.000 s: One continuous wide-format shot follows P1. It orbits side-to-back during 15.233–16.400 s, then follows from behind during 16.400–20.000 s, including 16.400–17.500 s and 17.500–20.000 s. Across all listed phases and their adjoining transitions: Foreground occlusions do not interrupt the shot; P1’s route and scene layout stay spatially continuous.",
+    "time_scope": "13.600–20.000 s: Continuous tracking, side-to-back orbit and rear following; 13.600–15.233 s: Continuous following of P1; then 15.233–16.400 s: Side-to-back orbit; then 16.400–20.000 s: Rear following; 16.400–17.500 s: Queue passage within rear following; then 17.500–20.000 s: Defense approach within rear following. Continuity across the successive phases and their adjoining transitions.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.1,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.6,
+          "end": 15.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Successive close foreground occlusions and reappearance at the same position during close-side tracking.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.6,
+        15.233,
+        16.4,
+        17.5,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Camera continuity",
+    "rubric_id": "RB20",
+    "source_checkpoint_id": "CP48",
+    "source_l3_checkpoint_ids": [
+      "CP48_REAR"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "Applicable final forward advance",
+    "criterion": "Across 15.233–16.400 s, 16.400–17.500 s and 17.500–20.000 s jointly: P1 continues moving forward beside the trench wall and toward the final defense; during 17.500–20.000 s, including the final frame (frame 480 at 19.958333 s in the 20.000 s clip), forward motion persists into the final frame.",
+    "time_scope": "15.233–16.400 s: Advance through the side-to-back orbit; then 16.400–17.500 s: Advance through the rear-follow queue passage; then 17.500–20.000 s: Advance through the final defense approach, including the final frame (frame 480 at 19.958333 s in the 20.000 s clip). Continued forward motion applies across all three phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.733,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.233,
+        16.4,
+        17.5,
+        19.958333,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Protagonist final state",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "Auxiliary-color and basic-light continuity",
+    "criterion": "Across 5.500–8.900 s and 16.400–20.000 s, including 16.400–17.500 s and 17.500–20.000 s, the following requirements apply jointly within each listed interval: Retained auxiliary-color regions on people, coarse carried loads/rifles, terrain, trench walls and the defense wall stay temporally consistent. Basic lighting gives readable surface shading and foreground/background contrast coherent under movement and occlusion.",
+    "time_scope": "5.500–8.900 s: Grassland crowd passage; 16.400–20.000 s: Rear-follow queue reveal and defense-wall approach; 16.400–17.500 s: Rear-follow queue reveal; then 17.500–20.000 s: Defense-wall approach. Auxiliary-color consistency and basic-light readability apply jointly within each selected phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.0,
+          "end": 9.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.9,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.5,
+        8.9,
+        16.4,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Final picture readability",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP55",
+    "title": "近兵粗负载组合及持续归属",
+    "criterion": "During 0.000–8.900 s, for the primary load-combination comparison: Retained coarse load blocks with differing combinations are discernible. Across the nearby-soldier passages, jointly covering 0.000–8.900 s, 10.333–13.600 s and 16.400–20.000 s, the retained loads and their combinations stay associated with their own soldiers, allowing normal occlusion/cropping without requiring repeated complete-kit presentation.",
+    "time_scope": "0.000–8.900 s: Primary load-combination comparison in prescribed near-soldier grassland crossings; 10.333–13.600 s: Continued load/combination/carrier correspondence in the trench passage; 16.400–20.000 s: Continued load/combination/carrier correspondence in the rear-follow trench passage. Continued correspondence applies jointly across the selected grassland and trench passages, with normal occlusion and cropping and without requiring repeated complete-kit presentation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.833,
+          "end": 14.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.9,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        8.9,
+        10.333,
+        13.6,
+        16.4,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Soldier equipment",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP55"
+    ]
+  },
+  {
+    "id": "CP59",
+    "title": "约10.4秒堤后新喷流",
+    "criterion": "Near 10.400 s within 10.333–10.700 s: A new gray-black jet rises immediately behind P1 and the white trench edge.",
+    "time_scope": "5.500–11.900 s: Later-blast context relative to the earlier left-rear events; 10.333–10.700 s: New trench-edge jet onset near 10.400 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.0,
+          "end": 12.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.333,
+          "end": 10.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查完整短壕沿新喷起始、P1与白色壕沿后方位置及黑色粗颗粒抛出。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.5,
+        11.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Blast sequence",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP59"
+    ]
+  },
+  {
+    "id": "CP60",
+    "title": "后段各爆点喷刺云化及抛粒后落",
+    "criterion": "For each later blast—the smaller left-rear jet, the left-rear flash/jet and the new trench-edge jet—its coarse spikes progress to cloud masses and spreading bases, and its thrown particles subsequently fall after its own onset.",
+    "time_scope": "5.500–11.900 s: Full progression of each of the three named later blasts, separately after its own onset: spikes to cloud/base development and particles thrown to subsequent fall.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.0,
+          "end": 12.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.5,
+          "end": 8.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps定位并核验5.500–8.900 s内小型左后爆点的快速尖喷建立和粗颗粒抛出，确认后续云化及下落的起始。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.9,
+          "end": 9.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约9秒短闪及同点新尖喷建立，确定该爆点后续云化与落粒的起始。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.333,
+          "end": 10.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查完整短壕沿起喷及粗颗粒抛出阶段，确定该爆点后续云化与落粒的起始。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.5,
+        11.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Blast sequence",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP60"
+    ]
+  }
+]

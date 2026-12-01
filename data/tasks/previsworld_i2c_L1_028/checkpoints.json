@@ -1,0 +1,205 @@
+{
+  "case": "case0048",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0048_CP001",
+      "title": "Complete silent single-shot time and frame contract",
+      "criterion": "The delivered video is a silent 1280x720 landscape sequence of 750 chronological frames at constant 30 fps, lasting 25 seconds. It presents one uninterrupted shot on the specified frame-to-time mapping, without cuts, speed changes, repeated still frames used as filler, or omitted story time. The required terminal layout is reached at frame 750 while flight continues naturally into the end, without a freeze or fade-out.",
+      "time_scope": "Complete video, frame 1 through frame 750",
+      "query_quotes": [
+        "Fixed specifications: width 1280, height 720, landscape, fps=30.0, duration_seconds=25.0, frame_start=1, frame_end=750, shot_structure=single, codec=H.264, pixel format yuv420p, audio=silent.",
+        "Actual evaluation uses t=(frame-1)/30; the exact time of frame 750 is 749/30 seconds, with 24.967 seconds being its three-decimal representation.",
+        "Produce according to these times, without relabeling the encoded frame rate, changing the overall speed, stretching, or repeating still frames to fill the duration.",
+        "Finish in a natural end state of continuous flight, without inserting a still frame, fade-out, subtitles, or logo."
+      ],
+      "rubric_id": "L1_C0048_RB001"
+    },
+    {
+      "id": "L1_C0048_CP002",
+      "title": "Executed backpack transition and grounded hold",
+      "criterion": "B01 retains its opening nearby relationship through the early phase, then actually leaves P02's rear along a continuous position trajectory during 6.5-10.5 seconds. After landing during 10.5-13 seconds, it holds its existing grounded platform position near the pair through the later phases; its final adjacency to P03 results from that retained position and projection, not a teleport or relocation to follow a person.",
+      "time_scope": "Early placement, 6.5-13-second transition, and grounded hold through the finish",
+      "query_quotes": [
+        "B01 stays immediately beside them throughout and must not be duplicated on the ground early.",
+        "At 6.5-10.5 seconds, during the two people's low-posture and rock-occlusion window, B01 continuously leaves the back, passes through accessible clear space, and settles on the ground by the adjacent rock edge at 10.5-13 seconds.",
+        "Actually execute B01's position and support transitions, retaining the same object after it reaches the ground, near the two people at 13-23 seconds and beside P03's feet at 23-25 seconds.",
+        "The final state must result from its existing platform position and projection, not teleporting to follow a person."
+      ],
+      "rubric_id": "L1_C0048_RB002"
+    },
+    {
+      "id": "L1_C0048_CP003",
+      "title": "Opening aerial landscape composition",
+      "criterion": "The opening is a high, broad aerial view with the combined foreground slope mass occupying most of the lower half, a valley and multiple volumetric mountain layers behind it, and a large unobstructed sky area above.",
+      "time_scope": "Opening view",
+      "query_quotes": [
+        "The foreground slope occupies most of the lower half; the valley and multiple mountain layers occupy the background, with a large expanse of sky above.",
+        "Leave a large expanse of sky empty above the subjects; do not create decorative cloud cards."
+      ],
+      "rubric_id": "L1_C0048_RB003"
+    },
+    {
+      "id": "L1_C0048_CP004",
+      "title": "Opening left-side descent",
+      "criterion": "The opening left side descends toward the valley through the main summit's elevation relationship with the inclined foreground-slope and lower-left outcrop mass. The descent is conveyed by large connected volumes, not alternating ground-cover and exposed-rock regions.",
+      "time_scope": "Opening left slope",
+      "query_quotes": [
+        "The surrounding descent is expressed through its height relationship with the foreground slope and background mountains.",
+        "T02: A combined mass for the descending foreground slope and the broad, thick lower-left outcrop, one globally tilted cuboid.",
+        "Use the sole input image `/workspace/reference/input.png` as the composition and layout constraint at second 0, with the first frame actually rendered from the reconstructed three-dimensional scene."
+      ],
+      "rubric_id": "L1_C0048_RB004"
+    },
+    {
+      "id": "L1_C0048_CP005",
+      "title": "Continuous lower-left outcrop",
+      "criterion": "The opening lower-left outcrop is a broad, thick, continuous rock mass connected to the surrounding slope, preserving the first-frame reference's major mass and extent rather than fragmenting it into repetitive small slab groups.",
+      "time_scope": "Opening lower-left foreground",
+      "query_quotes": [
+        "T02: A combined mass for the descending foreground slope and the broad, thick lower-left outcrop, one globally tilted cuboid.",
+        "A broad, thick outcrop mass is nearby on the left, and diagonally arranged rock masses extend from the center to the lower right; do not replace them with a flat disc or randomly scattered small spheres."
+      ],
+      "rubric_id": "L1_C0048_RB005"
+    },
+    {
+      "id": "L1_C0048_CP006",
+      "title": "Combined diagonal foreground slab mass",
+      "criterion": "The center-to-lower-right slab arrangement is represented by one diagonally placed cuboid, T04, preserving the reference's overall diagonal extent and substantial three-dimensional volume. Individual slabs, grooves, fragments, and staggered local layers are merged.",
+      "time_scope": "Opening center-to-lower-right foreground",
+      "query_quotes": [
+        "T04: The combined diagonal rock-slab group from the center to the lower right, one diagonally placed cuboid.",
+        "It provides the image's large diagonal mass and the occlusion changes at 6.5-18.5 seconds; merge all slabs, grooves, and small fragments, without preserving the individual slab count."
+      ],
+      "rubric_id": "L1_C0048_RB005"
+    },
+    {
+      "id": "L1_C0048_CP007",
+      "title": "Continuous mountain bands and opening peak anchor",
+      "criterion": "Three fixed, continuous, volumetric mountain bands establish staggered heights, distances, and orientations, with coherent valley openings and continuation behind them. The opening center-right sharper peak anchor is carried only by the farthest band's overall envelope. Do not require separate peak blocks, detailed ridgelines, surface regions, or invented buildings and landmarks.",
+      "time_scope": "Background mountain system, including the opening horizon and middle orbit",
+      "query_quotes": [
+        "F01-F03: Three continuous distant mountain bands, each a single overall mass, staggered in height, distance, and orientation to create real parallax, a valley opening, and the reveal of broad, long ridges.",
+        "Include the sharper distant peaks in the overall envelope of the farthest layer; do not create separate decorative peak blocks.",
+        "All mountain masses remain fixed in world space, with sufficient three-dimensional continuation behind them for the camera to orbit; do not use distant-view images, backdrop cards, a mountain turntable, or two-dimensional translation.",
+        "Use the sole input image `/workspace/reference/input.png` as the composition and layout constraint at second 0, with the first frame actually rendered from the reconstructed three-dimensional scene.",
+        "There are no buildings, caves, doors, windows, or holes requiring passage; do not invent hidden spaces."
+      ],
+      "rubric_id": "L1_C0048_RB006"
+    },
+    {
+      "id": "L1_C0048_CP008",
+      "title": "Near ridge's left-to-right traversal",
+      "criterion": "The near ridge enters from the left, becomes the substantial mountain behind the man, moves into the right half, and continues leaving to the right as the valley opens.",
+      "time_scope": "Middle orbit through ascent",
+      "query_quotes": [
+        "N01: The near ridge that enters from the left during the middle of the orbit, passes behind P01, and exits to the right, one broad primitive.",
+        "N01 moves from the left to behind P01, becoming the main midground occluding mass.",
+        "N01 moves into the right half, opening the valley and distant mountain bands on the left.",
+        "N01 continues leaving on the right, and the broad valley and distant mountain bands become the background;"
+      ],
+      "rubric_id": "L1_C0048_RB007"
+    },
+    {
+      "id": "L1_C0048_CP009",
+      "title": "Timed valley and mountain-band reveals",
+      "criterion": "During 6.5–10.5 seconds, the visible opening onto the valley and distant mountain envelopes widens. During 18.5–21 seconds, the climbing orbit and N01's departure to the right reveal a broad valley and long distant ridge bands as the background. These changes arise from projection and occlusion, without introducing road markings, land divisions, or newly detailed distant surfaces.",
+      "time_scope": "6.5–10.5 seconds and 18.5–21 seconds",
+      "query_quotes": [
+        "The gentler trail region and M01 on the right begin to become clear, and the opening onto the valley and distant mountains widens.",
+        "N01 continues leaving on the right, and the broad valley and distant mountain bands become the background; P01 remains fully visible at a stable small scale as the surrounding rock surfaces occupy more of the image.",
+        "F01-F03: Three continuous distant mountain bands, each a single overall mass, staggered in height, distance, and orientation to create real parallax, a valley opening, and the reveal of broad, long ridges."
+      ],
+      "rubric_id": "L1_C0048_RB008"
+    },
+    {
+      "id": "L1_C0048_CP010",
+      "title": "Central block's fixed station and framing",
+      "criterion": "P01 starts small, fully visible, horizontally centered, and extending across the image's horizontal midline. Its block remains supported on the same raised T03 region, without traveling toward the camera or turning to track it. Framing keeps P01 near center, uncropped, and at a stable small image height, without an obvious zoom or close push-in.",
+      "time_scope": "Opening and changing orbital views",
+      "query_quotes": [
+        "P01 is horizontally centered, with its full footprint extending across the image's horizontal midline;",
+        "The precondition is that P01 is already standing on the central support surface; the bottom of the fixed body contacts T03, without changing support regions throughout the video.",
+        "P01 does not turn to follow the camera, run, wave, or jump.",
+        "P01 remains fully visible at a stable small scale as the surrounding rock surfaces occupy more of the image.",
+        "fixed focal length, no roll, no handheld movement, and no obvious zoom."
+      ],
+      "rubric_id": "L1_C0048_RB009"
+    },
+    {
+      "id": "L1_C0048_CP011",
+      "title": "Nearby pair and backpack's ascent-stage arrangement",
+      "criterion": "During 18.5-21 seconds, B01 is exposed between the nearby pair and near the rock edge as they emerge toward screen right. During 21-23 seconds, both nearby blocks are more fully visible on the lower rock slope to P01's right, with B01 on their platform near their bases.",
+      "time_scope": "18.5-21 seconds and 21-23 seconds",
+      "query_quotes": [
+        "B01 is visible between them and near the rock edge.",
+        "P02 and P03 project onto the lower rock slope to his right, with their bodies more fully visible.",
+        "B01 is on the platform by their feet."
+      ],
+      "rubric_id": "L1_C0048_RB010"
+    },
+    {
+      "id": "L1_C0048_CP012",
+      "title": "Opening distant-peak direction and relative speed",
+      "criterion": "During the opening orbit, distant peaks slide slowly to the right and move more slowly across the image than nearby terrain and people.",
+      "time_scope": "0–2.5 seconds",
+      "query_quotes": [
+        "Nearby terrain and the projections of P02 and P03 move toward the lower center of the image, while distant peaks slide right more slowly; these different parallaxes must arise from real depth."
+      ],
+      "rubric_id": "L1_C0048_RB011"
+    },
+    {
+      "id": "L1_C0048_CP013",
+      "title": "Walkable region and marker's staged visibility",
+      "criterion": "The gentler walkable region, expressed as clear space on existing support surfaces, and the slender M01 cylinder begin becoming clear on the right during 6.5–10.5 seconds. Both are clearly visible on the right during the 10.5–13-second lower side view. No separate path strip or marker footing is modeled.",
+      "time_scope": "6.5–13 seconds",
+      "query_quotes": [
+        "The gentler trail region and M01 on the right begin to become clear, and the opening onto the valley and distant mountains widens.",
+        "The trail region and M01 on the right are clearly visible.",
+        "No person or camera crosses a closed boundary on the bare-earth trail; do not separately create a path strip, steps, or subdivision outlines.",
+        "Express its walkable region through continuous clear space on the existing support surfaces.",
+        "M01: The sole marker pole beside the trail, one fixed slender cylinder."
+      ],
+      "rubric_id": "L1_C0048_RB012"
+    },
+    {
+      "id": "L1_C0048_CP014",
+      "title": "Marker's foreground crossing and left-side departure",
+      "criterion": "During 13–15.5 seconds, M01 passes in projection from the front right to slightly left of the foreground center. During 15.5–18.5 seconds, it continues toward the left edge, and its subsequent departure is through the left side. The pole remains visibly anchored relative to its supporting terrain while the camera passes it; no exact later exit second is imposed.",
+      "time_scope": "13–18.5-second foreground passage and subsequent left-side departure within the shot",
+      "query_quotes": [
+        "M01 and the trail region slide from the front right to slightly left of the foreground center; the pole remains fixed to the ground.",
+        "The trail region passes through the lower part of the image, M01 moves toward the left edge, and the foreground's overall slopes and rock masses create real interleaved occlusion.",
+        "Preserve it to accomplish the photographic anchor events of appearing on the right, passing through the foreground, and leaving on the left;"
+      ],
+      "rubric_id": "L1_C0048_RB012"
+    },
+    {
+      "id": "L1_C0048_CP015",
+      "title": "Opening person-block groups and depth separation",
+      "dimension": "Count and spatial layout",
+      "criterion": "P02 and P03 start on the lower platform at P01's lower right. Two separate blocks, P04 and P05, with different fixed heights occupy the rear-left ridge edge. Four separate, loosely distributed blocks, P06-P09, occupy the rear-right distant crest, clearly farther away and smaller in projection than P01. Separation is established by terrain elevation and depth, not grass or apparel.",
+      "time_scope": "Opening view",
+      "query_quotes": [
+        "The first frame of the high wide shot corresponds to the input image: P01 is fully visible on the central raised rock ridge, P02 and P03 are on the low platform at the lower right, P04 and P05 are on the rear-left summit edge, and P06-P09 are on the rear-right distant ridge crest.",
+        "P04, P05: The two standing hikers at the rear left in the opening, one tall and one slightly shorter.",
+        "The input image constrains the subjects, entity counts, geometric proportions, relative positions, poses, and starting composition at second 0; subsequent actions, photography, and timing are specified by Q0."
+      ],
+      "rubric_id": "L1_C0048_RB003"
+    },
+    {
+      "id": "L1_C0048_CP016",
+      "title": "Backpack primitive's exposure, clearance, and landing support",
+      "dimension": "Object clearance and support",
+      "criterion": "During 6.5–10.5 seconds, B01 becomes more exposed near P02's rear side and adjacent rock masses as one coherent primitive. It respects solid-person and terrain boundaries; projected overlap is acceptable when consistent with actual depth. During 10.5–13 seconds, it remains near the adjacent rock edge and reaches bottom contact with its support surface without penetrating people or solid terrain. Detailed straps, flexible surfaces, and backpack-to-body contact are not evaluated.",
+      "time_scope": "6.5–13 seconds, preserving the exposure and lower-side-view stages",
+      "query_quotes": [
+        "B01 becomes more visible by the rock edge at P02's back and leaves its against-the-back position along a continuous trajectory; no teleporting and no second backpack.",
+        "B01 actually settles onto a support surface near the adjacent rocks and ground, without passing through a body or rock surface.",
+        "The candidate implementation trajectory is: back position -> slight lateral movement toward the platform's clear side -> descent above the platform -> bottom contacting the support surface, without passing through people or rocks.",
+        "B01's object count, continuous position, ground support, and final state are observable; strap release, backpack-to-body contact, hand operations, and flexible deformation are not observable."
+      ],
+      "rubric_id": "L1_C0048_RB002"
+    }
+  ]
+}

@@ -1,0 +1,1298 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L3/previsworld_t2c_L3_082",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP01",
+        "CP23",
+        "CP25",
+        "CP27"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.25,
+            "end": 2.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.85,
+            "end": 16.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.15,
+            "end": 20.041667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.85,
+            "end": 14.55,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.35,
+            "end": 13.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验近件先升、远件稍后升起的短暂先后关系，以及近件向镜头侧倾倒并接触夹具顶面的过程与接触前后邻帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.85,
+            "end": 16.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.35,
+            "end": 15.055,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps覆盖首轮短暂右停、快速返左和销回落至空孔出现；包括query的14.6秒回程及14.93秒到左端的±0.125秒邻域。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.65,
+            "end": 19.425,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps覆盖18.650–19.300秒第二轮短暂右停、快速返左、销回落与空孔出现，并保留回程阶段末端邻帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.1,
+            "end": 16.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.8,
+            "end": 20.041667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.75,
+          1.8,
+          13.35,
+          13.6,
+          14.05,
+          14.35,
+          15.05,
+          16.3,
+          16.73,
+          18.65,
+          19.3,
+          20.042
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP02",
+        "CP06",
+        "CP37",
+        "CP38_STATION_CONTINUITY",
+        "CP40"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 12.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "gpt6/gemini未决前三镜头内部额外剪切，源帧遗漏跨全镜头分布；逐镜头补全源帧，不加入出料段。",
+            "scope_role": "evidence_completion"
+          },
+          {
+            "start": 0.0,
+            "end": 15.55,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.875,
+            "end": 1.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次螺母落入槽口",
+            "scope_role": ""
+          },
+          {
+            "start": 1.6,
+            "end": 1.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次闭指释放并离开",
+            "scope_role": ""
+          },
+          {
+            "start": 5.075,
+            "end": 5.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第二次螺母入槽",
+            "scope_role": ""
+          },
+          {
+            "start": 5.8,
+            "end": 6.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第二次释放与快速上升",
+            "scope_role": ""
+          },
+          {
+            "start": 15.8,
+            "end": 20.041667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.75,
+          1.0,
+          1.6,
+          1.8,
+          4.95,
+          5.2,
+          5.8,
+          6.0,
+          6.2,
+          6.25,
+          7.458,
+          7.459,
+          7.467,
+          8.0,
+          10.125,
+          10.133,
+          11.2,
+          12.75,
+          15.05,
+          16.3,
+          20.042
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP03",
+        "CP24",
+        "CP31",
+        "CP38",
+        "CP39"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.625,
+            "end": 15.55,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.15,
+            "end": 19.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.05,
+            "end": 14.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首轮翻倒时短暂露出垫圈下六角螺母与成品各部轮廓。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.2,
+            "end": 18.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第二轮先后翻倒与落槽的短暂成品轮廓展示。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.55,
+            "end": 15.55,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.05,
+            "end": 14.833333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验扫板接触远件、近件滚滑越过夹具与转盘边缘、失去支撑后连续翻落入槽，以及沿槽离开画面的短暂可见过程和离框前后邻帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.85,
+            "end": 15.55,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.7,
+            "end": 19.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.35,
+            "end": 13.6,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第一周期顶出翻倒",
+            "scope_role": ""
+          },
+          {
+            "start": 14.05,
+            "end": 14.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第一周期扫落",
+            "scope_role": ""
+          },
+          {
+            "start": 14.583,
+            "end": 14.709,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验14.583–14.709秒第一轮槽内翻落的杆、宽垫圈和六角件连接关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.2,
+            "end": 18.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第二周期扫落",
+            "scope_role": ""
+          },
+          {
+            "start": 14.35,
+            "end": 15.05,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps覆盖第一轮工件沿滑槽翻落至离开可见区域，核验运动及遮挡变化中的组件连接关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.833,
+            "end": 8.083,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.5,
+            "end": 10.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.125,
+            "end": 13.375,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.333,
+            "end": 7.583,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "垫圈镜头硬切",
+            "scope_role": ""
+          },
+          {
+            "start": 10.0,
+            "end": 10.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "螺栓镜头硬切",
+            "scope_role": ""
+          },
+          {
+            "start": 12.625,
+            "end": 12.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "出料镜头硬切",
+            "scope_role": ""
+          },
+          {
+            "start": 11.25,
+            "end": 15.55,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.8,
+            "end": 19.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.333,
+            "end": 7.583,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "切换后主体对应",
+            "scope_role": ""
+          },
+          {
+            "start": 10.0,
+            "end": 10.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "切换后主体对应",
+            "scope_role": ""
+          },
+          {
+            "start": 12.625,
+            "end": 12.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "切换后主体对应",
+            "scope_role": ""
+          },
+          {
+            "start": 13.35,
+            "end": 13.6,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第一周期工件状态转换",
+            "scope_role": ""
+          },
+          {
+            "start": 14.05,
+            "end": 14.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第一轮扫触、失去支撑和跨缘落槽短事件须24fps",
+            "scope_role": ""
+          },
+          {
+            "start": 17.605,
+            "end": 17.855,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第二轮同步顶起及17.73秒垫圈离孔关键状态边界须24fps",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          7.333,
+          7.458,
+          7.458333,
+          7.459,
+          7.467,
+          7.583,
+          8.0,
+          10.0,
+          10.125,
+          10.133,
+          10.25,
+          11.2,
+          11.75,
+          12.625,
+          12.75,
+          12.767,
+          12.875,
+          13.35,
+          13.6,
+          14.05,
+          14.35,
+          15.05,
+          16.3,
+          17.65,
+          18.2,
+          18.65
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP05",
+        "CP07",
+        "CP41",
+        "CP42",
+        "CP46"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 7.958,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "开场短时补料完成与滑板将两颗螺母返回拾取位的运动边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.6,
+            "end": 4.95,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "快速移板携走第一颗螺母、另一位置接收第二颗及两位置返回拾取位的先后与运动转折。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.25,
+            "end": 4.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.75,
+            "end": 7.958,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.4,
+            "end": 3.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次低停扩缝及内孔内撑建立",
+            "scope_role": ""
+          },
+          {
+            "start": 3.075,
+            "end": 3.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次扩张夹持后的提起",
+            "scope_role": ""
+          },
+          {
+            "start": 6.6,
+            "end": 7.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末次低停扩缝及内孔内撑建立",
+            "scope_role": ""
+          },
+          {
+            "start": 7.175,
+            "end": 7.425,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "最后一对螺母提离",
+            "scope_role": ""
+          },
+          {
+            "start": 2.075,
+            "end": 2.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次夹爪快速直线移送的轨迹与升高后移送顺序",
+            "scope_role": ""
+          },
+          {
+            "start": 2.275,
+            "end": 2.525,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次指尖入孔前后状态及内孔接触建立",
+            "scope_role": ""
+          },
+          {
+            "start": 6.475,
+            "end": 6.725,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末次指尖下降入孔前后状态及内孔接触建立",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 5.45,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.075,
+            "end": 3.6,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "提件解除孔底红点遮挡及随后的补件遮挡",
+            "scope_role": ""
+          },
+          {
+            "start": 3.675,
+            "end": 3.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "滑板快速侧移对应红点边界变化",
+            "scope_role": ""
+          },
+          {
+            "start": 4.675,
+            "end": 4.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "双暂存位置回位与零件遮挡建立",
+            "scope_role": ""
+          },
+          {
+            "start": 7.3,
+            "end": 7.458,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末次提离及切前红点显露",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "开场补料及滑板回位期间红点遮挡边界变化",
+            "scope_role": ""
+          },
+          {
+            "start": 3.8,
+            "end": 4.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "滑板侧移后第二件补入至供料位回位期间的红点遮挡建立",
+            "scope_role": ""
+          },
+          {
+            "start": 7.175,
+            "end": 7.458,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末次提起前至切镜前红点解除遮挡及补件边界变化",
+            "scope_role": ""
+          },
+          {
+            "start": 1.475,
+            "end": 1.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次闭指释放与空指脱离",
+            "scope_role": ""
+          },
+          {
+            "start": 5.675,
+            "end": 6.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第二次闭指释放与空指脱离",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.75,
+          1.0,
+          1.6,
+          1.75,
+          1.8,
+          2.2,
+          3.2,
+          3.6,
+          3.65,
+          3.8,
+          4.0,
+          4.7,
+          4.8,
+          4.95,
+          5.2,
+          5.8,
+          6.0,
+          6.2,
+          6.25,
+          6.6,
+          7.3,
+          7.4,
+          7.458
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP08"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 3.15,
+            "end": 5.45,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.675,
+            "end": 3.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "供料滑板短促横移",
+            "scope_role": ""
+          },
+          {
+            "start": 3.916667,
+            "end": 4.708333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "qwen未决实际第二收料顺序、opus未决转盘与滑板重叠运动，补3.916667–4.708333 s后续转移与回程源帧，包括两处相邻过渡。",
+            "scope_role": "evidence_completion"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          3.65,
+          3.916667,
+          4.5,
+          4.708333,
+          4.95
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP09"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 6.8,
+            "end": 7.958,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.3,
+            "end": 7.458,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "最后提离后短暂补料",
+            "scope_role": ""
+          },
+          {
+            "start": 7.3,
+            "end": 7.458,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补料螺母短暂晃动",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          7.3,
+          7.458
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP12",
+        "CP13",
+        "CP14",
+        "CP47"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 4.0,
+            "end": 4.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "kimi未决同向旋转缺以前索引前态，补4.000–4.700 s实际前次转盘源帧；当前垫圈阶段范围不扩大。",
+            "scope_role": "evidence_completion"
+          },
+          {
+            "start": 6.958,
+            "end": 10.625,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.875,
+            "end": 8.417,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "入孔接触建立及中央缝隙扩张，保留入孔前态、内缘撑紧过程和撑紧后态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.775,
+            "end": 10.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "垫圈从暂存窝提离、双夹爪同步水平携环上升及回撤，保留提离前的支承状态与提离后的携环状态。；下一垫圈倾起并落平；保留第二次分料、独立接片与短暂倾起后落平的连续过程，并逐帧保留切前双高持/切入边界；源24fps，不以首次补料代替再次补料。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.0,
+          4.7,
+          7.458,
+          8.9,
+          9.4,
+          10.125
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP15",
+        "CP18",
+        "CP19",
+        "CP43",
+        "CP44"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.625,
+            "end": 13.25,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.7,
+            "end": 12.25,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.2,
+            "end": 11.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "套筒同步脱离总成，至约11.5秒完全暴露；以24fps保留短促脱离过程及暴露边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.125,
+          11.2,
+          11.75,
+          12.75
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP16",
+        "CP17"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.625,
+            "end": 11.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.125,
+            "end": 10.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "切入时双套筒低位遮住螺栓头，随后各自绕竖轴短暂旋转；逐源帧观察长窄槽依次转过视野，以外方缸体和连接架作不自转对照。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.775,
+            "end": 11.025,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "观察约10.9秒双套筒由短暂旋转转为槽向稳定的前后状态，并对照不随转的外方缸体和连接架。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.125,
+          10.9,
+          11.2
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP20"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 11.25,
+            "end": 13.25,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.275,
+            "end": 12.525,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "约12.4秒套筒连开架下降到两螺栓头，检查接触建立及与下方支承条、止挡的间隙。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.7,
+            "end": 13.25,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.2,
+            "end": 12.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "两取料位向下螺杆显露",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          11.75,
+          12.2,
+          12.75
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG010"
+    },
+    {
+      "group_id": "TG011",
+      "checkpoint_ids": [
+        "CP22",
+        "CP26",
+        "CP37_DISCHARGE",
+        "CP38_DISCHARGE_CONTINUITY"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 12.25,
+            "end": 20.041667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.75,
+            "end": 20.042,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "八模型未决出料各阶段间一两帧剪切，缺帧散布整个出料镜头；补12.750–20.042 s实际源帧完整判断内部剪切，不加入前三镜头。",
+            "scope_role": "evidence_completion"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          12.75,
+          12.767,
+          13.35,
+          18.2,
+          18.65,
+          20.042
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG011"
+    },
+    {
+      "group_id": "TG012",
+      "checkpoint_ids": [
+        "CP28"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 15.8,
+            "end": 18.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          16.3,
+          16.73,
+          17.0,
+          17.65
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG012"
+    },
+    {
+      "group_id": "TG013",
+      "checkpoint_ids": [
+        "CP29",
+        "CP32"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 17.15,
+            "end": 18.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.65,
+            "end": 17.855,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "两工件同时顶升离孔",
+            "scope_role": ""
+          },
+          {
+            "start": 17.65,
+            "end": 18.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "入口前态、首次肤色/衣色显露及随后的头颈肩顺序须连续24fps",
+            "scope_role": ""
+          },
+          {
+            "start": 17.65,
+            "end": 18.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次入场前后及新增头/衣/袖臂区域的连续曝光边界须24fps",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          17.65,
+          18.2
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG013"
+    },
+    {
+      "group_id": "TG014",
+      "checkpoint_ids": [
+        "CP30",
+        "CP34",
+        "CP36"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 17.7,
+            "end": 19.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.2,
+            "end": 18.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第二次扫落与短时跌落",
+            "scope_role": ""
+          },
+          {
+            "start": 17.3,
+            "end": 20.041667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.3,
+            "end": 20.041667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末段左侧缝隙中约19.33 s短暂显露的头部及随后可见衣物、红色胸区，逐源帧捕获可见几何并区分框架遮挡与边缘裁切。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.458333,
+            "end": 18.791667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "下探起始、腕掌下降、梁旁手形与再遮挡的必要相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.3,
+            "end": 19.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "左缝裸手短暂显露及相邻遮挡。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.25,
+            "end": 19.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "左缝部分头与自然挂手的短暂出现、相邻遮挡与离开状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          17.8,
+          18.2,
+          18.65,
+          20.042
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_082_TG014"
+    }
+  ]
+}

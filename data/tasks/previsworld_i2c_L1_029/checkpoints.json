@@ -1,0 +1,413 @@
+{
+  "case": "case0049",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0049_CP001",
+      "title": "Tiny distant bird's rightward frame-edge exit",
+      "criterion": "From an extremely small upper-sky placement at 0 seconds, B1 moves toward screen right during 0–1.7 seconds and leaves through a frame edge by the end of that interval. The exit reads as travel out of the composition, not shrinking, fading, or popping away.",
+      "time_scope": "Opening placement and exit during 0–1.7 seconds; the reference constrains only 0 seconds",
+      "query_quotes": [
+        "B1 is an extremely small distant bird primitive, positioned at a small scale in the upper sky in the first frame, moving across toward the right side of the image and leaving the frame during 0-1.7 seconds.",
+        "do not make it disappear by scaling.",
+        "leaves through the frame edge, remaining one entity without generating additional birds."
+      ],
+      "rubric_id": "L1_C0049_RB001"
+    },
+    {
+      "id": "L1_C0049_CP002",
+      "title": "Stable lighting and readable block volumes",
+      "criterion": "Use stable basic lighting that makes person blocks, support surfaces, boundary volumes, and vegetation occluders readable. Avoid unreadable dark masses or lighting effects that obscure the scene's volumes and spatial layers.",
+      "time_scope": "Visible scene and lighting",
+      "query_quotes": [
+        "Basic lighting serves only spatial readability and must not alter camera work or action for photorealistic effects.",
+        "This level does not pursue cinematic lighting; rendering serves only spatial legibility."
+      ],
+      "rubric_id": "L1_C0049_RB002"
+    },
+    {
+      "id": "L1_C0049_CP003",
+      "title": "Broad soft illumination character",
+      "criterion": "The block scene has broad, soft illumination, with gentle light-to-shadow transitions and softened cast-shadow edges where visible away from contact regions. Assess the rendered lighting character, not internal light types or settings.",
+      "time_scope": "Throughout the visible scene",
+      "query_quotes": [
+        "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layers."
+      ],
+      "rubric_id": "L1_C0049_RB002"
+    },
+    {
+      "id": "L1_C0049_CP004",
+      "title": "Right-side passage past guard and cleaner",
+      "criterion": "The camera passes to the right of P5 and P6 through the real connected road, platform, and ascent passage. It maintains actual clearance from people, the high right boundary, hedges, and merged vegetation. Near-camera encounters preserve an open route outside solid volumes rather than passing through an occluder or taking a shortcut through a boundary.",
+      "time_scope": "Road approach, stair-foot passage, and ascent wherever relevant volumes are near the camera",
+      "query_quotes": [
+        "The camera passes to the right of P5 and P6 and must not pass through people, hedges, merged vegetation, or boundary blocks.",
+        "There is always an actual open passage between the left and right boundaries, with no invented doorway or shortcut through a wall."
+      ],
+      "rubric_id": "L1_C0049_RB003"
+    },
+    {
+      "id": "L1_C0049_CP005",
+      "title": "Slight walking-induced camera bob and lateral sway",
+      "criterion": "Throughout the tracking shot, the rendered view carries slight periodic vertical bobbing and small lateral sway superimposed on the required road and ascent trajectory, with an approximately 0.8-second principal walking rhythm. These camera oscillations remain mild and smoothly connected, rather than being removed into a completely locked view or exaggerated into shaking, whip pans, or large rolls. Assess the visible movement character, not internal curve construction or world-space amplitude values.",
+      "time_scope": "Throughout the continuous approach and ascent",
+      "query_quotes": [
+        "Retain slight walking-induced vertical bobbing and small lateral sway throughout; do not add sudden whip pans, cuts, large rolls, or a fixed camera position.",
+        "Implementation choice: use continuous periodic curves for bobbing, with a main period of 0.8 seconds, vertical amplitude no greater than 0.015 meters, lateral amplitude no greater than 0.01 meters, and smooth stage connections."
+      ],
+      "rubric_id": "L1_C0049_RB004"
+    },
+    {
+      "id": "L1_C0049_CP006",
+      "title": "Broad blunt asymmetric person-proxy silhouettes",
+      "criterion": "Every person proxy has one broad, blunt, closed volume with unequal width and depth and different front and rear bevels. Its contour remains a coarse block rather than a head-topped column or joined anatomical silhouette. Orientation, where observable under the prescribed photography, is conveyed only by the permitted block shape, without added orientation markers or changes to the camera view.",
+      "time_scope": "All visible person-proxy views, including close tracking",
+      "query_quotes": [
+        "Each complete person requiring a visible placeholder uses only one closed, broad, blunt volume with unequal width and depth and different front and rear bevels",
+        "Do not merge a detailed human body and pass it off as a single body.",
+        "Check proxy orientation only under the original photography; do not add arrows or noses or change camera positions to make orientation distinguishable."
+      ],
+      "rubric_id": "L1_C0049_RB005"
+    },
+    {
+      "id": "L1_C0049_CP007",
+      "title": "Scene-only image without overlays or covering graphics",
+      "criterion": "The rendered picture contains only the permitted clay scene. It remains free of subtitles, promotional or account text, watermarks, corner icons, IDs, arrows, trajectories, coordinates, grids, and debug UI. The scenic image is unobstructed by source outer borders or strips and blocks added to cover source graphics.",
+      "time_scope": "Entire rendered picture throughout the shot",
+      "query_quotes": [
+        "No text, IDs, arrows, trajectories, coordinates, grid lines, or debug UI may appear in the image.",
+        "Promotional text, account text, corner icons, watermarks, and outer borders in the input image must not enter the scene or final video, and no strips or blocks may be created to cover them.",
+        "do not add subtitles, text, markers, or other post-added graphics."
+      ],
+      "rubric_id": "L1_C0049_RB006"
+    },
+    {
+      "id": "L1_C0049_CP008",
+      "title": "Consistent landscape 16:9 picture",
+      "criterion": "The displayed picture maintains landscape 16:9 framing throughout the video. Assess the visible frame shape only, not encoded pixel dimensions, output-scale settings, or export metadata.",
+      "time_scope": "Entire displayed video",
+      "query_quotes": [
+        "The final video is **1280x720, landscape, 100% output scale, constant 30 fps, 12.8 seconds, totaling 384 frames**"
+      ],
+      "rubric_id": "L1_C0049_RB006"
+    },
+    {
+      "id": "L1_C0049_CP009",
+      "title": "Minimum-block three-dimensional reconstruction",
+      "criterion": "Reconstruct the scene with actual three-dimensional functional blocks rather than detailed L3 geometry or a flat image substitute. Each person uses one upright rigid volume, and each retained non-human functional entity uses the specified primitive or merged volume.",
+      "time_scope": "Visible scene",
+      "query_quotes": [
+        "L0 is a spatial/photographic reference with three-dimensional volume and real parallax.",
+        "One main body for each independent person. Other functional entities default to one primitive (cuboid, rounded cuboid, or cylinder; different front and rear bevels may indicate direction), at the same level of abstraction as the person proxies.",
+        "Use the minimum functional blocks throughout the video; do not create human anatomy, natural gait, clothing, branches and leaves, stone masonry, thin fence bars, or background furnishings."
+      ],
+      "rubric_id": "L1_C0049_RB007"
+    },
+    {
+      "id": "L1_C0049_CP010",
+      "title": "Visible whitelist and zero-geometry omissions",
+      "criterion": "Visible geometry stays within the seven person proxies and G1, S1, T1, L1, R1, H1, V1, V2, M1, M2, B1, and W1, using the prescribed primitive allocations. The environment presents bare functional support, boundary, and occlusion volumes. Nonoperated signs, the entrance bin, top furnishings, backpacks, soft carried items, clothing, hair, straps, wall vines, fallen leaves, paving seams, and fog remain unmodeled, including rigid or flexible substitutes for those removed objects.",
+      "time_scope": "Throughout the video",
+      "query_quotes": [
+        "First establish the following functional entities; do not create visible meshes not listed here.",
+        "All backpacks, shoulder straps, hair, clothing, soft bags, supported fabric, and the guard's cloth bag have zero geometry.",
+        "Fallen leaves, paving seams, text, wall markings, stone surfaces, vines, fine branches and leaves, and fog layers all have zero geometry.",
+        "do not create flexible substitute blocks"
+      ],
+      "rubric_id": "L1_C0049_RB007"
+    },
+    {
+      "id": "L1_C0049_CP011",
+      "title": "Continuous road fork and ground support",
+      "criterion": "Preserve the road fork as real connected traversable space: the left branch turns along the hedge toward the worker's area, while the ahead-right branch connects to the ascending entrance. Represent the foreground road, left branch, and stair-foot platform with continuous ground support rather than paving subdivisions or scattered leaf geometry.",
+      "time_scope": "Initial road layout and subsequent views while the road branches are visible",
+      "query_quotes": [
+        "G1: One ground support block covering the foreground road, left branch road, and paved platform at the foot of the stairs. Express the fork through surrounding boundaries and actual traversable space, not through markings, paving tiles, or surface subdivisions. The left branch continues to the worker's work area and supports the guard's exit from the frame; ahead to the right, it connects to the ascending passage.",
+        "The camera approaches the right side of the stair entrance and tilts the framing slightly downward, increasing the proportion of nearby road, platform, and ascending passage while retaining the mountain forest above; the relationship between the left hedge and the left branch road's turn remains visible."
+      ],
+      "rubric_id": "L1_C0049_RB008"
+    },
+    {
+      "id": "L1_C0049_CP012",
+      "title": "Readable uphill left boundary volume",
+      "criterion": "Retain the left stair boundary as one merged wall-and-handrail block with an uphill profile following the ascent. Preserve its initial relationship to adjacent merged vegetation and its diagonal upper edge from the lower-left foreground toward the visitors; vegetation must not replace the required boundary volume.",
+      "time_scope": "Initial composition and subsequent visible views of the left stair boundary",
+      "query_quotes": [
+        "L1: One merged boundary block on the left, expressing the overall boundary occupied by the left retaining wall and upward-sloping handrail. Preserve the diagonal upper edge extending from the lower-left foreground toward the visitors; do not create separate posts, horizontal rails, thin vertical bars, or stones.",
+        "The input image constrains the subjects, entity counts, geometric proportions, relative positions, poses, and starting composition at second 0; subsequent actions, photography, and timing are specified by Q0."
+      ],
+      "rubric_id": "L1_C0049_RB019"
+    },
+    {
+      "id": "L1_C0049_CP013",
+      "title": "High merged right wall-and-fence boundary",
+      "criterion": "Initially place the high right boundary in the middle-to-lower right, extending uphill beside the passage. Preserve the overall wall-and-fence envelope as one high boundary block, including its rising upper silhouette, without separate masonry or fence components.",
+      "time_scope": "Initial right-boundary placement and subsequent visible boundary views",
+      "query_quotes": [
+        "R1: One merged high boundary block on the right, expressing the lateral volume of the tall right wall and fence on top. In the first frame it is in the middle-to-lower right, and later it forms a high side boundary immediately beside the camera. Do not separate the wall and fence into components, and do not create gaps between bars, masonry, mortar, sign surfaces, or climbing plants."
+      ],
+      "rubric_id": "L1_C0049_RB009"
+    },
+    {
+      "id": "L1_C0049_CP014",
+      "title": "Roadside foreground hedge volume",
+      "criterion": "Retain the left foreground hedge as one coarse volume, preserving its overall roadside placement, proportions, and occluding mass. Do not require a curb, leaf clusters, or an independently separated ginkgo-area low patch.",
+      "time_scope": "Roadside hedge when visible",
+      "query_quotes": [
+        "H1: One hedge volume in the left foreground, establishing the relative positions of the guard and left branch road and the initial occlusion; do not create leaf clusters, curbs, or branches.",
+        "V1: One merged vegetation volume in the left middle ground, providing the separation and main occlusion between the left branch road and the ascending passage; do not model the ginkgo, nearby tree groups, and adjacent vegetation individually."
+      ],
+      "rubric_id": "L1_C0049_RB010"
+    },
+    {
+      "id": "L1_C0049_CP015",
+      "title": "Merged roadside woods and left-road openings",
+      "criterion": "Represent the woods behind the hedge and around the left branch with one merged vegetation volume. Preserve the initial woodland projection and its depth relationship around the cleaner, while leaving real space for the branch road, worker's area, and climbing entrance rather than reconstructing individual trunks and crowns.",
+      "time_scope": "Initial composition and subsequent visible nearby woods around the hedge and left branch",
+      "query_quotes": [
+        "V1: One merged vegetation volume in the left middle ground, providing the separation and main occlusion between the left branch road and the ascending passage; do not model the ginkgo, nearby tree groups, and adjacent vegetation individually. Leave actual gaps for the left branch road, the worker's work area, and the climbing entrance; do not merge the volume in a way that blocks the road.",
+        "Align the first frame with the valid scenic region of the input image: P5 is in the lower-left foreground, P6 is in the distance on the left branch road, the group of four is in the middle ground toward the right, P3 is mostly occluded by P2 and P4, and P7 is at the clearly more distant top."
+      ],
+      "rubric_id": "L1_C0049_RB018"
+    },
+    {
+      "id": "L1_C0049_CP016",
+      "title": "Upper-right vegetation as a main compositional mass",
+      "criterion": "At 0 seconds, V2 forms the main coarse vegetation mass on the upper-right side of the scenic image. Preserve its broad reference-relative coverage and placement above and beside the right boundary, distinct from the distant mountain volumes. Judge the overall mass only, without individual trees, leaves, or fine foliage contours.",
+      "time_scope": "Opening frame at 0 seconds",
+      "query_quotes": [
+        "V2: One merged vegetation occluder at the upper right, providing the actual boundary that gradually occludes P7 during 0-1.7 seconds, and forming the main vegetation volume on the right side of the image."
+      ],
+      "rubric_id": "L1_C0049_RB021"
+    },
+    {
+      "id": "L1_C0049_CP017",
+      "title": "Lower-center valley profile",
+      "criterion": "Preserve a background valley contour that is lower in the center and rises on both sides.",
+      "time_scope": "Background valley when visible",
+      "query_quotes": [
+        "M1, M2: Two distant primitives, expressing the left and right mountain slopes and their forest cover as merged volumes; leave a lower valley opening between them."
+      ],
+      "rubric_id": "L1_C0049_RB011"
+    },
+    {
+      "id": "L1_C0049_CP018",
+      "title": "Retained final mountain background",
+      "criterion": "During the final interval, retain the merged mountain-slope and forest-cover volumes and visible sky behind the four visitors. Individual ridge rocks, a separately modeled ginkgo crown, and fog layers are not assessed.",
+      "time_scope": "Final interval 10.5–12.8 seconds",
+      "query_quotes": [
+        "In the final segment, the four people's frame occupancy is clearly greater than in the first frame, while the image retains the full proxy bodies, the support surface below the proxy bases, the ascending passage ahead, and the background mountain forest; shoes themselves are unobservable.",
+        "L1 extends diagonally upward from the broad lower-left foreground, R1 forms the high right boundary, and the valley, mountain slopes, and sky remain visible."
+      ],
+      "rubric_id": "L1_C0049_RB011"
+    },
+    {
+      "id": "L1_C0049_CP019",
+      "title": "Volumetric mountain-slope proxies",
+      "criterion": "Represent the left and right mountain slopes and their forest cover with two actual three-dimensional merged primitives. Preserve their main height, slope, depth, and occlusion relationships rather than using flat mountain images or camera-facing cards; individual forest crowns and community subdivisions are not required.",
+      "time_scope": "Forested mountain slopes when visible",
+      "query_quotes": [
+        "M1, M2: Two distant primitives, expressing the left and right mountain slopes and their forest cover as merged volumes; leave a lower valley opening between them. Preserve only height relationships, depth, and main occlusions; do not sculpt ridge rock formations or tree crowns.",
+        "L0 is a spatial/photographic reference with three-dimensional volume and real parallax."
+      ],
+      "rubric_id": "L1_C0049_RB011"
+    },
+    {
+      "id": "L1_C0049_CP020",
+      "title": "P3's right-gap revelation and overtake",
+      "criterion": "During 1.7–3.7 seconds, P3 gradually emerges beside P4 as its progression through the group's real right-side gap changes occlusion, and begins moving ahead of P2 and to P2's right. During the 3.7–5.7-second closer approach, P3 is ahead of P2 and P4. By platform approach in the 5.7–7.1-second stage, P3 is fully revealed center-right, slightly ahead of P2 and ahead of P4.",
+      "time_scope": "One revelation-and-overtaking event during 1.7–7.1 seconds, retaining its entrance-transition process, closer-approach ordering, and platform-approach completion state. General motion continuity, support, identity establishment, and companion clearance are non-scoring dependencies.",
+      "query_quotes": [
+        "P3 gradually emerges beside P4, moving forward through the traversable gap on the right side within the group, and begins moving ahead of P2 and to P2's right;",
+        "Implement revelation through actual paths and changing occlusion, without passing through P2 or P4.",
+        "P1's height and lead distance along the slope are now clearly greater than those of the other three people; P3 is ahead of P2 and P4, P2 remains center-left, and P4 continues ascending along the right.",
+        "P3 is fully revealed, positioned center-right and slightly ahead of P2.",
+        "P4: The rightmost visitor in the group of four, walking along the right wall, usually slightly behind P3, with a look-back event along the way."
+      ],
+      "rubric_id": "L1_C0049_RB012"
+    },
+    {
+      "id": "L1_C0049_CP021",
+      "title": "P3's opening position behind its occluding companions",
+      "criterion": "At 0 seconds, P3's exposed region belongs to a proxy positioned between P2 and P4 and slightly behind them. P2 and P4 provide the foreground occlusion under the prescribed opening view. Assess this relative arrangement, not anatomical visibility.",
+      "time_scope": "Opening frame at 0 seconds",
+      "query_quotes": [
+        "positioned between P2 and P4 and slightly behind them in the first frame",
+        "P3 is mostly occluded by P2 and P4"
+      ],
+      "rubric_id": "L1_C0049_RB012"
+    },
+    {
+      "id": "L1_C0049_CP022",
+      "title": "P4 retains the right-boundary route between stages",
+      "criterion": "During 1.7–10.5 seconds, P4 continues along R1 on the group's right flank. P3's revelation and overtake, and P4's own slowing and yaw follow-through, preserve this right-side route rather than sending P4 across the companions or into a left-side passing path.",
+      "time_scope": "Entrance transition through intermediate ascent, 1.7–10.5 seconds",
+      "query_quotes": [
+        "P4: The rightmost visitor in the group of four, walking along the right wall, usually slightly behind P3, with a look-back event along the way.",
+        "P4 remains beside R1 and does not pass the companions on the left.",
+        "P4 stays beside R1, begins slowing slightly, and enters the preparation stage for the look-back event."
+      ],
+      "rubric_id": "L1_C0049_RB012"
+    },
+    {
+      "id": "L1_C0049_CP023",
+      "title": "Foreground guard-block occupancy and initial heading",
+      "criterion": "Initially place P5 beside the left foreground hedge, matching the reference's large projected occupancy and bottom-of-frame cropping with one upright block. Keep P5 visible on the left and mainly facing away before the scheduled 3.7–5.7-second sideways turn.",
+      "time_scope": "Initial frame and period before the 3.7–5.7-second turn",
+      "query_quotes": [
+        "P5: The guard in the left foreground, facing away from the camera beside the hedge in the first frame, turning sideways to attend to the camera, then leaving along the edge of the left branch road.",
+        "Use the sole input image `/workspace/reference/input.png` as the composition and layout constraint for the first frame at 0 seconds, matching the positions, scales, occlusions, and valid scenic region of the entities in the image with functional blocks; the first frame must be actually rendered from the reconstructed three-dimensional scene."
+      ],
+      "rubric_id": "L1_C0049_RB013"
+    },
+    {
+      "id": "L1_C0049_CP024",
+      "title": "Single elongated broom primitive",
+      "criterion": "Retain W1 as one elongated primitive with the long broom's overall length, slant toward the road, and operating range. Do not require a separately modeled brush head, spreading bundles, or forks.",
+      "time_scope": "Cleaner's broom when visible",
+      "query_quotes": [
+        "W1 is P6's one key broom, represented by one elongated primitive expressing the overall operating range of the long handle and sweeping tool; do not create a separate brush head, bundles of grass, or forks.",
+        "Its lower end must remain in contact with the G1 road surface; implement broad sweeping by moving the broom's lower end back and forth along the ground while adjusting the upper end around a position near the worker."
+      ],
+      "rubric_id": "L1_C0049_RB014"
+    },
+    {
+      "id": "L1_C0049_CP025",
+      "title": "Broad sweeping with primitive ground contact",
+      "criterion": "While visible on the left branch during 0–12.8 seconds, P6 performs repeated broad sweeps with small block-position adjustments synchronized with W1. Move the broom primitive's lower end back and forth in contact with G1 while its upper end stays near the worker. Keep the task on the left branch rather than the climbing route; waist, arm, hand, wrist, and elbow articulation is not assessed.",
+      "time_scope": "0–12.8 seconds, while the cleaner is visible before the composition-driven exit",
+      "query_quotes": [
+        "It remains present throughout the video and sweeps in synchronization with P6. Its lower end must remain in contact with the G1 road surface; implement broad sweeping by moving the broom's lower end back and forth along the ground while adjusting the upper end around a position near the worker.",
+        "Sweeping event: P6 is on the left branch road, with W1's lower end already contacting the ground -> repeats broad sweeping throughout the video with slight stance adjustments -> does not enter the climbing route -> is cropped at the lower left during 8.5-10.5 seconds due to camera changes -> is completely out of frame after 10.5 seconds but continues working. Broom-ground contact and overall motion must actually be executed."
+      ],
+      "rubric_id": "L1_C0049_RB014"
+    },
+    {
+      "id": "L1_C0049_CP026",
+      "title": "Intervening four-person uphill displacement",
+      "criterion": "After the opening entry, all four visitors continue gaining uphill position and elevation relative to S1 and the stationary boundaries through the intervening stages. Their progress is continuous and modestly staggered rather than exact synchronized copies; the sequence does not rely on stationary visitors being enlarged solely by camera approach. Assess whole-block displacement, not stepping anatomy.",
+      "time_scope": "After the opening entry through the final interval",
+      "query_quotes": [
+        "Use actual displacement and actual elevation changes throughout, with no teleportation, interpenetration, or shape changes.",
+        "The four people continue ascending.",
+        "their rhythms remain staggered"
+      ],
+      "rubric_id": "L1_C0049_RB015"
+    },
+    {
+      "id": "L1_C0049_CP027",
+      "title": "Visible climber clearance from companions and side boundaries",
+      "criterion": "In visible climbing and near-passing views, the four proxy bodies occupy distinct space inside the open passage, with no visible intersection between companions or into L1 or R1. Changing screen overlap reads as front-to-back occlusion, including during P3's right-gap passage, rather than bodies moving through one another. Judge only clearance that the prescribed view makes observable.",
+      "time_scope": "Visible four-person travel throughout the shot",
+      "query_quotes": [
+        "ensuring that the four people can travel side by side in staggered positions and that neither they nor the passing camera penetrate L1, R1, or people.",
+        "Implement revelation through actual paths and changing occlusion, without passing through P2 or P4."
+      ],
+      "rubric_id": "L1_C0049_RB015"
+    },
+    {
+      "id": "L1_C0049_CP028",
+      "title": "Stable proxy motion without simulated gait jitter",
+      "criterion": "Visible person blocks remain steady apart from smooth route displacement, permitted modest stance adjustments, and scheduled yaw changes. They have no added cyclic bouncing or breathing-like shudder used to simulate anatomy. The required walking bob remains coherent camera-view motion, while P6's specified stance adjustments remain permissible.",
+      "time_scope": "All visible person motion throughout the shot",
+      "query_quotes": [
+        "Do not stretch, fold, change shape, or add cyclic gait/breathing jitter",
+        "Retain slight walking-induced vertical bobbing and small lateral sway throughout",
+        "repeats broad sweeping throughout the video with slight stance adjustments"
+      ],
+      "rubric_id": "L1_C0049_RB015"
+    },
+    {
+      "id": "L1_C0049_CP029",
+      "title": "Timed yaw follow-through during backward-glance events",
+      "criterion": "During 5.7–7.1 seconds, P4 begins slowing in preparation for the glance. During 7.1–8.5 seconds, use small continuous yaw follow-through while P4 remains supported and moves uphill, then resumes normal uphill progress. During 8.5–10.5 seconds, P3 briefly follows through in yaw toward the left rear without a definite gaze target, stopping, or reversing, and ends the event in the final interval. Neither event may be replaced by rotating a stationary block in place; independent head, face, torso, and hand actions are not assessed.",
+      "time_scope": "P4 preparation and glance, 5.7–8.5 seconds; P3 glance and return, 8.5–12.8 seconds",
+      "query_quotes": [
+        "Look-back events: P4 prepares to slow during 5.7-7.1 seconds -> briefly looks back during 7.1-8.5 seconds and then resumes uphill travel; P3 briefly looks back toward the left rear during 8.5-10.5 seconds -> ends the look-back in the final segment. Neither person stops, reverses, or rotates the entire block in place because of looking back.",
+        "The proxy performs only small continuous yaw follow-through while maintaining forward motion; do not rotate the entire block in place as a substitute for a head look-back.",
+        "P3 briefly looks back toward the left rear, possibly at companions or behind, with no definite gaze target; the upper body follows only slightly, while forward motion continues without stopping or reversing, and the soft bag on the right retains its original ownership. The proxy performs only slight yaw follow-through; do not claim that independent head turning has been implemented."
+      ],
+      "rubric_id": "L1_C0049_RB016"
+    },
+    {
+      "id": "L1_C0049_CP030",
+      "title": "Staged road-approach composition",
+      "criterion": "Initially place the stair foot and four-person group in the middle distance right of center, with the ascent rising toward the upper center, distant valley layers above, and road, people, stair foot, and boundary volumes below. During 1.7–3.7 seconds, advance toward the entrance with the four mainly in the right half and mountain and valley background retained above. During 3.7–5.7 seconds, approach the entrance's right side and lower framing slightly, increasing nearby road, platform, and ascent occupancy while keeping the hedge-road bend legible.",
+      "time_scope": "Initial frame and road approach through 5.7 seconds",
+      "query_quotes": [
+        "Align the first frame with the valid scenic region of the input image: P5 is in the lower-left foreground, P6 is in the distance on the left branch road, the group of four is in the middle ground toward the right, P3 is mostly occluded by P2 and P4, and P7 is at the clearly more distant top. The valley and distant scenery occupy the upper portion; the road, stair foot, and right boundary occupy the lower portion.",
+        "The camera continues advancing toward the stair foot, maintaining slight walking bobbing, with the four people still mainly in the right half of the image. L1's upward diagonal edge extends toward the middle of the image, and R1 becomes a more prominent near-side volume; the upper half continues to retain the mountain forest and central valley and must not suddenly become a pure close-up of the people.",
+        "The camera approaches the right side of the stair entrance and tilts the framing slightly downward, increasing the proportion of nearby road, platform, and ascending passage while retaining the mountain forest above; the relationship between the left hedge and the left branch road's turn remains visible."
+      ],
+      "rubric_id": "L1_C0049_RB017"
+    },
+    {
+      "id": "L1_C0049_CP031",
+      "title": "Scheduled stair-foot platform-arrival view",
+      "criterion": "During 5.7–7.1 seconds, reach the platform near the stair foot with the ascending passage enlarged ahead-right, while retaining the stair foot, continuous platform support, and left branch road together in view. Paving subdivisions are not assessed.",
+      "time_scope": "5.7–7.1 seconds",
+      "query_quotes": [
+        "The camera reaches the paved platform at the stair foot, and the ascending passage ahead to the right becomes substantially larger; the stair-foot platform and left branch road remain visible, with no brick or stone subdivisions."
+      ],
+      "rubric_id": "L1_C0049_RB020"
+    },
+    {
+      "id": "L1_C0049_CP032",
+      "title": "Close four-block tracking and merged-boundary framing",
+      "criterion": "At corridor entry, rapidly enlarge L1 into a lower-left foreground diagonal and bring R1 close to the right side. During 10.5–12.8 seconds, follow progressively closer behind four centered full-body blocks without overtaking or cutting: P1 left beside L1, P2 center-left, P3 ahead-right of P2, and P4 farthest right. Keep full blocks, support below their bases, the ascent ahead, and the mountain background visible, with L1 as a broad uphill diagonal and R1 as a high side boundary. Shoes, carried soft objects, individual fence bars, and the prohibition sign are not assessed.",
+      "time_scope": "Corridor-entry framing and final interval 10.5–12.8 seconds",
+      "query_quotes": [
+        "L1 rapidly enlarges to form a diagonal line in the lower-left foreground, and R1 is immediately beside the right side.",
+        "The four people maintain the formation of P1 on the left beside the boundary, P2 center-left, P3 ahead and to P2's right, and P4 farthest right; their rhythms remain staggered, and carried objects retain ownership and remain not put down through the final frame.",
+        "The camera continues actual forward and upward movement and gradually closes the distance, without overtaking the four people or cutting. In the final segment, the four people's frame occupancy is clearly greater than in the first frame, while the image retains the full proxy bodies, the support surface below the proxy bases, the ascending passage ahead, and the background mountain forest; shoes themselves are unobservable.",
+        "L1 extends diagonally upward from the broad lower-left foreground, R1 forms the high right boundary, and the valley, mountain slopes, and sky remain visible."
+      ],
+      "rubric_id": "L1_C0049_RB017"
+    },
+    {
+      "id": "L1_C0049_CP033",
+      "title": "Intermediate ascent and gradual reframing",
+      "criterion": "During 8.5–10.5 seconds, the camera continues actual forward-and-upward tracking at a continuous stair-climbing pace. The four visitors gradually shift from a right-biased composition into the center while retaining their staggered lateral formation. The higher viewpoint spreads the left road, hedge, and merged vegetation below the camera, while the foreground side boundaries and valley depth remain readable.",
+      "time_scope": "8.5–10.5 seconds",
+      "query_quotes": [
+        "The camera follows forward and upward at a continuous stair-climbing pace, with slight bobbing.",
+        "The four people gradually move from a right-biased composition into the center",
+        "The left road, hedge, and merged vegetation spread out below the higher viewpoint.",
+        "The foreground volumes of L1 and R1 and the valley depth remain readable"
+      ],
+      "rubric_id": "L1_C0049_RB017"
+    },
+    {
+      "id": "L1_C0049_CP034",
+      "title": "Distant cleaner placement in the opening composition",
+      "criterion": "At 0 seconds, P6 appears as a small distant proxy on the left branch road, beyond the foreground guard and hedge and clearly separate from the climbing group. Preserve its reference-relative projected position and much smaller occupancy than P5, using coarse proxy geometry.",
+      "time_scope": "Opening frame at 0 seconds",
+      "query_quotes": [
+        "P6 is in the distance on the left branch road",
+        "matching the positions, scales, occlusions, and valid scenic region of the entities in the image with functional blocks"
+      ],
+      "rubric_id": "L1_C0049_RB017"
+    },
+    {
+      "id": "L1_C0049_CP035",
+      "title": "One uninterrupted take with smooth stage joins",
+      "criterion": "The complete shot reads as one uninterrupted take. Across the 1.7, 3.7, 5.7, 7.1, 8.5, and 10.5-second stage boundaries, composition evolves continuously and camera path and viewing-direction changes remain visibly smooth, without hard cuts, resets, camera-position jumps, or abrupt speed discontinuities.",
+      "time_scope": "Whole shot, including every internal stage boundary",
+      "query_quotes": [
+        "The entire video consists of one continuous shot with no cuts. Time-segment boundaries indicate changes in action and camera stages, not shot cuts.",
+        "Use continuous curves for the path and viewing direction, maintaining continuous position and velocity at stage boundaries."
+      ],
+      "rubric_id": "L1_C0049_RB017"
+    },
+    {
+      "id": "L1_C0049_CP036",
+      "title": "Mountain forest retained during lowered entrance framing",
+      "criterion": "During 3.7–5.7 seconds, the merged mountain-slope and forest-cover background remains visibly present above the nearby road, platform, and ascending passage. The lowered entrance framing increases foreground occupancy without cropping away this required upper background. Fine tree forms and fog are not required.",
+      "time_scope": "Lowered framing during the stair-foot approach, 3.7–5.7 seconds",
+      "query_quotes": [
+        "The camera approaches the right side of the stair entrance and tilts the framing slightly downward, increasing the proportion of nearby road, platform, and ascending passage while retaining the mountain forest above;"
+      ],
+      "rubric_id": "L1_C0049_RB017"
+    }
+  ]
+}

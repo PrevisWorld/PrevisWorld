@@ -1,0 +1,2392 @@
+[
+  {
+    "id": "CP01",
+    "title": "机身粗支承与操作区",
+    "dimension": "场景与空间",
+    "criterion": "中灰桌体支撑深灰电脑粗机身，机身前沿近乎横贯画面且略透视倾斜，下方露桌带；机身后部在后上方，操作区域位于电脑上表面中下方的上方，电脑上表面为连续稳定支承面。",
+    "time_scope": "0.000–1.389秒：开场呈现阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.389
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "木桌用一个中灰哑光粗支承体，电脑用一个深灰哑光粗箱包络，保留近乎横贯画面的前沿及轻微透视倾斜。桌面在画幅下方露出较宽区域，电脑上表面承托散片，原键盘区域位于后上方、原掌托区域位于中下方，全部操作在掌托上方。",
+      "非交互细部删除后，上表面保持一个连续稳定支承面；取完散片显露同一空面。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "四散片初始排列与离面前支承",
+    "dimension": "空间与支撑",
+    "criterion": "0.000–1.389秒开场时，丙、丁、戊、己从左到右在电脑上表面中下方宽面平放并略留间隔，长直边大体竖向在右、弧边朝左，必要开口从弧侧横入；0.000–21.944秒内，各片仅在各自取起前保持原位置和机身支承，15.000–16.389秒己离面前允许在原位置略转。",
+    "time_scope": "0.000–21.944秒：开场及各片取起前的原位支承阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 22.444,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.222,
+          "end": 2.778,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丙由原位支承转为离面。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.611,
+          "end": 9.444,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丁由原位支承转为离面。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.0,
+          "end": 16.389,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "己从最右原位离面，戊继续原位支承。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.833,
+          "end": 21.944,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "最后的戊离面，原支承面散片清空。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        21.944
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "丙、丁、戊、己从左到右在电脑上表面原掌托区域平放，宽面向上、略留间隔，长直边大致竖向且在各片右侧，弧边朝左，必要开口从弧侧横向进入。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "恒六片身份、取序与累计连接",
+    "dimension": "时间一致性",
+    "criterion": "在0.000–0.556秒，甲侧立、乙宽面朝向，在1.389–4.722秒、7.500–11.389秒、13.611–18.056秒、19.722–24.167秒的各次取片前后，从原位依丙、丁、己、戊取用，散片数依次四、三、二、一、零；在0.000–0.556秒、1.389–4.722秒、7.500–11.389秒、13.611–18.056秒、19.722–24.167秒、25.972–30.000秒各列出区间均适用并比较阶段前后，各板在可见移动、翻面和转组中保持粗形体、尺寸、稳定辅助色与连续对应，已装件持续相接，不提前合并或交换末两片。",
+    "time_scope": "0.000–0.556秒: 开场甲乙初接、四片静置；1.389–4.722秒: 取丙前后及丙连续翻面；7.500–11.389秒: 取丁前后及丁倾斜展示；13.611–18.056秒: 乙局部后翻、取己前后及己展示；19.722–24.167秒: 五片整组转看、取戊前后及戊翻面；25.972–30.000秒: 六片整组转看与末帧。比较所选阶段前后的身份、计数及累计连接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.222,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.0,
+          "end": 11.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.111,
+          "end": 18.556,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.222,
+          "end": 24.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.472,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.556,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "开场两片初接的短过程保持甲乙身份与形体对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.222,
+          "end": 2.778,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "取丙离面前后核验身份和散片由四减至三。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.611,
+          "end": 9.444,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "取丁离面前后核验身份和散片由三减至二。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.0,
+          "end": 16.389,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "取己时核验末两片身份不交换及散片由二减至一。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.833,
+          "end": 21.944,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "取戊离面前后核验最后散片清空与身份延续。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.972,
+          "end": 26.944,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "较快包组滚转中保持六片形体对应与累计连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.583,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次短促再转中保持六片身份对应与连接终态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.556,
+        1.389,
+        4.722,
+        7.5,
+        11.389,
+        13.611,
+        18.056,
+        19.722,
+        24.167,
+        25.972,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "身份和取件顺序固定为甲乙→丙→丁→己→戊：01.389–02.778 秒取最左丙；08.611–09.444 秒取丁；15.000–16.389 秒先略转再取最初最右己；20.833–21.944 秒取最后戊，约 21.667 秒电脑上不再有散片。翻面、局部翻动和整组旋转后仍是同一个 entity_id、网格和固定尺寸；各已装件保持，不提前合并、替换、消失或在遮挡后交换身份。零件总数恒六，静置数依次为四、三、二、一、零。",
+      "六片统一中性哑光近白色，一实体一种稳定材质，电脑深灰、木桌中灰，实际用于 Cycles 材质 Base Color；翻面不变色，不用条带、点、ID、线框或伪造阴影补出制造结构。只需稳定基础宽柔光和可读的粗体遮挡，不保留真实木纹、手表面、反光、损耗、细密刻线或小台阶。"
+    ],
+    "observation_limits": "本项检查可见数量、对应和累计状态。",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP08B",
+    "title": "六片粗形、计数与装配连续",
+    "dimension": "实际对象与动画状态",
+    "criterion": "以下要求在0.000–0.556秒、1.389–4.722秒、7.500–11.389秒、13.611–18.056秒、19.722–24.167秒、25.972–30.000秒各列出区间均适用，并比较各阶段及遮挡前后的显露状态、计数与连接：六片的显露部分保持连续对应与稳定粗形比例；规定取片次序和计数随装配累积，已装件保持连接。遮挡前后的显露状态连贯，不出现可见新增、丢失、临时换形或替换式跳变，投影尺寸变化与透视一致。",
+    "time_scope": "0.000–0.556秒: 开场甲乙初接、四片静置；1.389–4.722秒: 取丙前后及丙连续翻面；7.500–11.389秒: 取丁前后及丁倾斜展示；13.611–18.056秒: 乙局部后翻、取己前后及己展示；19.722–24.167秒: 五片整组转看、取戊前后及戊翻面；25.972–30.000秒: 六片整组转看与末帧。所选阶段的可见片段；比较各阶段及遮挡前后的显露状态、计数与连接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.222,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.0,
+          "end": 11.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.111,
+          "end": 18.556,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.222,
+          "end": 24.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.472,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.556,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "开场两片初接短过程中保持粗形、身份及连接状态连贯。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.222,
+          "end": 2.778,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丙离面前后显露身份连续，散片计数由四减至三。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.611,
+          "end": 9.444,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丁离面前后显露身份连续，散片计数由三减至二。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.0,
+          "end": 16.389,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "己离面前后身份与计数连续，戊仍留原处。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.833,
+          "end": 21.944,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "戊离面前后身份连续，最后散片清空。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.972,
+          "end": 26.944,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "较快包组滚转中保持粗形比例、显露对应与六片连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.583,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次短促再转与末帧之间保持形体、数量和连接终态连续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.556,
+        1.389,
+        4.722,
+        7.5,
+        11.389,
+        13.611,
+        18.056,
+        19.722,
+        24.167,
+        25.972,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "身份和取件顺序固定为甲乙→丙→丁→己→戊：01.389–02.778 秒取最左丙；08.611–09.444 秒取丁；15.000–16.389 秒先略转再取最初最右己；20.833–21.944 秒取最后戊，约 21.667 秒电脑上不再有散片。翻面、局部翻动和整组旋转后仍是同一个 entity_id、网格和固定尺寸；各已装件保持，不提前合并、替换、消失或在遮挡后交换身份。零件总数恒六，静置数依次为四、三、二、一、零。"
+    ],
+    "observation_limits": "允许出框、遮挡和透视变化；计数结合规定取片事件及前后显露状态，不要求六片同时可见。不评人体承重与精密咬合。",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "固定单层粗半圆的比例与厚边",
+    "dimension": "板件几何",
+    "criterion": "以下要求在0.000–1.389秒、2.778–5.556秒、9.444–11.389秒、16.389–18.056秒、21.944–24.167秒、25.972–30.000秒各列出区间的可见片段均适用：六片各为连续的低边半圆粗板，直径约弧高两倍，单层厚度约直径十几分之一且明显小于板宽，侧视真实厚边可见；半圆主体不拆为两片弧瓣。",
+    "time_scope": "0.000–1.389秒: 甲乙初接及连接调整中的粗板显露；2.778–5.556秒: 丙翻面及正面停持；9.444–11.389秒: 丁倾斜展示及窄厚边显露；16.389–18.056秒: 己侧立后展开宽面；21.944–24.167秒: 戊多次翻面及宽窄边显露；25.972–30.000秒: 六片整组转看及末态显露。各片展示及整组转看阶段，包括转到侧视的可见片段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.278,
+          "end": 6.056,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.944,
+          "end": 11.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.889,
+          "end": 18.556,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.444,
+          "end": 24.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.472,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.444,
+          "end": 11.389,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丁小幅倾斜时短暂显露窄厚边，逐源帧保留侧视厚度证据。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.389,
+        2.778,
+        5.556,
+        9.444,
+        11.389,
+        16.389,
+        18.056,
+        21.944,
+        24.167,
+        25.972,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "可见白名单仅包括六片独立的半圆粗板甲、乙、丙、丁、戊、己，一块电脑机身粗支承体和一块木桌粗支承体。六片各一个单层、连续的低边半圆板，完整圆周的 8–12 段对应半周 4–6 段，直径约为弧高两倍，厚度约直径的十几分之一；绝对尺寸与具体分段数是按原占幅确定的实施选择。每片只留后述必要粗开口，长直边、弧向和单层厚度提供实际刚体朝向。半圆粗板不是环、薄纸或两个分离弧瓣；同一实体不因长槽显成两侧而计为两片。不能另造一根杆替代甲的侧视，也不能把最终组合变成一个实心球。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "最少真实粗开口与运动净空",
+    "dimension": "板件几何",
+    "criterion": "在0.000–0.556秒、5.556–7.500秒、11.389–15.000秒、18.056–20.833秒、24.167–25.972秒、27.639–30.000秒各列出区间均适用：各片在必需穿入、局部翻动或关键显露的位置具有最少粗侧开容纳区，主体连续；在0.000–0.556秒、5.556–7.500秒、11.389–15.000秒、27.639–30.000秒，可见邻片厚边沿开口通过；在5.556–7.500秒、11.389–15.000秒、18.056–20.833秒、24.167–25.972秒、27.639–30.000秒的中央关键显露片段共同适用：中央粗通空由容纳区和板间间隔形成，随现有板件遮挡显隐，不以实心面或细槽阵列替代。",
+    "time_scope": "0.000–0.556秒：甲乙粗开口及通过边界；5.556–7.500秒：丙接入、中央通空；11.389–15.000秒：丁接入、乙局部翻动及中央通空；18.056–20.833秒与24.167–25.972秒：必需粗侧开容纳区、主体连续及中央关键显露；27.639–30.000秒：终态开口、通过状态及中央粗通空显露。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.056,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.056,
+          "end": 8.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.889,
+          "end": 15.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.556,
+          "end": 21.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.667,
+          "end": 26.472,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.139,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.556,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "甲窄上边进入乙粗槽的接入边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.556,
+          "end": 6.389,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丙厚边沿粗容纳区进入的通过路径。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.389,
+          "end": 11.944,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丁侧转并接入中央粗开口的边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.611,
+          "end": 15.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "乙独立后翻时中央粗让位区的运动净空。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.056,
+          "end": 19.722,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "己对准接触后沿粗槽推进的连续通过路径。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.167,
+          "end": 25.972,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "戊初始接入及短推调正时粗容纳区的通过边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.556,
+        5.556,
+        7.5,
+        11.389,
+        15.0,
+        18.056,
+        20.833,
+        24.167,
+        25.972,
+        27.639,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "GEOMETRY_DECISIONS：六片各一个连续粗板，功能是 identity / route / state_event / occlusion；电脑和木桌各一个粗支承体，功能是 support / camera_anchor。每片的默认形体是完整半圆粗板，仅下列实际进入/转动区允许一个简单粗矩形侧开容纳区。相互重叠的原制造台阶和短缺口合并成该粗容纳区；保留连接连续性，不复制窄木桥、榫肩、双层厚度或原微槽阵列。",
+      "- 中央关键显露与终态：06.389–07.500、11.944–13.611、19.722–20.833、24.722–25.972、27.639–30.000 秒的中央通空/凹空由上述粗容纳区和板间间隔共同形成，最多只需要一个连通的粗中心空隙，随已有板遮挡而显隐；不复制多个局部小孔或细缝。各板沿不同的垂直方向交错，在末态提供近球形的外包络、实际板间凹空和横竖交叉厚边，绝不能填成光滑实心球。"
+    ],
+    "observation_limits": "本项检查可见开口、通过路径与透空；不评制造细槽或精密咬合。",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP10B",
+    "title": "粗开口、穿入边界与独立翻动",
+    "dimension": "实际几何与动画净空",
+    "criterion": "在0.000–0.556秒、5.556–6.389秒、11.389–11.944秒、18.611–19.722秒、24.167–25.972秒的接入、推进阶段共同适用：来片不穿过暴露的实心板面；在0.000–0.556秒、5.556–6.389秒、11.389–11.944秒，来片沿显露的粗容纳区连续进入。在13.611–15.000秒，乙保持中央接合外观并独立后翻，丙与已有竖弧仍基本竖立，不用整组倾倒代替乙的局部翻动。在0.000–0.556秒、5.556–6.389秒、11.389–11.944秒、13.611–15.000秒、18.611–19.722秒、24.167–25.972秒各列出区间均适用：可见板体粗形和不透明外观稳定，不发生临时换形或局部透明变化。",
+    "time_scope": "0.000–0.556秒、5.556–6.389秒、11.389–11.944秒：粗容纳区连续进入、可见实板边界与板体状态；13.611–15.000秒：乙独立后翻及与丙、已有竖弧对照；18.611–19.722秒与24.167–25.972秒：暴露实板边界和稳定板体状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.056,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.056,
+          "end": 6.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.889,
+          "end": 12.444,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.111,
+          "end": 15.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.111,
+          "end": 20.222,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.667,
+          "end": 26.472,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.556,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "甲乙接入时粗槽与暴露实心板面的边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.556,
+          "end": 6.389,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丙连续进入粗容纳区时的板体边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.389,
+          "end": 11.944,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丁侧转接入时的暴露板面与通过边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.611,
+          "end": 15.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "乙独立后翻时中央接合及其余竖弧的相对朝向。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.611,
+          "end": 19.722,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "己连续推进时粗槽与中央竖片的边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.167,
+          "end": 25.972,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "戊接入及短推时通路、板体粗形和不透明外观的连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.556,
+        5.556,
+        6.389,
+        11.389,
+        11.944,
+        13.611,
+        15.0,
+        18.611,
+        19.722,
+        24.167,
+        25.972
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- 乙独立翻动：13.611–15.000 秒乙在保持中央接合的同时向后转成近水平横翼，丙与已有竖弧仍基本竖着。给上述中央粗让位区保留足够的实际角向扫掠空间，让乙绕接合区域作刚体转动而不穿入实心板。若把接合处做成封闭实心夹块或把四片绑定为一个刚体，局部翻动就会失败。允许在不渲染的控制数据中设置转动中心，不添加可见销钉、轴、铰链或隐藏精细机关。",
+      "- 己：18.056–18.611 秒从右前方对向近水平乙与中央竖片之间的空隙，先保留未合拢距离；18.611–19.722 秒沿一个粗弧侧槽向内送，槽绕过中央竖片的窄身。封闭该槽会阻断推进并使板体相穿，因此必须使用真实负空间，不能把被遮住的区域填死。不恢复削薄桥、厚肩或额外短口。",
+      "必要孔槽的绝对尺度、相机数值、部件抬升高度、转动中心与各窗细分关键帧为实施选择，只按给出的画面位置、比例、时间和净空约束确定并记录；不是来源测量值。逐件固定网格后检查完整扫掠和端态，不能临时换形、加大局部透明度、让物件穿实心表面或修改摄影解决冲突。不能证明的细部咬合仍记为不可观察，必要宏观穿入失败必须记失败。"
+    ],
+    "observation_limits": "只评暴露的宏观通路、板面边界和局部翻动。正常遮挡、开口通过及装配搭接不算相穿；不要求微榫、隐藏铰链或精密接触。",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP10",
+      "CP20_A",
+      "CP20_C",
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "甲侧视身份与乙粗槽接入形态",
+    "dimension": "板件几何",
+    "criterion": "甲开场（0.000–1.389秒）宽面向侧后，只露上下延伸的纵向窄厚边，中央只设相邻板穿行必需的粗让位区。乙初始（0.000–1.389秒）弧朝上，弧侧粗槽容纳甲窄上边，槽两侧属于同一连续主体；接合后（0.000–2.778秒内的接合保持阶段）在可见部分保留乙上半圆和甲中央竖向窄边。甲的粗让位区要求在0.000–2.778秒适用；乙的粗槽和连续主体要求在0.000–2.778秒与19.722–20.833秒均适用，甲乙在两时段保持同片身份。",
+    "time_scope": "0.000–1.389秒：开场甲乙朝向、粗形与必要开口；1.389–2.778秒：甲乙组合举持延续；19.722–20.833秒：乙粗槽与连续主体保持，并与开场作甲乙同片身份对照。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.278,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.222,
+          "end": 21.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.556,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "乙粗槽容纳甲窄上边的接入边界及接合形态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.25,
+          "end": 19.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐3.250–19.250秒跨装配阶段甲身份连续跟踪缺口",
+          "scope_role": "必要连续过程或前后态连接"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.389,
+        2.778,
+        19.722,
+        20.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "甲竖向侧持，上端近画面顶边，下方窄边伸出；乙先略抬，再向左、向甲前侧靠拢，粗槽对向甲窄上边。约后半段，甲边真实进入乙粗槽直到上部近齐平；乙正面为弧边朝上的半圆，甲下边仍露出，丙丁戊己持续平放。",
+      "- 乙与甲：00.000–00.556 秒，甲窄上边实际进入乙从弧边向内的粗槽，上部接近齐平；01.389–02.778 秒仍连着举持。乙保留一个从弧侧进入的粗槽，甲中心只保留让相邻板通过的一个粗让位区；封闭相交位置会使第一步接入变成穿透实心板。甲侧视仍是一片半圆板的厚边。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "连续斜俯摄影与粗体透视",
+    "dimension": "镜头与构图",
+    "criterion": "0.000–1.389秒、2.778–6.389秒及27.639–30.000秒各列出区间均适用：保持桌前上方斜俯看向电脑上表面中下方的一次连续近景，机身后部在后上方。组合多在中央或左上、单片展示在中右，完成组合通常宽约三成高约半幅，举近自然变大且上缘可暂出框；相机仅轻微自然漂移，视角变化主要来自板件翻转、乙局部翻动及整组旋转，真实位置与透视连续。",
+    "time_scope": "0.000–1.389秒: 开场组接；2.778–6.389秒: 丙翻转展示至接合；27.639–30.000秒: 成品转看至停持和结束。三个所选阶段共同适用连续斜俯近景、构图、自然漂移和真实位置与透视要求。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.278,
+          "end": 6.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.139,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.431,
+          "end": 5.681,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验丙由正面停持转入对槽接近时的真实位置与透视连续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.389,
+        2.778,
+        6.389,
+        27.639,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "相机是 00:00.000–00:30.000 的一次连续斜俯拍近景，位于木桌前侧上方，向下看电脑掌托区域，原键盘所在机身后部始终在后上方。",
+      "完成组合通常占画幅宽约三成、高约半幅，举近时变大，部分上缘暂时越出画框。使用真实位置、刚体朝向和透视，不能用缩放代替拿近拿远。相机仅有轻微自然漂移，没有切镜、环绕或人为推拉；不能把轻微漂移删成完全固定镜头。主要视角变化由木片翻转、乙的独立翻动及整组旋转产生。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "粗厚边、开口与支承可读性",
+    "dimension": "成片可读性",
+    "criterion": "0.000–1.389秒、4.722–7.500秒及27.639–30.000秒各列出区间均适用：稳定基础宽柔光读清粗板厚边、必要开口和片层遮挡，静置板与电脑支承边界（0.000–1.389秒与4.722–7.500秒均适用）清楚，粗板、电脑后部和桌体的远近关系连续。",
+    "time_scope": "0.000–1.389秒: 开场组接；4.722–7.500秒: 丙正面停持至三片接合撑稳；27.639–30.000秒: 成品展示及结束。基础宽柔光、粗板厚边、必要开口、片层遮挡及粗板、电脑后部和桌体的远近关系在各列出区间均适用；静置板支承边界对应尚有散片的0.000–1.389秒与4.722–7.500秒。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.222,
+          "end": 8.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.139,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.389,
+        4.722,
+        7.5,
+        27.639,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "基础光稳定，保留粗板远近遮挡和静置板的支承边界，清楚读出必要开口。",
+      "电脑机身与木桌的粗边界保持连续；"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "乙沿甲上边接入",
+    "dimension": "装配运动",
+    "criterion": "甲竖向侧立，上端近画顶、下方窄边伸出；乙向左及甲前侧靠拢，粗槽对向甲窄上边。甲边逐步真实进入粗槽至上部近齐平，乙弧朝上、甲下边仍露，丙丁戊己持续平放。",
+    "time_scope": "0.000–0.556秒：乙接入甲的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.056,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.556,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验乙先略抬再靠拢的短动作及甲边进入粗槽的接触建立过程。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.556
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "甲竖向侧持，上端近画面顶边，下方窄边伸出；乙先略抬，再向左、向甲前侧靠拢，粗槽对向甲窄上边。约后半段，甲边真实进入乙粗槽直到上部近齐平；乙正面为弧边朝上的半圆，甲下边仍露出，丙丁戊己持续平放。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "甲乙连接与高度保持",
+    "dimension": "接触与支撑",
+    "criterion": "0.556–1.389秒内，甲乙连接后，粗槽内甲边保持相邻不再分离；背景四散片与机身不动，段末组合继续维持举持高度。",
+    "time_scope": "0.556–1.389秒：甲乙接合保持阶段；段末核验举持高度。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.056,
+          "end": 1.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.431,
+          "end": 0.681,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验甲乙由接入转为调正挤合的接触边界，粗槽内甲边保持相邻且不分离。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.556,
+        1.389
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "甲乙保持连接，小幅左右调正并挤合，粗槽内的甲边保持相邻，不再分离；背景散片与电脑机身不动。",
+      "组合维持举持高度。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "甲乙左上举高与丙从原位离面",
+    "dimension": "取件与支撑",
+    "criterion": "甲乙略举高向左上，乙上部接近或暂越画框，甲下边继续垂下；最左丙从电脑原支承面抬起，已离面，丁戊己留原处。",
+    "time_scope": "1.389–2.778秒：甲乙左上举高与丙从原位离面阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.889,
+          "end": 3.278,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.5,
+          "end": 2.778,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查丙从原支承面抬起至离面的关键接触边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.389,
+        2.778
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "甲乙略举高并向左上，乙上部有时靠近或越出画框，甲下边继续垂下。",
+      "丙从原电脑上表面抬起，至 2.778 秒已离面，丁戊己留原处。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "丙宽面、窄边、另一面的连续显露",
+    "dimension": "展示与结构",
+    "criterion": "丙在甲乙右下侧分离展示，先宽面及粗开口朝镜头，再翻至窄边后展开另一面，弧由朝下转侧再回朝下；单层厚度和固定主体连续，甲乙稳定相接。",
+    "time_scope": "2.778–4.722秒：丙翻面展示阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.278,
+          "end": 5.222,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.9583333333333335,
+          "end": 4.166666666666667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps保留进入窄边、短暂窄边姿态及展开另一面的相邻状态，检查翻面顺序和主体连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.778,
+        4.722
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "丙在甲乙右下侧分离展示，先以宽面和粗开口朝镜头，再翻向窄边，随后展开另一面；弧边从朝下转到侧向，再回朝下。保持板厚及同一主体，不补原深浅槽层级。甲乙稳定不散开。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "丙正面短停与甲乙连接",
+    "dimension": "接触与展示",
+    "criterion": "丙正面停持，长直边水平朝上、弧边朝下，必要粗开口及单层板厚可见；甲乙保持连接。",
+    "time_scope": "4.722–5.556秒：丙正面短停与甲乙连接保持阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.222,
+          "end": 6.056,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.722,
+        5.556
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "丙在中右部拿稳，长直边水平朝上、弧边朝下，必要粗开口与单层厚度可见，只有轻微摆动；甲乙移向左上为丙让出观看空间，保持相接。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "丙内上移沿粗槽接入",
+    "dimension": "装配运动",
+    "criterion": "5.500–6.389秒内，丙从前下方靠近甲乙下半部，5.556–6.389秒向内略向上移动，使甲下窄边逐步沿丙弧侧粗槽进入；至5.556–6.389秒段末，丙下乙上近圆、长直边接近相邻，中央留粗横向空隙和甲下伸部分，穿入（5.556–6.389秒全过程）不经过实心板。",
+    "time_scope": "5.500–6.389秒：丙靠近至接合的整体观察；5.556–6.389秒：内上移、槽内进入及段末接合状态，比较接合前后；5.500–5.556秒：开始靠近前后的延伸段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.0,
+          "end": 6.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.5,
+          "end": 5.583333333333333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps保留开始靠近前后快速跨位及进入对准主阶段的相邻状态，检查连续靠近而非突跳。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.556,
+          "end": 6.389,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐丙接入5.556–6.389秒槽口与实板边界的未提供相邻源帧",
+          "scope_role": "必要连续过程或前后态连接"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.5,
+        5.556,
+        6.389
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "丙移向甲乙下半部，先以中央粗让位区对准甲中段的接合位置，再向内并略向上移动，甲下方窄边逐步沿丙弧侧粗槽进入。丙形成下半圆、乙为上半圆，至段末两长直边接近相邻，中央仍留粗横向空隙和甲的下伸部分；不穿过实心板。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "三片连接及中心真实透空",
+    "dimension": "接触与结构",
+    "criterion": "上下半圆形成近圆正面，甲边仍在上下粗开口内；中心一个粗横向空隙真实透出背景，连接连续，丁戊己仍平放不动。",
+    "time_scope": "6.389–7.500秒：三片接合保持阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.889,
+          "end": 8.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.389,
+        7.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "三片继续很小幅挤合调平，上下半圆形成近圆正面，甲的边仍位于上下板的粗开口内。中部一个粗横向空隙能透出背景，连接连续；丁戊己仍平放不动。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "三片左上移后丁从原位取起",
+    "dimension": "取件与支撑",
+    "criterion": "7.500–8.611秒，三片略抬高左移，上部近画面上缘，丁仍在原支承面；8.611–9.444秒，丁从原位置离面并举向组合右侧翻转，露单层厚度和必要粗容纳区，戊己留中右相邻原位。",
+    "time_scope": "7.500–8.611秒: 三片略抬高左移、丁尚未离面；8.611–9.444秒: 丁离面、举起并翻转，戊己留中右相邻原位。比较丁离面前后及翻转后的状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.0,
+          "end": 9.944,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.486,
+          "end": 8.736,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丁由原支承面离面的前后边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.319,
+          "end": 9.444,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丁举向组合右侧并翻转至展示姿态的结束边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.5,
+        8.611,
+        9.444
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "三片略抬高并左移，圆形正面上部靠近画面上缘；",
+      "此窗丁还在原支承面",
+      "丁从原电脑上表面离面，向组合右侧举起并翻转，露出单层板厚与必要粗容纳区；戊己仍在中右部相邻原位。丁不从画外新生，不与其他片交换身份。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "丁的展示与原三片状态",
+    "dimension": "展示与结构",
+    "criterion": "丁多数宽面朝镜头、直边朝上弧边朝下，短时露窄厚边，一个必要粗开口随朝向可见，固定形体不变；左上三片维持近圆面与中心粗空隙，戊己不动。",
+    "time_scope": "9.444–11.389秒：丁宽面展示阶段，含短时窄厚边显露。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.944,
+          "end": 11.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.444,
+          "end": 11.389,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "有限前后倾斜中短时露窄厚边，比较宽面前态、厚边显露及后态；短显起止未细分，限于本段倾斜动作。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.444,
+        11.389
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "丁多数宽面朝镜头，直边朝上、弧边朝下，小幅前后倾斜并短暂显露窄厚边；一个必要粗开口随朝向变化可见，保持单一固定形体。三片组合举在左上，近圆正面及中央粗空隙保持，戊己不动。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "丁侧转后沿粗槽从右前插入",
+    "dimension": "装配运动",
+    "criterion": "11.389–11.944秒，丁转成竖向侧视，宽面与已有近圆正面近乎垂直，从右前将粗槽推向中央，与中央窄连接区交接，朝镜头的竖弧逐步就位；实际穿入通过真实粗开口，不以整组同时转动代替。",
+    "time_scope": "11.375–11.389秒：侧转插入前的边界前态观察；11.389–11.944秒：丁侧转后从右前插入及逐步就位主阶段，比较侧转推进与交接前后的状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.875,
+          "end": 12.444,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.375,
+          "end": 11.458333333333334,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "比较进入边界前态与相邻后态，核对丁先转竖向侧视、近乎垂直再从右前推进的连续顺序。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.542,
+          "end": 11.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "丁的粗槽与中央窄连接区交接的前后状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.791667,
+          "end": 11.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补查11.833333秒源帧284及邻态以核验丁真实开口通过",
+          "scope_role": "必要连续过程或前后态连接"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.375,
+        11.389,
+        11.944
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "丁翻成竖向侧视，宽面与现有正面圆板近乎垂直，从右前方把粗槽推向中央。约 11.667 秒与中央窄连接区相交，朝镜头的竖弧逐渐就位；不是整组同时转，也不添加隐藏转轴。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "四片停持与前后层次",
+    "dimension": "接触与结构",
+    "criterion": "丁成为向镜头突出的竖弧，粗槽形成中部可见空隙，上下弧边厚度稳定；四片停持，原正面仍由上下半圆相邻形成，中央粗通空保持，板件始终在机身后部之前。",
+    "time_scope": "11.944–13.611秒：四片停持阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.444,
+          "end": 14.111,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.944,
+        13.611
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "丁成为向镜头突出的竖向弧片，中部由粗槽形成一个可见粗空隙，上下弧边有稳定厚度；四片细微调整后停住。原正面仍由上下半圆相邻形成，中间保持粗通空，木片均在电脑后部之前，远近关系不变。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "乙中央连接与竖片状态",
+    "dimension": "局部运动与结构",
+    "criterion": "乙在中央仍相接，丙下半圆及已有竖弧基本竖直；13.611–15.000秒后段，中部窄竖片穿过且上方仍有竖片伸出；不用整组倾倒替代。",
+    "time_scope": "13.611–15.000秒：乙中央接合及丙与已有竖弧朝向对照；本段后段核验中部窄竖片穿过及上方竖片伸出。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.111,
+          "end": 15.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.486,
+          "end": 13.736,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "乙开始独立后翻时中央仍相接、相邻边开始张开的关键边界",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.611,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "仅乙在中央保持连接的前提下向后翻，逐渐成为近水平半圆横翼；丙下半圆和已有竖弧基本保持竖向，不能把全部四片同向倾倒。原上下相邻边逐渐张开，中央粗让位区显露；后段乙投影成横向厚边，两端较宽，中间有窄竖片穿过，上方仍有竖片伸出。",
+      "- 乙独立翻动：13.611–15.000 秒乙在保持中央接合的同时向后转成近水平横翼，丙与已有竖弧仍基本竖着。给上述中央粗让位区保留足够的实际角向扫掠空间，让乙绕接合区域作刚体转动而不穿入实心板。若把接合处做成封闭实心夹块或把四片绑定为一个刚体，局部翻动就会失败。允许在不渲染的控制数据中设置转动中心，不添加可见销钉、轴、铰链或隐藏精细机关。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "己先在原位略转再取起",
+    "dimension": "取件与支撑",
+    "criterion": "四片保持悬置高度和乙横翼状态；最初最右己先在电脑上表面略转，再离面移至组合右边，仅戊留在电脑上表面的既定原位置，戊不跟随。",
+    "time_scope": "15.000–16.389秒：己先在支承面略转，再离面移至组合右边的取件阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.5,
+          "end": 16.889,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.0,
+          "end": 15.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "己取件动作的起始边界，检查先在电脑上表面略转再离面的顺序",
+          "scope_role": ""
+        },
+        {
+          "start": 15.0,
+          "end": 16.389,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核验己在支承面略转、离面取起的先后及支承接触解除；本阶段未给出更精确的离面时刻。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.0,
+        16.389
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "己先在电脑上表面略转，再从最初最右位置夹起、带到组合右边；",
+      "戊不跟随。",
+      "身份和取件顺序固定为甲乙→丙→丁→己→戊：01.389–02.778 秒取最左丙；08.611–09.444 秒取丁；15.000–16.389 秒先略转再取最初最右己；20.833–21.944 秒取最后戊，约 21.667 秒电脑上不再有散片。翻面、局部翻动和整组旋转后仍是同一个 entity_id、网格和固定尺寸；各已装件保持，不提前合并、替换、消失或在遮挡后交换身份。零件总数恒六，静置数依次为四、三、二、一、零。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "己侧立再展开固定粗板",
+    "dimension": "展示与结构",
+    "criterion": "己先竖向侧立，长直边与中央粗让位区朝镜头，再展开半圆宽面，直边大致朝上、弧边朝下；单一粗槽与连续主体可见，四片保持横翼、竖弧及下半圆布局。",
+    "time_scope": "16.389–18.056秒：己竖向侧立后展开半圆宽面阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.889,
+          "end": 18.556,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.389,
+        18.056
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "己先竖着侧持，长直边与中央粗让位区朝镜头，",
+      "展开半圆宽面，直边大致朝上、弧边朝下。",
+      "单一粗槽与连续主体保持可见，段末再倾斜调整进入方向。",
+      "左侧四片维持横翼、竖弧和下半圆的布局。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "己近水平从右前靠近",
+    "dimension": "姿态与接触",
+    "criterion": "己弧形厚边向镜头横伸、粗槽朝中央，从右前方靠近；靠近过程保持近水平姿态。",
+    "time_scope": "18.056–18.611秒：己从右前方靠近阶段，近水平保持适用于靠近过程。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.556,
+          "end": 19.111,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.056,
+        18.611
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "己翻为接近水平，弧形厚边向镜头横伸，粗槽朝中央；从右前方靠近近水平乙与中央竖片之间的空隙，先对准，再让粗开口接触，保留短暂未合拢距离。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "己对向中央空隙并短暂留距",
+    "dimension": "空间路径",
+    "criterion": "己粗槽朝中央，从右前靠近近水平乙与中央竖片之间的空隙，先对准再让粗开口接触，保留短暂未合拢距离。",
+    "time_scope": "18.056–18.611秒：对准、短暂留距及粗开口接触阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.556,
+          "end": 19.111,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.056,
+          "end": 18.611,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短暂未合拢留距、对准及粗开口接触的相邻状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.056,
+        18.611
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "己翻为接近水平，弧形厚边向镜头横伸，粗槽朝中央；从右前方靠近近水平乙与中央竖片之间的空隙，先对准，再让粗开口接触，保留短暂未合拢距离。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "己缓慢内推与五片接合",
+    "dimension": "装配运动与遮挡",
+    "criterion": "在18.611–19.722秒，己缓慢向内短距离推进，外侧留右弧突出。在18.611–19.722秒末段及19.722–20.833秒，己已连入五片并保持接合。",
+    "time_scope": "18.611–19.722秒：缓慢短距离内推与右外弧显露，末段核验五片接合；19.722–20.833秒：整组转面期间的接合保持。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.111,
+          "end": 21.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.486,
+          "end": 18.861,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查粗开口接触后开始沿槽推进的关键接触边界及相邻状态。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.611,
+        19.722,
+        20.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "己缓慢向内，粗槽真实绕过中央竖片窄身；前方弧缘及一部分宽面逐渐遮住中央，外侧仍留右侧弧形突出。短距离推进并小幅角度修正，末段己已处于五片组合并保持接合，不将被遮住的穿入区封成实心面。"
+    ],
+    "observation_limits": "本项只评可见推进、角度修正、开口通过与遮挡变化、五片接合状态。不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "五片整体转面及粗中央通空",
+    "dimension": "整体运动与结构",
+    "criterion": "五片整体转约四分之一周，原偏右且近侧视的板面展开，横弧从左中突出；中心必要粗通空与交接关系连续显露，同一五片不换形不新生，戊留原位。",
+    "time_scope": "19.722–20.833秒：五片整体转面阶段，比较转动前后的连续对应。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.222,
+          "end": 21.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.722,
+        20.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "五片整体转动约四分之一周，把原偏右的圆弧宽面转到正前方；原近侧视的板面展开成近圆正面，横弧从左中部突出。中央必要粗通空和交接关系随着朝向连续显露，同一五片不换形不新生，戊留原位。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "取起最后戊并清空支承面",
+    "dimension": "取件与支撑",
+    "criterion": "五片保持举持位置，戊从电脑上唯一剩余位置离面并移到组合右边，支承面无散片；戊先弧朝上，粗槽从弧侧向内，始终同一单层粗板。",
+    "time_scope": "20.833–21.944秒：取起最后戊、支承面清空及初展阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.333,
+          "end": 22.444,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.542,
+          "end": 21.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查最后戊离面、支承面清空及转入初展的相邻状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.833,
+        21.944
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "戊从电脑上表面唯一剩余位置抬起并带到右边。约 21.667 秒支承面已无散片。戊先弧边朝上展示，粗槽从弧侧向内，保持同一单层粗板。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "戊分离翻面及同片主体连接",
+    "dimension": "展示与结构",
+    "criterion": "戊与五片分离在其右侧翻面，先弧朝上、再朝下，随后长边侧立，宽面与窄边依次显露；粗槽两侧仍为同一连续板体，五片新正面的近圆宽面和横向凸弧保持。",
+    "time_scope": "21.944–24.167秒：戊分离翻面（弧朝上至朝下）及随后长边侧立展示阶段，宽面与窄边依次显露。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.444,
+          "end": 24.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.944,
+        24.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "戊与五片组合分离，在其右侧先弧边朝上，随后朝下，再把长边侧立，宽面与窄边依次显露。长槽两侧仍由同一粗板连接，不拆成两件，不补多级凹面。五片新正面的近圆宽面和横向突出弧边保持。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "戊从右前移至中央空隙",
+    "dimension": "空间与接触",
+    "criterion": "戊从右前到已有横弧下侧中央空隙。",
+    "time_scope": "24.167–24.722秒：戊从右前移至已有横弧下侧中央空隙。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.667,
+          "end": 25.222,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.167,
+          "end": 24.722,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短时接入过程中粗体沿开口进入、环绕中央窄部及建立初始接合的接触边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.167,
+        24.722
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "戊转到弧形厚边在画面横向伸展，从右前方移至已有横弧下侧的中央空隙；粗容纳区逐步环绕正面突出的窄部，前方弧边横跨组合，建立初始接合。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "六片连接与中央粗空隙保持",
+    "dimension": "接触与结构",
+    "criterion": "六片全部相连，中央必要粗空隙存在；六片不抽出、不突然换为球体。",
+    "time_scope": "24.722–25.972秒：六片接合保持阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.222,
+          "end": 26.472,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.722,
+          "end": 25.972,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查多次向内短推及上下摆正中的连续接触、六片连接和粗空隙保持。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.722,
+        25.972
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "戊外侧沿既定方向分几次向内短推，略上下摆正，前方弧边逐渐贴合。六片全部相连，中央一个必要粗空隙仍存在，局部边缘仍在调整；全程没有抽片或突然换为球体。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "整组六片斜滚与短暂加快",
+    "dimension": "整体运动与接触",
+    "criterion": "六片整组斜向滚转并略举高，原正面转离，上方及侧方圆弧宽面展开，横弧成斜向交叉厚边，包含一小段较快转动；电脑背景连续，六片仍相接。",
+    "time_scope": "25.972–26.944秒：整组斜滚、举高及短暂较快转动阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.472,
+          "end": 27.444,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.291666666666668,
+          "end": 26.833333333333332,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查短暂较快转动中的板面朝向、宽面展开及交叉厚边变化，并比较前后邻近状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.972,
+        26.944
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "六片整组斜向滚转并略举高，原正面转离，上方和侧方的圆弧宽面展开，横弧变成斜向交叉厚边，包含一小段较快转动。电脑背景保持连续；滚转后组合仍六片相接。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "左下已装粗板身份与数量保持",
+    "dimension": "局部运动",
+    "criterion": "左下略突出的已装粗板身份连续，不新增第七片。",
+    "time_scope": "26.944–27.639秒：已装片身份及数量保持阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.444,
+          "end": 28.139,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.944,
+          "end": 27.639,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查已装粗板向内兼稍向上的短促小推及可见小间隙缩小。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.944,
+        27.639
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "左下方略突出的已装粗板只作向内兼稍向上的短推，使它与上方弧缘之间的小间隙逐渐缩小；其他已装件在支承下保持关系，六片均不抽出。同一身份固定，不为此窗新增第七片；片间宏观边界在小摆中持续可见。"
+    ],
+    "observation_limits": "只评实际粗板的局部移动及可见宏观间隙缩小，不要求制造级微缝或精密榫接；query未指定该片甲至己称呼，按本窗左下突出位置核对同一片身份，不限定无来源的片号。不评手部或触控板细边界。",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "小推中的六片与宏观边界延续",
+    "dimension": "接触与状态",
+    "criterion": "六片均留在组内，其他已装件保持既有关系，外露厚边与宽面的宏观边界持续可见。",
+    "time_scope": "26.944–27.639秒：小推阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.444,
+          "end": 28.139,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.944,
+        27.639
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "左下方略突出的已装粗板只作向内兼稍向上的短推，使它与上方弧缘之间的小间隙逐渐缩小；其他已装件在支承下保持关系，六片均不抽出。同一身份固定，不为此窗新增第七片；片间宏观边界在小摆中持续可见。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "六片交叉结构的侧转与回转",
+    "dimension": "整体运动与结构",
+    "criterion": "各列出区间均适用：六片沿不同近垂直方向交错，整体近球形，不替换为实心球。25.972–26.944秒：转看中显露上方和侧方的近圆宽面及斜向交叉厚边。27.639–28.750秒：整组转向一侧、转回，依次显露近圆宽面、板件相邻边及相互垂直的弧形厚边，斜视可见真实板间凹空；29.583–30.000秒：另一近圆宽面向前，中央竖厚边上下相接，左右短横弧形成中部相邻的横带，中央旁保留必要粗通空。27.639–28.750秒及29.583–30.000秒的粗空隙随已有板遮挡而显隐。",
+    "time_scope": "25.972–26.944秒：成品转看；27.639–28.750秒：侧转与回转；29.583–30.000秒：成品转看、另一近圆宽面向前、中央竖边、相邻横带及粗通空。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.472,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.972,
+          "end": 26.944,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "整组斜滚中宽面、相邻边及交叉厚边的连续显露",
+          "scope_role": ""
+        },
+        {
+          "start": 27.639,
+          "end": 28.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "侧转、短暂前倾及回转近正面的短时变化",
+          "scope_role": ""
+        },
+        {
+          "start": 29.583,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末尾小转中另一近圆宽面及板间凹空的显露",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.972,
+        26.944,
+        27.639,
+        28.75,
+        29.583,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "整组六片转向一侧，短暂前倾，再转回，依次显露不同近圆宽面、板件相邻边和相互垂直的弧形厚边；斜视时真实板间凹空可见。后段接近正面，中央两横向弧块和上下窄竖弧形成交叉，不以光滑实心球替代。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "中央偏上正面短停与粗交接",
+    "dimension": "末态展示",
+    "criterion": "六片在中央偏上较正地短停，近圆面约占画幅宽三成；左右厚横弧中央相邻，上下窄竖弧连至附近，宏观交接与必要粗空隙可读，仅轻微找正，电脑上无散片。",
+    "time_scope": "28.750–29.583秒：正面短暂停持及其间轻微找正阶段，区别于前后的转看阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.25,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.75,
+        29.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "六片组合在中央偏上较正地短暂停持，近圆宽面约占画幅宽三成；左右厚横弧在中央相邻，上下窄竖弧连到附近，宏观交接和必要粗空隙可读。只轻微找正，电脑上无散片。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "小转后的六片举持终态",
+    "dimension": "末态与支撑",
+    "criterion": "六片再整体小转使另一近圆宽面朝前，中央竖厚边上下相接，左右短横弧形成中部相邻横带，中央旁保留必要粗通空；仍以六片举在电脑上方结束，电脑无散片，不放桌、不退场、不切镜、不淡出。",
+    "time_scope": "29.583–30.000秒：末尾小转及举持终态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 29.083,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.583,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末尾小转至另一近圆宽面朝前及六片举持终帧",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.583,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "六片再整体转一小段，使另一近圆宽面向前；中央竖厚边上下相接，左右短横弧形成中部相邻的横带，中央旁保留必要粗通空。第 720 帧以仍举在深灰电脑上方的六片状态结束，电脑上无散片，不放桌、不退场、不切镜、不淡出。"
+    ],
+    "observation_limits": "只评实际粗板、机身、桌体及其可见位置、运动和状态；不评手部、触控板细边界或精细榫接。",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  }
+]

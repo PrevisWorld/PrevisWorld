@@ -1,0 +1,1045 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L2/previsworld_t2c_L2_010",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP06",
+        "CP11",
+        "CP38",
+        "CP40",
+        "CP48"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 4.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.8,
+            "end": 1.15,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核对初始搭肩结束与左臂离肩边界前后，检查必要左掌面及可见指列表面的连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.675,
+            "end": 1.95,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H02左掌约1.800秒回贴H01右肩背的接触建立及短暂保持，前后展开由对应raw段及8fps基础采样承接。；24fps核对短暂回贴的进入与相邻保持状态，检查左掌面及可见指列表面的连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.0,
+            "end": 2.15,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核对短回贴结束与再次展开的释放相邻状态，检查左掌面及可见指列表面的连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.0,
+            "end": 3.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐3.166667、3.208333秒源帧，核对两臂沿脸胸外侧的实际下降路径。；补齐3.166667、3.208333秒腕掌下降经过态，连接遮挡前后外露腕根。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.6,
+            "end": 10.4,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.4,
+          0.8,
+          1.15,
+          1.65,
+          2.15,
+          3.0,
+          3.5,
+          8.1,
+          9.9
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP07",
+        "CP18",
+        "CP42",
+        "CP43",
+        "CP47"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.15,
+            "end": 5.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查地面左长跨落脚接重与近地支点建立的关键接触边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.55,
+            "end": 6.85,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "覆盖快速近并交叉步源帧，核对最小脚序及近地支点转换。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.0,
+            "end": 7.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查深低位左足接重和支点承接的关键接触边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.1,
+            "end": 9.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐9.166667、9.208333秒H01和H02快速换面中间源帧。；覆盖第二轮短转步源帧，核对自身左右与落脚先后。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.91,
+            "end": 11.416666666666666,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H02离地后快速高摆至屈膝、小腿回收的相邻经过态，并保留横抱形成后的必要比较姿态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.675,
+            "end": 14.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查抱转末右足落下接重、成为近身支点并承接另一足外送的关键接触边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          3.0,
+          3.1,
+          3.4,
+          3.5,
+          7.2,
+          7.45,
+          7.8,
+          8.65,
+          9.1,
+          9.9,
+          10.0,
+          10.35,
+          10.91,
+          11.1,
+          11.35,
+          12.65,
+          15.0,
+          15.015
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP08",
+        "CP09",
+        "CP10",
+        "CP41"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.3,
+            "end": 3.6,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.8,
+            "end": 1.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查右脚外踏形成画面左宽落点的落脚接触边界。；24fps检查左腿后方屈收及左脚短暂离地，核对全脚接触解除，区分后提与仅足跟抬起。；24fps检查短暂头后仰与随后回看H01的先后状态，保留后仰起态、转回及相邻状态。；24fps检查快速离肩、肘与前臂展开及掌向长横展衔接的必要相邻中间角度位置。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.65,
+            "end": 1.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查下一轮左脚从近并处低位长迈的落脚边界及相邻步序。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.15,
+            "end": 2.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐2.416667、2.458333秒源帧，追踪前后足差在截止前开始收窄。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.65,
+            "end": 2.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H02右脚从侧后内收经过左脚旁，形成短暂双足投影交叉再分开。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.8,
+          1.15,
+          2.15,
+          2.5,
+          3.1
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP12",
+        "CP14",
+        "CP15",
+        "CP39",
+        "CP40_SIDE"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 2.6,
+            "end": 4.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.0,
+            "end": 5.45,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.675,
+            "end": 3.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第一组左脚短追至右脚附近及短接重，保留短追与再前送的边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 4.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第二组短暂收脚、前送及相应骨盆短促升降。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.675,
+            "end": 3.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第一组H02左脚从后追至前脚旁的短暂相邻与前后关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.6,
+            "end": 4.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第二组H02左脚追近、右脚轻前送及先相邻后分开的短暂状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.6,
+            "end": 5.45,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.5,
+            "end": 4.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约4.600–4.700秒低幅提踵、收脚与前送时踝足方向及外侧体积的前、中、后衔接，不要求隐藏足底逐帧显露。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          3.1,
+          3.4,
+          3.5,
+          4.25,
+          4.4,
+          4.9,
+          4.95
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP13",
+        "CP33",
+        "CP34",
+        "CP44_carry"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 10.85,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.35,
+            "end": 11.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查首轮收近、前后近交叉及动脚绕另一支点腿经过的短事件。；24fps检查首次抱转近交叉及重新分开时足接重、骨盆过支点与胸肩接触关系的相邻联动。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.0,
+            "end": 12.55,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐12.166667、12.208333秒及外迈进入帧，区分足距变化与转向投影。；24fps检查第二轮收近、前后近交叉及动脚绕另一支点腿经过的短事件。；24fps检查近交叉落脚接重时足支点、膝髋骨盆及持续接触中的身体共同转移。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.35,
+            "end": 13.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第三轮收近、前后近交叉及动脚绕另一支点腿经过的短事件。；补齐第三轮13.583333、13.666667、13.708333秒外绕经过与退出源帧。；24fps检查短交叉至外落接重时骨盆过支点与胸肩头臂保持连续联动。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.05,
+            "end": 14.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第四轮收近、前后近交叉及动脚绕另一支点腿经过的短事件。；补齐第四轮14.291667、14.333333秒外绕退出源帧。；24fps检查短交叉的连续接重与外迈时足支点及近端身体共同转移。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.675,
+            "end": 15.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查右脚落近身形成支点的关键接触边界及右膝微屈、左腿低弧外送的相邻状态，延续至片尾左前掌下落或轻点趋势。；24fps检查末右足接重成支点、另一足低弧外送至未完成跨步时膝髋骨盆、胸肩与双人持续接触的联动。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          11.35,
+          12.0,
+          12.4,
+          14.55,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP16",
+        "CP23",
+        "CP24",
+        "CP44",
+        "CP46"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 4.45,
+            "end": 6.05,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.35,
+            "end": 8.6,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.15,
+            "end": 5.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第一轮左长跨足底压稳与屈膝接重边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.0,
+            "end": 7.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第二轮左长跨远落点的足跟/足底落下及接重边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 10.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.3,
+            "end": 8.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "再次高举的短促握点上升期间检查H01左掌与H02右掌共同握持及可见掌体边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.1,
+            "end": 9.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "高握点短促回落期间检查掌指相扣、共同握持及可见掌体边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.8,
+            "end": 9.9,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "前握释放的关键接触边界，用于界定释放前持续扣握的终点；释放后不要求继续共握。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 0.0,
+            "end": 10.85,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.8,
+            "end": 9.9,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "前握解除的关键接触边界，检查H01右掌及前臂仍贴扶H02腰背，扶持关系与可见表面边界保持。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 10.4,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.15,
+            "end": 5.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查长跨落脚接重时足支点、膝髋骨盆与胸肩的共同联动。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.0,
+            "end": 7.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查深低位接重时足支点、近端身体下沉及双人接触中的共同转移。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.8,
+            "end": 9.9,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查地面退出边界前握手分离、搭肩释放与腰部支撑保持时，脚步和近端身体的前后联动。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.5,
+            "end": 7.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.8,
+          1.15,
+          1.65,
+          2.15,
+          3.0,
+          3.1,
+          3.5,
+          4.95,
+          5.0,
+          5.55,
+          6.1,
+          6.85,
+          7.1,
+          7.2,
+          7.45,
+          7.8,
+          8.1,
+          8.65,
+          9.8,
+          9.9,
+          10.35
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP17"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 5.05,
+            "end": 7.6,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.55,
+            "end": 6.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps保留第一组仅0.100秒的双脚低位近并状态，检查收近及随后的前后关系。；24fps检查第一组短暂近交叉中的一前一后关系及追近连接。；补齐5.791667–6.041667秒缺失源帧，追踪右足追近而非左足回收。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.4,
+            "end": 6.55,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第二组左脚从侧前经过右腿的短暂交叉轮廓及随后的收近。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          5.55,
+          7.1
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP19",
+        "CP20"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 7.6,
+            "end": 9.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.15,
+            "end": 9.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.65,
+            "end": 9.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查0.6秒内H01左脚外迈、右脚近并转向落下、左脚再迈的连续脚序及短促换脚边界；query未分列各步接触时刻，以整段快速换脚窗保留经过态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          8.1,
+          8.65,
+          9.25
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP22",
+        "CP25",
+        "CP28",
+        "CP40_CARRY",
+        "CP44_lift"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.4,
+            "end": 11.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.9,
+            "end": 10.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查释放后的H01独立绕头举臂、H02左臂举至头顶及10.200–10.300秒两人左臂由高点转入外落的短促经过态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.4,
+            "end": 11.41,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.41,
+            "end": 11.85,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.91,
+            "end": 11.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "最后右脚离地边界约10.910–10.940秒及随后快速前上摆，连续检查从后下方起摆、经过近膝高再到髋高。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.1,
+            "end": 11.2,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右脚一度接近胸肩或头侧高度，检查上摆至短高点及转入屈回的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.2,
+            "end": 11.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "高点后右腿快速屈膝回收，检查大弧上摆与屈回的连续路径。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.4,
+            "end": 11.85,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.35,
+            "end": 10.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H02快速左腿摆起、H01膝髋下沉和接触承接共同变化，保留转入单腿保持的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.85,
+            "end": 11.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查最后右足支点退出前后与H01膝髋伸起、接触托举及双人初升的同步联动。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.1,
+            "end": 11.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查右腿高摆屈回至横抱形成时膝髋骨盆、胸肩头臂及双人接触的共同转移。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          9.9,
+          10.35,
+          10.6,
+          10.833,
+          10.91,
+          10.94,
+          11.1,
+          11.35
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP35"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.85,
+            "end": 11.41,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.35,
+            "end": 10.6,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "H02左脚从低位快速向前上方摆至髋腰高度，检查原判据的左腿近水平伸起路径及目标。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.7,
+            "end": 10.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "H02左腿近水平高伸的短暂保持。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.1,
+            "end": 11.41,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.7,
+            "end": 10.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "左腿短保持时前侧小腿、踝与足背延长连接轮廓。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.85,
+            "end": 11.542,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.833333333333334,
+            "end": 11.041666666666666,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查最后右足支撑、规定离地窗口、遮挡边缘及首次可见离地后态，联读接触解除前后状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.35,
+          10.6,
+          10.91,
+          11.042
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG010"
+    },
+    {
+      "group_id": "TG011",
+      "checkpoint_ids": [
+        "CP29",
+        "CP31",
+        "CP32",
+        "CP51"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.85,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.6,
+            "end": 10.725,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "左前臂从抬起大腿或膝窝下方向上承接的接触建立。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.91,
+            "end": 11.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "最后离地初升及右腿快速上摆时，检查左前臂沿腿下承接的连续接触关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.1,
+            "end": 11.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "高摆后屈回阶段，检查左前臂由抬起腿下承接过渡为双腿下持续承托。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.41,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.91,
+            "end": 11.035,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "最后离地初升时，右前臂与掌面沿H02侧后腰背随腰升高并保持环托的关键接触关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.6,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.333,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.833333333333334,
+            "end": 11.416666666666666,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查左臂先、右臂后收向H01肩颈及两前臂形成环搭的短过渡，覆盖进入前、接触形成及形成后相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.91,
+            "end": 11.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps连续核对最后右脚离地边界、离地初升时可见小腿/踝/足部朝向和体积，以及双脚移至H01自身左侧高位并建立小前后差的必要相邻状态；形成后恢复8fps。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.35,
+          10.6,
+          10.833,
+          10.91,
+          10.94,
+          11.1,
+          11.35,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_010_TG011"
+    }
+  ]
+}

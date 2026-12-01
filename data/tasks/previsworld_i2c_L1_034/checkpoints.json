@@ -1,0 +1,246 @@
+{
+  "case": "case0057",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0057_CP001",
+      "title": "Continuous outward lift and blade-facing display",
+      "criterion": "During 11.150–11.750 seconds, continuously raise the whole turning tool and move it out toward the camera, releasing blade contact with the workpiece. The cutting head rises above the center and its blade face turns more toward the camera, reaching a visibly separated display pose without teleporting. Judge the rigid motion, blade presentation, and separation only; chip coverage, finger grip, ring exposure, and palm details are not visual acceptance conditions.",
+      "time_scope": "11.150–11.750-second lifted-tool display",
+      "query_quotes": [
+        "Trigger: the entire tool rises and moves out toward the camera, the blade leaves the rotating workpiece, and cutting contact is released.",
+        "Transition: the cutting head rises above the center and the blade face turns more toward the camera, maintaining continuity of tool identity and the relationship between its two primitives.",
+        "Actually execute the cutting-head turning and display intervals; the detailed display itself cannot be marked as passing."
+      ],
+      "rubric_id": "L1_C0057_RB001"
+    },
+    {
+      "id": "L1_C0057_CP002",
+      "title": "Minimum equipment volumes and mounting support",
+      "criterion": "Render the tool rest as one continuous simple supporting volume with its post and mounting mass incorporated, and the bed as one horizontal supporting volume carrying the rest and visible foreground equipment wherever those mounting relationships are exposed. Render the headstock as one unsegmented primitive and the guard as one rectangular block with readable thickness. Rear gaps contain only the minimal background enclosure plane, not a reconstructed room or additional equipment. These volumes have no decorative subdivisions, separate controls, grooves, trim, or small fittings.",
+      "time_scope": "Throughout the shot, wherever the corresponding equipment is visible",
+      "query_quotes": [
+        "The tool rest is one supporting primitive, extending horizontally from the left edge to below the workpiece center, with its top surface supporting the tool body. Incorporate the post and mounting volume into this block; do not sculpt recessed contours, cast shapes, or mounting hierarchies.",
+        "The lathe bed is one horizontal supporting primitive, supporting the fixed mounting positions of the tool rest and visible foreground equipment. Do not create parallel grooves or subdivisions along surface edges.",
+        "The upper-left headstock is one fixed primitive, preserving its first-frame cropping and main occlusion behind the left side of the workpiece.",
+        "The right-side guard is one fixed rectangular cuboid occlusion block with thickness.",
+        "Place only one background enclosure plane in the visible rear gaps between equipment to maintain work-area depth. Do not expand it into a complete room;"
+      ],
+      "rubric_id": "L1_C0057_RB002"
+    },
+    {
+      "id": "L1_C0057_CP003",
+      "title": "Single rigid non-anatomical local operator volume",
+      "criterion": "Whenever visible, represent the operator solely with one closed, blunt, front-to-back asymmetric local volume. Its coarse proportions and contour remain undistorted across departure, return, grip preparation, and tool display, allowing for perspective changes. Preserve only the local hand/partial-forearm extent rather than introducing anatomical palm, finger, wrist, or forearm shapes, another hand, a face, torso, full-person body, or additional operator. The local volume has no separate garment sleeve, cuff, or ring geometry. Judge visible form and occupancy, not internal mesh counts or actual gripping.",
+      "time_scope": "Every visible appearance of the local operator throughout the shot",
+      "query_quotes": [
+        "Only one operator, occupying throughout only the originally visible local area of one hand and part of a forearm; do not show a face, torso, full body, another hand, or another person.",
+        "Represent the occupancy of this area with a fixed-size, front-to-back asymmetric, closed blunt solid. Do not create anatomical forms of a palm, fingers, wrist, or forearm, or force a full-person proxy into the frame.",
+        "Sleeves, cuffs, and attached matter have zero geometry.",
+        "The ring on the ring finger retains only a semantic record; do not add a ring-shaped solid."
+      ],
+      "rubric_id": "L1_C0057_RB002"
+    },
+    {
+      "id": "L1_C0057_CP004",
+      "title": "Bare solids throughout semantic chip phases",
+      "criterion": "Keep the contact area, blade, tool body, tool rest, bed, and local operator visually free of chip particles, curls, shaving piles, attached shavings, and powder throughout the timeline. Cutting, lifted display, return, and resumed cutting remain presentations of the approved bare solids; none introduces rendered debris to visualize the semantic chip events. This condition does not judge whether those events were preserved in production records.",
+      "time_scope": "Entire timeline, including cutting and interruption-return phases",
+      "query_quotes": [
+        "All debris and accumulations must have zero geometry; do not claim that their thickness, movement, or occlusion has been verified.",
+        "Chip generation, ejection, sliding, falling, accumulation, screw occlusion, and residue after the tool lift are all zero-geometry event records."
+      ],
+      "rubric_id": "L1_C0057_RB002"
+    },
+    {
+      "id": "L1_C0057_CP005",
+      "title": "Stable plain workpiece body and coaxial boss",
+      "criterion": "Show one workpiece consisting visually of a plain circular cylindrical blank with real thickness and one coaxial plain cylindrical boss. The blank's outer size and thickness remain unchanged, and its center and axis remain spatially stable relative to the fixed equipment, without translation or wobble. Preserve the boss's axial placement and supported end-face position while its radial size changes. The workpiece has no additional annular steps, ring grooves, rough edges, machining marks, or rotation markers.",
+      "time_scope": "Whole shot",
+      "query_quotes": [
+        "Only one large circular wood blank, with unchanged identity throughout. Use one plain cylindrical body with real thickness plus one coaxial plain cylindrical central boss;",
+        "The workpiece rotates only around its own fixed axis, without translating, wobbling, or changing axes;",
+        "Keep the boss center, the axial position of the supported end face, and the center contact point unchanged;",
+        "Do not create real ring grooves, annular steps, rough edges, shallow concentric machining marks, sleeve ring grooves, or the nameplate.",
+        "Do not add rotation markers, decorative notches, or text."
+      ],
+      "rubric_id": "L1_C0057_RB003"
+    },
+    {
+      "id": "L1_C0057_CP006",
+      "title": "Progressive boss reduction with a retained pause state",
+      "criterion": "The boss retains its initial radial size before 3.600 seconds, then becomes progressively smaller during 3.600–11.150 seconds rather than changing instantly to a finished state. Its machined size is retained during 11.150–12.300 seconds, and radial reduction resumes from 12.300 seconds through the last frame. A small circular boss remains at the end; relative to the unchanged blank, its final radius is approximately three quarters of its initial radius. Judge this dimensionless visible reduction, not absolute metre scale.",
+      "time_scope": "Initial state, first cutting window, paused state, and resumed cutting through the last frame",
+      "query_quotes": [
+        "the central boss initially has a radius of 0.045 m and a protrusion height of 0.025 m.",
+        "Actually implement the progressive reduction of the central boss perimeter: continuously update the radial dimension of the plain cylindrical boss only within the cutting-contact windows of 3.600–11.150 seconds and 12.300 seconds through the last frame, reaching a radius of 0.034 m at the last frame.",
+        "Retain the already machined state while cutting is paused.",
+        "do not scale the entire workpiece or instantly replace it with a finished part."
+      ],
+      "rubric_id": "L1_C0057_RB003"
+    },
+    {
+      "id": "L1_C0057_CP007",
+      "title": "Fixed camera intervals and preserved viewing side",
+      "criterion": "Maintain the slightly downward-looking perspective view from the established side throughout the shot, with readable workpiece thickness and the lower-right assembly's insertion depth. During 0.000–9.400 seconds, fixed equipment landmarks retain their projected positions and sizes without camera drift or handheld movement. From 11.150 seconds onward, those landmarks remain steady in the reached tighter view while the tool lifts and lowers. Do not move to the back side or introduce a conspicuous orbit.",
+      "time_scope": "Whole-shot viewing direction; fixed camera during 0.000–9.400 and 11.150 seconds onward",
+      "query_quotes": [
+        "The camera looks down from slightly above the central contact area, with perspective clearly showing workpiece thickness and the insertion relationship of the lower-right assembly.",
+        "Use one continuous shot throughout, with no cuts, no move to the back side, and no conspicuous orbit.",
+        "Keep the camera fixed during 0.000–9.400 seconds.",
+        "From 11.150 seconds onward, maintain the tighter composition reached; do not suddenly pull back with the tool lift,"
+      ],
+      "rubric_id": "L1_C0057_RB004"
+    },
+    {
+      "id": "L1_C0057_CP008",
+      "title": "Smooth contact-area approach and terminal upper framing",
+      "criterion": "During 9.400–11.150 seconds, approach the central contact area smoothly, with gradual starts and stops and a small lateral perspective change. The rendered progression increases workpiece occupancy, crops its upper edge more, reduces the visible ranges of the upper-left headstock and right-side guard, and enlarges the foreground sleeve consistently with its depth rather than merely applying uniform image magnification. Reach the tighter view by 11.150 seconds without an abrupt jump. Through the ending, the workpiece occupies most of the central and upper image, its upper edge stays cropped out, and only partial edges of the headstock and guard remain.",
+      "time_scope": "Camera approach during 9.400–11.150 seconds and reached upper composition through the ending",
+      "query_quotes": [
+        "During 9.400–11.150 seconds, use a real camera push-in with smooth starts and stops, approaching the central contact area by approximately 8% of the initial viewing distance and drifting approximately 0.005 m in the positive world Y direction, continuously aiming at the contact area between the center and the cutting head.",
+        "Acceptance checks for the push-in amount are an increase in the workpiece's projected occupancy, more cropping of its upper edge, and reduced visible ranges of the equipment on the left and right.",
+        "Workpiece occupancy increases, its upper edge is cropped more, the visible ranges of the upper-left headstock and right-side guard decrease, and the operator's local stand-in, turning tool, and lower-right assembly naturally grow in the image;",
+        "the rotating workpiece occupies most of the central and upper image, its upper edge is cropped out, only partial edges of the left-side headstock and right-side guard remain,"
+      ],
+      "rubric_id": "L1_C0057_RB004"
+    },
+    {
+      "id": "L1_C0057_CP009",
+      "title": "Uniform neutral matte clay appearance",
+      "criterion": "All visible entities use the same neutral white/light-gray matte family, with at most slight brightness differences for identity and layering. The rear enclosure may be slightly darker light gray. Render the operator, workpiece, tool, and equipment without the reference's skin, wood, blue paint, or metallic appearance; surfaces have no visible textures, grain, colored identity coding, emissive accents, glass-like transparency, or polished reflections.",
+      "time_scope": "All rendered frames",
+      "query_quotes": [
+        "all people and entities uniformly use neutral white / light gray matte, with identities distinguished only by position, size, contour, and slight differences in gray-white brightness.",
+        "All geometry throughout the video must use the same family of neutral white / light gray matte materials (pure plain clay model):",
+        "the ground and background enclosure may use slightly darker light gray to distinguish layers.",
+        "Appearance must follow S0's pure plain constraints, without identity colors or reconstruction of the input image's color scheme."
+      ],
+      "rubric_id": "L1_C0057_RB005"
+    },
+    {
+      "id": "L1_C0057_CP010",
+      "title": "Stable soft illumination and readable spatial layers",
+      "criterion": "Use visually stable, broad soft indoor illumination consistent with lighting from above and in front. Keep the workpiece thickness, boss, center rod, supporting equipment, and foreground/background layers readable through soft contact and occlusion shading. Avoid blown-out blocks, excessively dark equipment, strong outlines, cinematic grading, film grain, conspicuous depth-of-field blur, or motion blur that conceals spatial relationships. The approach and tool display introduce no abrupt lighting or exposure changes.",
+      "time_scope": "Whole shot, including the approach and lifted display",
+      "query_quotes": [
+        "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layers.",
+        "Do not bake in cinematic grading, film grain, realistic textures, strong outlines, strong depth of field, or cheap game-style highlights.",
+        "Use stable, uniform basic indoor lighting, primarily illuminating from above and in front of the camera.",
+        "Use broad, soft light to support recognition of blocks, grounding, support, and occlusion; light positions, directions, and intensities remain unchanged during the camera push-in and tool display.",
+        "Do not pursue realistic reflections, skin, wood grain, particles, depth of field, motion blur, or cinematic lighting, and do not use blur to conceal mounting or contact problems."
+      ],
+      "rubric_id": "L1_C0057_RB005"
+    },
+    {
+      "id": "L1_C0057_CP011",
+      "title": "Unannotated scene-only frames",
+      "criterion": "Present clean clay-scene imagery throughout, with no subtitles, equipment labels, nameplate lettering, entity IDs, arrows, trajectory lines, coordinates, grid lines, debug interfaces, or other instructional overlays. Do not render substitute markers for omitted screws or the ring.",
+      "time_scope": "Entire output",
+      "query_quotes": [
+        "No text, IDs, arrows, trajectories, coordinates, grid lines, or debug UI may appear in the image.",
+        "The entire video is silent, with no music, dialogue, sound effects, or added subtitles.",
+        "Nameplates, rings, sleeves, cuffs, attached wood shavings, flying chips, curled shavings, accumulated chips, powder, equipment labels, and text are not included in the visible geometry whitelist.",
+        "The two screws in the double-screw cutting head retain only semantic records of their count and event identity; do not create screws, recesses, or substitute markers."
+      ],
+      "rubric_id": "L1_C0057_RB005"
+    },
+    {
+      "id": "L1_C0057_CP012",
+      "title": "Initial local operator occupancy",
+      "criterion": "At time zero, use the operator's local blunt proxy to occupy the reference-constrained lower-left area beside the tool. Match the local area's proportions and projected occupancy; this checkpoint does not establish anatomical gripping.",
+      "time_scope": "Time-zero local occupancy",
+      "query_quotes": [
+        "Represent the occupancy of this area with a fixed-size, front-to-back asymmetric, closed blunt solid.",
+        "the operator's local stand-in is at the lower left;",
+        "Use primitives only to match entity positions, scales, thicknesses, and occlusions; do not reconstruct surface details or flexible appearances."
+      ],
+      "rubric_id": "L1_C0057_RB006"
+    },
+    {
+      "id": "L1_C0057_CP013",
+      "title": "Opening apparatus composition and occlusion",
+      "criterion": "At time zero, reproduce the reference's apparatus composition using the permitted primitives: the large workpiece sits above and right of center with its upper edge cropped; the headstock occupies the upper left behind the workpiece's left side; the guard occupies the right side at the reference-consistent depth; and the horizontal tool rest occludes the workpiece's lower edge. Preserve the tool's initial below-to-upper-right projected slope and the cutting head's high reference-relative placement. Judge these relationships together rather than accepting a generic centered lathe view.",
+      "time_scope": "First rendered frame at 0.000 seconds",
+      "query_quotes": [
+        "Use the sole input image `/workspace/reference/input.png` as the composition and layout constraint at 0 seconds, and render the first frame from the reconstructed three-dimensional scene.",
+        "The main spatial relationships in the input image are as follows: the workpiece occupies a large area above and to the right of center, with its upper edge cropped by the frame; the headstock is at the upper left; the guard is on the right; the horizontal tool rest occludes the lower edge of the workpiece; the center-support assembly extends from the lower-right foreground toward the center of the workpiece; the operator's local stand-in is at the lower left; the turning tool slopes from below toward the upper right, with its initial cutting head above the workpiece center."
+      ],
+      "rubric_id": "L1_C0057_RB006"
+    },
+    {
+      "id": "L1_C0057_CP014",
+      "title": "Opening coarse proportions of blank, boss, and blade",
+      "criterion": "The opening projection is consistent with the specified coarse relative dimensions: blank thickness about one fifth of its diameter; boss diameter about 18% of the blank diameter; boss protrusion about one quarter of the blank thickness; and transverse blade width about 14% of the blank diameter. Assess readable silhouettes and depth in the established perspective with reasonable tolerance, not raw pixel-width ratios or absolute metre scale.",
+      "time_scope": "First rendered frame at 0.000 seconds",
+      "query_quotes": [
+        "Use primitives only to match entity positions, scales, thicknesses, and occlusions; do not reconstruct surface details or flexible appearances.",
+        "The workpiece body initially has a diameter of 0.50 m and a thickness of 0.10 m; the central boss initially has a radius of 0.045 m and a protrusion height of 0.025 m.",
+        "Initially use a transverse blade width of 0.070 m."
+      ],
+      "rubric_id": "L1_C0057_RB006"
+    },
+    {
+      "id": "L1_C0057_CP015",
+      "title": "Primitive coaxial center-support assembly",
+      "criterion": "Represent the center-support assembly with one plain cylindrical foreground sleeve and one coaxial thin cylindrical rod. Preserve the sleeve's reference-constrained projected size and depth, and the assembly's continuous coaxial relationship wherever visible.",
+      "time_scope": "Whenever the corresponding support volumes are visible",
+      "query_quotes": [
+        "Use one foreground plain cylindrical sleeve and one coaxial thin cylindrical center rod for the center-support assembly.",
+        "The thin rod bears against the center of the central boss; the thick sleeve preserves the lower-right foreground occlusion and depth.",
+        "Use primitives only to match entity positions, scales, thicknesses, and occlusions; do not reconstruct surface details or flexible appearances."
+      ],
+      "rubric_id": "L1_C0057_RB007"
+    },
+    {
+      "id": "L1_C0057_CP016",
+      "title": "Local proxy coordination with tool movement",
+      "criterion": "Coordinate necessary local-proxy occupancy adjustments with tool movement during departure, return, regripping and lifting, using only location and yaw changes. During 11.750–12.300-second lowering, maintain continuous local tool-gripping occupancy rather than leaving the proxy behind or jumping to a new location.",
+      "time_scope": "All prescribed local operator motions, including final lowering",
+      "query_quotes": [
+        "Fix the mesh and dimensions at creation and apply scale; keep scale=(1,1,1) throughout, changing only location and yaw.",
+        "What can be observed is local occupancy entering and exiting, the tool trajectory, tool-rest support, and blade contact; these cannot establish that continuous gripping or natural hand animation passes.",
+        "In actual geometry, express this through the proxy continuously reaching the tool-gripping occupancy and the turning tool continuously adjusting its inclination.",
+        "The operator proxy maintains its local tool-gripping occupancy, with continuous finger and wrist adjustments recorded only semantically."
+      ],
+      "rubric_id": "L1_C0057_RB008"
+    },
+    {
+      "id": "L1_C0057_CP017",
+      "title": "Plain rectangular tool geometry",
+      "criterion": "Where visible, the turning tool’s form comprises only a plain rectangular cuboid body and a thin transverse rectangular cuboid blade. Keep their surfaces and silhouettes unsegmented, without a separately shaped grip, connecting bevel, chamfer strip, fastener, screw, or screw recess. Assess the rendered coarse construction rather than the project’s actual object or mesh count.",
+      "time_scope": "Throughout the shot wherever the tool is visible",
+      "query_quotes": [
+        "Use one rectangular cuboid tool body and one transverse thin rectangular cuboid blade, totaling two primitives moving together.",
+        "do not separately create a grip, connecting bevel, chamfer strip, or fastener.",
+        "The two screws in the double-screw cutting head retain only semantic records of their count and event identity; do not create screws, recesses, or substitute markers."
+      ],
+      "rubric_id": "L1_C0057_RB009"
+    },
+    {
+      "id": "L1_C0057_CP018",
+      "title": "Early tool descent to the supported preparation pose",
+      "criterion": "As the local proxy withdraws, continuously lower the cutting head along the workpiece's front to the upper-left side of the central boss. Complete this preparation with the tool body stably seated on the rest's top surface before 1.800 seconds, without beginning cutting.",
+      "time_scope": "0.650–1.800 seconds",
+      "query_quotes": [
+        "the cutting head moves downward along the front side of the workpiece to the upper-left side of the central boss, establishing stable support between the tool body and the tool rest's top surface.",
+        "Initially, the cutting head has positive clearance from the workpiece; bring the tool body onto the tool rest's top surface before 1.800 seconds.",
+        "Post-state: at 1.800 seconds, the tool rest is supporting the turning tool, and the workpiece has not yet begun cutting."
+      ],
+      "rubric_id": "L1_C0057_RB010"
+    },
+    {
+      "id": "L1_C0057_CP019",
+      "title": "Continuous supported cutting with restrained feed",
+      "criterion": "Once cutting contact is established, maintain actual blade-side contact with the boss's left perimeter through sustained cutting and the camera approach. Track the shrinking perimeter with only slow, small feed and inclination corrections while retaining tool-rest support. Maintain this supported cutting relationship after contact is restored at 12.300 seconds through the last frame.",
+      "time_scope": "Established cutting through 11.150 seconds; resumed cutting from 12.300 seconds through frame 390",
+      "query_quotes": [
+        "During cutting, one side of the blade contacts the left perimeter of the boss, with a small feed as the boss radius decreases;",
+        "The actual geometry continuously executes slow, small feed movements of the cutting head around the left side of the boss, support from the tool rest, and gradual shrinking of the boss, without broad sweeping motions.",
+        "The actual geometry continues cutting and radial reduction of the boss without interruption",
+        "The actual geometry continues small feed movements and radial reduction of the boss"
+      ],
+      "rubric_id": "L1_C0057_RB011"
+    }
+  ]
+}

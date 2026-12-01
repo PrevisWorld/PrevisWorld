@@ -1,0 +1,2705 @@
+[
+  {
+    "id": "CP01",
+    "title": "The black car's silhouette is recognizable as a boxy tall-roofed hatchback",
+    "criterion": "In suitable clear views within 0.000–0.533 s and 1.167–2.767 s, the same black or very dark gray small car is recognizable as a boxy tall-roofed hatchback, with a nearly horizontal roofline and large upright rear window. These features are assessed where visible, rather than requiring every feature to be visible in both views. It is not a rounded sedan or featureless black cuboid.",
+    "time_scope": "0.000–0.533 s: Initial rear view; 1.167–2.767 s: Airborne exposure before ground contact. The initial silhouette is the intact reference for comparison with later crash deformation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.533,
+        1.167,
+        2.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The accident subject is the same black or very dark gray small, tall-roofed, boxy hatchback. Use a dark matte auxiliary material, preserving the shorter, narrower body, nearly horizontal roofline, large upright rear window, square tailgate, narrow vertical taillights on the left and right, and a continuous dark side window band. It must not be changed into a rounded sedan silhouette.",
+      "In the initial state, the rear of the car faces the camera, with a lighter gray horizontal zone on the lower part of the rear bumper. The left and right side mirrors are small, and there are clear geometric boundaries between the doors, window frames, and body. Window surfaces are expressed as dark zones following the body's curved surfaces, not relying on realistic glass reflections, and do not fabricate unidentifiable occupants or interior trim.",
+      "The tires preserve the outer tire thickness, the wrapping relationship with the wheel arches, and light-colored multi-spoke wheel hubs. When airborne, the dark undercarriage, wheel arches, and light wheel hubs are visible; the underside retains only the visible overall structural relief, without inventing mechanical lines or precise drivetrain details.",
+      "Preserve the vehicles' specific outlines, proportions, window and door boundaries, wheel arches, wheel hubs and spokes, body damage, road structure, lane markings, sign faces and their supports, and the layering of background vegetation, as well as all motion, contact, occlusion, and camera relationships. Do not uniformly reduce the vehicles and environment to a small number of coarse geometric proxies such as boxes and cylinders, and do not substitute category-level recognizability for structures already described in the text. The vehicle body's rolling, damage deformation, wheel spin and side-to-side wobble, debris scattering, and landing must remain continuously readable."
+    ],
+    "rubric_id": "RB01"
+  },
+  {
+    "id": "CP03",
+    "title": "The white vehicle ahead to the right is recognizable as a pickup",
+    "criterion": "In suitable clear views within 0.000–1.167 s, the white vehicle ahead to the right is recognizable as a pickup.",
+    "time_scope": "0.000–1.167 s: Opening parallel travel and wheel detachment; assess pickup structure within this interval, not in later views.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "In the adjacent lane ahead to the right is a white high-clearance pickup truck, preserving its boxy cab, open cargo bed, wide rectangular tailgate, dark tailgate handle, vertically segmented taillights on both sides, dark rear window, large thick dark tires, and fairly large ground clearance. The rear bumper preserves dark and light gray zones; do not create metallic highlights.",
+      "Preserve the vehicles' specific outlines, proportions, window and door boundaries, wheel arches, wheel hubs and spokes, body damage, road structure, lane markings, sign faces and their supports, and the layering of background vegetation, as well as all motion, contact, occlusion, and camera relationships. Do not uniformly reduce the vehicles and environment to a small number of coarse geometric proxies such as boxes and cylinders, and do not substitute category-level recognizability for structures already described in the text. The vehicle body's rolling, damage deformation, wheel spin and side-to-side wobble, debris scattering, and landing must remain continuously readable."
+    ],
+    "rubric_id": "RB01"
+  },
+  {
+    "id": "CP05",
+    "title": "The same wheel separates from the wheel position on the pickup's side nearer the black car and drops upright between the two vehicles",
+    "criterion": "The wheel belongs to the pickup wheel position on the side nearest the black car. The same complete wheel separates continuously from that position and lands upright between the two vehicles, visibly separating from its original mount and changing support. It inherits the mount position and the pickup forward velocity; no duplicate wheel appears or teleports outside the body.",
+    "time_scope": "0.000–1.167 s: Attached baseline, separation beginning at about 0.5 s, then upright landing and ensuing lateral travel. Compare the attached state with the separation and landing subphases; continuity applies across this sequence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.375,
+          "end": 1.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps逐源帧核验约0.5秒开始的同一完整车轮脱离、直立落地及支撑变更，保留事件前后状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.5,
+        1.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The independent detached wheel is always the same entity. When it detaches from the pickup, it inherits the world position of the wheel location, the vehicle's forward velocity, and its existing spin, and then approaches the front of the black car; a second wheel must not be generated out of thin air outside the vehicle body. The pickup's sinking after losing support on one side must be expressed through that side's height and the body attitude, and the full underbody must still not be buried in the ground. After the wheel reaches the front of the black car, the black car first pitches its nose up and then leaves the ground; the contact region being occluded does not constitute permission for the wheel to penetrate the body.",
+      "The pickup's left-side wheel positions are close to the black car. After the wheel detaches, that side sinks noticeably, the body tilts, and gray-brown dust is kicked up near the underside. It is only required that one visible wheel separates from the side nearest the black car; whether that wheel is a front or rear wheel, and what the internal mechanical cause is, are not to be fabricated.",
+      "At about half a second, the pickup's dark wheel on the black car's side begins to separate from the body and lands upright between the two vehicles; that side of the pickup sinks slightly. Clearly show the separation between the tire and its original wheel position and the change in support; do not substitute a jump-shift of the entire pickup.",
+      "What detaches is the same complete tire together with its wheel hub, larger in diameter than the black car's tires. Preserve the thick dark outer tire ring, dark gray round hub, center hole, light-colored rim, and discernible spoke structure. The tread maintains a continuous curved surface and outer contour; dense light tread patterns or a rubber texture are not required."
+    ],
+    "rubric_id": "RB02"
+  },
+  {
+    "id": "CP06",
+    "title": "The pickup underbody stays outside the road interior during wheel loss and departure",
+    "criterion": "While the pickup is visible within 0.000–2.167 s, its underbody stays outside the road interior. Assess underbody position where visible.",
+    "time_scope": "0.000–2.167 s: Underbody–road boundary across the opening attached-wheel baseline, wheel loss and continued front-right travel. The underbody condition applies across the selected sequence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.375,
+          "end": 1.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps逐源帧核验约0.5秒失轮支撑解除与近侧开始下降的快速边界，保留事件前后状态；后续稳定倾斜由8fps基础采样观察。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.5,
+        2.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The independent detached wheel is always the same entity. When it detaches from the pickup, it inherits the world position of the wheel location, the vehicle's forward velocity, and its existing spin, and then approaches the front of the black car; a second wheel must not be generated out of thin air outside the vehicle body. The pickup's sinking after losing support on one side must be expressed through that side's height and the body attitude, and the full underbody must still not be buried in the ground. After the wheel reaches the front of the black car, the black car first pitches its nose up and then leaves the ground; the contact region being occluded does not constitute permission for the wheel to penetrate the body.",
+      "The pickup's left-side wheel positions are close to the black car. After the wheel detaches, that side sinks noticeably, the body tilts, and gray-brown dust is kicked up near the underside. It is only required that one visible wheel separates from the side nearest the black car; whether that wheel is a front or rear wheel, and what the internal mechanical cause is, are not to be fabricated.",
+      "The pickup continues driving into the distance on the right, does not strike the black car's body, and does not become airborne as a whole. The wheel-position sinking, body tilt, and rightward drift are each implemented separately; do not substitute a lateral translation of the whole vehicle for the attitude change caused by losing support at the wheel position.",
+      "At about half a second, the pickup's dark wheel on the black car's side begins to separate from the body and lands upright between the two vehicles; that side of the pickup sinks slightly. Clearly show the separation between the tire and its original wheel position and the change in support; do not substitute a jump-shift of the entire pickup.",
+      "The detached wheel moves laterally toward the left of the frame, into the black car's path of travel, still rolling rapidly upright along the road surface. The pickup veers right and tilts, kicking up a light gray-brown dust layer from beneath the vehicle."
+    ],
+    "rubric_id": "RB02"
+  },
+  {
+    "id": "CP07",
+    "title": "The pickup keeps moving away toward the front right, does not hit the black car and does not go airborne as a whole",
+    "criterion": "During both 0.500–2.167 s and 4.433–6.767 s, while the pickup is visible, the following requirements apply: The pickup keeps driving toward the front right and into the distance on the right. It does not strike the black car body or become airborne as a whole.",
+    "time_scope": "0.500–2.167 s: Wheel loss and ensuing front-right travel; 4.433–6.767 s: Visible recession. Assess both stages while the pickup is visible; no exact frame-exit time is specified.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.933,
+          "end": 7.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.5,
+        2.167,
+        4.433,
+        6.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The pickup continues driving into the distance on the right, does not strike the black car's body, and does not become airborne as a whole. The wheel-position sinking, body tilt, and rightward drift are each implemented separately; do not substitute a lateral translation of the whole vehicle for the attitude change caused by losing support at the wheel position.",
+      "At the highest point, the body is roughly more than its own height off the ground, with its long axis nearly vertical, and the underside and roof alternately face the camera as it rotates. The pickup continues driving toward the front right; the detached wheel is still rolling and bouncing toward the near side near the yellow line and does not rise to the same height as the black car.",
+      "The white pickup continues receding toward the front right, and the small cars and oncoming traffic are still moving. After passing off-frame at the lower left, the detached wheel bounces back in from the near left side at about six point eight seconds; it is still the same intact wheel; do not generate another one, and do not fabricate an off-frame collision cause."
+    ],
+    "rubric_id": "RB02"
+  },
+  {
+    "id": "CP08",
+    "title": "The black car begins its nose-up lift without an added crash cause",
+    "criterion": "During 1.167–2.167 s, the black car begins its nose-up lift. During both 0.533–1.167 s and 1.167–2.167 s, no specific unconfirmed contacting facet or extra crash cause is prescribed.",
+    "time_scope": "1.167–2.167 s: Beginning of the black car nose-up lift. Across 0.533–1.167 s and 1.167–2.167 s, do not prescribe an unconfirmed contacting facet or an extra crash cause.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.033,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.833,
+          "end": 1.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "连续接近、短暂车体遮挡与随后鼻先抬起的先后关系及紧邻前后态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.533,
+        1.167,
+        2.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The independent detached wheel is always the same entity. When it detaches from the pickup, it inherits the world position of the wheel location, the vehicle's forward velocity, and its existing spin, and then approaches the front of the black car; a second wheel must not be generated out of thin air outside the vehicle body. The pickup's sinking after losing support on one side must be expressed through that side's height and the body attitude, and the full underbody must still not be buried in the ground. After the wheel reaches the front of the black car, the black car first pitches its nose up and then leaves the ground; the contact region being occluded does not constitute permission for the wheel to penetrate the body.",
+      "The detached wheel moves laterally toward the left of the frame, into the black car's path of travel, still rolling rapidly upright along the road surface. The pickup veers right and tilts, kicking up a light gray-brown dust layer from beneath the vehicle.",
+      "The tire is briefly occluded by the car body near the front of the black car, and then the black car's front end rises abruptly. Preserve the continuous relationship of approach, occlusion, and the front end beginning to lift; do not let the wheel pass through the body out of nowhere, and do not substitute a translation of the entire pickup for the sinking of the wheel position.",
+      "After contact, the black car's front end lifts, the front and rear wheels leave the ground in succession, and the body takes on a steeply tilted pose, rising forward and upward while rolling askew.",
+      "Existing crash contact pairs must also not overlap deeply; express crushing with non-penetrating contact, limited slip, and the local deformation permitted at this level. Non-crash traffic keeps clearance and does not collide with stopped vehicles or wreckage. When the precise contact point within occlusion is uncertain, choose only an implementation compatible with the existing surfaces and mark it as an implementation assumption; do not add hidden force-applying objects, vehicles, or crash causes."
+    ],
+    "rubric_id": "RB03"
+  },
+  {
+    "id": "CP09",
+    "title": "After contact the black car lifts nose-up and rises forward and upward in a steep tilt while rolling askew",
+    "criterion": "After contact, the black car front end lifts first, and the body enters a steeply tilted pose while rising forward and upward and rolling askew.",
+    "time_scope": "1.167–2.167 s: Post-contact nose-up lift and steep forward/upward rise with askew rolling.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.667,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.167,
+          "end": 1.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "鼻先抬起、前轮先离地、后轮随后离地的短暂先后关系及紧邻后态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.167,
+        2.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The independent detached wheel is always the same entity. When it detaches from the pickup, it inherits the world position of the wheel location, the vehicle's forward velocity, and its existing spin, and then approaches the front of the black car; a second wheel must not be generated out of thin air outside the vehicle body. The pickup's sinking after losing support on one side must be expressed through that side's height and the body attitude, and the full underbody must still not be buried in the ground. After the wheel reaches the front of the black car, the black car first pitches its nose up and then leaves the ground; the contact region being occluded does not constitute permission for the wheel to penetrate the body.",
+      "After contact, the black car's front end lifts, the front and rear wheels leave the ground in succession, and the body takes on a steeply tilted pose, rising forward and upward while rolling askew."
+    ],
+    "rubric_id": "RB03"
+  },
+  {
+    "id": "CP10",
+    "title": "At the high point the whole vehicle is more than its own height off the ground with its long axis steeply tilted",
+    "criterion": "Near the apex within 1.167–2.167 s, using 0.000–0.533 s as the initial own-height reference, the following applies: The black car body is clearly off the road at roughly more than its own height, with its long axis nearly vertical.",
+    "time_scope": "0.000–0.533 s: Initial own-height reference; 1.167–2.767 s: Apex and subsequent descent context. 1.167–2.167 s: Locate the apex; 2.167–2.767 s: Passage beyond the apex and descent as context. Compare the apex height with the initial own-height reference.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.533,
+        1.167,
+        2.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "At the highest point, the body is roughly more than its own height off the ground, with its long axis nearly vertical, and the underside and roof alternately face the camera as it rotates. The pickup continues driving toward the front right; the detached wheel is still rolling and bouncing toward the near side near the yellow line and does not rise to the same height as the black car.",
+      "The black car passes the highest point and continues flipping, with the four wheels and chassis facing up more and more and the roof turning toward the road surface as the body tilts and descends. Maintain continuous orientation changes of the wheel arches, chassis, sides, and top surface."
+    ],
+    "rubric_id": "RB03"
+  },
+  {
+    "id": "CP11",
+    "title": "The black car descends and first contacts the road to the right of the yellow line",
+    "criterion": "During 2.167–2.767 s the black car descends. During 2.767–4.433 s, the first road contact is to the right of the yellow line.",
+    "time_scope": "2.167–2.767 s: Descent; 2.767–4.433 s: First road contact to the right of the yellow line.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.667,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.642,
+          "end": 3.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次屋顶或上侧实际接路及紧邻前后态，核验车体表面与路面边界，并保留首触面不确定性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.167,
+        2.767,
+        4.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The black car's going airborne, passing the apex, and descending form one continuous arc, with continuous rollover angle and angular velocity; there must be no pause at the apex. The first ground contact is determined by the actual roof or upper-side surface reaching the ground, preserving the uncertainty stated in the text about which face hits first; thereafter, the side roll, rebound, and return to a wheels-down attitude must not insert the body into the ground. The existing damage in this case does not change the vehicle's identity or suddenly shrink the whole vehicle.",
+      "The black car passes the highest point and continues flipping, with the four wheels and chassis facing up more and more and the roof turning toward the road surface as the body tilts and descends. Maintain continuous orientation changes of the wheel arches, chassis, sides, and top surface.",
+      "The black car's roof or upper side first contacts the road surface to the right of the yellow line; keep this visible uncertainty about the contact area and do not specify an unconfirmed facet. On ground contact, a gray-brown dust mass and many fragments spread outward, and visible geometric deformation appears on the roof and rear."
+    ],
+    "rubric_id": "RB03"
+  },
+  {
+    "id": "CP12",
+    "title": "The airborne path and rollover remain continuous through the apex and descent without position or pose jumps",
+    "criterion": "The black car throughout the airborne portion of 1.167–4.433 s follows one continuous airborne path with continuous roll angle and angular velocity. It passes the apex during 1.167–2.167 s without jumping position or pose, or gaining a new uncaused upward impulse.",
+    "time_scope": "1.167–4.433 s: Continuous airborne path and rollover angle/angular velocity through first contact, excluding supported rollover; 1.167–2.167 s: Apex passage without position/pose jumps or uncaused new upward impulse; 2.167–2.767 s and remaining airborne approach within 2.767–4.433 s: Descent.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.667,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.167,
+          "end": 1.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前部抬起与轮胎先后解除支撑",
+          "scope_role": ""
+        },
+        {
+          "start": 2.642,
+          "end": 2.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次路面接触与翻滚建立",
+          "scope_role": ""
+        },
+        {
+          "start": 1.625,
+          "end": 2.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补高点前后源帧40、41、55、56等，连接角速度与下降前态。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.167,
+        2.167,
+        2.767,
+        4.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "During the airborne segment, the center of mass advances along a continuous gravity-driven descending trajectory, and the flipping varies continuously about the center of mass; at ground contact, use the actual rotated envelope to find the face/edge that contacts first, then transition into a rebound or sliding roll. A roll while still supported on the ground/road shoulder must not simply rotate about the body center until half of it is buried; the support edge, body height, and wheel–ground relationship should be updated. Subsequent rebounds without new energy input decay overall and must not bounce higher and higher; do not mistake clamping of the ground-contact position for a new upward impulse. Debris is released from existing detachment locations carrying the source part's velocity at that moment, and then lands, tumbles, or slides; it is not instantly generated from the ground, and it does not pass through the median barrier or the floor.",
+      "The black car's going airborne, passing the apex, and descending form one continuous arc, with continuous rollover angle and angular velocity; there must be no pause at the apex. The first ground contact is determined by the actual roof or upper-side surface reaching the ground, preserving the uncertainty stated in the text about which face hits first; thereafter, the side roll, rebound, and return to a wheels-down attitude must not insert the body into the ground. The existing damage in this case does not change the vehicle's identity or suddenly shrink the whole vehicle.",
+      "After contact, the black car's front end lifts, the front and rear wheels leave the ground in succession, and the body takes on a steeply tilted pose, rising forward and upward while rolling askew.",
+      "The black car passes the highest point and continues flipping, with the four wheels and chassis facing up more and more and the roof turning toward the road surface as the body tilts and descends. Maintain continuous orientation changes of the wheel arches, chassis, sides, and top surface.",
+      "The black car's roof or upper side first contacts the road surface to the right of the yellow line; keep this visible uncertainty about the contact area and do not specify an unconfirmed facet. On ground contact, a gray-brown dust mass and many fragments spread outward, and visible geometric deformation appears on the roof and rear."
+    ],
+    "rubric_id": "RB03"
+  },
+  {
+    "id": "CP13",
+    "title": "Changing support through the black car rollover remains readable",
+    "criterion": "The supporting face or edge, release and re-establishment of support must remain readable rather than being replaced by only the final wheels-down pose.",
+    "time_scope": "2.767–4.433 s: From first ground contact through side roll, rebound and return to wheels-down, re-established at around four seconds. Brief airborne rebounds are allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.267,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.767,
+          "end": 2.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次路面接触与翻滚建立",
+          "scope_role": ""
+        },
+        {
+          "start": 3.083,
+          "end": 3.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂反弹离路及支撑解除边界",
+          "scope_role": ""
+        },
+        {
+          "start": 3.458,
+          "end": 3.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂反弹回落与路面支撑重新建立",
+          "scope_role": ""
+        },
+        {
+          "start": 3.875,
+          "end": 4.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约四秒轮朝下回归及轮组重新接路",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.767,
+        4.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "During the airborne segment, the center of mass advances along a continuous gravity-driven descending trajectory, and the flipping varies continuously about the center of mass; at ground contact, use the actual rotated envelope to find the face/edge that contacts first, then transition into a rebound or sliding roll. A roll while still supported on the ground/road shoulder must not simply rotate about the body center until half of it is buried; the support edge, body height, and wheel–ground relationship should be updated. Subsequent rebounds without new energy input decay overall and must not bounce higher and higher; do not mistake clamping of the ground-contact position for a new upward impulse. Debris is released from existing detachment locations carrying the source part's velocity at that moment, and then lands, tumbles, or slides; it is not instantly generated from the ground, and it does not pass through the median barrier or the floor.",
+      "The black car's going airborne, passing the apex, and descending form one continuous arc, with continuous rollover angle and angular velocity; there must be no pause at the apex. The first ground contact is determined by the actual roof or upper-side surface reaching the ground, preserving the uncertainty stated in the text about which face hits first; thereafter, the side roll, rebound, and return to a wheels-down attitude must not insert the body into the ground. The existing damage in this case does not change the vehicle's identity or suddenly shrink the whole vehicle.",
+      "The black car's roof or upper side first contacts the road surface to the right of the yellow line; keep this visible uncertainty about the contact area and do not specify an unconfirmed facet. On ground contact, a gray-brown dust mass and many fragments spread outward, and visible geometric deformation appears on the roof and rear.",
+      "After ground contact, the body flips onto its side, then produces a brief rebound and slides and rolls forward near the yellow line; the four wheels turn from facing up to facing sideways, and then gradually face down. Do not switch instantly to a static damaged pose.",
+      "The curved, wide black panel piece spins in the air nearby and then falls onto the road surface, while thin pieces bounce and scatter. At around four seconds, the black car re-establishes a tires-down pose but is still askew and sliding."
+    ],
+    "rubric_id": "RB04"
+  },
+  {
+    "id": "CP14",
+    "title": "The black car slides and rolls near the yellow line and remains askew after returning tires-down",
+    "criterion": "The black car transitions into sliding and rolling near the yellow line. The car remains askew and sliding in the tires-down pose.",
+    "time_scope": "2.767–4.433 s: Transition into sliding and rolling toward a tires-down askew sliding pose.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.267,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.767,
+          "end": 2.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次路面接触与翻滚建立",
+          "scope_role": ""
+        },
+        {
+          "start": 3.0,
+          "end": 3.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂反弹离路及支撑解除边界",
+          "scope_role": ""
+        },
+        {
+          "start": 3.458,
+          "end": 3.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短反弹回落及再接触，观察路隙与随后衰减的前后关系",
+          "scope_role": ""
+        },
+        {
+          "start": 3.875,
+          "end": 4.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约四秒反弹衰减后的轮朝下支撑状态",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.767,
+        4.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "During the airborne segment, the center of mass advances along a continuous gravity-driven descending trajectory, and the flipping varies continuously about the center of mass; at ground contact, use the actual rotated envelope to find the face/edge that contacts first, then transition into a rebound or sliding roll. A roll while still supported on the ground/road shoulder must not simply rotate about the body center until half of it is buried; the support edge, body height, and wheel–ground relationship should be updated. Subsequent rebounds without new energy input decay overall and must not bounce higher and higher; do not mistake clamping of the ground-contact position for a new upward impulse. Debris is released from existing detachment locations carrying the source part's velocity at that moment, and then lands, tumbles, or slides; it is not instantly generated from the ground, and it does not pass through the median barrier or the floor.",
+      "After ground contact, the body flips onto its side, then produces a brief rebound and slides and rolls forward near the yellow line; the four wheels turn from facing up to facing sideways, and then gradually face down. Do not switch instantly to a static damaged pose."
+    ],
+    "rubric_id": "RB04"
+  },
+  {
+    "id": "CP15",
+    "title": "The intermediate attitudes of the four wheels going from facing up to facing sideways to facing down are visible and continuous",
+    "criterion": "The black car flips onto its side and slides/rolls forward; its wheels continuously turn from facing up through sideways to gradually facing down. The car remains askew and sliding in the tires-down pose. The essential intermediate tumbling and contact relationships remain readable through the dust rather than being entirely hidden or replaced by an instantaneous static damaged pose.",
+    "time_scope": "2.767–4.433 s: Post-contact rollover, with tires-down re-established at around four seconds while the car remains askew and sliding. Essential intermediate tumbling and contact relationships remain readable through dust.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.267,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.767,
+          "end": 2.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次路面接触与翻滚建立",
+          "scope_role": ""
+        },
+        {
+          "start": 3.0,
+          "end": 3.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短反弹离路的接触边界，保留中间姿态与真实道路关系，非仅上车体转动。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.458,
+          "end": 3.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短反弹回落与再接触边界及侧向轮组过渡",
+          "scope_role": ""
+        },
+        {
+          "start": 3.875,
+          "end": 4.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约四秒轮组逐渐朝下并接路的过渡，观察渐变而非瞬换后态",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.767,
+        4.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Preserve the vehicles' specific outlines, proportions, window and door boundaries, wheel arches, wheel hubs and spokes, body damage, road structure, lane markings, sign faces and their supports, and the layering of background vegetation, as well as all motion, contact, occlusion, and camera relationships. Do not uniformly reduce the vehicles and environment to a small number of coarse geometric proxies such as boxes and cylinders, and do not substitute category-level recognizability for structures already described in the text. The vehicle body's rolling, damage deformation, wheel spin and side-to-side wobble, debris scattering, and landing must remain continuously readable.",
+      "Represent the dust cloud with simplified gray-brown layered surfaces and a small number of particles, using functional simplified transparency to control occlusion where necessary. Preserve the extent and timing of it kicking up from the road surface, bursting outward on ground contact, spreading from left to right, thickening, and gradually dissipating; realistic volumetric scattering or dense fine particles are not required. The dust cloud must not be removed entirely, nor may it hide the key tumbling and contact relationships that should be clearly visible.",
+      "After ground contact, the body flips onto its side, then produces a brief rebound and slides and rolls forward near the yellow line; the four wheels turn from facing up to facing sideways, and then gradually face down. Do not switch instantly to a static damaged pose.",
+      "The curved, wide black panel piece spins in the air nearby and then falls onto the road surface, while thin pieces bounce and scatter. At around four seconds, the black car re-establishes a tires-down pose but is still askew and sliding.",
+      "The camera decelerates while continuing forward, the road-surface dust layer spreads from left to right, and some dark debris briefly passes through the near foreground. Preserve the onset and clearing of occlusion; do not use cuts to skip the ground contact or the rollover."
+    ],
+    "rubric_id": "RB04"
+  },
+  {
+    "id": "CP16",
+    "title": "The black car tires stay outside the road interior after the tires-down return",
+    "criterion": "The tires do not enter the road.",
+    "time_scope": "4.000–14.333 s: Tires remain outside the road interior during sliding, swinging and rest.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.5,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.0,
+          "end": 4.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约四秒回轮并重建轮路支撑的接触边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.0,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "For the wheels described in this case: the rolling angle comes from each wheel's signed traveled arc length / wheel radius, rotating in reverse when backing up; during sideslip, only the longitudinal component drives rolling, and lateral slip is tracked separately. Tire ground contact must be satisfied jointly by the true radius and the suspension/body attitude; wheels must not be buried in the ground, the body must not float, and wheels must not stay static while translating at high speed.",
+      "The curved, wide black panel piece spins in the air nearby and then falls onto the road surface, while thin pieces bounce and scatter. At around four seconds, the black car re-establishes a tires-down pose but is still askew and sliding.",
+      "In the tires-down pose, the black car continues sliding and swinging, its side gradually turning broadside to the camera, straddling the first regular lane to the right of the yellow line. The askew body undergoes brief bobbing and eventually comes toward a stop, but it must still continue into the slow swinging rotation of the later portion.",
+      "The black car is stopped to the right of the yellow line; the collapsed roof, broken rear window and twisted rear are clearly discernible, and the bent wide panel lies flat behind and below it. The car body maintains a damaged state tilted slightly to one side.",
+      "A light silver-gray large semi-trailer truck enters from the near right edge and passes forward, with part of its cab and box cut off by the frame. The camera still slowly moves forward; at the end the wheel is still in low-amplitude motion, and normal traffic has not entirely stopped. Hold this final state continuously through frame 344, without adding a static display segment."
+    ],
+    "rubric_id": "RB05"
+  },
+  {
+    "id": "CP17",
+    "title": "After returning tires-down it first turns broadside to the camera, then swings slowly until its rear faces the camera",
+    "criterion": "During 4.433–6.767 s, the black car slides and swings until its side is broadside to the camera, straddling the first regular lane right of the yellow lines. During 6.767–9.767 s, it then swings slowly from broadside until its severely deformed rear faces the camera.",
+    "time_scope": "4.433–6.767 s: Broadside sliding/swinging; 6.767–9.767 s: Slow swing toward the rear-facing stop.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.933,
+          "end": 10.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.433,
+        9.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "In the tires-down pose, the black car continues sliding and swinging, its side gradually turning broadside to the camera, straddling the first regular lane to the right of the yellow line. The askew body undergoes brief bobbing and eventually comes toward a stop, but it must still continue into the slow swinging rotation of the later portion.",
+      "The black car continues its slow swinging rotation, gradually turning from a broadside pose until its severely deformed rear faces the camera, finally stopping in its original regular lane, close to the yellow line. The curved, wide black debris piece remains near the ground behind the car.",
+      "The same entity persists throughout occlusion, leaving the frame, and reappearing. Segment boundaries are only action phases; position, pose, and velocity (when not subject to impact) are continuous, and each segment must not mechanically stop and restart. Contact impulses may change velocity but must not make position or pose jump. Check intermediate states of the actual interpolation curves to prevent automatic Bezier overshoot; collisions must not be bypassed by teleporting, swapping models, shrinking the subject, adding cuts, or hiding objects early."
+    ],
+    "rubric_id": "RB05"
+  },
+  {
+    "id": "CP18",
+    "title": "The car reaches its specified rear-facing stopping position by the high-bounce phase",
+    "criterion": "The black car at the stop established by the slow swing in 6.767–9.767 s and throughout the stopped phase in 9.767–10.700 s has stopped with its rear facing the camera in its original first regular lane to the right of the yellow lines and close to them.",
+    "time_scope": "6.767–10.700 s: slow swing establishing the stop, followed by the stopped phase; 6.767–9.767 s: slow swing and establishment of the stop; 9.767–10.700 s: stopped phase. The stop is established by the transition into the high-bounce phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.267,
+          "end": 11.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.767,
+        10.7
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Between the barrier wall and the regular lane where the accident occurs is a narrower dedicated lane. Its right side is separated by two adjacent sets of yellow double solid lines with a narrow gray strip between them, four yellow lines in total, curving into the distance and narrowing in perspective. The crashed black car and the driving camera are in the first regular lane to the right of the yellow lines. The adjacent right lane is separated by white dashed lines, and farther right there are several more regular lanes and a far-side concrete outer guardrail.",
+      "The black car continues its slow swinging rotation, gradually turning from a broadside pose until its severely deformed rear faces the camera, finally stopping in its original regular lane, close to the yellow line. The curved, wide black debris piece remains near the ground behind the car.",
+      "The black car remains in its stopped, damaged state, the bent wide black panel remains behind it, and no second whole-vehicle rollover occurs.",
+      "The black car is stopped to the right of the yellow line; the collapsed roof, broken rear window and twisted rear are clearly discernible, and the bent wide panel lies flat behind and below it. The car body maintains a damaged state tilted slightly to one side."
+    ],
+    "rubric_id": "RB05"
+  },
+  {
+    "id": "CP19",
+    "title": "After stopping it stays still, with no second rollover and no sliding away",
+    "criterion": "The black car throughout 9.767–14.333 s, across all listed phases, stays stationary, with no renewed whole-car rollover, sliding or change of heading.",
+    "time_scope": "9.767–14.333 s: after stopping, the black car stays stationary across all listed phases; 9.767–10.700 s: high bounce; 10.700–12.633 s: subsequent bounces; 12.633–14.333 s: final segment through the final frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.267,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.767,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The black car continues its slow swinging rotation, gradually turning from a broadside pose until its severely deformed rear faces the camera, finally stopping in its original regular lane, close to the yellow line. The curved, wide black debris piece remains near the ground behind the car.",
+      "The black car remains in its stopped, damaged state, the bent wide black panel remains behind it, and no second whole-vehicle rollover occurs.",
+      "The black car is stopped to the right of the yellow line; the collapsed roof, broken rear window and twisted rear are clearly discernible, and the bent wide panel lies flat behind and below it. The car body maintains a damaged state tilted slightly to one side.",
+      "A light silver-gray large semi-trailer truck enters from the near right edge and passes forward, with part of its cab and box cut off by the frame. The camera still slowly moves forward; at the end the wheel is still in low-amplitude motion, and normal traffic has not entirely stopped. Hold this final state continuously through frame 344, without adding a static display segment."
+    ],
+    "rubric_id": "RB05"
+  },
+  {
+    "id": "CP21",
+    "title": "The rear-window area shows a dark opening with light-colored irregular broken edges",
+    "criterion": "In each listed interval (6.767–9.767 s and 12.633–14.333 s), the following requirement applies: The rear-window region is a dark opening with light irregular broken edges belonging to the car, realized through geometry.",
+    "time_scope": "6.767–9.767 s: rear-window opening in clear post-contact views during rear revelation; 12.633–14.333 s: rear-window opening in the final view, where it must be clearly discernible.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.267,
+          "end": 10.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.133,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.767,
+        9.767,
+        12.633,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "After rolling and landing, the roof is visibly crumpled and tilted, the tailgate and rear window frame are severely deformed, and the rear window area becomes a dark opening with light, irregular broken edges. The rear panel is dented, the bumper is twisted and dragged low, and the plate position retains a small light rectangular carrier but with no content written on it. This damage must be realized through visible geometric deformation and boundaries, not merely by swapping textures.",
+      "After the dust layer dissipates, the dented rear, cracked rear window, crumpled roof frame, and skewed, lowered bumper are gradually revealed; these structures already exist on the damaged body and are not newly generated as the dust layer disappears.",
+      "The black car is stopped to the right of the yellow line; the collapsed roof, broken rear window and twisted rear are clearly discernible, and the bent wide panel lies flat behind and below it. The car body maintains a damaged state tilted slightly to one side."
+    ],
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP23",
+    "title": "The attached rear bumper itself is twisted and dragged low",
+    "criterion": "In each listed interval (6.767–9.767 s and 12.633–14.333 s), the following requirements apply: The rear bumper attached to the car is visibly twisted and dragged low through geometric deformation. The independent wide panel behind the car does not replace bumper damage.",
+    "time_scope": "6.767–9.767 s: attached bumper in clear post-contact views during rear revelation as dust clears; 12.633–14.333 s: attached bumper in the final view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.267,
+          "end": 10.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.133,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.767,
+        9.767,
+        12.633,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "After rolling and landing, the roof is visibly crumpled and tilted, the tailgate and rear window frame are severely deformed, and the rear window area becomes a dark opening with light, irregular broken edges. The rear panel is dented, the bumper is twisted and dragged low, and the plate position retains a small light rectangular carrier but with no content written on it. This damage must be realized through visible geometric deformation and boundaries, not merely by swapping textures.",
+      "Manage the accident debris separately from the detached wheel. The fragments include irregular small dark or gray chunks, thin strips, and a small number of tiny light-colored specks; the larger piece is a fragment shaped like a curved, wide black bumper or body panel. Preserve its curvature, width, thickness, and rotational pose: earlier it spins in the air and then falls, finally lying flat near the ground behind the black car, and it is dragged slightly while the car body is still moving. The internal origin of each piece and its specific part attribution are indistinguishable; do not fabricate markings or mechanical explanations.",
+      "After the dust layer dissipates, the dented rear, cracked rear window, crumpled roof frame, and skewed, lowered bumper are gradually revealed; these structures already exist on the damaged body and are not newly generated as the dust layer disappears.",
+      "The black car is stopped to the right of the yellow line; the collapsed roof, broken rear window and twisted rear are clearly discernible, and the bent wide panel lies flat behind and below it. The car body maintains a damaged state tilted slightly to one side."
+    ],
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP24",
+    "title": "Observed damage forms during the crash and remains afterwards",
+    "criterion": "For comparison with the initial roof shape in 0.000–0.533 s: The described roof deformation appears during 2.767–4.433 s with the crash ground contact and rolling/landing process, then remains on the same car throughout 2.767–14.333 s through the final frame (frame 344, beginning at 14.291667 s) without restoring an intact body. Damage revealed as dust clears within 2.767–14.333 s already exists on the body and is not newly generated when the cloud disappears.",
+    "time_scope": "0.000–0.533 s: Initial roof shape for comparison; 2.767–4.433 s: Roof deformation appears with first ground contact and rolling/landing. Across 2.767–14.333 s, follow the same car and its existing damage through dust clearing to frame 344, beginning at 14.291667 s, without restoration of an intact body.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.267,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.767,
+          "end": 2.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次路面接触与翻滚建立",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.533,
+        2.767,
+        4.433,
+        14.291667,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The accident subject is the same black or very dark gray small, tall-roofed, boxy hatchback. Use a dark matte auxiliary material, preserving the shorter, narrower body, nearly horizontal roofline, large upright rear window, square tailgate, narrow vertical taillights on the left and right, and a continuous dark side window band. It must not be changed into a rounded sedan silhouette.",
+      "In the initial state, the rear of the car faces the camera, with a lighter gray horizontal zone on the lower part of the rear bumper. The left and right side mirrors are small, and there are clear geometric boundaries between the doors, window frames, and body. Window surfaces are expressed as dark zones following the body's curved surfaces, not relying on realistic glass reflections, and do not fabricate unidentifiable occupants or interior trim.",
+      "After rolling and landing, the roof is visibly crumpled and tilted, the tailgate and rear window frame are severely deformed, and the rear window area becomes a dark opening with light, irregular broken edges. The rear panel is dented, the bumper is twisted and dragged low, and the plate position retains a small light rectangular carrier but with no content written on it. This damage must be realized through visible geometric deformation and boundaries, not merely by swapping textures.",
+      "In the end, the body leans slightly to one side and remains continuously damaged, never reverting to an intact body. The deformation of the rear, roof, window frames, and bumper maintains the same entity correspondence throughout continuous motion; do not substitute an instantaneous swap to a static damaged car for the rolling and landing process.",
+      "The black car's roof or upper side first contacts the road surface to the right of the yellow line; keep this visible uncertainty about the contact area and do not specify an unconfirmed facet. On ground contact, a gray-brown dust mass and many fragments spread outward, and visible geometric deformation appears on the roof and rear.",
+      "After the dust layer dissipates, the dented rear, cracked rear window, crumpled roof frame, and skewed, lowered bumper are gradually revealed; these structures already exist on the damaged body and are not newly generated as the dust layer disappears.",
+      "A light silver-gray large semi-trailer truck enters from the near right edge and passes forward, with part of its cab and box cut off by the frame. The camera still slowly moves forward; at the end the wheel is still in low-amplitude motion, and normal traffic has not entirely stopped. Hold this final state continuously through frame 344, without adding a static display segment."
+    ],
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP25",
+    "title": "The black car retains its identity and baseline scale throughout",
+    "criterion": "Across 1.167–4.433 s (airborne sequence in 1.167–2.767 s and following first-contact rollover in 2.767–4.433 s) and 12.633–14.333 s (final rear view), the following requirements apply jointly: The black car retains its identity and physical baseline scale. Perspective and pose may change its projection, and the described roof, rear, window frames and bumper may deform locally; the car is not scaled or exchanged to fake compression or replace continuous rolling and landing.",
+    "time_scope": "1.167–4.433 s: airborne sequence and following first-contact rollover (1.167–2.767 s: airborne sequence; 2.767–4.433 s: following first-contact rollover); 12.633–14.333 s: final rear view. Compare the airborne sequence and following first-contact rollover with the final rear view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.667,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.133,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.167,
+        4.433,
+        12.633,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "First establish a world-space layout that satisfies both composition and motion, then create the animation. The scene uses consistent length and time units, and specifies ground height, solid dimensions, local forward directions, rotation pivots, real openings, and fixed obstacles; where values are missing, choose compatible implementation values yourself and record them, without claiming they are measurements from the source media. Record screen left/right separately from world coordinates. Do not change solid dimensions, move the entire environment, or re-pose the camera frame by frame for the sake of a single frame's composition.",
+      "The same entity persists throughout occlusion, leaving the frame, and reappearing. Segment boundaries are only action phases; position, pose, and velocity (when not subject to impact) are continuous, and each segment must not mechanically stop and restart. Contact impulses may change velocity but must not make position or pose jump. Check intermediate states of the actual interpolation curves to prevent automatic Bezier overshoot; collisions must not be bypassed by teleporting, swapping models, shrinking the subject, adding cuts, or hiding objects early.",
+      "Before contact, both parties first approach along continuous trajectories; only after contact is established do the results of being pushed, rotated, placed, or released occur. While contact is maintained, solve the positions and poses of the two solids jointly, avoiding mutual penetration caused by interpolating each independently; after contact is released, keep the departure direction and velocity continuous. Existing damage or flexible changes apply only to components permitted at this level; do not scale an entire vehicle, an entire person, or an entire object to fake compression.",
+      "The black car's going airborne, passing the apex, and descending form one continuous arc, with continuous rollover angle and angular velocity; there must be no pause at the apex. The first ground contact is determined by the actual roof or upper-side surface reaching the ground, preserving the uncertainty stated in the text about which face hits first; thereafter, the side roll, rebound, and return to a wheels-down attitude must not insert the body into the ground. The existing damage in this case does not change the vehicle's identity or suddenly shrink the whole vehicle.",
+      "In the end, the body leans slightly to one side and remains continuously damaged, never reverting to an intact body. The deformation of the rear, roof, window frames, and bumper maintains the same entity correspondence throughout continuous motion; do not substitute an instantaneous swap to a static damaged car for the rolling and landing process.",
+      "The driving camera still slowly approaches the black car, and the dark skid marks extend toward the bottom of the frame. The road-surface text placeholder blocks and the yellow line on the left become clearer, keeping a perspective relationship lying flat on the road surface; the damaged car rear slowly grows larger in the frame, and enlarging the car body is not used as a substitute for the camera advancing."
+    ],
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP26",
+    "title": "There is only the same one detached wheel throughout",
+    "criterion": "Throughout 0.500–14.333 s: There is the same single complete detached wheel, with no simultaneous duplicate or substitution. Its true size and hub identity remain consistent while perspective and orientation may change its projection.",
+    "time_scope": "0.500–14.333 s: From separation at about 0.500 s to the end at 14.333 s, including visible travel, occlusion, exit and re-entry.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.5,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The independent detached wheel is always the same entity. When it detaches from the pickup, it inherits the world position of the wheel location, the vehicle's forward velocity, and its existing spin, and then approaches the front of the black car; a second wheel must not be generated out of thin air outside the vehicle body. The pickup's sinking after losing support on one side must be expressed through that side's height and the body attitude, and the full underbody must still not be buried in the ground. After the wheel reaches the front of the black car, the black car first pitches its nose up and then leaves the ground; the contact region being occluded does not constitute permission for the wheel to penetrate the body.",
+      "What detaches is the same complete tire together with its wheel hub, larger in diameter than the black car's tires. Preserve the thick dark outer tire ring, dark gray round hub, center hole, light-colored rim, and discernible spoke structure. The tread maintains a continuous curved surface and outer contour; dense light tread patterns or a rubber texture are not required.",
+      "It spins rapidly upright, rolls, and bounces, revealing its wide, thick sidewall and an oblique elliptical outline when it wobbles sideways. Throughout the entire process, from far to near, exiting the frame and re-entering, rolling far away again, and bouncing near once more, it is always the same wheel; do not substitute multiple wheels in rotation, and do not change its identity due to brief occlusion.",
+      "The detached wheel grows rapidly larger in the lower left of the frame, its thick sidewall and wheel center approaching the camera, and then it exits frame toward the lower left. Its change in scale results from actual approach and perspective; do not change the wheel's true size.",
+      "The white pickup continues receding toward the front right, and the small cars and oncoming traffic are still moving. After passing off-frame at the lower left, the detached wheel bounces back in from the near left side at about six point eight seconds; it is still the same intact wheel; do not generate another one, and do not fabricate an off-frame collision cause.",
+      "A light silver-gray large semi-trailer truck enters from the near right edge and passes forward, with part of its cab and box cut off by the frame. The camera still slowly moves forward; at the end the wheel is still in low-amplitude motion, and normal traffic has not entirely stopped. Hold this final state continuously through frame 344, without adding a static display segment."
+    ],
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP27",
+    "title": "During black-car flight the detached wheel rolls and bounces near the road and approaches at the lower left",
+    "criterion": "While the black car is airborne and flipping, the detached wheel rolls and bounces upright near the road and yellow line toward the camera without reaching the car airborne height. It rapidly grows in perspective at the lower left, without changing its true size.",
+    "time_scope": "1.167–2.767 s: During black-car flight and flipping, through the detached wheel’s lower-left approach.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.667,
+          "end": 3.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.167,
+          "end": 2.767,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Resolve the wheel’s rapid perspective approach and lower-left frame exit at source-frame resolution.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.167,
+        2.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "At the highest point, the body is roughly more than its own height off the ground, with its long axis nearly vertical, and the underside and roof alternately face the camera as it rotates. The pickup continues driving toward the front right; the detached wheel is still rolling and bouncing toward the near side near the yellow line and does not rise to the same height as the black car.",
+      "The detached wheel grows rapidly larger in the lower left of the frame, its thick sidewall and wheel center approaching the camera, and then it exits frame toward the lower left. Its change in scale results from actual approach and perspective; do not change the wheel's true size."
+    ],
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP28",
+    "title": "At about 6.8 seconds it re-enters the frame from the near left side and rolls and bounces away along the yellow lines",
+    "criterion": "During 6.767–9.767 s, The wheel re-enters from the near left, lands and makes small upright bounces while travelling away near the yellow line and shrinking in projection. Camera forward motion may change its screen direction.",
+    "time_scope": "6.767–9.767 s: Near-left re-entry at about 6.8 s and subsequent travel away.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.667,
+          "end": 3.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.267,
+          "end": 10.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.767,
+          "end": 7.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近左回入后的首次落地和随即小反弹：逐源帧核验短暂接触建立、释放及运动衔接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.167,
+        2.767,
+        6.767,
+        6.8,
+        9.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Between the detached wheel exiting the frame at the lower left and re-entering the frame at about 6.8 seconds, a continuous world trajectory is maintained; its appearing first near and then far in the view must be consistent with the camera's forward travel, and a change in screen direction must not be directly interpreted as an instantaneous contactless reversal of world velocity. Before the high bounce beside the car at 9.767–10.700 seconds, make clear its non-penetrating approach near the surface of the vehicle body or existing debris; the hidden contact point remains an implementation assumption, and no new force-applying object is added. Subsequent low bounces decay overall, and the wheel keeps clearance from the stationary black car, passing traffic, and the median barrier.",
+      "The detached wheel grows rapidly larger in the lower left of the frame, its thick sidewall and wheel center approaching the camera, and then it exits frame toward the lower left. Its change in scale results from actual approach and perspective; do not change the wheel's true size.",
+      "The white pickup continues receding toward the front right, and the small cars and oncoming traffic are still moving. After passing off-frame at the lower left, the detached wheel bounces back in from the near left side at about six point eight seconds; it is still the same intact wheel; do not generate another one, and do not fabricate an off-frame collision cause.",
+      "The wheel jumps upright on the near left, lands, then makes small bounces, rolling toward the distance near the yellow line as its on-screen size gradually shrinks. Maintain rapid spin, ground-contact landings, and lateral wobble; do not slide a non-spinning tire along the path."
+    ],
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP54",
+    "title": "The detached tire and hub structure are recognizable in close views",
+    "criterion": "In suitable clear nearby views across the listed intervals (2.167–2.767 s and 10.700–14.333 s), the detached object is a complete wheel with a thick dark tire ring, dark-gray round hub and discernible spokes; the tread has a continuous curved surface and contour. Its true diameter is larger than the black car tires. Fine tread patterns, rubber texture and an exact spoke count are not required.",
+    "time_scope": "2.167–2.767 s: clear nearby views during the lower-left approach/exit; 10.700–14.333 s: clear nearby views during later near-right bounces. Use these nearby views across both intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.667,
+          "end": 3.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.2,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.167,
+        2.767,
+        10.7,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Preserve the vehicles' specific outlines, proportions, window and door boundaries, wheel arches, wheel hubs and spokes, body damage, road structure, lane markings, sign faces and their supports, and the layering of background vegetation, as well as all motion, contact, occlusion, and camera relationships. Do not uniformly reduce the vehicles and environment to a small number of coarse geometric proxies such as boxes and cylinders, and do not substitute category-level recognizability for structures already described in the text. The vehicle body's rolling, damage deformation, wheel spin and side-to-side wobble, debris scattering, and landing must remain continuously readable.",
+      "What detaches is the same complete tire together with its wheel hub, larger in diameter than the black car's tires. Preserve the thick dark outer tire ring, dark gray round hub, center hole, light-colored rim, and discernible spoke structure. The tread maintains a continuous curved surface and outer contour; dense light tread patterns or a rubber texture are not required.",
+      "It spins rapidly upright, rolls, and bounces, revealing its wide, thick sidewall and an oblique elliptical outline when it wobbles sideways. Throughout the entire process, from far to near, exiting the frame and re-entering, rolling far away again, and bouncing near once more, it is always the same wheel; do not substitute multiple wheels in rotation, and do not change its identity due to brief occlusion.",
+      "The detached wheel grows rapidly larger in the lower left of the frame, its thick sidewall and wheel center approaching the camera, and then it exits frame toward the lower left. Its change in scale results from actual approach and perspective; do not change the wheel's true size.",
+      "The wheel falls from its high point toward the right side, and after touching the ground it rebounds again. As it sways sideways, the wheel center, the thick sidewall and the wide tread are alternately revealed; the bounce path gradually approaches the camera and lies on the right side of the black car.",
+      "The tire lands on the road surface to the right of the black car, still rolling vertically and tilting from side to side, repeatedly making gradually lower bounces. In the final segment it is about one car-body width of lateral distance from the black car, with the wheel center facing the camera or seen at an oblique angle. Maintain the continuity of road contact and low bouncing; do not forcibly freeze it in mid-air on the last frame."
+    ],
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP29",
+    "title": "The detached wheel bounces up beside the black car and clears the roof",
+    "criterion": "The vertically rolling wheel is briefly occluded and then continuously bounces from beside the black car above its roof. The wheel keeps solid surface clearance from the black car body and the low-hanging debris. The specific small contact face and hidden mechanical cause need not be shown and are not invented; no new force-applying object is added.",
+    "time_scope": "9.767–10.700 s: Brief occlusion, reappearance and subsequent roof-clearing high bounce as one continuous sequence; solid surface clearance from the black car body and low-hanging debris applies throughout this phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.267,
+          "end": 11.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.767,
+          "end": 10.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核验近地接近、投影重叠但实体留隙、短遮挡、再显露及越过车顶的连续起跳事件链。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.767,
+        10.7
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Between the detached wheel exiting the frame at the lower left and re-entering the frame at about 6.8 seconds, a continuous world trajectory is maintained; its appearing first near and then far in the view must be consistent with the camera's forward travel, and a change in screen direction must not be directly interpreted as an instantaneous contactless reversal of world velocity. Before the high bounce beside the car at 9.767–10.700 seconds, make clear its non-penetrating approach near the surface of the vehicle body or existing debris; the hidden contact point remains an implementation assumption, and no new force-applying object is added. Subsequent low bounces decay overall, and the wheel keeps clearance from the stationary black car, passing traffic, and the median barrier.",
+      "The vertically rolling wheel reaches a near-ground position behind the black car, at one point overlapping the car body and the low-hanging debris in the screen projection, while the solid bodies still keep surface clearance; it is briefly occluded. Immediately afterward, the tire visibly bounces up into the air from beside the car, rises above the car roof, and spins rapidly with its narrow side facing the camera at a position somewhat to the right.",
+      "The approach, occlusion and bounce must be continuous, but which specific small face is struck during the occlusion need not be fabricated, and no new force-applying object or explicit mechanical cause is added."
+    ],
+    "rubric_id": "RB08"
+  },
+  {
+    "id": "CP30",
+    "title": "Falling from the high point to the black car's right side and bouncing repeatedly",
+    "criterion": "The detached wheel falls toward the black car right side, touches the road and rebounds again. Its repeated bounce path lies on that side and gradually approaches the camera.",
+    "time_scope": "10.700–12.633 s: Following the high bounce: falling rightward, road contact and repeated bounces.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.2,
+          "end": 13.133,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.041667,
+          "end": 11.291667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road contact and the following rebound, with adjacent frames resolving the downward-to-upward transition.",
+          "scope_role": ""
+        },
+        {
+          "start": 11.208333,
+          "end": 11.458333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road contact and upward rebound, with adjacent frames resolving the contact sequence.",
+          "scope_role": ""
+        },
+        {
+          "start": 11.417,
+          "end": 11.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road contact followed by renewed ascent, with adjacent frames resolving the rebound.",
+          "scope_role": ""
+        },
+        {
+          "start": 11.791667,
+          "end": 12.041667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "A later low landing and rebound, with adjacent frames resolving repeated bouncing.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.7,
+        12.633
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The wheel falls from its high point toward the right side, and after touching the ground it rebounds again. As it sways sideways, the wheel center, the thick sidewall and the wide tread are alternately revealed; the bounce path gradually approaches the camera and lies on the right side of the black car."
+    ],
+    "rubric_id": "RB08"
+  },
+  {
+    "id": "CP31",
+    "title": "The final wheel is upright to the right of the black car at about one car-body width of lateral distance",
+    "criterion": "The wheel is upright to the right of the black car, about one car-body width laterally away, with its center facing the camera or oblique.",
+    "time_scope": "12.633–14.333 s: Final wheel orientation, right-side position and lateral distance from the black car, including frame 344.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.133,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.75,
+          "end": 13.083,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Low landing and subsequent small rebound, with adjacent source frames resolving road contact and the change of vertical direction.",
+          "scope_role": ""
+        },
+        {
+          "start": 13.125,
+          "end": 13.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Low landing and subsequent small rebound, with adjacent source frames resolving road contact and the change of vertical direction.",
+          "scope_role": ""
+        },
+        {
+          "start": 13.5,
+          "end": 13.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Low landing and subsequent small rebound, with adjacent source frames resolving road contact and the change of vertical direction.",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833333,
+          "end": 14.083333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Low landing and subsequent small rebound, with adjacent source frames resolving road contact and the change of vertical direction.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.633,
+        14.291667,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Between the detached wheel exiting the frame at the lower left and re-entering the frame at about 6.8 seconds, a continuous world trajectory is maintained; its appearing first near and then far in the view must be consistent with the camera's forward travel, and a change in screen direction must not be directly interpreted as an instantaneous contactless reversal of world velocity. Before the high bounce beside the car at 9.767–10.700 seconds, make clear its non-penetrating approach near the surface of the vehicle body or existing debris; the hidden contact point remains an implementation assumption, and no new force-applying object is added. Subsequent low bounces decay overall, and the wheel keeps clearance from the stationary black car, passing traffic, and the median barrier.",
+      "The tire lands on the road surface to the right of the black car, still rolling vertically and tilting from side to side, repeatedly making gradually lower bounces. In the final segment it is about one car-body width of lateral distance from the black car, with the wheel center facing the camera or seen at an oblique angle. Maintain the continuity of road contact and low bouncing; do not forcibly freeze it in mid-air on the last frame.",
+      "A light silver-gray large semi-trailer truck enters from the near right edge and passes forward, with part of its cab and box cut off by the frame. The camera still slowly moves forward; at the end the wheel is still in low-amplitude motion, and normal traffic has not entirely stopped. Hold this final state continuously through frame 344, without adding a static display segment."
+    ],
+    "rubric_id": "RB08"
+  },
+  {
+    "id": "CP32",
+    "title": "The detached wheel does not interpenetrate the median barrier",
+    "criterion": "The detached wheel does not enter the interior of the median barrier. It touches only the barrier outer surface or keeps surface clearance. The permitted hidden contact point need not be fabricated, and projected overlap alone is not solid penetration.",
+    "time_scope": "0.500–14.333 s: Wheel–median solid boundaries after detachment. An unconfirmed hidden contact point need not be fabricated, and projected overlap alone does not establish solid penetration.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.042,
+          "end": 1.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Front approach, brief occlusion and the transition to front-end lift; adjacent frames resolve the wheel–car surface boundary.",
+          "scope_role": ""
+        },
+        {
+          "start": 6.675,
+          "end": 6.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "The same wheel re-enters near 6.8 s and lands; adjacent frames resolve its clearance on re-entry.",
+          "scope_role": ""
+        },
+        {
+          "start": 9.767,
+          "end": 10.017,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Rear approach and brief occlusion before the high bounce; adjacent frames distinguish projected overlap from penetration.",
+          "scope_role": ""
+        },
+        {
+          "start": 10.0,
+          "end": 10.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Wheel overlap with the car rear, attached bumper and independent panel in projection; adjacent frames resolve solid boundaries.",
+          "scope_role": ""
+        },
+        {
+          "start": 0.833333,
+          "end": 1.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Front wheel–car approach, short occlusion and departure around front-end lift; source frames resolve both contact boundaries.",
+          "scope_role": ""
+        },
+        {
+          "start": 9.767,
+          "end": 10.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Rear near-surface approach, brief projected overlap and departure into the high bounce; source frames resolve the occlusion and clearance boundaries.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.5,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "The independent detached wheel is always the same entity. When it detaches from the pickup, it inherits the world position of the wheel location, the vehicle's forward velocity, and its existing spin, and then approaches the front of the black car; a second wheel must not be generated out of thin air outside the vehicle body. The pickup's sinking after losing support on one side must be expressed through that side's height and the body attitude, and the full underbody must still not be buried in the ground. After the wheel reaches the front of the black car, the black car first pitches its nose up and then leaves the ground; the contact region being occluded does not constitute permission for the wheel to penetrate the body.",
+      "Between the detached wheel exiting the frame at the lower left and re-entering the frame at about 6.8 seconds, a continuous world trajectory is maintained; its appearing first near and then far in the view must be consistent with the camera's forward travel, and a change in screen direction must not be directly interpreted as an instantaneous contactless reversal of world velocity. Before the high bounce beside the car at 9.767–10.700 seconds, make clear its non-penetrating approach near the surface of the vehicle body or existing debris; the hidden contact point remains an implementation assumption, and no new force-applying object is added. Subsequent low bounces decay overall, and the wheel keeps clearance from the stationary black car, passing traffic, and the median barrier.",
+      "The vertically rolling wheel reaches a near-ground position behind the black car, at one point overlapping the car body and the low-hanging debris in the screen projection, while the solid bodies still keep surface clearance; it is briefly occluded. Immediately afterward, the tire visibly bounces up into the air from beside the car, rises above the car roof, and spins rapidly with its narrow side facing the camera at a position somewhat to the right."
+    ],
+    "rubric_id": "RB08"
+  },
+  {
+    "id": "CP52",
+    "title": "The detached wheel does not penetrate the road during road landings, rolling and rebounds",
+    "criterion": "The detached tire does not enter the road or bounce from below it.",
+    "time_scope": "0.500–14.333 s: The detached tire stays outside the road interior during road rolling, landings and rebounds; it does not bounce from below the road.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.5,
+          "end": 0.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Initial upright landing after separation; source frames resolve establishment of tire–road support.",
+          "scope_role": ""
+        },
+        {
+          "start": 6.675,
+          "end": 6.925,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Wheel re-entry and road landing near 6.8 s; source frames resolve tire–road contact.",
+          "scope_role": ""
+        },
+        {
+          "start": 7.208,
+          "end": 7.458,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 7.875,
+          "end": 8.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 9.767,
+          "end": 10.017,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Near-ground approach and transition into the high bounce; source frames resolve the tire–road boundary.",
+          "scope_role": ""
+        },
+        {
+          "start": 11.041667,
+          "end": 11.291667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 11.208333,
+          "end": 11.458333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 11.415,
+          "end": 11.665,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 11.791667,
+          "end": 12.041667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 12.125,
+          "end": 12.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 12.375,
+          "end": 12.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 12.75,
+          "end": 13.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 13.125,
+          "end": 13.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 13.5,
+          "end": 13.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833333,
+          "end": 14.083333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Road landing and rebound; adjacent source frames resolve the lowest tire surface, contact and subsequent ascent.",
+          "scope_role": ""
+        },
+        {
+          "start": 1.167,
+          "end": 2.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Early rolling and bouncing toward the near side of the yellow line; source frames resolve the road landings and rebound transitions within this phase.",
+          "scope_role": ""
+        },
+        {
+          "start": 9.767,
+          "end": 10.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Near-ground approach, brief occlusion and departure into the high bounce; source frames resolve road support and rebound onset within the short event phase.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.5,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "For the wheels described in this case: the rolling angle comes from each wheel's signed traveled arc length / wheel radius, rotating in reverse when backing up; during sideslip, only the longitudinal component drives rolling, and lateral slip is tracked separately. Tire ground contact must be satisfied jointly by the true radius and the suspension/body attitude; wheels must not be buried in the ground, the body must not float, and wheels must not stay static while translating at high speed.",
+      "During the airborne segment, the center of mass advances along a continuous gravity-driven descending trajectory, and the flipping varies continuously about the center of mass; at ground contact, use the actual rotated envelope to find the face/edge that contacts first, then transition into a rebound or sliding roll. A roll while still supported on the ground/road shoulder must not simply rotate about the body center until half of it is buried; the support edge, body height, and wheel–ground relationship should be updated. Subsequent rebounds without new energy input decay overall and must not bounce higher and higher; do not mistake clamping of the ground-contact position for a new upward impulse. Debris is released from existing detachment locations carrying the source part's velocity at that moment, and then lands, tumbles, or slides; it is not instantly generated from the ground, and it does not pass through the median barrier or the floor.",
+      "At about half a second, the pickup's dark wheel on the black car's side begins to separate from the body and lands upright between the two vehicles; that side of the pickup sinks slightly. Clearly show the separation between the tire and its original wheel position and the change in support; do not substitute a jump-shift of the entire pickup.",
+      "The wheel jumps upright on the near left, lands, then makes small bounces, rolling toward the distance near the yellow line as its on-screen size gradually shrinks. Maintain rapid spin, ground-contact landings, and lateral wobble; do not slide a non-spinning tire along the path.",
+      "The wheel falls from its high point toward the right side, and after touching the ground it rebounds again. As it sways sideways, the wheel center, the thick sidewall and the wide tread are alternately revealed; the bounce path gradually approaches the camera and lies on the right side of the black car.",
+      "The tire lands on the road surface to the right of the black car, still rolling vertically and tilting from side to side, repeatedly making gradually lower bounces. In the final segment it is about one car-body width of lateral distance from the black car, with the wheel center facing the camera or seen at an oblique angle. Maintain the continuity of road contact and low bouncing; do not forcibly freeze it in mid-air on the last frame."
+    ],
+    "rubric_id": "RB08"
+  },
+  {
+    "id": "CP33",
+    "title": "Observed skid marks begin with the righted slide and grow along its contact path",
+    "criterion": "During tires-down road-contact sliding at 4.433–6.767 s, The accident skid marks develop as the car slides after returning tires-down, along its travelled road-contact path. Within 1.167–14.333 s, They must not appear before the return to tires-down road-contact sliding. Comparing the initial road reference at 0.000–0.533 s with 1.167–14.333 s, They are newly formed during the accident and distinguishable from existing road seams, rather than painted into the initial road, which has only its pre-existing seams and repairs. During subsequent views within 1.167–14.333 s through 14.333 s, including the stopped state, The resulting path persists; once the car is stopped its existing marks do not keep growing without contact motion.",
+    "time_scope": "0.000–0.533 s: initial road reference with pre-existing seams and repairs; 1.167–14.333 s: accident skid-mark timing and subsequent views of the resulting path through 14.333 s, including the stopped state; 4.433–6.767 s: skid-mark formation during tires-down sliding within the accident interval. Compare the initial road reference with formation and subsequent views of the resulting path.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.767,
+          "end": 4.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对首次接地后的翻滚至轮胎朝下滑移转折，以及胎痕首次出现不得早于还正后路面接触滑移的先后关系。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.533,
+        1.167,
+        4.433,
+        6.767,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The road surface is dry, using a light gray matte surface, preserving the positions and extension of visible long seams and scattered dark patch-repair lines, expressed with simple linear structures conforming to the road surface; do not create fine-grain textures. The curved double dark tire skid marks newly appearing after the accident, extending from in front of the camera to the black car's final position, must be distinguishable from the existing road seams.",
+      "In the tires-down pose, the black car continues sliding and swinging, its side gradually turning broadside to the camera, straddling the first regular lane to the right of the yellow line. The askew body undergoes brief bobbing and eventually comes toward a stop, but it must still continue into the slow swinging rotation of the later portion.",
+      "The gray-brown dust layer slowly fades, two dark skid marks curving toward the black car form on the road surface, and the fragments gradually settle. The skid marks conform to the road surface and form as the accident progresses; they must not be pre-mixed into the existing road joints.",
+      "The black car continues its slow swinging rotation, gradually turning from a broadside pose until its severely deformed rear faces the camera, finally stopping in its original regular lane, close to the yellow line. The curved, wide black debris piece remains near the ground behind the car."
+    ],
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP34",
+    "title": "Two dark skid marks lie flat on the road and extend toward the black car final position",
+    "criterion": "Within 4.433–9.767 s and 12.633–14.333 s, evaluate suitable clear road views of the two dark tire skid marks. During formation at 4.433–6.767 s, evaluate the visible portions as they form, rather than requiring the completed marks throughout that stage. After formation, the two marks lie flat on the road, extending from in front of the camera toward the black car final position and narrowing coherently in perspective. They remain distinguishable from pre-existing road seams.",
+    "time_scope": "4.433–9.767 s: formation at 4.433–6.767 s and suitable clear subsequent road views through 9.767 s; 12.633–14.333 s: final road view. Compare visible portions during formation and suitable subsequent road views with the final road view at 12.633–14.333 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.933,
+          "end": 10.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.133,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.433,
+        6.767,
+        9.767,
+        12.633,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The road surface is dry, using a light gray matte surface, preserving the positions and extension of visible long seams and scattered dark patch-repair lines, expressed with simple linear structures conforming to the road surface; do not create fine-grain textures. The curved double dark tire skid marks newly appearing after the accident, extending from in front of the camera to the black car's final position, must be distinguishable from the existing road seams.",
+      "The gray-brown dust layer slowly fades, two dark skid marks curving toward the black car form on the road surface, and the fragments gradually settle. The skid marks conform to the road surface and form as the accident progresses; they must not be pre-mixed into the existing road joints.",
+      "The driving camera still slowly approaches the black car, and the dark skid marks extend toward the bottom of the frame. The road-surface text placeholder blocks and the yellow line on the left become clearer, keeping a perspective relationship lying flat on the road surface; the damaged car rear slowly grows larger in the frame, and enlarging the car body is not used as a substitute for the camera advancing."
+    ],
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP35",
+    "title": "Gray-brown dust is present beneath the pickup and near the black car",
+    "criterion": "During 0.533–1.167 s, a light gray-brown dust layer is beneath the pickup. During 2.767–4.433 s, a gray-brown dust mass is on the road near the black car.",
+    "time_scope": "0.533–1.167 s: Light gray-brown dust beneath the pickup. 2.767–4.433 s: Gray-brown road-level dust near the black car.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.033,
+          "end": 1.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.267,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.767,
+          "end": 2.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次路面接触与翻滚建立",
+          "scope_role": ""
+        },
+        {
+          "start": 3,
+          "end": 3.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补首触附近尘团起始连续源帧73、74。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.533,
+        1.167,
+        2.767,
+        4.433
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The pickup's left-side wheel positions are close to the black car. After the wheel detaches, that side sinks noticeably, the body tilts, and gray-brown dust is kicked up near the underside. It is only required that one visible wheel separates from the side nearest the black car; whether that wheel is a front or rear wheel, and what the internal mechanical cause is, are not to be fabricated.",
+      "The detached wheel moves laterally toward the left of the frame, into the black car's path of travel, still rolling rapidly upright along the road surface. The pickup veers right and tilts, kicking up a light gray-brown dust layer from beneath the vehicle.",
+      "The black car's roof or upper side first contacts the road surface to the right of the yellow line; keep this visible uncertainty about the contact area and do not specify an unconfirmed facet. On ground contact, a gray-brown dust mass and many fragments spread outward, and visible geometric deformation appears on the roof and rear.",
+      "The camera decelerates while continuing forward, the road-surface dust layer spreads from left to right, and some dark debris briefly passes through the near foreground. Preserve the onset and clearing of occlusion; do not use cuts to skip the ground contact or the rollover.",
+      "Represent the dust cloud with simplified gray-brown layered surfaces and a small number of particles, using functional simplified transparency to control occlusion where necessary. Preserve the extent and timing of it kicking up from the road surface, bursting outward on ground contact, spreading from left to right, thickening, and gradually dissipating; realistic volumetric scattering or dense fine particles are not required. The dust cloud must not be removed entirely, nor may it hide the key tumbling and contact relationships that should be clearly visible."
+    ],
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP36",
+    "title": "The damaged rear is revealed and remains clear in the final view",
+    "criterion": "Within 4.433–14.333 s: Dust reveals the damaged rear during 6.767–9.767 s as the rear turns toward the camera. The final rear damage is clearly discernible during 12.633–14.333 s; continued dust dispersal is not required once the dust has dissipated. Throughout 4.433–14.333 s, dust does not disappear instantaneously or permanently obscure the final rear damage; spreading while thinning is allowed.",
+    "time_scope": "4.433–14.333 s: Subsequent dust and rear visibility; 6.767–9.767 s: Rear revelation; 12.633–14.333 s: Clear final rear view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.933,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.433,
+        6.767,
+        9.767,
+        12.633,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Represent the dust cloud with simplified gray-brown layered surfaces and a small number of particles, using functional simplified transparency to control occlusion where necessary. Preserve the extent and timing of it kicking up from the road surface, bursting outward on ground contact, spreading from left to right, thickening, and gradually dissipating; realistic volumetric scattering or dense fine particles are not required. The dust cloud must not be removed entirely, nor may it hide the key tumbling and contact relationships that should be clearly visible.",
+      "The gray-brown dust layer slowly fades, two dark skid marks curving toward the black car form on the road surface, and the fragments gradually settle. The skid marks conform to the road surface and form as the accident progresses; they must not be pre-mixed into the existing road joints.",
+      "After the dust layer dissipates, the dented rear, cracked rear window, crumpled roof frame, and skewed, lowered bumper are gradually revealed; these structures already exist on the damaged body and are not newly generated as the dust layer disappears.",
+      "The black car is stopped to the right of the yellow line; the collapsed roof, broken rear window and twisted rear are clearly discernible, and the bent wide panel lies flat behind and below it. The car body maintains a damaged state tilted slightly to one side."
+    ],
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP37",
+    "title": "Dust uses simplified gray-brown non-solid forms and necessary transparency",
+    "criterion": "In all listed intervals, dust is a gray-brown non-solid effect. Functional simplified transparency is used where necessary to control the described occlusion and preserve readable tumbling. Universal translucency and realistic volumetric scattering are not required.",
+    "time_scope": "0.533–1.167 s: Dust during pickup wheel loss. 2.767–4.433 s: Crash dust during first contact and road spread. 2.767–9.767 s: Subsequent dust and rear revelation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.033,
+          "end": 1.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.267,
+          "end": 10.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.767,
+          "end": 2.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次路面接触边界的尘中车体最低边与支撑关系，以24fps采样；2.767秒±0.125秒裁入现有判分段。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.875,
+          "end": 4.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约4秒轮组重新朝下的关键支撑建立邻域，以24fps保留尘中最低边、轮态和接路的前后状态；不把整段稳定尘层加密。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.533,
+        1.167,
+        2.767,
+        9.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "Represent the dust cloud with simplified gray-brown layered surfaces and a small number of particles, using functional simplified transparency to control occlusion where necessary. Preserve the extent and timing of it kicking up from the road surface, bursting outward on ground contact, spreading from left to right, thickening, and gradually dissipating; realistic volumetric scattering or dense fine particles are not required. The dust cloud must not be removed entirely, nor may it hide the key tumbling and contact relationships that should be clearly visible."
+    ],
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP38",
+    "title": "Small debris scatters at first contact and settles with persistent identities",
+    "criterion": "Ordinary small debris, distinct from the complete wheel and wide panel, includes many fragments spreading on first contact during 2.767–4.433 s, including dark/gray chunks and thin strips. At the corresponding stages within 1.167–9.767 s, fragments release continuously from existing detachment locations, then fly, land, bounce, tumble or slide and gradually settle, without entering the road or median or appearing from empty road. During 12.633–14.333 s, visible fragments may already be settled or still settling. Their identities persist across all listed intervals, including normal occlusion or leaving and re-entering the frame; constant visibility is not required. The internal origin and specific part attribution of each fragment need not be identified.",
+    "time_scope": "1.167–9.767 s: Fragment release, first-contact scatter and settling; 2.767–4.433 s: First-contact scatter; 4.433–9.767 s: Settling and subsequent states; 12.633–14.333 s: Visible settled or still-settling fragments with persistent identities.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.667,
+          "end": 10.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.133,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.042,
+          "end": 2.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "早期普通碎片离车的前后状态，核验连续来源及释放时的运动衔接。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 2.0,
+          "end": 2.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "普通薄条碎片的可见形态及连续来源，不指定具体零件归属。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.375,
+          "end": 2.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "少量早期碎片连续离车与首次触地后更多碎片向外散落的衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.892,
+          "end": 4.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次触地阶段普通薄片弹跳、散落及短暂近景运动，核验接地前后状态与位置连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.167,
+        2.767,
+        4.433,
+        9.767,
+        12.633,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The same entity persists throughout occlusion, leaving the frame, and reappearing. Segment boundaries are only action phases; position, pose, and velocity (when not subject to impact) are continuous, and each segment must not mechanically stop and restart. Contact impulses may change velocity but must not make position or pose jump. Check intermediate states of the actual interpolation curves to prevent automatic Bezier overshoot; collisions must not be bypassed by teleporting, swapping models, shrinking the subject, adding cuts, or hiding objects early.",
+      "During the airborne segment, the center of mass advances along a continuous gravity-driven descending trajectory, and the flipping varies continuously about the center of mass; at ground contact, use the actual rotated envelope to find the face/edge that contacts first, then transition into a rebound or sliding roll. A roll while still supported on the ground/road shoulder must not simply rotate about the body center until half of it is buried; the support edge, body height, and wheel–ground relationship should be updated. Subsequent rebounds without new energy input decay overall and must not bounce higher and higher; do not mistake clamping of the ground-contact position for a new upward impulse. Debris is released from existing detachment locations carrying the source part's velocity at that moment, and then lands, tumbles, or slides; it is not instantly generated from the ground, and it does not pass through the median barrier or the floor.",
+      "Manage the accident debris separately from the detached wheel. The fragments include irregular small dark or gray chunks, thin strips, and a small number of tiny light-colored specks; the larger piece is a fragment shaped like a curved, wide black bumper or body panel. Preserve its curvature, width, thickness, and rotational pose: earlier it spins in the air and then falls, finally lying flat near the ground behind the black car, and it is dragged slightly while the car body is still moving. The internal origin of each piece and its specific part attribution are indistinguishable; do not fabricate markings or mechanical explanations.",
+      "First the roof and rear window sections are revealed, then the side and the chassis; the black car's own dark tires and light-colored multi-spoke wheel centers are clearly off the ground. A few small dark chunks fly out from near the car, and the dust layer spreads across the road surface.",
+      "Dark fragments and a small number of tiny light-colored specks near the car body scatter onto the road, and the dust layer on the road surface gradually thickens.",
+      "The black car's roof or upper side first contacts the road surface to the right of the yellow line; keep this visible uncertainty about the contact area and do not specify an unconfirmed facet. On ground contact, a gray-brown dust mass and many fragments spread outward, and visible geometric deformation appears on the roof and rear.",
+      "The camera decelerates while continuing forward, the road-surface dust layer spreads from left to right, and some dark debris briefly passes through the near foreground. Preserve the onset and clearing of occlusion; do not use cuts to skip the ground contact or the rollover.",
+      "The gray-brown dust layer slowly fades, two dark skid marks curving toward the black car form on the road surface, and the fragments gradually settle. The skid marks conform to the road surface and form as the accident progresses; they must not be pre-mixed into the existing road joints."
+    ],
+    "rubric_id": "RB10"
+  },
+  {
+    "id": "CP39",
+    "title": "The wide panel exists, respects the road and lies flat behind the stopped car",
+    "criterion": "Across all listed intervals: The independent large debris piece is a curved wide black panel with discernible width and thickness. Throughout 2.767–14.333 s: After release it stays outside the road interior and uses the road surface for sliding or dragging during 2.767–9.767 s. In the final segment (12.633–14.333 s) it lies flat behind and below the stopped black car.",
+    "time_scope": "2.767–14.333 s: Panel structure and post-release support, allowing actual free flight; 2.767–9.767 s: Road-supported sliding or dragging; 12.633–14.333 s: Final placement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.267,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.767,
+          "end": 2.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次路面接触与翻滚建立",
+          "scope_role": ""
+        },
+        {
+          "start": 2.767,
+          "end": 4.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "宽黑板件由空中旋转转为路面首次接触，逐源帧核对旋转包络、接触面及落地支撑。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.767,
+        9.767,
+        12.633,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "During the airborne segment, the center of mass advances along a continuous gravity-driven descending trajectory, and the flipping varies continuously about the center of mass; at ground contact, use the actual rotated envelope to find the face/edge that contacts first, then transition into a rebound or sliding roll. A roll while still supported on the ground/road shoulder must not simply rotate about the body center until half of it is buried; the support edge, body height, and wheel–ground relationship should be updated. Subsequent rebounds without new energy input decay overall and must not bounce higher and higher; do not mistake clamping of the ground-contact position for a new upward impulse. Debris is released from existing detachment locations carrying the source part's velocity at that moment, and then lands, tumbles, or slides; it is not instantly generated from the ground, and it does not pass through the median barrier or the floor.",
+      "Manage the accident debris separately from the detached wheel. The fragments include irregular small dark or gray chunks, thin strips, and a small number of tiny light-colored specks; the larger piece is a fragment shaped like a curved, wide black bumper or body panel. Preserve its curvature, width, thickness, and rotational pose: earlier it spins in the air and then falls, finally lying flat near the ground behind the black car, and it is dragged slightly while the car body is still moving. The internal origin of each piece and its specific part attribution are indistinguishable; do not fabricate markings or mechanical explanations.",
+      "The curved, wide black panel piece spins in the air nearby and then falls onto the road surface, while thin pieces bounce and scatter. At around four seconds, the black car re-establishes a tires-down pose but is still askew and sliding.",
+      "The black car continues its slow swinging rotation, gradually turning from a broadside pose until its severely deformed rear faces the camera, finally stopping in its original regular lane, close to the yellow line. The curved, wide black debris piece remains near the ground behind the car.",
+      "The black car remains in its stopped, damaged state, the bent wide black panel remains behind it, and no second whole-vehicle rollover occurs.",
+      "The black car is stopped to the right of the yellow line; the collapsed roof, broken rear window and twisted rear are clearly discernible, and the bent wide panel lies flat behind and below it. The car body maintains a damaged state tilted slightly to one side."
+    ],
+    "rubric_id": "RB10"
+  },
+  {
+    "id": "CP40",
+    "title": "The black car, pickup and following camera retain the opening lane formation",
+    "criterion": "During 0.000–0.533 s: The black car is center-left in the first regular lane right of the yellow lines, the white pickup is slightly ahead in the adjacent right lane, and the camera follows both from behind. ",
+    "time_scope": "0.000–0.533 s: Black-car/pickup opening formation and camera following.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.267,
+          "end": 10.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.533,
+        6.767,
+        9.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Between the barrier wall and the regular lane where the accident occurs is a narrower dedicated lane. Its right side is separated by two adjacent sets of yellow double solid lines with a narrow gray strip between them, four yellow lines in total, curving into the distance and narrowing in perspective. The crashed black car and the driving camera are in the first regular lane to the right of the yellow lines. The adjacent right lane is separated by white dashed lines, and farther right there are several more regular lanes and a far-side concrete outer guardrail.",
+      "Keep vehicles such as a light gray compact car in the far right distance; do not additionally fix the uncertain number of distant vehicles. At the far right, the outer side of a white high-box truck is visible at the start, and it then moves out past the frame edge.",
+      "Different vehicles keep independent identities and their own paths. Normal traffic goes around the accident area or continues driving; do not add new collisions, and do not let all traffic stop at the end of the clip.",
+      "The dark boxy small car is in the center-left of the frame, in the regular lane to the right of the yellow line; the white pickup is slightly ahead, in the lane to its right. The camera follows the two vehicles from behind, the white high-box truck is partially in frame at the far right, and oncoming traffic passes on the other side of the median barrier.",
+      "### [00:00.000–00:00.533] The two vehicles travel side by side; the pickup's wheel on the black car's side begins to separate",
+      "Seconds below are counted from the first frame, with the first frame corresponding to zero seconds; events take the nearest sampling instant at twenty-four frames per second, and the final state is reached at frame 344. Do not recompute frame counts from the rounded values in section headings, do not copy the original frame count, do not apply a global speed change, and do not merely relabel the encoded frame rate."
+    ],
+    "rubric_id": "RB11"
+  },
+  {
+    "id": "CP41",
+    "title": "The non-accident traffic keeps clearance from the black car, the detached wheel and the wreckage, and adds no new impacts",
+    "criterion": "In all listed intervals, both requirements apply: Normal traffic follows independent paths past or around the accident and keeps clearance from the black car, pickup, detached wheel, wide panel, ordinary debris and other traffic. It adds no contact or interpenetration with accident objects or other vehicles.",
+    "time_scope": "0.000–0.533 s: Opening traffic; 4.433–9.767 s: Traffic passing or going around the accident; 10.700–14.333 s: Later passing traffic; 6.767–9.767 s: Selected SUV pass; 10.700–12.633 s: White box-vehicle pass; 12.633–14.333 s: Near-right semi-trailer pass. The selected passes include visible approach and departure transitions.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.933,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.533,
+        4.433,
+        9.767,
+        10.7,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "Existing crash contact pairs must also not overlap deeply; express crushing with non-penetrating contact, limited slip, and the local deformation permitted at this level. Non-crash traffic keeps clearance and does not collide with stopped vehicles or wreckage. When the precise contact point within occlusion is uncertain, choose only an implementation compatible with the existing surfaces and mark it as an implementation assumption; do not add hidden force-applying objects, vehicles, or crash causes.",
+      "Between the detached wheel exiting the frame at the lower left and re-entering the frame at about 6.8 seconds, a continuous world trajectory is maintained; its appearing first near and then far in the view must be consistent with the camera's forward travel, and a change in screen direction must not be directly interpreted as an instantaneous contactless reversal of world velocity. Before the high bounce beside the car at 9.767–10.700 seconds, make clear its non-penetrating approach near the surface of the vehicle body or existing debris; the hidden contact point remains an implementation assumption, and no new force-applying object is added. Subsequent low bounces decay overall, and the wheel keeps clearance from the stationary black car, passing traffic, and the median barrier.",
+      "Different vehicles keep independent identities and their own paths. Normal traffic goes around the accident area or continues driving; do not add new collisions, and do not let all traffic stop at the end of the clip."
+    ],
+    "rubric_id": "RB11"
+  },
+  {
+    "id": "CP50",
+    "title": "The SUV, box truck and final semi-trailer pass independently in sequence",
+    "criterion": "During 6.767–9.767 s: A white boxy SUV recedes on the right, with its rectangular rear window, white rear, dark lower bumper and vertical taillights. During 10.700–12.633 s: A distinct white box van/truck passes farther right, retaining a long white box body, gray-black chassis and rear-door division/frame edges. During 12.633–14.333 s: A distinct light silver-gray large semi-trailer enters near the right edge and passes forward.",
+    "time_scope": "6.767–9.767 s: SUV recession; 10.700–12.633 s: White box van/truck pass; 12.633–14.333 s: Near-right semi-trailer entry and forward pass in naturally cropped views.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.267,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.767,
+        9.767,
+        10.7,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "In the middle-to-late portion, a white boxy SUV enters from the right side of the frame and passes toward the distance; preserve its rectangular rear window, white rear end, dark lower bumper, and vertical taillights. Another white box van passes from the right; preserve its long white box body, gray-black chassis, rear door dividing line, and frame edges.",
+      "At the very end, a closer light silver-gray large semi-trailer truck enters at the right edge; preserve its tall, long cab, dark mirror vertical post, side windows, gray cylindrical fuel tank, dark tires, and the outer side of the large box body. Parts at the frame edge are naturally cut off; do not change the composition to show it fully.",
+      "Different vehicles keep independent identities and their own paths. Normal traffic goes around the accident area or continues driving; do not add new collisions, and do not let all traffic stop at the end of the clip.",
+      "A white boxy SUV enters from the right and passes toward the distance. The exit sign and speed limit sign on the right grow noticeably larger due to the camera pushing forward; preserve the sign bodies, supports, and simplified sign faces. There is no cut in this segment.",
+      "The white box truck passes in the lane further to the right, its rear gradually receding, and the other traffic continues driving.",
+      "A light silver-gray large semi-trailer truck enters from the near right edge and passes forward, with part of its cab and box cut off by the frame. The camera still slowly moves forward; at the end the wheel is still in low-amplitude motion, and normal traffic has not entirely stopped. Hold this final state continuously through frame 344, without adding a static display segment."
+    ],
+    "rubric_id": "RB11"
+  },
+  {
+    "id": "CP56",
+    "title": "The vehicles and independent wide panel stay outside the median interior",
+    "criterion": "In all listed intervals, the black car, pickup, normal traffic and independent wide panel stay outside the median interior and do not cross through it.",
+    "time_scope": "0.533–1.167 s: Pickup wheel-loss travel; 2.767–4.433 s: First-contact panel release; 6.767–9.767 s: SUV pass; 10.700–14.333 s: Later white box-vehicle and near-right semi-trailer passes; 10.700–12.633 s: White box-vehicle pass; 12.633–14.333 s: Near-right semi-trailer pass.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.033,
+          "end": 1.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.267,
+          "end": 4.933,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.267,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.533,
+        1.167,
+        2.767,
+        4.433,
+        6.767,
+        9.767,
+        10.7,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The outer surfaces of solids may touch, but they may not occupy each other's interior volume. Support must occur on real surfaces: the ground, a tabletop, a shelf, or an existing contacting object supports the corresponding solid; when rotation is involved, verify using the transformed lowest point, and do not merely set the object origin at ground height. Container interiors and doorways are usable cavities and must not be sealed with solid collision boxes that fill the cavity. Permitted assembly connections, cutting passages, and soft-object contacts must be explained pair by pair; an entire object category must not be excluded from checking. Effect proxies such as dust and rain/mist are listed separately as non-solid, and they must not be used to hide unrepaired solid penetrations.",
+      "For the wheels described in this case: the rolling angle comes from each wheel's signed traveled arc length / wheel radius, rotating in reverse when backing up; during sideslip, only the longitudinal component drives rolling, and lateral slip is tracked separately. Tire ground contact must be satisfied jointly by the true radius and the suspension/body attitude; wheels must not be buried in the ground, the body must not float, and wheels must not stay static while translating at high speed.",
+      "During the airborne segment, the center of mass advances along a continuous gravity-driven descending trajectory, and the flipping varies continuously about the center of mass; at ground contact, use the actual rotated envelope to find the face/edge that contacts first, then transition into a rebound or sliding roll. A roll while still supported on the ground/road shoulder must not simply rotate about the body center until half of it is buried; the support edge, body height, and wheel–ground relationship should be updated. Subsequent rebounds without new energy input decay overall and must not bounce higher and higher; do not mistake clamping of the ground-contact position for a new upward impulse. Debris is released from existing detachment locations carrying the source part's velocity at that moment, and then lands, tumbles, or slides; it is not instantly generated from the ground, and it does not pass through the median barrier or the floor.",
+      "Existing crash contact pairs must also not overlap deeply; express crushing with non-penetrating contact, limited slip, and the local deformation permitted at this level. Non-crash traffic keeps clearance and does not collide with stopped vehicles or wreckage. When the precise contact point within occlusion is uncertain, choose only an implementation compatible with the existing surfaces and mark it as an implementation assumption; do not add hidden force-applying objects, vehicles, or crash causes."
+    ],
+    "rubric_id": "RB11"
+  },
+  {
+    "id": "CP42",
+    "title": "The pickup and the normal traffic have continuous, smooth trajectories and no unmotivated jumps in speed",
+    "criterion": "Across all listed intervals: The pickup and normal traffic follow their own continuous lane paths without teleporting, jumping lanes, rotating the moving vehicle in place or mechanically stopping/restarting at the selected phase boundaries. During normal driving in 0.533–2.167 s, 6.767–9.767 s and 10.700–14.333 s (including 10.700–12.633 s and 12.633–14.333 s): Normal-driving heading follows the path tangent with matching steering; during 0.533–2.167 s, crash-phase sideslip from the described support loss may differ from velocity direction. In the selected final pass at 12.633–14.333 s normal traffic continues driving rather than all stopping.",
+    "time_scope": "0.533–2.167 s: Pickup wheel-loss travel; 6.767–9.767 s: SUV pass; 10.700–14.333 s: Normal-driving passes; 10.700–12.633 s: White box-vehicle pass; 12.633–14.333 s: Near-right semi-trailer pass. Include selected phase-boundary transitions and continued travel in the final pass; distinguish the support-loss crash phase from normal-driving passes.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.033,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.267,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.533,
+        2.167,
+        6.767,
+        9.767,
+        10.7,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The same entity persists throughout occlusion, leaving the frame, and reappearing. Segment boundaries are only action phases; position, pose, and velocity (when not subject to impact) are continuous, and each segment must not mechanically stop and restart. Contact impulses may change velocity but must not make position or pose jump. Check intermediate states of the actual interpolation curves to prevent automatic Bezier overshoot; collisions must not be bypassed by teleporting, swapping models, shrinking the subject, adding cuts, or hiding objects early.",
+      "For each vehicle, first define the complete outer envelope, vehicle length/vehicle width/wheelbase, and front and rear overhangs. During normal driving, the heading of the vehicle front comes from the tangent of the travel trajectory, and steering matches the curvature; low-speed turns may use single-track kinematics or equivalent continuous arcs/transition curves. Determine the minimum turning radius from the wheelbase and a reasonable steering angle; do not rotate an entire moving vehicle in place, snap it laterally onto a lane, or turn only the cab. After the vehicle front passes, still check the inner wheel offtracking, rear-end swing-out, and the whole-vehicle swept volume; the entrance clear width and obstacle clearances must accommodate the entire process.",
+      "The cab, chassis, and cargo box/cargo bed remain fixedly connected as one vehicle; wheel steering and rolling are handled separately according to their mounting relationships; do not add hinges without explicit evidence of articulation. Post-collision sideslip, yaw, and roll are motions permitted in the crash phase, and the vehicle front must not continue to be forced to always follow the velocity direction; the sideslip phase must be recorded and must arise continuously from contact or from the described loss of stability. The avoiding vehicle and the camera vehicle follow their own continuous lane paths and must not jump a lane sideways within a single frame. When using a vehicle-mounted view, also keep a complete but non-rendered checking envelope for the camera vehicle, and include the clearances of the front overhang, camera boom, and camera from other vehicles, walls, and falling objects in the checks.",
+      "Different vehicles keep independent identities and their own paths. Normal traffic goes around the accident area or continues driving; do not add new collisions, and do not let all traffic stop at the end of the clip.",
+      "A light silver-gray large semi-trailer truck enters from the near right edge and passes forward, with part of its cab and box cut off by the frame. The camera still slowly moves forward; at the end the wheel is still in low-amplitude motion, and normal traffic has not entirely stopped. Hold this final state continuously through frame 344, without adding a static display segment."
+    ],
+    "rubric_id": "RB12"
+  },
+  {
+    "id": "CP44",
+    "title": "One continuous driving shot for the whole video, with no cuts or abrupt jumps",
+    "criterion": "Across 1.167–6.767 s (including 2.167–2.767 s, 2.767–4.433 s and 4.433–6.767 s) and 12.633–14.333 s: Retain the same continuous driving shot with no cuts or artificial zoom. Scene entities and fixed road facilities correspond through coherent viewpoint motion. The camera has the described slight vibration during the accident sequence at 1.167–6.767 s and remains the same camera across 1.167–6.767 s and 12.633–14.333 s.",
+    "time_scope": "1.167–6.767 s: Selected accident sequence; 2.167–2.767 s: Descending orientation; 2.767–4.433 s: First ground contact/rollover; 4.433–6.767 s: Sliding; 12.633–14.333 s: Final pass. Correspondence within and across these stages, with slight vibration during the accident sequence and the same camera in the final pass. Natural frame exits and normal occlusion are allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.667,
+          "end": 7.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.133,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.167,
+          "end": 1.583333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "1.250–1.458 s 的短暂背景共同震动；24fps 保留 1.167–1.583333 s 邻域，观察共同位移及振动前后状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.583333,
+          "end": 3.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "2.708–2.875 s 的背景上下反向扰动；24fps 保留 2.583333–3.000 s 邻域，区分相机轻振与持续单向透视漂移。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.167,
+        2.167,
+        2.767,
+        4.433,
+        6.767,
+        12.633,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The same entity persists throughout occlusion, leaving the frame, and reappearing. Segment boundaries are only action phases; position, pose, and velocity (when not subject to impact) are continuous, and each segment must not mechanically stop and restart. Contact impulses may change velocity but must not make position or pose jump. Check intermediate states of the actual interpolation curves to prevent automatic Bezier overshoot; collisions must not be bypassed by teleporting, swapping models, shrinking the subject, adding cuts, or hiding objects early.",
+      "All segments are continuous action within the same driving shot, with no cuts or artificial zoom; do not turn action segments into cuts.",
+      "The camera moves forward along the highway with the vehicle, its direction roughly stable; there is slight vibration when the accident occurs, and after the accident it decelerates and continues forward, approaching the crashed vehicle. Lane markings and small debris flow toward the bottom of the frame, while road signs and streetlights gradually grow larger and move out toward the edges; this is achieved through actual camera forward motion and perspective change, not by scaling or translating scene subjects to fake the camera move. Basic lighting remains stable; do not add exposure jumps or photographic effects that substitute for action."
+    ],
+    "rubric_id": "RB12"
+  },
+  {
+    "id": "CP46",
+    "title": "The speed-limit signs hang from the bent streetlights and the road signs are not floating panels",
+    "criterion": "In suitable clear views while the signs are visible during 1.167–2.167 s, 4.433–9.767 s and 10.700–14.333 s, the white rectangular speed-limit signs hang beneath the bent streetlight tops and remain connected to their supports. The green exit sign and white speed-limit signs are not floating panels.",
+    "time_scope": "1.167–2.167 s, 4.433–9.767 s and 10.700–14.333 s: Sign views used to assess speed-limit-sign mounting and the signs remaining non-floating.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.667,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.933,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.167,
+        2.167,
+        4.433,
+        9.767,
+        10.7,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Along the right side stand very tall, thin gray streetlights, whose tops bend out over the road as long narrow poles. Below hang white rectangular speed limit signs; the nearer signs in the latter part preserve a three-row layout structure, with the lower row larger, represented with simple dark block shapes, without rewriting specific text or numbers.",
+      "Elevated ahead to the right is a green horizontal exit sign, preserving its thin white border, the white up-right arrow on its right side, the small yellow box at its bottom, and the connecting structure of gray posts and triangular diagonal braces. The main sign text area and the small box text area are changed to simple layout blocks; do not transcribe place names or advisory text. The sign is initially very far away, then moves out toward the upper right edge as the camera advances.",
+      "A white boxy SUV enters from the right and passes toward the distance. The exit sign and speed limit sign on the right grow noticeably larger due to the camera pushing forward; preserve the sign bodies, supports, and simplified sign faces. There is no cut in this segment."
+    ],
+    "rubric_id": "RB12"
+  },
+  {
+    "id": "CP47",
+    "title": "The right side of the dedicated lane is two sets of double yellow lines, four yellow lines in total",
+    "criterion": "In suitable clear road views during the listed intervals—4.433–6.767 s and 10.700–14.333 s, including 10.700–12.633 s and 12.633–14.333 s: The dedicated lane right boundary consists of two adjacent sets of yellow double solid lines with a narrow gray strip between them, four yellow lines in total. They extend into the distance and narrow in perspective while retaining the same four-line road structure.",
+    "time_scope": "4.433–6.767 s: Sliding/skid-formation views; 10.700–14.333 s: Later near-camera approach/pass views; 10.700–12.633 s: White box-vehicle pass; 12.633–14.333 s: Final semi-trailer pass. Clear road views across these stages and consistency as the camera advances.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.933,
+          "end": 7.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.2,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.433,
+        6.767,
+        10.7,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Between the barrier wall and the regular lane where the accident occurs is a narrower dedicated lane. Its right side is separated by two adjacent sets of yellow double solid lines with a narrow gray strip between them, four yellow lines in total, curving into the distance and narrowing in perspective. The crashed black car and the driving camera are in the first regular lane to the right of the yellow lines. The adjacent right lane is separated by white dashed lines, and farther right there are several more regular lanes and a far-side concrete outer guardrail."
+    ],
+    "rubric_id": "RB12"
+  },
+  {
+    "id": "CP51",
+    "title": "After the accident the camera decelerates but continues its forward approach",
+    "criterion": "After the accident, the camera decelerates during first contact/roll at 2.767–4.433 s while continuing forward throughout 2.767–14.333 s, including the continued approach at 4.433–14.333 s, toward the black car. Over 2.767–14.333 s, road markings and small debris flow toward the image bottom, and signs and streetlights grow and move toward the edges through coherent viewpoint motion and perspective change rather than object scaling. The car body is not enlarged as a substitute for camera motion.",
+    "time_scope": "2.767–14.333 s: Post-accident forward motion and coherent perspective of road markings, debris, signs and streetlights; 2.767–4.433 s: Deceleration during first contact/roll; 4.433–14.333 s: Continued forward approach through the final frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.267,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.767,
+          "end": 4.433,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补首触翻滚阶段镜头减速连续源帧并保留道路固定参照。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.767,
+        4.433,
+        10.7,
+        12.633,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "First establish a world-space layout that satisfies both composition and motion, then create the animation. The scene uses consistent length and time units, and specifies ground height, solid dimensions, local forward directions, rotation pivots, real openings, and fixed obstacles; where values are missing, choose compatible implementation values yourself and record them, without claiming they are measurements from the source media. Record screen left/right separately from world coordinates. Do not change solid dimensions, move the entire environment, or re-pose the camera frame by frame for the sake of a single frame's composition.",
+      "The camera moves forward along the highway with the vehicle, its direction roughly stable; there is slight vibration when the accident occurs, and after the accident it decelerates and continues forward, approaching the crashed vehicle. Lane markings and small debris flow toward the bottom of the frame, while road signs and streetlights gradually grow larger and move out toward the edges; this is achieved through actual camera forward motion and perspective change, not by scaling or translating scene subjects to fake the camera move. Basic lighting remains stable; do not add exposure jumps or photographic effects that substitute for action.",
+      "The camera decelerates while continuing forward, the road-surface dust layer spreads from left to right, and some dark debris briefly passes through the near foreground. Preserve the onset and clearing of occlusion; do not use cuts to skip the ground contact or the rollover.",
+      "The driving camera still slowly approaches the black car, and the dark skid marks extend toward the bottom of the frame. The road-surface text placeholder blocks and the yellow line on the left become clearer, keeping a perspective relationship lying flat on the road surface; the damaged car rear slowly grows larger in the frame, and enlarging the car body is not used as a substitute for the camera advancing.",
+      "A light silver-gray large semi-trailer truck enters from the near right edge and passes forward, with part of its cab and box cut off by the frame. The camera still slowly moves forward; at the end the wheel is still in low-amplitude motion, and normal traffic has not entirely stopped. Hold this final state continuously through frame 344, without adding a static display segment."
+    ],
+    "rubric_id": "RB12"
+  },
+  {
+    "id": "CP53",
+    "title": "Mounted wheels retain their connections and continuous compatible steering",
+    "criterion": "Throughout 0.533–9.767 s and 10.700–14.333 s, wheels that remain mounted on vehicles preserve their mounting connections and continuous compatible steering motion. When tires support the vehicle on the road, tire contact is consistent with wheel radius and suspension/body attitude. During the airborne portions of 1.167–2.767 s and the non-tire-supported rollover/rebound portions of 2.767–4.433 s, tire–road contact is not required; mounting and steering continuity still apply.",
+    "time_scope": "0.533–9.767 s and 10.700–14.333 s: Mounted-wheel connections and compatible steering continuity. 0.533–1.167 s: Pickup wheel-loss travel, assessing wheels that remain mounted; 6.767–9.767 s: SUV pass; 10.700–12.633 s: White box-vehicle pass; 12.633–14.333 s: Near-right semi-trailer pass. Tire–road contact depends on wheel radius and suspension/body attitude when tires support the vehicle. The airborne portions of 1.167–2.767 s and non-tire-supported rollover/rebound portions of 2.767–4.433 s do not require tire–road contact; mounting and steering continuity still apply.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.033,
+          "end": 14.333333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.642,
+          "end": 2.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黑车首次接路前后约0.125秒，以24fps检查已安装轮与轮位/车身的连续对应，不能用接触前及静态后姿态跳过冲击边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.875,
+          "end": 4.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约4秒重新建立轮朝下姿态的关键胎路支撑边界，以24fps保留安装关系、轮态和路面接续；不把后段稳定滚动全段加密。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.533,
+        1.167,
+        2.767,
+        4.433,
+        6.767,
+        9.767,
+        10.7,
+        12.633,
+        14.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The same entity persists throughout occlusion, leaving the frame, and reappearing. Segment boundaries are only action phases; position, pose, and velocity (when not subject to impact) are continuous, and each segment must not mechanically stop and restart. Contact impulses may change velocity but must not make position or pose jump. Check intermediate states of the actual interpolation curves to prevent automatic Bezier overshoot; collisions must not be bypassed by teleporting, swapping models, shrinking the subject, adding cuts, or hiding objects early.",
+      "The cab, chassis, and cargo box/cargo bed remain fixedly connected as one vehicle; wheel steering and rolling are handled separately according to their mounting relationships; do not add hinges without explicit evidence of articulation. Post-collision sideslip, yaw, and roll are motions permitted in the crash phase, and the vehicle front must not continue to be forced to always follow the velocity direction; the sideslip phase must be recorded and must arise continuously from contact or from the described loss of stability. The avoiding vehicle and the camera vehicle follow their own continuous lane paths and must not jump a lane sideways within a single frame. When using a vehicle-mounted view, also keep a complete but non-rendered checking envelope for the camera vehicle, and include the clearances of the front overhang, camera boom, and camera from other vehicles, walls, and falling objects in the checks.",
+      "For the wheels described in this case: the rolling angle comes from each wheel's signed traveled arc length / wheel radius, rotating in reverse when backing up; during sideslip, only the longitudinal component drives rolling, and lateral slip is tracked separately. Tire ground contact must be satisfied jointly by the true radius and the suspension/body attitude; wheels must not be buried in the ground, the body must not float, and wheels must not stay static while translating at high speed.",
+      "Preserve the vehicles' specific outlines, proportions, window and door boundaries, wheel arches, wheel hubs and spokes, body damage, road structure, lane markings, sign faces and their supports, and the layering of background vegetation, as well as all motion, contact, occlusion, and camera relationships. Do not uniformly reduce the vehicles and environment to a small number of coarse geometric proxies such as boxes and cylinders, and do not substitute category-level recognizability for structures already described in the text. The vehicle body's rolling, damage deformation, wheel spin and side-to-side wobble, debris scattering, and landing must remain continuously readable.",
+      "The tires preserve the outer tire thickness, the wrapping relationship with the wheel arches, and light-colored multi-spoke wheel hubs. When airborne, the dark undercarriage, wheel arches, and light wheel hubs are visible; the underside retains only the visible overall structural relief, without inventing mechanical lines or precise drivetrain details.",
+      "First the roof and rear window sections are revealed, then the side and the chassis; the black car's own dark tires and light-colored multi-spoke wheel centers are clearly off the ground. A few small dark chunks fly out from near the car, and the dust layer spreads across the road surface."
+    ],
+    "rubric_id": "RB12"
+  }
+]

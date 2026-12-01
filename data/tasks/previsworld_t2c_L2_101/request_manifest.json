@@ -1,0 +1,936 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L2/previsworld_t2c_L2_101",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP01",
+        "CP07",
+        "CP10",
+        "CP25",
+        "CP37"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.375,
+            "end": 1.167,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Wheel separation, upright road contact and rapid lateral rolling.",
+            "scope_role": ""
+          },
+          {
+            "start": 2.267,
+            "end": 14.333333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.642,
+            "end": 2.892,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查首次路面接触前后的真实最低面或边及支撑建立。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 3.083,
+            "end": 3.333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查侧滚至短反弹离路的支撑释放边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.458,
+            "end": 3.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查短反弹回落再接触时的真实接触面及支撑恢复。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.875,
+            "end": 4.292,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查恢复轮朝下时胎路接触及从车身支撑转为轮胎支撑。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.5,
+            "end": 10.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.0,
+            "end": 4.292,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：回轮接路前后的姿态及持续滑行衔接。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.767,
+            "end": 4.433,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "宽板分离、空中旋转、下降和首次落地的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.033,
+            "end": 1.667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.267,
+            "end": 10.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.5,
+          0.533,
+          1.167,
+          2.767,
+          4.0,
+          4.433,
+          6.767,
+          9.767,
+          10.7,
+          12.633,
+          14.333
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_101_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP02",
+        "CP03",
+        "CP04",
+        "CP05",
+        "CP06"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.933,
+            "end": 7.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.375,
+            "end": 1.042,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Wheel-support loss and the onset of near-side sinking and body tilt.",
+            "scope_role": ""
+          },
+          {
+            "start": 0.033,
+            "end": 2.667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.833,
+            "end": 1.583,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Brief front occlusion, contact establishment and the onset of nose lift.",
+            "scope_role": ""
+          },
+          {
+            "start": 0.833,
+            "end": 1.792,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Contact-to-nose-lift boundary and successive front/rear wheel release.",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 4.933,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.167,
+            "end": 1.792,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查车轮离路至四轮均离地的短过渡及连续腾空状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.642,
+            "end": 2.892,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查下降至首次路面接触的边界，区分腾空弧线结束与接触后的运动。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.667,
+            "end": 4.933,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.642,
+            "end": 3.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查车顶或上侧首次触路前后的倾斜姿态及接触边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.5,
+          0.533,
+          1.167,
+          2.167,
+          2.767,
+          4.433,
+          6.767
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_101_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP08",
+        "CP09"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 2.267,
+            "end": 4.933,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.642,
+            "end": 2.892,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查首次触路与反弹前的接触状态，区分接触和离路。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 2.767,
+            "end": 3.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查侧滚及短反弹离路过程，区分支撑边旋转与全车腾空。；24fps检查短反弹回落再接触及相邻反弹高度的衰减关系。；补源帧70、71、80、82等缺帧，连续观察接触后滚滑与支持转换。；24fps：首次接路后侧滚建立的连续姿态。；24fps：短暂离路前后的中间轮朝向，检查连续侧滚而非瞬换姿态。；24fps：回落前后的侧向轮组过渡。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.875,
+            "end": 4.292,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查反弹后回到轮朝下并继续滑行的接触过渡。；24fps：轮组逐渐朝下并重新接路的关键过渡。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          2.767,
+          4.0,
+          4.433
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_101_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP11",
+        "CP18",
+        "CP24",
+        "CP33",
+        "CP43"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.267,
+            "end": 4.933,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.767,
+            "end": 4.433,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补事故振动、减速和持续前行的逐帧位移与转角变化。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.267,
+            "end": 14.333333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.533,
+          1.167,
+          2.767,
+          4.433,
+          6.767,
+          9.767,
+          10.7,
+          12.633,
+          14.333
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_101_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP12",
+        "CP13",
+        "CP14",
+        "CP15",
+        "CP41"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.033,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.267,
+            "end": 10.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.133,
+            "end": 14.333333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.533,
+          6.767,
+          9.767,
+          12.633,
+          14.333
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_101_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP16",
+        "CP17",
+        "CP29",
+        "CP36",
+        "CP38"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 10.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.408,
+            "end": 0.658,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "轮胎脱落后皮卡底部淡尘开始出现的短事件。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 1.042,
+            "end": 1.292,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "遮挡前后与车头骤抬转入腾空时的车辆身份及整体尺度连续性",
+            "scope_role": ""
+          },
+          {
+            "start": 1.375,
+            "end": 2.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补初段碎片释放前态到独立飞行的源帧。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 2.0,
+            "end": 6.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次落地接触前后区分局部损伤与整车尺度突变；翻滚回轮过渡中区分刚体姿态变化与整车伸缩或压扁；Resolve the first ground-contact boundary and the onset of visible roof and rear damage.；短条碎片的短暂可见状态及连续来源。；早期碎片连续释放与首次地面接触后更多碎片散出的衔接。；补首触碎片数量变化和释放支持源帧。；补碎片落地、滚跳滑动至沉降的连续源帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.642,
+            "end": 2.892,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "黑车首次接地前后尘量增厚及接触附近扩散的边界。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 3.125,
+            "end": 3.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补首触邻接源帧76、77、78并连接损伤发展。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 6.767,
+            "end": 7.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查近左回入后的首次落地与随即小反弹的接触建立和释放边界。；补小跳落地到释放的相邻源帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.875,
+            "end": 8.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补后续轮地支持与小跳完整源帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.133,
+            "end": 14.333333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.533,
+          1.167,
+          2.167,
+          2.767,
+          4.433,
+          6.767,
+          6.8,
+          9.767,
+          12.633,
+          14.333
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_101_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP19",
+        "CP20",
+        "CP26",
+        "CP30",
+        "CP42"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 14.333333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.433,
+            "end": 1.267,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Resolve the pickup heading and trajectory through the brief support-loss sideslip without a sideways jump or mechanical restart.；Resolve the mounting-to-release boundary so only the released pickup wheel leaves the mounted-wheel scope.；Resolve continued wheel attachment as the black car lifts and road-supported rolling gives way to airborne motion.；Resolve mounted-wheel steering and longitudinally driven rolling during the pickup’s brief support-loss sideslip, distinguishing lateral slip from rolling.",
+            "scope_role": ""
+          },
+          {
+            "start": 2.667,
+            "end": 2.867,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Resolve mounted-wheel continuity across the first ground-contact boundary.",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 3.767,
+            "end": 4.558,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Resolve wheel attachment and the return to road-supported rolling around the tires-down transition.；回正至轮胎着地滑行与刹车痕迹开始形成的接触边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.767,
+            "end": 10.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查接近、短遮挡、再显露和越过车顶起跳的连续事件链。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.041667,
+            "end": 11.667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查右侧落地后再弹的接触建立、释放及再次上升。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.791667,
+            "end": 12.041667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查后续低落接路与再次反弹的接触边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.25,
+            "end": 12.633,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补后段接路反弹的连续源帧。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.533,
+          1.167,
+          2.167,
+          2.767,
+          4.433,
+          6.767,
+          9.767,
+          10.7,
+          12.633,
+          14.333
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_101_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP21",
+        "CP28"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 3.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.667,
+            "end": 3.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.167,
+            "end": 2.767,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查快速近景增大、连续路径和左下边缘出画。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.167,
+          2.167,
+          2.767
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_101_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP22",
+        "CP31",
+        "CP34",
+        "CP40"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 3.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.5,
+            "end": 2.767,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "脱离时建立同一个独立完整车轮的身份；短暂车头遮挡前后保持同一车轮身份；近景离开左下画框前保持车轮形态和身份；24fps：首次接近、短遮挡与离开车体边界。；24fps：脱离后首次落路的接触建立边界。；24fps：向近侧滚跳阶段实际路面落地与反弹的接触建立、释放及先后关系。；24fps：初始快速路滚的连续轴向旋转与滚动角关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.267,
+            "end": 14.333333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.675,
+            "end": 6.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：重新入画时轮胎与附近实体的边界关系。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 6.767,
+            "end": 7.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "近左侧重新入框时与此前车轮身份一致；24fps：重新入画后的落地及随即小反弹。；补回入后着地支持与再释放源帧。；24fps：回入落地和小反弹之间的轴向旋转连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.875,
+            "end": 8.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补后续短跳接路最低面源帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.767,
+            "end": 12.633,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短暂车身遮挡前后保持同一车轮形态和身份；24fps：短遮挡后高跳起段的实体边界。；24fps：轮胎与车尾、附着后部结构及独立板的短暂投影交叠。；24fps：右侧下降阶段的多次落地与反弹先后关系。；24fps：短高跳全过程的快速轴向旋转。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.75,
+            "end": 13.083,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：末段低弹的接地和反弹边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.125,
+            "end": 13.417,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：下一次低弹的接地和反弹边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.5,
+            "end": 14.333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：衰减小反弹的接地边界。；24fps：末段小反弹的接地边界。；24fps：最终低弹至末帧的连续快速轴向旋转。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.5,
+          0.533,
+          1.167,
+          2.767,
+          6.767,
+          9.767,
+          10.7,
+          12.633,
+          14.333
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_101_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP27",
+        "CP32",
+        "CP39"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 3.933,
+            "end": 7.267,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.2,
+            "end": 14.333333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.133,
+            "end": 14.333333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.75,
+            "end": 13.083,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：低弹落地及随后的反弹边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.125,
+            "end": 13.417,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：下一次低弹落地及反弹边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.5,
+            "end": 13.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：继续衰减的接地与小反弹。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.833333,
+            "end": 14.083333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：末段接地与小反弹，核对持续低幅运动。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.433,
+          6.767,
+          10.7,
+          12.633,
+          14.333
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_101_TG010"
+    }
+  ]
+}

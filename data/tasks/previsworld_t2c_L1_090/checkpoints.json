@@ -1,0 +1,3890 @@
+[
+  {
+    "id": "CP01",
+    "title": "房间与衣柜框架",
+    "dimension": "背景几何",
+    "criterion": "连续浅灰承托地面及白墙、顶面构成主要室内围合；左后衣柜保留镜门粗边界，边界在固定低仰视中保持一致。地毯纤维、踢脚线及细分格不进入判据。",
+    "time_scope": "0.000–1.013秒：起始房间与衣柜框架呈现阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.513,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.013
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "地面一块连续浅灰承托体；白墙和顶面保留主要围合，取消地毯纤维、踢脚线和细分格",
+      "左后衣柜只留主要封闭体量、镜门的粗边界及同源同步视图区"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP02",
+    "title": "镜门投影身份与非通路状态",
+    "dimension": "同步与遮挡",
+    "criterion": "以下要求在各列出区间均适用：P1投影仍是同一身份，镜门不成为可通行开口。",
+    "time_scope": "9.514–10.895秒：翻板阶段的投影身份与镜门非通路状态；28.757–29.125秒：成桌后移转正阶段的投影身份与镜门非通路状态；29.401–29.770秒：窄抽屉和柜门展示阶段的投影身份与镜门非通路状态；29.770–30.000秒：末段绕近镜头阶段的投影身份与镜门非通路状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.014,
+          "end": 11.395,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.257,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.617,
+          "end": 10.895,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "整架快速翻转至正立落地时，板件映像须随实体同步变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.757,
+          "end": 29.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时后移换位中P1映像的位置、朝向及遮挡须同步。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.401,
+          "end": 29.77,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "柜门短时开合改变柜后空格内镜门及P1投影的可见范围。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.77,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时绕近镜头中P1映像换位及近遮须与实体同步。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.514,
+        10.895,
+        28.757,
+        29.125,
+        29.401,
+        29.77,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "镜内显示同一房间、同一 P1、板件与水瓶的当时位置、动作、遮挡，视图限制在真实镜门边界内",
+      "镜门是实体面，不是通路"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "单粗体水瓶与镜内对应",
+    "dimension": "背景粗体",
+    "criterion": "以下要求在各列出区间均适用：右后墙脚只有同一BOTTLE1，以单个封闭低边柱保持位置、大小及镜内对应，运动和遮挡前后身份不变。",
+    "time_scope": "0.000–1.013秒: 起始水瓶呈现；28.757–29.125秒: 成桌后移转正阶段的水瓶呈现；29.401–29.770秒: 窄抽屉和柜门展示阶段的水瓶呈现；29.770–30.000秒: 末段绕近镜头阶段的水瓶呈现。各区间仅在水瓶及其镜内映像实际可见时评估相应内容；正常遮挡或画外不要求强行显露。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.513,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.257,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.757,
+          "end": 29.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "成桌短时后移时核对静止瓶位置、大小及镜内对应不变。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.401,
+          "end": 29.77,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "柜门短时开合改变镜内可见范围，核对可见瓶映像的对应与遮挡前后身份。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.77,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近镜遮挡快速建立前核对同一瓶及其可见映像的身份和位置不变。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.013,
+        28.757,
+        29.125,
+        29.401,
+        29.77,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "右后墙脚一只 BOTTLE1 用单个封闭低边柱保留位置/大小和镜内对应",
+      "没有瓶盖分件、标签、瓶壁层或液体"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP03",
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "单体电钻与宽底承托",
+    "dimension": "工具粗体",
+    "criterion": "同一D1为带宽底承托面的单一不透明粗体，保留整体前端作用方向；可将必要长前端纳入单体轮廓，不加精密批头。机壳、握柄、电池和夹头合入同一包络，宽底可在25.780–26.625秒右下近景阶段承托竖立。",
+    "time_scope": "14.271–15.192秒: 电钻使用阶段的单体粗形与宽底承托面；25.780–26.625秒: 右下近景竖立阶段的单体粗形与宽底承托面。各阶段仅评实际可见内容，允许局部遮挡和裁切，不要求因遮挡或画外而不可见的内容强行显露。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.771,
+          "end": 15.692,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.28,
+          "end": 27.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.655,
+          "end": 25.905,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "25.780秒宽底由放置过渡到承托竖立，核对承托边界及粗体稳定。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.271,
+        15.192,
+        25.78,
+        26.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "D1 电钻用一个带宽底承托面的不透明粗体和整体前端作用方向",
+      "机壳、握柄、电池、夹头合入同一包络"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "电钻连续取放与作用位置",
+    "dimension": "工具交互",
+    "criterion": "各列出区间均按其对应的取起、作用或放置阶段适用：D1在取起、转向、移入操作区及放下过程中保持同一身份、连续路线与作用朝向；按对应窗口停留作用，在2.637–2.887秒、18.660–18.997秒及25.688–25.872秒内，放地后获得地面承托。",
+    "time_scope": "1.750–1.875秒: 第一处作用后D1的可见状态与实际运动；2.302–2.516秒: 第二处工具停留作用；2.637–2.887秒: D1放下并获得地面承托；4.250–4.333秒: 初始骨架紧固阶段D1的可见运动；5.167–5.375秒: 初始骨架紧固阶段D1的可见状态与实际运动；15.250–15.542秒: 桌底连接操作后D1的可见状态与实际运动；16.667–16.750秒: 桌底紧固前D1的可见运动；18.660–18.997秒: D1撤出并落地承托；20.542–20.625秒: 柜内铰链底座操作前D1的可见运动；25.688–25.872秒: D1暂停后宽底竖放承托。各窗口只按实际对应的取起、作用、撤离或放置阶段评估，不要求每个窗口均完成取起、到位、作用和放置。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.25,
+          "end": 3.387,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.75,
+          "end": 5.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.75,
+          "end": 16.042,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.167,
+          "end": 17.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.16,
+          "end": 19.497,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.042,
+          "end": 21.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.188,
+          "end": 26.372,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.75,
+          "end": 1.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一处作用后短时窗口内D1可见运动的路线与作用朝向。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.302,
+          "end": 2.516,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次侧板操作中电钻到位、停留作用及撤离的短过程。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.637,
+          "end": 2.887,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约2.762秒放下的下降、接地与放置后承托边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.25,
+          "end": 4.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "电钻快速取起并移入操作区的路线与朝向变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.167,
+          "end": 5.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "初始骨架紧固阶段短时窗口内D1可见运动的路线与作用朝向。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.25,
+          "end": 15.542,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "桌底连接操作后短时窗口内D1的可见状态、连续路线与作用朝向。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.667,
+          "end": 16.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "桌底紧固前短时窗口内D1可见运动的路线与作用朝向。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.66,
+          "end": 18.997,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "电钻撤出至身旁放稳的路线与接地边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.542,
+          "end": 20.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "柜内铰链底座操作前短时窗口内D1可见运动的路线与作用朝向。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.688,
+          "end": 25.872,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次竖放的接地及放置后承托边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.75,
+        1.875,
+        2.302,
+        2.516,
+        2.637,
+        2.887,
+        4.25,
+        4.333,
+        5.167,
+        5.375,
+        15.25,
+        15.542,
+        16.667,
+        16.75,
+        18.66,
+        18.997,
+        20.542,
+        20.625,
+        25.688,
+        25.872
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "工具旋转/移入动作以粗体及其作用轴执行",
+      "可用刚体表达的开/关、到达、离开、放置、物体转向和占位变化实际执行",
+      "约 18.660 秒 D1 撤出，18.875 秒落在身旁"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "侧板与桌面底面的电钻操作",
+    "dimension": "工具动作与时序",
+    "criterion": "在1.381–1.719秒内，D1作用轴竖直抵向S1轨旁既定连接坐标后退出；在2.302–2.516秒内，在第二处执行到位、旋拧和撤离；在14.271–15.192秒内，依次到TOP底面连接坐标旋拧。各列出区间均适用：工具的粗体位姿与作用轴实际变化，作用对象和先后保持。",
+    "time_scope": "1.381–1.719秒: S1轨旁第一处作用；2.302–2.516秒: 第二处到位、旋拧和撤离；14.271–15.192秒: TOP底面连接处依次旋拧。三段依次对应S1轨旁第一处、第二处及TOP底面连接处。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.881,
+          "end": 3.016,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.771,
+          "end": 15.692,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.381,
+          "end": 1.719,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一处竖直作用、位姿变化及退出的短过程。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.302,
+          "end": 2.516,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二处到位、旋拧和撤离的短过程。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.146,
+          "end": 14.396,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "桌面底面操作开始时D1到位与作用轴朝向的边界。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 15.067,
+          "end": 15.317,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "桌面底面操作末段D1的作用位置与旋拧位姿变化。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.381,
+        1.719,
+        2.302,
+        2.516,
+        14.271,
+        15.192
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 1.381–1.719 秒 D1 作用轴竖直抵向轨旁连接坐标，再退出",
+      "约 2.302–2.516 秒在第二处执行工具到位、旋拧和撤离",
+      "约 14.271–15.192 秒 D1 依次到桌底连接坐标旋拧",
+      "工具旋转/移入动作以粗体及其作用轴执行"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "低内角与上端的工具到位",
+    "dimension": "工具定位",
+    "criterion": "3.989–5.200秒，D1先进入低处内角既定作用区。5.463–6.353秒内，约5.463秒骨架转向，到约5.739秒板面遮住作用区，工具仍在板后；约6.138秒D1到上端坐标作用，上边保持稳定。各列出区间均适用：可见的工具路线不穿实心板。",
+    "time_scope": "3.989–5.200秒：低处内角作用；5.463–6.353秒：约5.463秒骨架转向，到约5.739秒作用区被板遮住，约6.138秒上端作用及上边稳定。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.489,
+          "end": 6.853,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.25,
+          "end": 4.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "电钻移入同一低处内角作用区的到位边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.338,
+          "end": 5.588,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "骨架转向时可见电钻路线与板边位置变化。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 5.614,
+          "end": 5.864,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约5.739秒板面开始遮住作用区的可见边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.013,
+          "end": 6.263,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约6.138秒电钻到上端坐标作用及上边稳定的短边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.989,
+        5.2,
+        5.463,
+        6.353
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "D1 先进入低处内角的同一作用区再紧固",
+      "约 5.463 秒 P1 带动整个相连骨架在地毯上转向",
+      "到 5.739 秒作用区被板挡住，工具仍在板后，不能穿出板面",
+      "约 6.138 秒上边稳定，D1 到上端坐标紧固"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。 本项只评可见到位及板面遮挡。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP14B",
+    "title": "工具与板实面关系",
+    "dimension": "实际场景状态",
+    "criterion": "不出现工具穿出暴露板实面或跳到错误侧的可见异常。",
+    "time_scope": "5.463–6.353秒：D1与板边实际显露的部分，重点约5.739秒开始遮挡的边界。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.963,
+          "end": 6.853,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.338,
+          "end": 5.588,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "骨架转向时板边与电钻显露位置的遮挡变化。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 5.614,
+          "end": 5.864,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约5.739秒开始遮挡时板边与电钻显露部分的连续边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.013,
+          "end": 6.263,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "上端作用时电钻显露位置与板边遮挡的连续变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.463,
+        6.353
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "到 5.739 秒作用区被板挡住，工具仍在板后，不能穿出板面"
+    ],
+    "observation_limits": "只评D1与板边实际显露的部分及遮挡边界，不要求揭示被板完全遮住的工具；不评手部或精密批头接触。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": []
+  },
+  {
+    "id": "CP52",
+    "title": "电钻前端状态面不照亮环境",
+    "dimension": "可见状态与时序",
+    "criterion": "不把D1前端旁的状态面变为照亮环境的灯光或光晕。",
+    "time_scope": "3.989–6.353秒：核对电钻前端旁状态面是否照亮环境或形成光晕。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.489,
+          "end": 6.853,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.849,
+          "end": 5.463,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对LIGHT1短暂浅白的出现、恢复及前后小面状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.989,
+        6.353
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "只为约5.064秒的小工作灯亮灭保留一个位于前端旁的最小哑光状态面 LIGHT1",
+      "5.064 秒 LIGHT1 在电钻前端旁短暂变为浅白再恢复，不照亮环境"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": []
+  },
+  {
+    "id": "CP15",
+    "title": "桌面板厚与主面翻转",
+    "dimension": "桌面几何",
+    "criterion": "各列出区间均适用：TOP是有真实粗厚度的横向长方板，以固定大面积灰阶区分上下主表面；厚度、实体边界和朝向保持可读，13.350–16.573秒，对接通过粗板表面既定坐标表达。",
+    "time_scope": "13.350–16.573秒: 桌面搬运翻面及对接；28.757–29.125秒: 成桌阶段。两段共同保持TOP的真实粗厚度、上下主表面灰阶区分及厚度、实体边界和朝向可读。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.85,
+          "end": 17.073,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.257,
+          "end": 29.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.811,
+          "end": 13.965,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对桌面提起至底面朝上落地的短翻面中主表面灰阶、粗厚度、实体边界与朝向变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.959,
+          "end": 16.327,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对短翻面中两主表面、板厚及实体边界的连续可读性和桌面落座边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.35,
+        16.573,
+        28.757,
+        29.125
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "桌面的上下两个主表面用固定大面积灰阶区分翻面，不恢复封边带和贴面结构",
+      "桌面圆通孔和各表面小孔没有本例刚体穿越或指定透视显露事件，零几何"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "窄柜比例、侧板及低柜底",
+    "dimension": "柜架几何与支撑",
+    "criterion": "各列出区间均适用：左窄柜约占桌宽三分之一，右侧腿部开口约为柜宽两倍；柜两侧为接近桌高的白板，低位短底板横连两侧且接近地面。两块高侧板和右外端较短侧板共三块，归属稳定；柜端及右端共同承住桌面。",
+    "time_scope": "16.327–16.573秒: 桌面落座后的装配状态；28.757–29.125秒: 成桌后移转正的正面末态；29.401–29.770秒: 正面末态及窄抽屉、柜门打开时的内部显露。各段共同适用宽度比例、侧板与底板关系、三块侧板归属及柜端和右端共同承托桌面的要求。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.827,
+          "end": 17.073,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.257,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.174,
+          "end": 16.327,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对桌面落座至柜端和右端共同承托的关键边界。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 29.401,
+          "end": 29.77,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对开门时低位柜底短暂显露及其前后遮挡边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.327,
+        16.573,
+        28.757,
+        29.125,
+        29.401,
+        29.77
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "最终窄柜在左，占总宽约三分之一；右敞开空间约为柜宽两倍",
+      "三块主体侧板为 S1 较短右外端侧板、S2 较大柜内侧板、S3 较大柜外侧板，各一个粗板",
+      "C0 由 S2 和近地支撑维持位置",
+      "TOP 横跨窄柜与右端框腿，有真实厚度与承托"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "右端框腿安装与横向组件整体运动",
+    "dimension": "桌架几何",
+    "criterion": "9.514–10.895秒，LEG1作为独立粗矩形框连接S1，框孔显露后方P1位置。各列出区间均适用：由G1/G2/G3形成的槽状横向组件，在5.463–6.691秒、9.207–9.361秒及9.514–10.895秒随整组侧倒翻正。",
+    "time_scope": "0.000–1.013秒：槽组件形成阶段；2.854–3.989秒：槽组件连接侧板阶段；5.463–6.691秒：已连骨架转向并翻立；9.207–9.361秒：整组翻倒；9.514–10.895秒：LEG1独立连接S1、框孔显露后方P1及组件随整组翻正；16.174–16.573秒：桌面落座阶段；28.757–29.770秒：成桌后移转正及抽屉、柜门展示阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.513,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.354,
+          "end": 4.489,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.963,
+          "end": 7.191,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.707,
+          "end": 11.395,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.674,
+          "end": 17.073,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.257,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.207,
+          "end": 9.361,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对短时整组翻倒中已连接槽组件与板件共同转动。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.668,
+          "end": 10.374,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对LEG1与S1连接边界及安装时框孔中P1位置的可见性。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.742,
+          "end": 10.895,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对快速翻正中槽组件与腿框共同转动及框底接地边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.013,
+        2.854,
+        3.989,
+        5.463,
+        6.691,
+        9.207,
+        9.361,
+        9.514,
+        10.895,
+        16.174,
+        16.573,
+        28.757,
+        29.77
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "LEG1 是一件带单个真实大开口的粗矩形框",
+      "故只保留大孔和粗框，不恢复圆角细方管构造",
+      "G1 长白板、G2 较短薄板、G3 窄长条各一个粗板"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "第三侧板迎镜边界",
+    "dimension": "粗板边界",
+    "criterion": "各列出区间均适用：S3迎镜狭长边可见时保持实际板厚与真实边界。",
+    "time_scope": "1.013–3.989秒: 取板、翻板，S3在后方待取；6.353–9.514秒: 取板、翻板及约8.593秒S3裸边可见时。两段均在S3迎镜狭长边可见时检查其实际板厚与真实边界。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.513,
+          "end": 4.489,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.853,
+          "end": 10.014,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.468,
+          "end": 8.718,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "S3迎镜狭长边的短时板厚、真实边界及对应粗表面位置呈现。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.013,
+        3.989,
+        6.353,
+        9.514
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "朝镜头的狭长边保持真实边界，以表面坐标记原连接孔位置，不建孔列、印码或遮盖条"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "宽窄浅抽屉盒体细节",
+    "dimension": "抽屉几何",
+    "criterion": "在10.895–13.350秒、15.498–15.836秒、18.997–19.703秒、29.125–29.770秒各列出区间均适用：同两只DRAWER_W与DRAWER_N分别属于右侧宽口与左柜上方窄口，各由浅盒及粗前板组成，保留无凸把手。安装后前板与所属盒共动且不消失，不恢复侧面细轨。上缘窄缝在19.581–19.703秒两盒装入后及29.125–29.770秒各抽屉齐平闭合时保留。",
+    "time_scope": "10.895–13.350秒:浅盒与粗前板取放、组接；15.498–15.836秒:暂放宽抽屉移走、两盒待装；18.997–19.703秒:宽窄浅盒搬运、翻向及装入；29.125–29.770秒:宽窄抽屉拉出、推回展示。上缘窄缝仅在19.581–19.703秒两盒装入后及29.125–29.770秒各抽屉齐平闭合时检查。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.395,
+          "end": 13.85,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.998,
+          "end": 16.336,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.497,
+          "end": 20.203,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.625,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.498,
+          "end": 15.836,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "浅盒短时取放中的内容腔、厚大边界与内外主面朝向呈现。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.089,
+          "end": 19.335,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "宽盒短翻面及装入时的内外主面朝向与粗前板共动。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.397,
+          "end": 19.581,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "窄盒短倾斜及装入时的内外主面朝向与粗前板共动。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.125,
+          "end": 29.401,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "宽抽短拉出回推时的内容腔、粗前板共动及持续可见。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.401,
+          "end": 29.77,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "窄抽短拉出至回位时的内容腔、粗前板共动及持续可见。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.895,
+        13.35,
+        15.498,
+        15.836,
+        18.997,
+        19.703,
+        29.125,
+        29.77
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每只由一个简单开口浅盒与一个独立粗前板构成",
+      "浅盒只保留一个内容腔和有厚度的大边界",
+      "没有侧面小连接点、轨道细件或把手",
+      "两块前板并排齐平且顶边留窄缝"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "柜门白平板与开启状态",
+    "dimension": "柜门几何与活动方式",
+    "criterion": "在19.703–25.872秒、29.401–29.770秒各列出区间均适用：柜门为白平板，直边且有板厚，无外凸拉手；在21.883–25.872秒安装后及29.401–29.770秒开合展示中，打开。",
+    "time_scope": "19.703–21.883秒：柜门搬运、放置及安装准备；21.883–25.872秒：约21.883秒安装后的局部试合调整及试关、重开；29.401–29.770秒：柜门开合展示。白平板、直边、板厚及无外凸拉手适用于全部列出区间；打开状态仅适用于21.883–25.872秒安装后及29.401–29.770秒展示。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.203,
+          "end": 26.372,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.901,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.55,
+          "end": 25.046,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "试关至重开的短往返中核对左侧转轴与向镜头前方打开的旋转边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.401,
+          "end": 29.77,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末段短时前开、开态及回关中的左侧转轴和可见板厚。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.703,
+        21.883,
+        25.872,
+        29.401,
+        29.77
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "DOOR1 是一扇高窄粗门板，左竖边固定旋转轴",
+      "门顶与窄抽屉下方留真实暗缝，保持无把手",
+      "DOOR1 同时绕左竖轴向镜头前方打开"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "闭门后的真实暗缝",
+    "dimension": "柜门开口",
+    "criterion": "在24.675–24.921秒、28.757–29.167秒（重点28.757–29.125秒）及29.625–30.000秒各列出区间闭门可见时，DOOR1上缘与窄抽屉下方之间保留真实的暗色横缝；该门顶暗缝仍清楚。",
+    "time_scope": "24.675–24.921秒:近闭合时检查门顶暗缝（重点24.675秒）；28.757–29.167秒:闭门及成桌移位时观察暗缝；29.625–30.000秒:末次关门后的暗缝延伸观察（重点29.770秒关门后）；28.757–29.125秒:闭门移位时的重点暗缝观察。各段闭门可见时比较门顶暗缝。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.175,
+          "end": 25.421,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.257,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.675,
+          "end": 24.921,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "试关至重开间短闭门状态中的真实较宽暗缝。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.083,
+          "end": 29.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短闭门对照子段中的门顶暗缝可见性。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.645,
+          "end": 29.895,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "门回齐前后与近镜遮挡前的门顶暗缝比较。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.675,
+        24.921,
+        28.757,
+        29.125,
+        29.167,
+        29.625,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "门顶与窄抽屉下方留真实暗缝",
+      "门顶较宽暗缝仍存在",
+      "约 24.675 秒门推近闭合，检查门顶与窄抽屉之间真实暗缝"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "横向板件落合后的承托",
+    "dimension": "装配顺序",
+    "criterion": "在0.000–1.013秒与2.854–3.989秒各列出区间内，G1/G2/G3落合后由地面和已接板件承托。",
+    "time_scope": "0.000–1.013秒：首段板件落合后的地面和已接板件承托；2.854–3.989秒：后续夹接侧板阶段的落合后承托。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.513,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.354,
+          "end": 4.489,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对G1落地、G2竖入与落合、G3取起与上缘按合的短事件及承托切换。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.013,
+        2.854,
+        3.989
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "G1 从携持位置降到地面",
+      "约 0.215 秒将 G2 竖到其内侧，0.338 秒落合",
+      "约 0.460 秒 G3 被取起，0.675 秒移到 G2 上缘并按合",
+      "支撑从操作者转为地毯/已接板件，三件持续存在"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "S1首次进入工作区",
+    "dimension": "板件搬运与承托",
+    "criterion": "同一S1进入P1工作区。",
+    "time_scope": "1.013–1.197秒：同一S1首次进入P1工作区。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.513,
+          "end": 1.697,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.013,
+          "end": 1.322,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对S1首次抬移、进入工作区及1.197秒落地前后的承托切换。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.013,
+        1.197
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 1.105 秒 S1 进入工作区，1.197 秒平放于 P1 面前",
+      "可用刚体表达的开/关、到达、离开、放置、物体转向和占位变化实际执行"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "S3拖入后工具作用",
+    "dimension": "板件搬运与工具时序",
+    "criterion": "S3由后方向前景拖入工作区，同一粗板的路径和身份连续；随后D1才在其连接区作用。",
+    "time_scope": "7.980–8.593秒：重点8.072秒拖入和8.286秒工具作用，比较两事件的先后。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.48,
+          "end": 9.093,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.0,
+          "end": 8.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对S3快速起拖前后的粗板路径与身份连续。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.161,
+          "end": 8.411,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对8.286秒D1到连接区作用的边界及其晚于S3拖入的顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.98,
+        8.593
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 8.072 秒 S3 从后方向前景拖入，8.286 秒 D1 在其连接区作用"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "初始开放骨架组接和整体转动",
+    "dimension": "装配空间关系",
+    "criterion": "在2.854–3.989秒内，G1/G2/G3相连组件长向由横转竖，先与平放S2对齐压合；同一S1举起，接到组件另一端，成为开放骨架。2.854–3.989秒组接落座后，中间真实为空；在2.854–3.989秒与4.849–6.691秒各列出区间内，落座时由地面或已接板承托。在4.849–6.353秒的转向阶段，约5.463秒整体转向后窄白背面朝镜头。4.849–6.691秒内整体转向及抬起翻转时，与2.854–3.989秒组接后相比，各已连接粗板随整体运动、相对关系不变。",
+    "time_scope": "2.854–3.989秒：初始组接及落座后的开放骨架；4.849–6.353秒：整体转向后的窄白背面朝镜头，重点约5.463秒转向；4.849–6.691秒：整体转向及抬起翻转前后的已接板相对关系比较，其中6.353–6.691秒为翻立至S2竖起的延伸观察。与2.854–3.989秒组接后比较已接板的相对关系；两段均在落座时检查地面或已接板承托。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.354,
+          "end": 7.191,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.729,
+          "end": 4.084,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对组件提起转竖、与S2对齐压合，以及S1举起、落合和C架成形的短事件与承托边界。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 5.338,
+          "end": 5.864,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对5.463秒整体转向及5.739秒作用区遮挡前后的朝向与可见性变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.228,
+          "end": 6.816,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对整体开始抬起翻转至6.691秒S2竖起的短转动及已连接粗板的相对关系。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.854,
+        3.989,
+        4.849,
+        6.353,
+        6.691
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 3.069–3.468 秒一端对齐平放的 S2 上相应连接坐标、靠近并压合",
+      "约 3.683 秒举起 S1，从上方对接组件另一端，3.837 秒落合，3.959 秒成为侧倒的开放矩形或 C 形骨架",
+      "内侧上下相对且中间真实为空，P1 位于后方",
+      "连接关系随落座建立，地面或已接板保持承托",
+      "较窄白背面转朝镜头",
+      "各安装件相对关系不变"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP57",
+      "CP51"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "S2竖起与柜底接入停留",
+    "dimension": "装配顺序与支撑",
+    "criterion": "S2竖起；C0接到S2另一侧，保留对齐后的停留。",
+    "time_scope": "6.353–9.514秒：S2翻立、C0接入S2另一侧及对齐后停留。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.853,
+          "end": 10.014,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.353,
+          "end": 6.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对S2翻立、槽组件近地及承托转换的相邻状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.083,
+          "end": 7.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对C0接入前后直角关系与近地支撑。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.542,
+          "end": 8.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较S3接入前的敞侧与接入后的柜框。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.167,
+          "end": 9.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对整组快速翻落、已连接板同步转动及新接地。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.353,
+        9.514
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 6.691 秒 S2 竖起",
+      "C0 由 S2 和近地支撑维持位置，柜的另一侧仍敞开，不能提前增加 S3",
+      "几何保留两板对齐后的停留与稳定连接",
+      "S3 竖接到 C0 的另一端，窄柜粗框形成",
+      "约 9.207–9.361 秒 P1 带整组翻落",
+      "各已连接板一起转动，地面接触位置随之切换，无独立板悬停"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "腿框对齐及桌架翻正",
+    "dimension": "装配交互",
+    "criterion": "LEG1到S1上方并对齐，框沿保持稳定，真实大孔中显露后方P1。整组开始翻转、LEG1扫过前景，柜端和框底接地、桌架正立且TOP尚未装。",
+    "time_scope": "9.514–10.895秒：LEG1对齐、框沿稳定、孔内P1显露及整组翻正落地前后的状态比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.014,
+          "end": 11.395,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.514,
+          "end": 9.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对LEG1短时提移到S1上方并对齐的相邻状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.917,
+          "end": 10.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对D1向下到框板接点与开始紧固的可见先后。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.625,
+          "end": 10.895,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对整组快速翻转、LEG1扫过前景及柜端框底落地。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.514,
+        10.895
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "腿框此时朝上，单个真实大孔中看见后方 P1 的身份位置，不能封成实心",
+      "LEG1 扫过前景；10.895 秒柜端和框底落地，桌架正立，TOP 尚未安装"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP58"
+    ]
+  },
+  {
+    "id": "CP61",
+    "title": "早期组槽、取板、组架与柜侧的P1粗体净空",
+    "dimension": "人体与板件边界",
+    "criterion": "0.000–10.895秒内，首段G1/G2/G3组槽、S1/S2取入及工具准备、后续槽件侧板柜底和框腿组接以及19.703–21.699秒内的柜侧操作时，上述两个区间均适用：可见固定P1粗体与板件保持真实宏观边界和遮挡，通过实际可达空间换位，不能贯穿连续实心板或用改人体尺寸消除净空冲突。",
+    "time_scope": "0.000–10.895秒: 早期组槽、取板及组架；19.703–21.699秒: 柜侧操作。比较各阶段移动、接合及遮挡转换前后的粗体与板件边界和净空。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 11.395,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.203,
+          "end": 22.199,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.042,
+          "end": 0.708,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对首段三件快速落合时P1粗体与板件的可见宏观边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.841,
+          "end": 2.148,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对S2短时移入和平放时与固定P1粗体的净空。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.625,
+          "end": 3.917,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对S1快速举起落合时与P1粗体的可见边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.167,
+          "end": 9.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对整组快速翻落时扫过P1粗体的板件边界与实际净空。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.667,
+          "end": 10.895,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对腿框快速扫过前景及落地时与P1粗体的边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.417,
+          "end": 20.542,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对柜侧门板短时抬离放平时与P1粗体的可见净空。",
+          "scope_role": ""
+        },
+        {
+          "start": 0,
+          "end": 0.083333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补首段源帧1、组架换位源帧82–83、227及230，以核验人物与板件的路径净空。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.375,
+          "end": 3.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补首段源帧1、组架换位源帧82–83、227及230，以核验人物与板件的路径净空。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.416667,
+          "end": 9.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补首段源帧1、组架换位源帧82–83、227及230，以核验人物与板件的路径净空。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        10.895,
+        19.703,
+        21.699
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "G1 长白板、G2 较短薄板、G3 窄长条各一个粗板",
+      "约 1.105 秒 S1 进入工作区，1.197 秒平放于 P1 面前",
+      "约 1.841–2.148 秒 S2 从后方拉到旁边并平放",
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系",
+      "不能伸缩、翻倒、折叠或埋入承托面模拟站、蹲、跪、坐、伏卧"
+    ],
+    "observation_limits": "仅评实际保留的固定 P1 粗体、工具与粗板的可见宏观边界、真实开口和净空；不评头手四肢、姿态、抓握或被删五金，不把正常遮挡及合法接合搭接判为穿透，不推断被挡拓扑，不增加人体局部或改变机位及柜口迁就代理。",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "浅盒与薄件移至临时工作位",
+    "dimension": "板件搬运与承托",
+    "criterion": "P1先从右侧地面取薄件或浅盒到桌架临时工作区，再取下一件，举起浅盒、放到桌架上口；同两只抽屉的取放路线、前后状态和获得桌架承托的顺序一致。",
+    "time_scope": "10.895–12.061秒：两次取放前后的状态及获得桌架承托的顺序比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.395,
+          "end": 12.561,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.125,
+          "end": 11.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次薄件或浅盒离地到临时工作区的短促位移与前后状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.708,
+          "end": 12.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "下一件浅盒取起、举起及放到桌架上口的承托转换。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 11,
+          "end": 11.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补首次离地源帧265、266及前态连接，核验右侧地面取件到工作区的初始路线。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.895,
+        12.061
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "P1 从右侧地面取浅盒/薄板，用桌架上口作临时工作位",
+      "11.755 秒取下一件，11.908 秒白边灰棕底的浅盒被举起，12.061 秒放到桌架上口"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "同两抽屉的临时组接与宽盒取走",
+    "dimension": "身份与装配顺序",
+    "criterion": "10.895–13.350秒内，同一DRAWER_W、DRAWER_N及各自前板在桌架上口取放、对齐和接入。各列出区间均适用：不补未给出的装配分配。15.498–16.327秒内，取走暂放宽盒。",
+    "time_scope": "10.895–13.350秒：同两抽屉及各自前板在桌架上口取放、对齐和接入；15.498–16.327秒：取走暂放宽盒；18.997–19.703秒：后续装配阶段，不补未给出的装配分配。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.395,
+          "end": 13.85,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.998,
+          "end": 16.827,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.497,
+          "end": 20.203,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.458,
+          "end": 12.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "独立粗前板取起、贴端及按齐的短时组接状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.0,
+          "end": 13.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短促上方压接及齐合后的保持状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.458,
+          "end": 15.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "暂放宽盒取走与两个抽屉口腾空的前后状态。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 18.958,
+          "end": 19.703,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "同两只浅盒从各自暂放处依次取回并从前面滑入的短时状态。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.895,
+        13.35,
+        15.498,
+        16.327,
+        18.997,
+        19.703
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "12.522 秒较短粗前板被拿起，12.583–12.736 秒贴到浅盒端部并按齐，13.044–13.197 秒从上方压接",
+      "DRAWER_W、DRAWER_N 及各自前板始终属于同两只抽屉，独立取放的前板不得预先熔入盒体",
+      "内部工序由前横面和身体遮挡",
+      "约 15.498 秒取走暂放的 DRAWER_W",
+      "到 15.836 秒两个抽屉口腾空，宽抽屉在细框后方附近，窄抽屉在右墙边"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP62",
+    "title": "装配粗件跨阶段可见身份与状态连续性",
+    "dimension": "对象身份与时间一致性",
+    "criterion": "以下各列出区间均适用：同一书桌的G1/G2/G3槽组件、S1/S2/S3主体侧板、C0、TOP、LEG1、两只浅盒及各自前板、DOOR1和两层板，以及同一D1，在取放、翻转、组接和遮挡前后保持规定身份、数量、粗形体、归属与状态对应。已接件随整组移动，待装件保持规定待放状态；可见实体的显隐由相应出入画、正常遮挡或规定快速省略解释，不在同一可辨认的暴露运动或停放状态中无依据增减、消失或替换。",
+    "time_scope": "0.000–3.989秒: 早期组槽、取板及初始骨架组接；5.463–10.895秒: 骨架转向、侧板柜底与框腿组接及翻正；10.895–13.350秒: 两抽屉临时组接；13.504–13.965秒: 桌架平转与TOP取放留地；15.498–16.327秒: 抽口腾空与TOP上架落座；18.997–20.470秒: 两抽屉装回与柜门取放；21.699–21.883秒: 柜门接入并保持打开；25.688–25.872秒: D1竖放及停放状态；27.621–27.898秒: SHELF1送入与门试合再开；28.082–29.770秒: SHELF2装入、整桌后移与抽屉柜门展示；29.831–30.000秒: 靠近镜头遮挡中的实体状态。所列窗口内取放、装配、遮挡转换与展示前后的身份、数量及状态比较，包括待放、已接、共动和再次显露的状态对应。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.489,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.963,
+          "end": 14.465,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.998,
+          "end": 16.827,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.497,
+          "end": 20.97,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.199,
+          "end": 22.383,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.188,
+          "end": 26.372,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.121,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.167,
+          "end": 0.708,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "G2、G3独立取放到横槽组接后的身份与数量。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.625,
+          "end": 4.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "S1接入后的同一横槽与两侧板组接状态。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 6.625,
+          "end": 7.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "整组翻立及C0接入前后的同件归属。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.5,
+          "end": 9.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "S3接入与整组翻倒后的粗件数量和共动状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.708,
+          "end": 10.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "桌架翻正时LEG1与已接板件的共动和落地后状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.458,
+          "end": 12.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "独立粗前板接入浅盒前后的归属与数量。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.0,
+          "end": 13.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时压接后同两只浅盒及前板的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.75,
+          "end": 14.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "同一TOP提起、移至前景与落地后的朝向和身份。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 15.917,
+          "end": 16.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "TOP翻面落座后同一板件与已接桌架的状态对应。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 18.958,
+          "end": 19.703,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "同两只浅盒从暂放处取回到装入后的身份对应。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 20.417,
+          "end": 20.542,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "同一DOOR1从斜靠到抬离平放的短时状态。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 21.833,
+          "end": 21.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "同一DOOR1挂回前后的归属与状态。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 25.708,
+          "end": 25.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "D1转入前景竖立停放前后的连续身份。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.583,
+          "end": 27.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "SHELF1送入及试合门遮挡前后的存在状态。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 28.5,
+          "end": 28.708,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "SHELF2送入落座后与第一层板的独立数量。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.792,
+          "end": 29.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "成桌后移平转时全部已装件共动且D1留在原处。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.208,
+          "end": 29.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两抽屉与柜门短时开合及两层板重新显露后的身份数量。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 29.831,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近景P1遮挡成桌时可见粗件显隐的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.989,
+        5.463,
+        10.895,
+        13.35,
+        13.504,
+        13.965,
+        15.498,
+        16.327,
+        18.997,
+        20.47,
+        21.699,
+        21.883,
+        25.688,
+        25.872,
+        27.621,
+        27.898,
+        28.082,
+        29.77,
+        29.831,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "只有一名成年男性 P1、一套逐件变为同一书桌的刚性板件、一把电钻 D1",
+      "已连成一组的构件仅继承组变换，不换形或熔成一块。",
+      "DRAWER_W、DRAWER_N 及各自前板始终属于同两只抽屉",
+      "对象在运动、转身、遮挡、出入画及镜头变化前后，应保持规定的身份、数量、归属、形体和状态对应关系"
+    ],
+    "observation_limits": "仅评真实可见粗件和明确前后状态；零几何短卷、白条、散螺丝、批头及微支撑件不进入判据。允许规定快速省略、裁切和正常遮挡，不补不可见工序，不将镜内投影或透视大小改变当新增实体；不替代既有工程项对被挡状态的核验。",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP56"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "TOP移至前景与底面朝上",
+    "dimension": "板件搬运与承托",
+    "criterion": "同一大板移到前景，下面朝上。",
+    "time_scope": "13.504–13.965秒：同一TOP移到前景，底面朝上。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.004,
+          "end": 14.465,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.504,
+          "end": 14.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时转向取板、提起搬移与底面朝上落地的路径和承托转换。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.504,
+        13.965
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "P1 随后转去取 TOP",
+      "约 13.811 秒大板被提起，13.965 秒底面朝上落在前景地毯"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB24",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "大桌面翻为白面朝上并落稳",
+    "dimension": "桌面安装",
+    "criterion": "13.840–14.090秒内，以约13.965秒TOP底面朝上落在前景地毯后的留地状态为对照；在后段15.836–16.573秒内，提起，调整斜向使底面一度朝镜头，再翻成上面朝上。同在后段，下方既定坐标与侧板上端作用区对齐后缓缓下降，坐稳在柜端与右端支撑，抽屉口仍空，低机位可见桌底及内部空间。",
+    "time_scope": "13.840–14.090秒: 约13.965秒落地后的TOP前景留地对照状态；15.836–16.573秒: TOP抬翻与落座。比较留地、翻面及落座后的承托状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.34,
+          "end": 14.59,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.336,
+          "end": 17.073,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.836,
+          "end": 16.452,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：核对TOP提起、斜向翻平、下降相接及坐稳的相邻状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.84,
+        14.09,
+        15.836,
+        16.573
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 15.959 秒 P1 抬 TOP，16.051 秒调整斜向，底面一度朝镜头，然后翻为上面朝上",
+      "约 16.174 秒 TOP 下方既定连接坐标与侧板上端作用区对齐并缓缓下降",
+      "支撑由抬举转给桌架，两个抽屉口仍为空，低机位可见桌底及内部空间"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB24",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "落桌面时侧板止于承托交界",
+    "dimension": "板件边界",
+    "criterion": "TOP由斜向翻平并下降时，柜侧板上端在既定承托交界与TOP相接，不从远离板边的实心粗板区域穿出；接触后由两端支撑维持稳定。",
+    "time_scope": "15.836–16.573秒：下降对接及坐稳后的承托比较，含16.174秒下降对接及16.327秒坐稳后。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.336,
+          "end": 17.073,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.042,
+          "end": 16.452,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：核对翻平下降时侧板与TOP的承托交界、接触建立及坐稳状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.836,
+        16.573
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "TOP 下方既定连接坐标与侧板上端作用区对齐并缓缓下降",
+      "TOP 坐到柜端与另一端支撑上",
+      "避免破坏这些关系的非预期互穿、自穿、穿透或几何异常"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB24",
+    "source_l3_checkpoint_ids": [
+      "CP35",
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP55",
+    "title": "取TOP前桌架翻正与未安装状态",
+    "dimension": "家具整体转动",
+    "criterion": "桌架已经翻正，TOP尚未安装。",
+    "time_scope": "13.350–13.811秒：取TOP前桌架已经翻正且TOP尚未安装的状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.85,
+          "end": 14.311,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.35,
+          "end": 13.811,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：核对桌架实际水平转向、已连接构件随整架转动及转后朝向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.35,
+        13.811
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 13.504 秒桌架平转为窄柜在左前、LEG1 在右后，两个抽屉口朝镜头；P1 随后转去取 TOP",
+      "家具占幅变化来自抬举、侧倒、翻正、平转与向后移"
+    ],
+    "observation_limits": "仅评实际桌架平转及粗构件相对关系；不以相机运动、主体缩放或手部语义代替。",
+    "rubric_id": "RB24",
+    "source_l3_checkpoint_ids": []
+  },
+  {
+    "id": "CP63",
+    "title": "TOP抬翻落座时P1粗体与板面边界",
+    "dimension": "人体与桌面边界",
+    "criterion": "TOP抬起、斜向调整、翻平下降及落座期间，可见固定P1粗体保持在TOP连续实面之外，通过实际板缘外的可达空间参与操作，不让粗体从桌板中央贯出。TOP与柜端及另一端的接合承托和正常遮挡允许；不新建桌面圆孔作为通路。",
+    "time_scope": "15.836–16.573秒：TOP抬翻与落座各阶段的可见边界及前后比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.336,
+          "end": 17.073,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.836,
+          "end": 16.452,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：核对TOP抬起、斜向翻平、下降落座时P1粗体与板缘及连续实面的可见边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.836,
+        16.573
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 15.959 秒 P1 抬 TOP，16.051 秒调整斜向，底面一度朝镜头，然后翻为上面朝上。",
+      "TOP 坐到柜端与另一端支撑上",
+      "桌面圆通孔和各表面小孔没有本例刚体穿越或指定透视显露事件，零几何",
+      "避免破坏这些关系的非预期互穿、自穿、穿透或几何异常"
+    ],
+    "observation_limits": "仅评实际保留的固定 P1 粗体、工具与粗板的可见宏观边界、真实开口和净空；不评头手四肢、姿态、抓握或被删五金，不把正常遮挡及合法接合搭接判为穿透，不推断被挡拓扑，不增加人体局部或改变机位及柜口迁就代理。",
+    "rubric_id": "RB24",
+    "source_l3_checkpoint_ids": [
+      "CP59",
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "两侧开口紧固桌底与换位支撑",
+    "dimension": "操作空间与支撑",
+    "criterion": "先由P1到右腿部空间旁，D1经真实开口进桌底内角，从下方作用而TOP稳定；再到左柜口，D1轮换上内角作用区，人、工具和柜边形成宏观遮挡。D1撤出，桌架稳定接地。",
+    "time_scope": "16.573–18.997秒：两侧桌底紧固阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.073,
+          "end": 19.497,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.573,
+          "end": 17.083,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：核对P1到右腿部空间旁、D1经真实开口进入桌底内角及转入下方作用时的短时边界和TOP稳定。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.083,
+          "end": 17.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查右侧至左柜口的短时换位、D1经过真实开口及桌架稳定，不检查已省略的肢体接触。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.625,
+          "end": 18.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查D1撤出及放到身旁的短事件边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.573,
+        18.997
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "D1 从真实开口进入桌底内角",
+      "人、工具和柜边产生真实宏观遮挡",
+      "约 18.660 秒 D1 撤出，18.875 秒落在身旁",
+      "不能为人物代理穿不进而扩大柜口或改机位"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB25",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP64",
+    "title": "桌底操作中P1及D1的可见板面边界",
+    "dimension": "人物工具与操作空间边界",
+    "criterion": "P1先到右腿部空间旁、再到左柜口，D1经现有真实敞口到达桌底内角；可见固定P1粗体及D1不贯穿TOP、侧板或C0的连续实面。保持原柜口与机位，允许开口内工具操作及人、工具和柜边形成的正常宏观遮挡。",
+    "time_scope": "16.573–18.997秒：两侧桌底紧固阶段；必要敞口通路与实体边界须在该阶段得到呈现。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.073,
+          "end": 19.497,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.573,
+          "end": 17.083,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：核对P1到右腿部空间旁及D1首次经真实敞口进入桌底时，与TOP、侧板及C0连续实面的可见边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.083,
+          "end": 17.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查换位时P1粗体及D1与连续板面、真实敞口的可见边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.625,
+          "end": 18.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查D1撤出及下放时经过真实敞口、未贯穿连续板面的可见边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.666667,
+          "end": 17.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补换位后的源帧425及邻帧，连接受遮挡前态与左侧工具作用后态，核验移入敞口边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.573,
+        18.997
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "D1 从真实开口进入桌底内角",
+      "人、工具和柜边产生真实宏观遮挡",
+      "不能为人物代理穿不进而扩大柜口或改机位。",
+      "必要的通路、支撑和运动净空仍须成立。"
+    ],
+    "observation_limits": "仅评实际保留的固定 P1 粗体、工具与粗板的可见宏观边界、真实开口和净空；不评头手四肢、姿态、抓握或被删五金，不把正常遮挡及合法接合搭接判为穿透，不推断被挡拓扑，不增加人体局部或改变机位及柜口迁就代理。",
+    "rubric_id": "RB25",
+    "source_l3_checkpoint_ids": [
+      "CP60"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "宽抽屉翻向对准与水平滑入",
+    "dimension": "抽屉安装",
+    "criterion": "取DRAWER_W，外底一度朝镜头后翻成开口向上，略倾对准右侧真实通道，再水平滑入；两前板并排。不恢复细导轨。",
+    "time_scope": "18.997–19.703秒：宽抽屉取翻、略倾对准右侧通道与水平滑入；两前板并排。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.497,
+          "end": 20.203,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.958,
+          "end": 19.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查宽盒从后方取入、外底朝镜头、翻成开口向上、倾斜对准真实通道及水平推合的快速连续状态与相邻源帧。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 19.375,
+          "end": 19.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查窄盒取来、轻倾对准左柜上部及水平推到底的短动作与相邻源帧，保持先宽后窄的顺序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.997,
+        19.703
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "19.273 秒抽屉略倾以对准右侧真实容纳通道，然后水平向里滑入，19.335 秒闭合",
+      "19.489 秒轻倾对准左柜上部，19.581 秒水平推到底",
+      "以粗盒运动、承托与净空证明插入顺序"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "P1粗体与抽屉的宏观边界",
+    "dimension": "人体与抽屉边界",
+    "criterion": "29.401–29.792秒末段窄盒拉出回位时适用（含末段回位后的延伸段）：可见P1粗体与抽屉盒底、前板保持真实宏观边界和遮挡，不能穿过实心盒底或前板。",
+    "time_scope": "29.401–29.792秒: 窄盒拉出回位及回位后的延伸段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.497,
+          "end": 19.773,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.901,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.083,
+          "end": 19.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查搬起翻转宽盒的短事件中P1粗体与实心盒底的可见宏观边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.401,
+          "end": 29.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查窄盒拉出、回位及离开前板的短事件中P1粗体与前板的可见宏观边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.997,
+        19.273,
+        29.401,
+        29.792
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "以粗盒运动、承托与净空证明插入顺序",
+      "保持当前表示所需的比例、实体边界、连接、包含、支撑、通行和遮挡关系",
+      "无头、脸、手、四肢、衣物、毛发、骨架、隐藏附肢"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "同一柜门前景放平与地面承托",
+    "dimension": "柜门搬运与承托",
+    "criterion": "DOOR1在前景地面放平，保持同一粗门板的真实板面边界和最终地面承托；P1处于该操作位置。",
+    "time_scope": "19.703–21.699秒：重点约20.470秒门在前景地面放平；19.703–20.470秒比较放平前状态，20.470–21.699秒比较放平后的地面承托状态。地面承托只适用于放平后且段末再提门前，不要求再提门后仍接地。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.203,
+          "end": 22.199,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.333,
+          "end": 20.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抬离、降低及放平时的连续门板路径与接地边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.703,
+        20.47,
+        21.699
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 20.470 秒门被抬离再平放前景地面",
+      "可用刚体表达的开/关、到达、离开、放置、物体转向和占位变化实际执行"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "柜门预放、挂回和试合顺序",
+    "dimension": "柜门操作顺序",
+    "criterion": "同一DOOR1下端接地；抬离放平，D1到柜左内上处、到下处作用，门仍留地。段末再提门，接到左竖轴并保持打开。D1按下、上作用区调整，门缘稳定；局部试动，继续上下调整，只试合再展开。才推近闭合检查真实门顶暗缝，重开调整，暂停，门保持打开。可见门内、C0和敞背随门与P1位置交替显露；工具到位后才出现相应调整结果。",
+    "time_scope": "19.703–25.872秒：柜门预放、挂回和调整阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.203,
+          "end": 26.372,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.732,
+          "end": 19.982,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "门斜靠时下端接地与上缘离柜的短暂前态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.375,
+          "end": 20.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "抬离至放平接地的短促过渡及随后留地状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.591,
+          "end": 20.841,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "D1到柜左内上处作用前后的工具到位与调整顺序。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.051,
+          "end": 21.639,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "D1到下处作用时工具到位与门仍留地的相邻状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.583,
+          "end": 22.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "门留地后重新提起、接到左竖轴并保持打开的状态转换。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.375,
+          "end": 23.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "局部试合与重新展开的快速先后关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.583,
+          "end": 25.042,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次近闭检查暗缝与随后重开继续调整的快速先后关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.25,
+          "end": 20.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补门开始转下前源帧487、488及邻态，区分先抬离再放平与绕接地边转动。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.703,
+        25.872
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 19.857 秒把靠墙的同一 DOOR1 斜靠左柜前",
+      "20.716 秒上处，21.176–21.514 秒下处",
+      "门此时仍在地面；段末再提门",
+      "约 21.883 秒 DOOR1 接到柜体左竖轴并保持打开",
+      "约 22.097–23.294 秒 P1 执行下、上铰链调整",
+      "约 23.509 秒试动门，23.632–24.553 秒继续上下调节",
+      "只作局部试合再展开，不新增完整关门",
+      "约 24.675 秒门推近闭合，检查门顶与窄抽屉之间真实暗缝；24.921 秒再打开",
+      "25.688 秒暂停",
+      "工具到位后才出现调整结果。"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "两层板落座、三格与敞背显露",
+    "dimension": "层板安装与可见结构",
+    "criterion": "27.621–28.757秒内，SHELF1取起送入柜内下中部，门短暂推近试合，重开时第一板已水平固定、与C0留第一空格。同一27.621–28.757秒区间内，SHELF2取起，转向柜口，送至SHELF1上方并落座，两层板与C0分开成三格；之后门闭合。29.460–29.710秒内，展示时，两层板和三格再次可见，柜体保持真实敞背。",
+    "time_scope": "27.621–28.757秒: 层板安装、第一板试合重开及两板落座后关门；29.460–29.710秒: 开门展示两层板、三格及真实敞背，重点29.585秒开门展示。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 27.121,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.496,
+          "end": 28.083,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一板取送、门短暂试合重开与板水平固定形成第一空格的相邻状态。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 27.957,
+          "end": 28.329,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二板取起并转向柜口的短动作及连续板件路径。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.417,
+          "end": 28.757,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二板送入落座、三格形成及随后合门的短促顺序。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.46,
+          "end": 29.71,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂开门展示中的两层板、三格与敞背同步视图。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        27.621,
+        28.757,
+        29.46,
+        29.71
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "27.621 秒 SHELF1 被取起向柜内下中部送入",
+      "27.775 秒门短暂推近试合，27.898 秒又打开；此时 SHELF1 已水平固定",
+      "约 28.082 秒取 SHELF2，28.204 秒转向柜口携板",
+      "28.542–28.665 秒第二板沿柜口送到 SHELF1 上方并落座",
+      "SHELF1、SHELF2、C0 分开形成三个空格",
+      "到 28.757 秒门已关",
+      "真实敞背让衣柜镜门边界和同一 P1 的同步视图透出"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。 只评可见层板及开门后的显露。",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "两块层板经过打开的门口送入",
+    "dimension": "板件通路",
+    "criterion": "27.621–27.898秒第一块层板、28.542–28.665秒第二块层板各自送入阶段均适用：第一、第二块层板送入柜内时，柜门让出板件运动通路，层板边和板体经打开的柜口通过并到达各自高度，不横向贯穿白门实面。",
+    "time_scope": "27.621–27.898秒: 第一块层板送入柜内；28.542–28.665秒: 第二块层板送入柜内。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 27.121,
+          "end": 29.165,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.621,
+          "end": 27.898,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查第一块层板通过柜口及门试合、重开时的可见通路，层板不贯穿门实面。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.542,
+          "end": 28.665,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查第二块层板经柜口送入并到达上层高度的短动作及可见板门边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        27.621,
+        27.898,
+        28.542,
+        28.665
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "27.621 秒 SHELF1 被取起向柜内下中部送入，进入必须经过真实柜口",
+      "28.542–28.665 秒第二板沿柜口送到 SHELF1 上方并落座",
+      "必要的通路、支撑和运动净空仍须成立。"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP43B",
+    "title": "层板共移与电钻可见留位",
+    "dimension": "实际场景状态",
+    "criterion": "SHELF1、SHELF2各自落座后的显露部分（27.898–27.928秒仅SHELF1，28.665–29.125秒、29.585–29.770秒及29.893–30.000秒为两层板，各区间均仅检查显露部分）保持独立粗板边界和侧板承托关系；三个空格要求仅在两层板均落座后的上述区间适用。28.665–29.125秒内，整桌后移平转时，显露层板随C0共移，不留在旧处、脱开或突然换形。在25.780–25.872秒、27.898–27.928秒、28.665–29.125秒、29.585–29.770秒及29.893–30.000秒各区间内，D1竖立后的可见阶段保持原地宽底承托，不随桌体后移。",
+    "time_scope": "25.780–25.872秒: D1宽底竖立后的可见留位；27.898–27.928秒: SHELF1落座后的可见状态及D1留位；28.665–29.125秒: 两层板落座、关门及整桌后移平转，D1可见留位；29.585–29.770秒: 开门展示及随后关门的层板显露状态，D1可见留位；29.893–30.000秒: P1近镜遮挡前后的层板及D1可见状态。所列窗口内D1竖放后的可见阶段及SHELF1、SHELF2各自落座后的可见阶段共同适用对应要求；重点28.849秒整桌后移，比较移桌及遮挡前后的显露状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.28,
+          "end": 26.372,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.398,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.898,
+          "end": 27.928,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查第一层板落座后短暂显露的独立粗板边界、空格及承托关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.665,
+          "end": 28.757,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查第二层板落座后至合门前显露的两板边界、三个空格及侧板承托关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.757,
+          "end": 29.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查后移平转时显露层板随C0共移，D1仍以宽底原地承托；层板被门遮住时只比较遮挡前后显露状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.585,
+          "end": 29.77,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查开门短暂重显的两层板、三个空格及承托关系与移桌前状态一致。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.78,
+        25.872,
+        27.898,
+        27.928,
+        28.665,
+        29.125,
+        29.585,
+        29.77,
+        29.893,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "两层板以后一直存在，不因关门消失",
+      "层板到位后以侧板上的固定承托关系保持",
+      "全部已装板件、门及抽屉随桌子一起移，不能遗留层板或工具错误跟随",
+      "约 25.780 秒 D1 以宽底竖立于画面右下前景，并保持固定"
+    ],
+    "observation_limits": "允许闭门、裁切和遮挡；比较层板及D1的显露部分和遮挡前后状态，不要求持续透见柜内。不评省略的支撑件数量或微钉受力。",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP43",
+      "CP56",
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "成桌后移转正与前景电钻固定",
+    "dimension": "整体运动与参照",
+    "criterion": "各列出区间内，D1约在第一段起始以粗体宽底在右下前景竖立，竖放后的可见阶段保持原位；28.757–29.125秒内，P1从右桌沿侧绕到桌后，带已装成桌整体后移并略平转，居中正对镜头、左窄柜右宽腿空间与LEG1，P1在桌后。28.757–29.125秒内，全部可见已装板件随桌共移，各列出区间均适用并比较移桌前后的可见状态：D1竖放后的可见位置、大小不变，镜门边界可见位置、大小不变。",
+    "time_scope": "25.780–25.872秒: D1约在该段起始竖放及竖放后的可见阶段；28.757–29.125秒: 成桌后移转正与D1原位；29.893–30.000秒: 末段D1的可见状态。所列区间内D1竖放后的可见阶段均适用，重点28.757–29.125秒成桌后移转正，比较移桌前后的可见状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.28,
+          "end": 26.372,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.257,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.757,
+          "end": 29.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查成桌后移平转、转正及P1绕到桌后的短动作，比较可见已装板件共移与D1、镜门边界的固定参照。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.78,
+        25.872,
+        28.757,
+        29.125,
+        29.893,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 25.780 秒 D1 以宽底竖立于画面右下前景，并保持固定",
+      "约 28.849 秒 P1 从右桌沿一侧绕到桌后，带整桌向后移动并稍作平转",
+      "全部已装板件、门及抽屉随桌子一起移，不能遗留层板或工具错误跟随"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。 本项评可见共移与固定参照。",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "宽抽水平拉推与通道承托",
+    "dimension": "抽屉运动与承托",
+    "criterion": "右宽抽演示时P1保持在桌后；DRAWER_W沿桌前后轴朝镜头拉出，侧面显露，推回齐平。真实容纳通道、承托和活动轴在拉推全程成立，不掀翻。",
+    "time_scope": "29.125–29.401秒：右宽抽拉出及推回阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.625,
+          "end": 29.901,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.125,
+          "end": 29.401,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查宽抽沿桌前后轴拉出、侧面及灰棕外底显露、推回齐平的短动作，核对全程真实通道、承托和活动轴且不掀翻。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.125,
+        29.401
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "P1 仍在桌后",
+      "手指扣边为语义；抽屉绝不掀翻，真实容纳通道与承托在拉推全程成立",
+      "29.371 秒宽抽屉被推回齐平"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "宽窄抽屉与柜门末段展示顺序",
+    "dimension": "活动部件时序",
+    "criterion": "宽抽完成拉出并回齐后，DRAWER_N拉出；窄抽仍开时DOOR1绕左竖轴向镜头前方打开。窄抽已推回而门仍开，门也合上，两抽屉和门恢复齐平，保留全部短状态。",
+    "time_scope": "29.125–29.770秒: 宽抽、窄抽与柜门的末段展示阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.625,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.125,
+          "end": 29.401,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对宽抽拉出并回齐及转入窄抽演示的短状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.401,
+          "end": 29.77,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps区分窄抽拉出、窄抽仍开时门打开、窄抽先回而门仍开及门后合上的相邻短状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.125,
+        29.77
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 29.248 秒 DRAWER_W 沿桌前后轴向镜头拉出",
+      "29.585 秒窄抽屉仍开，DOOR1 同时绕左竖轴向镜头前方打开",
+      "29.677 秒窄抽屉已推回，门仍开；29.770 秒门也闭合",
+      "不得删除任一短状态"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "固定低机位的透视和层次",
+    "dimension": "相机构图与可读性",
+    "criterion": "各列出区间均适用，按各段应可见实体及可见状态判断：保持紧贴地面的低仰竖幅和连续镜头，画面没有明显推拉、摇移、换位或切镜；上半留墙顶和高衣柜，下部为地面、装配件与P1占位。近处粗板、D1和人物投影显大，家具抬翻、平转和后移的占幅与遮挡连续；稳定简单哑光与基础宽柔光使主面、桌底、承托和前后层次可读。",
+    "time_scope": "0.000–1.013秒: 开场固定低位视图；3.989–10.895秒: 板件装配与桌架抬翻的透视变化；13.350–16.573秒: 桌架平转与桌面抬装的透视变化；25.780–25.872秒: D1竖放后的前景层次；28.757–29.125秒: 成桌后移转正的占幅变化；29.770–30.000秒: P1末段靠近与真实近遮。各列出区间共同适用固定低机位透视和层次要求，各实体按对应阶段的可见状态判断。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.513,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.489,
+          "end": 11.395,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.85,
+          "end": 17.073,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.28,
+          "end": 26.372,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.257,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.207,
+          "end": 9.361,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对骨架翻落的短暂朝向与遮挡变化，以固定背景区分实物翻转和机位变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.742,
+          "end": 10.895,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对框腿扫过前景、整组翻正和落地时连续的占幅与透视。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.78,
+          "end": 25.872,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps保留D1竖放的短阶段，建立后移前的近景透视参照。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.831,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对P1整体靠近的快速放大与遮挡变化，包含第720帧末态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.013,
+        3.989,
+        10.895,
+        13.35,
+        16.573,
+        25.78,
+        25.872,
+        28.757,
+        29.125,
+        29.77,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "相机全程固定在紧贴地毯的低处，竖屏仰拍，无明显推拉、摇移、换机位或切镜",
+      "近处桌板、电钻与人物投影显大",
+      "基础宽柔光只用于读清粗体、前后层次、真实开口、承托和遮挡"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。 本项只评可见构图、透视和相对运动。",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP49B",
+    "title": "固定低位视图与连续构图",
+    "dimension": "实际摄影状态",
+    "criterion": "各列出区间均适用：保持同一连续低位视图，背景和地面可见参照稳定，没有机位切换、主动推拉或视角旋转；家具抬翻后移及P1末段靠近造成的构图变化与其可见运动和透视连贯。",
+    "time_scope": "0.000–1.013秒: 开场固定低位视图；3.989–10.895秒: 板件装配与桌架抬翻的透视变化；13.350–16.573秒: 桌架平转与桌面抬装的透视变化；28.757–29.125秒: 成桌后移转正的占幅变化；29.770–30.000秒: P1末段靠近与真实近遮。各列出区间共同适用固定低位视图与连续构图要求，构图变化与各段可见运动和透视连贯。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.513,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.489,
+          "end": 11.395,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.85,
+          "end": 17.073,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.257,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.207,
+          "end": 9.361,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps保留骨架短暂翻落状态，核对背景参照稳定及运动透视连续。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.742,
+          "end": 10.895,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对桌架翻正、落地的短暂构图变化来自实物运动而非机位切换。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.831,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对P1整体快速靠近及第720帧近遮，比较显露的背景和地面参照。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.013,
+        3.989,
+        10.895,
+        13.35,
+        16.573,
+        28.757,
+        29.125,
+        29.77,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "相机全程固定在紧贴地毯的低处，竖屏仰拍，无明显推拉、摇移、换机位或切镜",
+      "家具占幅变化来自抬举、侧倒、翻正、平转与向后移",
+      "不能移相机或加遮罩假装接触已证明"
+    ],
+    "observation_limits": "以显露的背景、地面和稳定家具参照核对视图；允许家具与P1运动引起的近遮、占幅及透视变化。不规定query未给出的坐标或焦距。",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "P1绕近形成真实末态遮挡",
+    "dimension": "结尾构图与动作",
+    "criterion": "P1整体从桌右端绕向右前，部分出画、接近镜头；固定粗体因真实靠近而放大，末态遮住大部分画面，桌只在左后局部可见。不以缩放人体、加手块、改机位或遮罩代替。",
+    "time_scope": "29.770–30.000秒: 绕近镜头的过程及近遮末态；第720帧: 近遮末态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 29.27,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.77,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对P1绕向右前、部分出画、整体靠近放大与真实遮挡的短过程，包含第720帧近遮末态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.77,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "约 29.831 秒 P1 从桌右端绕向前方",
+      "可执行部分是固定 P1 整体靠近与真实遮挡",
+      "不能加手块或伸缩人物达到遮屏，不能移相机或加遮罩假装接触已证明",
+      "桌子仅在左后部分可见"
+    ],
+    "observation_limits": "只评固定P1整体靠近、投影占幅、真实宏观遮挡和桌子左后局部显露；若粗体不能兼容指定占幅，相关摄影条件仍不满足。不评掌指、袖口、伸臂姿态或局部接触。",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP53",
+    "title": "P1可见粗体与早期工作区路线",
+    "dimension": "人物宏观形体与运动",
+    "criterion": "各列出区间均适用：可见P1为同一身份的宽钝粗体，宽深不等；在地面承托上换位转向。在0.000–1.013秒，开场位于近处，退向后方工作位、转向侧板取件处；在13.350–13.811秒，桌架转向后再转去取TOP。",
+    "time_scope": "0.000–1.013秒：开场近处、退向后方工作位并转向侧板取件处；2.516–10.895秒：组架阶段的同身份粗体、宽深与地面承托换位；12.338–12.399秒：取件阶段的同身份粗体、宽深与地面承托；13.350–13.811秒：桌架转向后转去取TOP及取起TOP前后的显露状态。各段共同核对同身份粗体、宽深不等及地面承托换位转向；保留各段规定的路线和朝向。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.513,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.016,
+          "end": 11.395,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.838,
+          "end": 14.311,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.215,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "开场朝镜头及退向后方工作位的短时换位",
+          "scope_role": ""
+        },
+        {
+          "start": 0.921,
+          "end": 1.013,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "转向侧板取件处的短时朝向变化",
+          "scope_role": ""
+        },
+        {
+          "start": 2.762,
+          "end": 2.854,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "朝槽组件转向的短时朝向变化",
+          "scope_role": ""
+        },
+        {
+          "start": 12.338,
+          "end": 12.399,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "转至右侧取件的明确短时换位",
+          "scope_role": ""
+        },
+        {
+          "start": 13.504,
+          "end": 13.811,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "桌架转向后转去取TOP的朝向衔接",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.013,
+        2.516,
+        10.895,
+        12.338,
+        12.399,
+        13.35,
+        13.811
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "需要可见占位的完整人物一身份一个固定封闭宽钝体，宽深不等、前后不对称",
+      "P1 在地毯前部/桌后/桌侧之间的整体路线和朝向必须执行",
+      "约 0.092 秒 P1 退向后方工作位",
+      "约 0.921 秒 P1 转向侧板取件处",
+      "P1 朝槽状组件转向",
+      "P1 位于后方",
+      "约 12.338–12.399 秒 P1 转至右侧取件",
+      "P1 随后转去取 TOP"
+    ],
+    "observation_limits": "仅评实际粗体、可见宏观位置/动作、真实开口、通路、承托和摄影；不评头手四肢、姿态、衣物、精密咬合及被省略的五金细节，不以粗体相邻证明精确接触。 本项仅评可见粗体、相对地面承托及早期路线；16.573秒后的右/左柜口换位、绕后及末段靠近由CP36/41/45/48检查。不评站跪蹲伏或局部人体。",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP52",
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP53B",
+    "title": "P1稳定粗形与直立运动",
+    "dimension": "实际人物粗体状态",
+    "criterion": "各列出区间均适用：P1显露部分保持宽钝、完整的粗体外观和直立姿态，整体移动或转向时不弯折、伸缩、俯仰翻倒或埋入地面。转向和裁切造成的投影变化与透视连贯。",
+    "time_scope": "0.000–1.013秒: 开场退向后方工作位与转向的显露状态；9.514–10.895秒: 安装细框腿并翻正桌架时P1的显露状态；15.836–16.573秒: 提升并对准桌面时P1的显露状态；28.757–29.125秒: 从桌侧绕到桌后并移动成桌时P1的显露状态；29.770–30.000秒: 绕向镜头前方、部分出画及近遮的显露末态。各段均检查P1可见部分及转向、遮挡和裁切前后的显露状态；比较各段显露状态的投影与透视。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.513,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.014,
+          "end": 11.395,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.336,
+          "end": 17.073,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.257,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.742,
+          "end": 10.895,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "翻正桌架时区分桌架转动与P1直立粗体状态",
+          "scope_role": ""
+        },
+        {
+          "start": 28.757,
+          "end": 29.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "绕到桌后并随整桌后移时的粗形与转向连续性",
+          "scope_role": ""
+        },
+        {
+          "start": 29.831,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末段快速绕行、出画与近遮过程中的粗形和投影连续性",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.013,
+        9.514,
+        10.895,
+        15.836,
+        16.573,
+        28.757,
+        29.125,
+        29.77,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "局部 -Y 为前方",
+      "创建后固定网格及尺寸，应用 scale，全片 scale=(1,1,1)、rotation.x/y=0，仅允许 location 与世界竖轴 yaw",
+      "不能伸缩、翻倒、折叠或埋入承托面模拟站、蹲、跪、坐、伏卧",
+      "出画或被遮挡不删除身份"
+    ],
+    "observation_limits": "允许规定裁切、遮挡和转向产生的投影变化；不恢复站跪蹲伏、掌指、衣物或自然肢体。",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP52",
+      "CP48"
+    ]
+  }
+]

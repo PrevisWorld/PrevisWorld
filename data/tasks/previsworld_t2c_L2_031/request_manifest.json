@@ -1,0 +1,962 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L2/previsworld_t2c_L2_031",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP03",
+        "CP04",
+        "CP06",
+        "CP51",
+        "CP53"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐面板右边缘出现的帧34–35。",
+            "scope_role": "review_required_source_frames"
+          },
+          {
+            "start": 0.0,
+            "end": 9.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.4,
+            "end": 4.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "定位最后共同显露视图，核验饼干离场时与卫星清距。",
+            "scope_role": "review_required_source_frames"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.5,
+          2.7,
+          4.4,
+          5.8,
+          7.5,
+          9.4
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP08",
+        "CP10",
+        "CP50",
+        "CP52"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 3.9,
+            "end": 9.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.4,
+            "end": 5.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Sample at 24 fps to resolve the short narrow-seam onset and expansion into the coarse orange-yellow band, together with the initial left-rear fire/smoke spread and its successive occlusions.",
+            "scope_role": ""
+          },
+          {
+            "start": 3.9,
+            "end": 8.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 9.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.0,
+            "end": 19.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 21.8,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.375,
+            "end": 15.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps比较俯冲小饼流退出与完整饼进入上方近景的衔接边界，检查镜头及饼的邻帧轨迹连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.875,
+            "end": 18.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约18秒道路支撑显露和接触建立前后的饼、镜头及遮挡连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.475,
+            "end": 25.725,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约25.6秒捏握建立前后的可见手段与饼的相对位置、朝向连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.75,
+            "end": 27.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约27.8秒提离道路、底边与投影分离时手饼轨迹和尺度揭示的连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 9.4,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps逐源帧核对开场后退、月面接近、离月跟随和城市入镜中的镜头与饼轨迹，以及地球、日食的视角和遮挡变化。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.5,
+            "end": 18.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps逐源帧核对俯冲、近景下降及触地阶段的镜头、饼和人群轨迹，保留正常遮挡与未展示合拢的边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 22.3,
+            "end": 30.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps逐源帧核对人物近景、拉远、可见手段接近捏握、保持支撑、提离及女孩模型揭示中的轨迹、朝向与视角遮挡连续性。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.0,
+            "end": 11.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.0,
+            "end": 17.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 21.8,
+            "end": 24.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.25,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 2.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.2,
+            "end": 4.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.9,
+            "end": 11.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.0,
+            "end": 22.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.1,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.5,
+          2.7,
+          4.4,
+          5.8,
+          7.5,
+          9.4,
+          10.5,
+          14.5,
+          15.5,
+          17.4,
+          18.5,
+          22.3,
+          24.3,
+          27.75,
+          28.6,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP12",
+        "CP13",
+        "CP14",
+        "CP15",
+        "CP44"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 7.0,
+            "end": 12.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.625,
+            "end": 7.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补足初次遮挡转换。",
+            "scope_role": "review_required_source_frames"
+          },
+          {
+            "start": 8.0,
+            "end": 9.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补足帧193–203与后续城市建筑交会。",
+            "scope_role": "review_required_source_frames"
+          },
+          {
+            "start": 9.125,
+            "end": 9.4,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补足饼干与塔尖的清距交会。",
+            "scope_role": "review_required_source_frames"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          7.5,
+          9.4,
+          10.5,
+          11.8
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP16",
+        "CP54"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 10.0,
+            "end": 12.3,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.5,
+            "end": 11.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "中央裂缝向下传播、贯通及两半首次左右分离的短事件次序；24fps逐帧检查。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.5,
+            "end": 10.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "中央指定分节黄色代理在分裂初段短暂举臂；24fps检查举臂起落及离开下边框前的可见动作。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.5,
+          11.8
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP17",
+        "CP18",
+        "CP28",
+        "CP55",
+        "CP56"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 10.0,
+            "end": 16.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.5,
+            "end": 11.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补足短暂喷出事件全部源帧，区分碎块/团块与完整小饼并跟踪下落。",
+            "scope_role": "review_required_source_frames"
+          },
+          {
+            "start": 11.8,
+            "end": 14.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Inspect visible coarse wedge and lower-hull outlines in adjacent source frames during rooftop reveal and subsequent cookie occlusion; distinguish perspective and occlusion changes from shape discontinuities.",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.5,
+          11.8,
+          12.8,
+          14.5,
+          15.5
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP19",
+        "CP20",
+        "CP24",
+        "CP26"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 14.0,
+            "end": 17.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.5,
+            "end": 15.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "俯冲期间粗略破碎半块短暂擦过画面上缘，24fps检查擦边出现及离开。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.0,
+            "end": 19.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.0,
+            "end": 17.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          14.5,
+          15.5,
+          17.4,
+          18.5
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP23",
+        "CP30"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 21.8,
+            "end": 24.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.3,
+            "end": 23.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "手块与头侧或前上部接触建立的关键边界，24fps检查腕肘弯曲及手块保持在头部体积之外。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.8,
+            "end": 24.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Observe head-side or upper-front contact establishment wherever it occurs in the remainder of the hand-approach phase, including wrist/elbow bending and clearance outside the head volume.",
+            "scope_role": ""
+          },
+          {
+            "start": 22.3,
+            "end": 23.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查冲近阶段既有的分段蹬地释放与脚位交换，结合脚部可见帧确认实际前进。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          22.3,
+          23.3,
+          24.3
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP25",
+        "CP27",
+        "CP29",
+        "CP58",
+        "CP59"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 15.0,
+            "end": 22.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.4,
+            "end": 18.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "人群转向两侧逃离时的短促蹬地、释放和落脚支撑交换，24fps检查。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.5,
+            "end": 22.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "持续朝镜头跑动中的分段手臂／腿交替、蹬地与落脚的重复短支撑交换，24fps检查。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.9,
+            "end": 19.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.875,
+            "end": 18.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "约18秒的道路接触建立及下缘由人群遮挡转为可见道路支撑的关键边界，24fps检查。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.4,
+            "end": 18.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "饼干加速下降至直立着地，下缘由人群遮挡转为道路支撑可见；逐源帧核验接触建立与显露先后。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.9,
+            "end": 22.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.9,
+            "end": 24.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.875,
+            "end": 18.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "路面实际接触与粗尘起点的先后关系",
+            "scope_role": ""
+          },
+          {
+            "start": 14.0,
+            "end": 17.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.0,
+            "end": 22.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.1,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          14.5,
+          15.5,
+          17.4,
+          18.5,
+          22.3,
+          24.3,
+          28.6,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP32",
+        "CP40",
+        "CP60"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 23.8,
+            "end": 25.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.375,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.875,
+            "end": 30.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps覆盖末帧短检查窗口并明确纳入frame 720，检查原有完整饼干位于女孩胸前且偏画面左侧的最终位置。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.25,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.3,
+            "end": 25.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短时掌块及必要对向指段接近，检查上右方向与接触前间隙",
+            "scope_role": ""
+          },
+          {
+            "start": 25.475,
+            "end": 25.725,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "约25.6秒首次接触边界，仅核对接近间隙先于接触",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          24.3,
+          25.3,
+          27.75,
+          29.875,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP33",
+        "CP35"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 24.8,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.475,
+            "end": 25.725,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查约25.600秒拇指与相对抓握段在饼干上缘两侧建立粗粒度捏握接触。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.625,
+            "end": 27.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查停顿转入提起的关键边界，同一粗粒度捏握持续并带动饼干提起。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.475,
+            "end": 28.725,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查捏握提起转入女孩身前支撑持边的起始接触连续性；完整转换在28.600–30.000秒检查。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.8,
+            "end": 28.25,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.475,
+            "end": 26.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "粗捏握建立后的受控降低与下缘接地边界；24fps检查捏握接触及下缘接近、触及路面。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.8,
+            "end": 29.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.7,
+            "end": 27.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "停顿阶段已有跳跃判据的短时离地与落地；24fps覆盖该重复跳跃阶段。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.75,
+            "end": 28.6,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "提起阶段已有跳跃判据的短时离地与落地；24fps覆盖该重复跳跃阶段。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          25.3,
+          25.6,
+          26.7,
+          27.75,
+          28.6,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG010"
+    },
+    {
+      "group_id": "TG011",
+      "checkpoint_ids": [
+        "CP36",
+        "CP37",
+        "CP39",
+        "CP41",
+        "CP42"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 27.25,
+            "end": 29.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.75,
+            "end": 27.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "下缘提离道路的关键接触边界；24fps检查约27.800秒已离地及随后继续上升。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.25,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.1,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          27.75,
+          27.8,
+          28.6,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_031_TG011"
+    }
+  ]
+}

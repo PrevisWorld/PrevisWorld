@@ -1,0 +1,456 @@
+{
+  "case": "case0002",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0002_CP001",
+      "title": "Uniform neutral matte clay appearance",
+      "criterion": "All visible entities use the same family of neutral white or light-gray matte appearances, with only slight gray-white brightness differences for separation. Ground and background masses may be slightly darker light gray. Surfaces remain plain and opaque, without chromatic identity colors, texture patterns, glass or metal appearances, emission, glow, or rendered notification colors.",
+      "time_scope": "Throughout all shots and both dissolve layers.",
+      "query_quotes": [
+        "All geometry throughout the video must use the same family of neutral white / light gray matte materials (pure plain clay model): do not use colors, texture maps, textures, text, emission, transparency, glass, or metal materials; the ground and background enclosure may use slightly darker light gray to distinguish layers.",
+        "This color state and the light-strip form are both SEMANTIC_ONLY; do not create light strips, notification color, emission, or glow, and do not extend the notification to the other side or the entire body."
+      ],
+      "rubric_id": "L1_C0002_RB001"
+    },
+    {
+      "id": "L1_C0002_CP002",
+      "title": "Soft lighting and readable spatial layers",
+      "criterion": "Broad soft lighting keeps the body, wheels, road contact, and occlusion layers readable, including during dark-region traversal. Exposure preserves distinguishable blocks rather than washing them out or burying them in black. Imagery remains free of strong outlines, distracting highlights, cinematic grading, grain, depth-of-field isolation, motion blur, and decorative post-processing.",
+      "time_scope": "Throughout, including close-ups, the dissolve, and dark-region traversal.",
+      "query_quotes": [
+        "Use only neutral matte materials, broad soft lighting, and readable ground-contact/occlusion layers.",
+        "Do not bake in cinematic grading, film grain, realistic textures, strong outlines, strong depth of field, or cheap game-style highlights.",
+        "Output uses sRGB display, Standard view transform, no additional Look, Exposure=0, and Gamma=1; disable depth of field, motion blur, and extra post-processing effects."
+      ],
+      "rubric_id": "L1_C0002_RB001"
+    },
+    {
+      "id": "L1_C0002_CP003",
+      "title": "Unmodeled styling and incidental scene content remain absent",
+      "criterion": "The rendered scene contains only functional proxies and necessary large environmental masses. Cancelled lamps, light strips, splitter parts, fins, mirrors, intakes, door seams, vehicle windows, fuel cap, taillights, and rear-wing parts remain absent even in detail shots. Incidental roadside dressing does not become decorative small-part geometry or repeated arrays. Retained continuous boundaries are unperforated volumes without invented openings; joining detailed small parts is not treated as minimum-block reconstruction.",
+      "time_scope": "Throughout all reconstructed road segments.",
+      "query_quotes": [
+        "Build nothing by default; only entities genuinely required by person counts, main spatial connectivity, photographic trajectories/reveals, key occlusion, or key events may enter the visible-geometry whitelist.",
+        "Headlights, light strips, three intake zones, grille, front splitter, fins, side intakes, side skirts, mirrors, door seams, small windows, fuel cap, taillights, and rear wing all receive zero geometry.",
+        "Merge continuous unperforated walls; do not invent door openings, window openings, or passage openings.",
+        "joining multiple small parts does not count as merging."
+      ],
+      "rubric_id": "L1_C0002_RB002"
+    },
+    {
+      "id": "L1_C0002_CP004",
+      "title": "Shot-specific near-far tracking parallax",
+      "criterion": "Retained coarse contours and occlusion changes provide the prescribed motion cues. During 0–1.5 s, nearby road space sweeps toward the foreground, roadside masses recede toward the sides, and the distant mountain moves more slowly. During the desert side views at 1.5–3.5 s and 6–10 s, exposed near and far masses move laterally at distinguishable speeds. During 3.5–5.5 s, the right boundary recedes faster than the distant background; during 5.5–6 s, exposed road flows rapidly beneath the close wheel anchor. Parallel highway views retain near-road displacement, and during 16–18 s the road sweeps diagonally past more slowly moving mountains. Remaining exposed driving views continue to show road-relative environmental motion rather than a frozen backdrop. These cues use retained masses, not restored markings, textures, or decorative objects.",
+      "time_scope": "The specified tracking phases within 0–13.5 s and 16–22 s, wherever their retained environmental layers are exposed.",
+      "query_quotes": [
+        "Nearby road surface sweeps rapidly toward the foreground, the main occluding blocks on both sides recede toward the sides, and the distant mountain moves more slowly.",
+        "The desert slope and necessary distant background masses pass continuously laterally, with the near layer moving quickly and the far layer slowly.",
+        "The boundary block in the right background recedes rapidly, while the distant background moves more slowly.",
+        "the road flows rapidly beneath",
+        "the background slope and necessary distant building masses maintain lateral parallax at different speeds",
+        "Actual near-road parallax continues, and the wheel-ground relationship is maintained.",
+        "The nearby road sweeps diagonally past, and distant mountains move more slowly.",
+        "Actual road and background displacement and parallax must arise from three-dimensional positions; do not conceal driving with a static background."
+      ],
+      "rubric_id": "L1_C0002_RB003"
+    },
+    {
+      "id": "L1_C0002_CP005",
+      "title": "Initial highway traffic group and gradual final reveal",
+      "criterion": "At the start of the 3.5-second highway shot, T01–T04 are already behind the main car on image left, with T03 and T04 more distant. During 19.4–22 seconds, T01, T02, and T05 are gradually revealed behind the main car on image right through continuous widening and lateral camera movement, rather than popping into existence.",
+      "time_scope": "Shot-start state at 3.500 s and the 3.5–5.5 s appearance; continuous final reveal during 19.4–22 s.",
+      "query_quotes": [
+        "At the start, the main car is toward the right of center, smaller and fully visible, with more surrounding road; T01, T02, and the more distant T03 and T04 appear behind it on image left.",
+        "The camera continues leading, widening, and shifting slightly sideways so that T01, T02, and T05 gradually enter the image behind the car and on image right.",
+        "Traffic is revealed by continuous cinematography, not by generating vehicles temporarily."
+      ],
+      "rubric_id": "L1_C0002_RB004"
+    },
+    {
+      "id": "L1_C0002_CP006",
+      "title": "Sole hard-cut schedule and uninterrupted phases",
+      "criterion": "Use exactly nine hard cuts at 1.500, 3.500, 5.500, 6.000, 8.000, 10.000, 13.500, 16.000, and 18.000 seconds, plus the sole dissolve during 11.600–12.600 seconds. Other phase boundaries remain continuous, especially 18.000–22.000. Camera trajectories are continuous within shots without interpolation across hard cuts, added handheld shake, flashes, or extra cuts.",
+      "time_scope": "The entire 0–22 s edit.",
+      "query_quotes": [
+        "There are nine hard cuts, at 1.500, 3.500, 5.500, 6.000, 8.000, 10.000, 13.500, 16.000, and 18.000 seconds; there is only one dissolve, during 11.600-12.600 seconds.",
+        "Other phase changes do not cut.",
+        "Trajectories are continuous within a shot, with no interpolation across hard-cut boundaries; do not remove original events shorter than a second.",
+        "Achieve compositions through actual leading or parallel tracking camera movement; do not scale the body or add handheld movement, obvious shake, flashes, an opening title sequence, or an end sequence."
+      ],
+      "rubric_id": "L1_C0002_RB005"
+    },
+    {
+      "id": "L1_C0002_CP007",
+      "title": "Visible close-to-wide dissolve progression",
+      "criterion": "Across 11.6–12.6 s, the larger complete right-facing side-view image progressively fades out while a smaller complete right-facing car image appears in the lower middle. Both image layers maintain the same travel direction, and the wall and sky transition together with the car. The outgoing and incoming views continue moving rather than becoming frozen transition plates. Only the close view is present before the transition, the last frame before 12.6 s still belongs to the blend, and only the wide view remains from 12.6 s onward.",
+      "time_scope": "The one-second dissolve and its immediate start/end states, 11.6–12.6 s.",
+      "query_quotes": [
+        "Dissolve from the preceding close side-view shot to a more distant parallel side-view shot.",
+        "Both layers have the car front facing right and the same movement direction; the larger main-car image is gradually replaced by a smaller complete main-car image in the lower middle, with the wall and sky transitioning simultaneously.",
+        "use only the close layer before the dissolve starts and only the wide layer after it ends.",
+        "Frame 378 is still in the final part of the transition; frame 379 uses only the wide layer.",
+        "both dissolve-camera branches are individually continuous."
+      ],
+      "rubric_id": "L1_C0002_RB005"
+    },
+    {
+      "id": "L1_C0002_CP008",
+      "title": "Localized shade entry, traversal, and brighter recovery",
+      "criterion": "Beginning at 19.4 seconds from a brighter driving state, the main car progressively enters a broad, spatially localized shaded road region: its front and upper body darken while some background road and distant traffic remain brighter. Through the darker phase, the car, wheels, and exposed ground relationships remain distinguishable. During 21.3–22 seconds, continued travel carries the body and wheels back into a brighter readable state by the final frame. The visible sequence preserves localized foreground/background contrast rather than uniformly fading the image, and introduces no visible shading slab, bridge, or tunnel.",
+      "time_scope": "Shade entry and traversal during 19.400–21.300 seconds; exit during 21.300–22.000 seconds.",
+      "query_quotes": [
+        "It is used only for the vehicle's entering, passing through, and exiting states during 00:19.400-00:22.000, must not appear in any camera image, and must not be interpreted as a newly added bridge or tunnel.",
+        "As the main car drives along the road, it enters the broad light-blocked region formed by SHADE01, and its front and upper body gradually darken; some background road and distant traffic remain brighter, preserving the spatial relationship of a dark foreground and bright background.",
+        "The main car continuously exits the broad light-blocked region, and the body and wheels return to a brighter, distinguishable spatial state",
+        "Frame 660 reaches the brighter central front-side ending state, with the vehicle still driving; end directly without a black screen or extended freeze."
+      ],
+      "rubric_id": "L1_C0002_RB006"
+    },
+    {
+      "id": "L1_C0002_CP009",
+      "title": "Low, wide main-car body proxy",
+      "criterion": "Represent the featured car by one low, wide cuboid or rounded cuboid with different front and rear bevels. Assess its coarse body proportions, not model-specific nose, cockpit, wheel-arch or rear-fender contours.",
+      "time_scope": "Throughout the film, wherever the body silhouette is exposed.",
+      "query_quotes": [
+        "Build only one cuboid or rounded cuboid body, using different front and rear bevels to indicate orientation. Do not divide it into a nose, hood, cabin, roof, rear, or fenders, and do not sculpt its silhouette.",
+        "These implementation values may be adjusted during the first projection calibration so that the main car's frame coverage, low and wide proportions, and foreground proportions match the input image."
+      ],
+      "rubric_id": "L1_C0002_RB007"
+    },
+    {
+      "id": "L1_C0002_CP010",
+      "title": "Coherent body and wheel proxy volumes",
+      "criterion": "Maintain one coherent car-body primitive and four separate coherent wheel cylinders, without distorted volumes, stray protrusions or unintended geometry bridges between the parts. Judge only the coarse proxy volumes, not wheel-arch joins or wheel interiors.",
+      "time_scope": "Throughout, including exposed body and wheel close-ups.",
+      "query_quotes": [
+        "Build only one cuboid or rounded cuboid body, using different front and rear bevels to indicate orientation. Do not divide it into a nose, hood, cabin, roof, rear, or fenders, and do not sculpt its silhouette.",
+        "Four independent plain cylindrical wheels.",
+        "Do not sculpt external contours or segmented slopes, or retain local protrusions, recesses, small panels, or trim from the original shape.",
+        "Once established, apply scale; do not scale or change the shape again anywhere in the video."
+      ],
+      "rubric_id": "L1_C0002_RB008"
+    },
+    {
+      "id": "L1_C0002_CP011",
+      "title": "Four independent plain-cylinder wheels",
+      "criterion": "Provide four independent solid plain-cylinder wheel proxies outside the single body block. Do not separate tires from rims or build spokes, hubs, center caps or brake components.",
+      "time_scope": "Throughout the film, wherever wheels are exposed, including the 1.5–3.5 s side shot.",
+      "query_quotes": [
+        "Four independent plain cylindrical wheels. They roll continuously throughout, support the body, and contact the ground. Do not build spokes, rim rings, center caps, tire tread, brake discs, or calipers.",
+        "The four wheels are the only required visible vehicle components outside the body, because continuous driving during 00:00-00:22 and multiple wheel close-ups require genuine wheel-ground relationships and evaluated rotation."
+      ],
+      "rubric_id": "L1_C0002_RB009"
+    },
+    {
+      "id": "L1_C0002_CP012",
+      "title": "Behind-left taller traffic block",
+      "criterion": "Show the taller SUV/off-road vehicle primitive behind the main car on image left during the highway lead shot, without grille, lights or detailed off-road geometry.",
+      "time_scope": "Freeway lead shot, 3.5–5.5 s.",
+      "query_quotes": [
+        "Each auxiliary vehicle uses only one primitive, distinguished by dimensions, position, and orientation; do not create windows, lights, or static wheels.",
+        "`T01`: An off-road vehicle/SUV with a taller body; behind the main car on image left during 00:03.500-00:05.500, reusable as a nearby vehicle in the adjacent lane in the final shot."
+      ],
+      "rubric_id": "L1_C0002_RB010"
+    },
+    {
+      "id": "L1_C0002_CP013",
+      "title": "Initial low frontal block-car framing",
+      "criterion": "Start with a low nearly frontal main-car block near image center, approximately half the frame width. Place its top near the middle of the upper half and its bottom in the lower half, keeping the front complete and uncropped.",
+      "time_scope": "First frame at 0 s.",
+      "query_quotes": [
+        "The input image shows one main car, centered in a frontal view, with the body occupying approximately half the image width, its top near the middle of the upper half and its bottom in the lower half. The front of the car is complete, and the nearby road surface occupies a large amount of foreground.",
+        "Start from the low frontal composition corresponding to the input image, with the main car centered and its front complete, preserving the initial relationships of the road foreground, left vegetation band, right wall and mass behind it, and distant mountain toward the left."
+      ],
+      "rubric_id": "L1_C0002_RB011"
+    },
+    {
+      "id": "L1_C0002_CP014",
+      "title": "Initial continuous road and broad foreground",
+      "criterion": "Preserve the broad road space and large foreground around the opening car using a continuous road surface, without lane dashes or separately modeled curb and sidewalk height differences.",
+      "time_scope": "First frame at 0 s.",
+      "query_quotes": [
+        "The front of the car is complete, and the nearby road surface occupies a large amount of foreground.",
+        "Suburban segment: One continuous road surface;",
+        "Curbs and sidewalks are not involved in vehicle crossings; do not separately model small height differences."
+      ],
+      "rubric_id": "L1_C0002_RB011"
+    },
+    {
+      "id": "L1_C0002_CP015",
+      "title": "Initial left vegetation occlusion band",
+      "criterion": "Preserve the opening position, overall size and occlusion of the left roadside vegetation as one merged large block outside the road, without individual shrubs, trees, palm leaves or small signs.",
+      "time_scope": "First frame at 0 s.",
+      "query_quotes": [
+        "On the left is a continuous vegetation occlusion band outside the curb;",
+        "one merged large vegetation occluding block on image left;",
+        "Match only the positions, scales, and occlusions of the entities in the input image using primitives; do not restore canceled vehicle details, plant details, or surface content."
+      ],
+      "rubric_id": "L1_C0002_RB019"
+    },
+    {
+      "id": "L1_C0002_CP016",
+      "title": "Initial right wall and vegetation-mass layering",
+      "criterion": "Preserve the opening long low wall on image right and the continuous vegetation mass behind it, maintaining their relative positions, scale and front-to-back occlusion without utility or small-building detail.",
+      "time_scope": "First frame at 0 s.",
+      "query_quotes": [
+        "on the right are a long low wall and continuous vegetation mass behind it;",
+        "one long low wall on the right and one merged large vegetation occluding block behind it;",
+        "Match only the positions, scales, and occlusions of the entities in the input image using primitives; do not restore canceled vehicle details, plant details, or surface content."
+      ],
+      "rubric_id": "L1_C0002_RB012"
+    },
+    {
+      "id": "L1_C0002_CP017",
+      "title": "Initial distant left-horizon mountain block",
+      "criterion": "Place one small distant mountain primitive toward image left near the horizon, preserving its scale and partial occlusion relative to the car and roadside masses without sculpted peaks or ridges.",
+      "time_scope": "First frame at 0 s.",
+      "query_quotes": [
+        "a mountain is visible in the distance toward the left.",
+        "one overall primitive for the distant mountain toward the left.",
+        "Match only the positions, scales, and occlusions of the entities in the input image using primitives; do not restore canceled vehicle details, plant details, or surface content."
+      ],
+      "rubric_id": "L1_C0002_RB012"
+    },
+    {
+      "id": "L1_C0002_CP018",
+      "title": "Desert side-shot slope mass",
+      "criterion": "Retain the main desert slope behind the road as one coarse mass in the complete side and side-detail shots, without sculpted terrain undulations, shrubs or small trees.",
+      "time_scope": "1.5–3.5 s and 6–10 s.",
+      "query_quotes": [
+        "Desert side-view segment: One continuous road surface and one main slope mass; merge a distant building band into one primitive only if it actually provides major occlusion. Scattered shrubs, small trees, fine fences, mesh surfaces, thin poles, and windows receive zero geometry.",
+        "The desert slope and necessary distant background masses pass continuously laterally, with the near layer moving quickly and the far layer slowly.",
+        "The slope and necessary background masses sweep continuously laterally."
+      ],
+      "rubric_id": "L1_C0002_RB013"
+    },
+    {
+      "id": "L1_C0002_CP019",
+      "title": "Continuous highway road surface",
+      "criterion": "Retain a continuous road surface throughout the highway portions, without seams, lane markings, shoulder lines or surface-color divisions.",
+      "time_scope": "Freeway portions from 3.5–22 s, subject to framing.",
+      "query_quotes": [
+        "Highway segment: One continuous road surface, one primitive for the right-side slope, and a continuous divider wall or guardrail merged into the necessary large boundary block.",
+        "Road markings, joints, shoulder lines, wall markings, and sky wires are recorded only as source semantics; do not create surface geometry, textures, or text."
+      ],
+      "rubric_id": "L1_C0002_RB014"
+    },
+    {
+      "id": "L1_C0002_CP020",
+      "title": "Highway lead-shot boundary block",
+      "criterion": "Represent the necessary roadside guardrail or divider boundary in the highway lead shot as one continuous large block, without corrugated profiles or repeated support posts.",
+      "time_scope": "The road-boundary occurrence within the 3.5–5.5 s freeway lead shot.",
+      "query_quotes": [
+        "Highway segment: One continuous road surface, one primitive for the right-side slope, and a continuous divider wall or guardrail merged into the necessary large boundary block. Do not build corrugated profiles, support-post arrays, lamp posts, traffic lights, small signs, or road markings.",
+        "The right-side slope and large road-boundary mass establish the new environment."
+      ],
+      "rubric_id": "L1_C0002_RB014"
+    },
+    {
+      "id": "L1_C0002_CP021",
+      "title": "Continuous highway-sign face exit",
+      "criterion": "At 12.6 seconds, show one simple sign-face primitive in the upper left. As parallel tracking continues, its projected position moves continuously toward image left, completely clears the left edge before 13.350 seconds, and remains outside the frame until the 13.5-second cut. The visible departure reads as passing a roadside object, rather than abrupt disappearance or independent flight. Assess only the sign face, not the unbuilt support pole.",
+      "time_scope": "Wide side-view hold, 12.600–13.500 seconds.",
+      "query_quotes": [
+        "use one primitive in the upper left to express the sign-face position.",
+        "SIGN01 is initially in the upper left, and sweeps toward image left and exits the left edge as the camera and main car continue forward; after exiting, it does not reappear.",
+        "The implementation choice sets complete sign-face exit before 13.350 seconds, verified through actual projection."
+      ],
+      "rubric_id": "L1_C0002_RB014"
+    },
+    {
+      "id": "L1_C0002_CP022",
+      "title": "Close highway side-shot wall and open sky",
+      "criterion": "Throughout the 10–11.6-second complete side-view shot, the exposed background is organized by a continuous coarse divider-wall volume and open sky. Any retained distant masses serve only the necessary background occlusion, leaving this wall-and-sky layout readable behind the large car. Do not require a wider car framing to expose otherwise cropped portions of the wall.",
+      "time_scope": "Complete close highway side view before the dissolve, 10.000–11.600 seconds.",
+      "query_quotes": [
+        "### 4.7 00:10.000-00:11.600 | Frames 301-348 | Hard cut to complete right-facing highway side view",
+        "The background consists of a continuous divider wall and open sky, retaining distant background masses only for necessary occlusion."
+      ],
+      "rubric_id": "L1_C0002_RB014"
+    },
+    {
+      "id": "L1_C0002_CP023",
+      "title": "Coarse layered final mountain landscape",
+      "criterion": "Retain the final landscape's main slope and distant mountains as large front-to-back mass layers, with two distant mountain layers rather than sculpted pointed peaks, fine ridges, vegetation or electrical infrastructure.",
+      "time_scope": "Final highway section, 16–22 s, as framing permits.",
+      "query_quotes": [
+        "Final segment: Continuous road surface, continuous divider wall, and main slope; organize distant mountains as two layers of large masses for front-to-back occlusion and distant parallax, without sculpting sharp peaks or fine ridges. Small vegetation and power infrastructure receive zero geometry.",
+        "At the start, the complete main car is visible, front and rear distant-mountain masses extend across the distance, and the divider wall lies between the mountains and the road."
+      ],
+      "rubric_id": "L1_C0002_RB015"
+    },
+    {
+      "id": "L1_C0002_CP024",
+      "title": "Retained ending background masses",
+      "criterion": "Retain the main slope, continuous divider-wall block and distant mountain layers in the brighter shade-exit ending, without separate tree-canopy detail.",
+      "time_scope": "Shade exit and ending, 21.3–22 s.",
+      "query_quotes": [
+        "Retain the background's main slope, divider wall, and distant-mountain layers.",
+        "The main car continuously exits the broad light-blocked region, and the body and wheels return to a brighter, distinguishable spatial state; the single-side light-strip notification semantics return to normal."
+      ],
+      "rubric_id": "L1_C0002_RB015"
+    },
+    {
+      "id": "L1_C0002_CP025",
+      "title": "Opening lead-camera progression",
+      "criterion": "Move ahead in the car's travel direction, gradually shift sideways and reduce relative distance so the frontal car becomes a slightly larger front three-quarter view shifted toward frame right, without passing through the camera.",
+      "time_scope": "Opening shot, 0–1.5 s.",
+      "query_quotes": [
+        "The main car continues forward, and the camera moves in the same direction ahead of it, gradually shifting to one side and changing its relative distance from the main car so that the car becomes slightly larger and moves toward image right.",
+        "The frontal view becomes a front-side view, gradually revealing the front wheel on image left.",
+        "The main car does not pass through the camera."
+      ],
+      "rubric_id": "L1_C0002_RB016"
+    },
+    {
+      "id": "L1_C0002_CP026",
+      "title": "Image-left opening front-wheel reveal",
+      "criterion": "During the opening transition from frontal to front-side view, gradually reveal the front-wheel cylinder on image left. Do not require the unbuilt side intake, rear-wing edge or light strips.",
+      "time_scope": "A reveal within 0–1.5 s.",
+      "query_quotes": [
+        "The frontal view becomes a front-side view, gradually revealing the front wheel on image left.",
+        "The source's intent to reveal the side intake and rear-wing edge is recorded only as semantics; do not add geometry for them.",
+        "Preserve the source semantics of the normal light-strip state on both sides, without creating light strips."
+      ],
+      "rubric_id": "L1_C0002_RB016"
+    },
+    {
+      "id": "L1_C0002_CP027",
+      "title": "Front-wheel and middle-body close-shot crop",
+      "criterion": "In the 6–8-second opposite-side close view, face the car front toward image left, place the front wheel in the left half and extend the continuous middle-body block to the right, with the rear out of frame or near the right edge.",
+      "time_scope": "6–8 s.",
+      "query_quotes": [
+        "Hard cut to a close view from the other side, with the car front facing image left. The front wheel is in the left half, the middle body extends to the right, and the rear is out of frame or near the right edge.",
+        "Do not create the window itself."
+      ],
+      "rubric_id": "L1_C0002_RB017"
+    },
+    {
+      "id": "L1_C0002_CP028",
+      "title": "Complete large right-facing side framing",
+      "criterion": "At 10–11.6 seconds, show the right-facing car block occupying most of the image horizontally while keeping both front and rear body ends complete, from a low viewpoint near wheel-center height.",
+      "time_scope": "10–11.6 s.",
+      "query_quotes": [
+        "Hard cut to a low complete side view, with the front facing right and the rear left; the body occupies most of the image width, with both front and rear ends complete. Camera height is near the wheel centers, emphasizing the fixed low proportions."
+      ],
+      "rubric_id": "L1_C0002_RB017"
+    },
+    {
+      "id": "L1_C0002_CP029",
+      "title": "Higher nearly frontal body-shot opening",
+      "criterion": "At 18 seconds, start slightly higher than the preceding view and nearly frontal, with the front body almost filling the image width and much of the top and rear cropped. Judge the primitive's frame coverage rather than unbuilt hood, lamp, intake or splitter details.",
+      "time_scope": "Shot opening at 18 s.",
+      "query_quotes": [
+        "Hard cut to a nearly frontal close-up of the car front, with the camera slightly higher than in the preceding shot. At the start, the front body almost fills the image width, with much of the top and rear cropped.",
+        "Preserve this shot's initial frame coverage, slightly higher sightline, and slow widening; do not restore hood ridges, light housings, intake mesh, or separate splitter parts."
+      ],
+      "rubric_id": "L1_C0002_RB017"
+    },
+    {
+      "id": "L1_C0002_CP031",
+      "title": "First complete side-view framing and gradual approach",
+      "criterion": "At 1.5 seconds, establish a low complete side view with the front facing image right and rear left, primarily in the lower middle. Parallel tracking moves slightly closer so the car gradually occupies more horizontal space while both ends remain uncropped.",
+      "time_scope": "1.5–3.5 s.",
+      "query_quotes": [
+        "Hard cut to low parallel tracking, with the car front facing image right and the rear on the left, the entire car visible and primarily occupying the lower middle of the image.",
+        "The camera matches the car's speed and moves slightly closer, so the complete side view gradually occupies more horizontal space without cropping the front or rear ends."
+      ],
+      "rubric_id": "L1_C0002_RB017"
+    },
+    {
+      "id": "L1_C0002_CP032",
+      "title": "Wider highway lead-shot opening and approach",
+      "criterion": "Begin the 3.5-second highway shot with a smaller, fully visible main car right of center and generous surrounding road, with the main right-side slope mass establishing the environment. The low leading camera shifts sideways while the car approaches and grows larger, revealing image-left wheels while its front points toward the camera and image right.",
+      "time_scope": "3.5–5.5 s.",
+      "query_quotes": [
+        "Hard cut to a low highway lead camera. At the start, the main car is toward the right of center, smaller and fully visible, with more surrounding road;",
+        "The right-side slope and large road-boundary mass establish the new environment.",
+        "The camera continues leading and shifting sideways; the main car gradually approaches and grows larger, revealing the wheels on image left, while the nose still points toward the camera and image right."
+      ],
+      "rubric_id": "L1_C0002_RB017"
+    },
+    {
+      "id": "L1_C0002_CP033",
+      "title": "Opposite-side tightening and upper-rear-region exit",
+      "criterion": "During the 6–8-second view, parallel tracking progressively tightens on the front wheel and front-to-middle body. The upper rear body region is visible initially and subsequently exits the right edge through framing change, without a modeled window or body deformation.",
+      "time_scope": "6–8 s.",
+      "query_quotes": [
+        "The camera tracks parallel and gradually tightens on the front wheel and the front-to-middle body.",
+        "At the start, the upper rear body region corresponding to the source's small rear-side window position is visible; it subsequently exits the right edge as the composition tightens. Do not create the window itself."
+      ],
+      "rubric_id": "L1_C0002_RB017"
+    },
+    {
+      "id": "L1_C0002_CP034",
+      "title": "Left-facing rear-half close view",
+      "criterion": "Maintain the 8–10-second left-facing rear-half close view: front cropped by the left edge, rear on the right, rear wheel in the lower middle, and rear body in the upper area. The close parallel camera adjusts the composition slightly toward the rear while retaining this rear-half anchor.",
+      "time_scope": "8–10 s.",
+      "query_quotes": [
+        "Hard cut to the rear half of the car, still facing left, with the front cropped by the left edge and the rear on the right. The rear wheel occupies the lower middle, and the rear body occupies the upper area.",
+        "The camera moves parallel, close to the rear half, and adjusts the composition slightly toward the rear;",
+        "The original shot's duration, orientation, and cropping of the rear half must still be executed."
+      ],
+      "rubric_id": "L1_C0002_RB017"
+    },
+    {
+      "id": "L1_C0002_CP035",
+      "title": "Stable wide side-view hold after the dissolve",
+      "criterion": "After the dissolve, hold the complete right-facing car in the lower middle at less than half the image width, with its body and four wheels visible. Continue parallel tracking without suddenly approaching, preserving extensive sky, road, and divider-wall space until the 13.5-second hard cut.",
+      "time_scope": "12.600–13.500 s, frames 379–405.",
+      "query_quotes": [
+        "In the wide side view, the main car is in the lower middle, occupying less than half the image width, facing right, with the complete body and all four wheels visible.",
+        "The camera continues parallel tracking without suddenly moving closer; extensive sky, road, and divider wall establish a broad space."
+      ],
+      "rubric_id": "L1_C0002_RB017"
+    },
+    {
+      "id": "L1_C0002_CP036",
+      "title": "Mountain-shot approach toward the front",
+      "criterion": "Following the complete 16-second opening, the camera leads ahead and to the side and progressively approaches the car's front. The front wheel and front body corner occupy more of the image while the rear approaches or exceeds the right edge.",
+      "time_scope": "16–18 s, following the opening composition.",
+      "query_quotes": [
+        "The camera moves in the same direction ahead and to the side of the car, gradually approaching the front so that the front wheel and front body corner occupy more of the image and the rear gradually approaches or exceeds the right edge."
+      ],
+      "rubric_id": "L1_C0002_RB017"
+    },
+    {
+      "id": "L1_C0002_CP037",
+      "title": "Continuous final leading pullback and lateral adjustment",
+      "criterion": "From the tight 18-second front view, the leading camera slowly increases relative distance and progressively admits more upper body and road. Widening and slight lateral adjustment continue through dark-region entry and exit, reaching the existing final composition by gradual camera motion rather than an endpoint jump.",
+      "time_scope": "18.000–22.000 s, one continuous camera progression.",
+      "query_quotes": [
+        "The camera leads and slowly increases its distance, gradually allowing more upper body and road into the frame while keeping the car front as the subject.",
+        "18.000-22.000 is one continuous cinematographic shot; the following two time phases must not add cuts.",
+        "The camera continues leading, widening, and shifting slightly sideways",
+        "The camera completes its widening and slight lateral adjustment, forming a central front-side medium shot:"
+      ],
+      "rubric_id": "L1_C0002_RB017"
+    },
+    {
+      "id": "L1_C0002_CP038",
+      "title": "Preserved half-second exterior front-wheel close-up",
+      "criterion": "Keep the complete 5.5–6 s half-second shot with the front wheel on image left, the front body corner in the middle right, and the upper body and vehicle ends cropped. The camera stays very close and tracks with the car, preserving the front-wheel anchor rather than substituting a complete-car view. The rendered viewpoint remains exterior to the wheel and body: ordinary frame-edge cropping does not turn into cross-sectional slicing, see-through interiors, or a passage through either solid volume.",
+      "time_scope": "5.5–6 s, frames 166–180.",
+      "query_quotes": [
+        "Preserve the full 0.500-second shot.",
+        "Hard cut to a very close front-side detail composition: the rotating front wheel occupies image left, the front body corner occupies the middle right, and the upper body and ends are cropped by the frame.",
+        "The camera stays close and tracks at the same speed, the road flows rapidly beneath, and the tire remains in contact with the ground; the camera does not enter the wheel or body.",
+        "This shot must still preserve the original close distance, cropping, and front-wheel spatial anchor; it cannot become a complete full-car shot."
+      ],
+      "rubric_id": "L1_C0002_RB020"
+    },
+    {
+      "id": "L1_C0002_CP039",
+      "title": "Ongoing driving with retained ending traffic",
+      "criterion": "End with the main-car block still driving, the taller auxiliary vehicle behind it on image right and farther traffic remaining present through frame 660 without sudden disappearance.",
+      "time_scope": "The final frame and its immediate motion lead-in.",
+      "query_quotes": [
+        "The camera continues leading, widening, and shifting slightly sideways so that T01, T02, and T05 gradually enter the image behind the car and on image right. T01 remains in the adjacent lane, while T02 and T05 maintain spacing farther away.",
+        "T01, T02, and T05 keep driving and remain present, without suddenly disappearing.",
+        "Frame 660 reaches the brighter central front-side ending state, with the vehicle still driving; end directly without a black screen or extended freeze."
+      ],
+      "rubric_id": "L1_C0002_RB018"
+    }
+  ]
+}

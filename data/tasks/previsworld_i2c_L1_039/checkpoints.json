@@ -1,0 +1,51 @@
+{
+  "case": "case0064",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0064_CP001",
+      "title": "Opening block proportions and composition",
+      "criterion": "At time zero, preserve the reference's broad proportions, perspective and mutual occlusions using the prescribed primitives: the person block back-center, the solid workbench middle-lower, the inverted side-table assembly center-right, the separate shelf left, and the dominant right-side shelving occlusion band's diagonal boundary.",
+      "time_scope": "Time zero, frame 1.",
+      "query_quotes": [
+        "Match the positions, scales, mutual occlusions, and room perspective of the subjects in the image using primitives, without restoring the omitted shape details.",
+        "In the input image, the man is behind the table near the center, the workbench occupies the lower-middle part of the image, the inverted side table is slightly right of the center of the bench, and the separate shelf is on the left.",
+        "Throughout the video, use a single fixed, closed, headless and limbless rigid body with unequal width and depth and an asymmetric front and back.",
+        "`right_shelf_band`: Combine the repeated shelving on the right into a single cuboid occlusion band, preserving its overall volume and diagonal boundary extending along the right wall from the background into the foreground and cropped at the top and lower right of the frame."
+      ],
+      "rubric_id": "L1_C0064_RB001"
+    },
+    {
+      "id": "L1_C0064_CP002",
+      "title": "Inclusive elevated wide block view",
+      "criterion": "The high front camera looks obliquely downward and continuously includes the person block's occupied space, the entire workbench support block, the side-table assembly, the cropped lower-left equipment block and the right shelving occlusion band.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "The camera is high in front of the workbench, looking obliquely downward to include the person's occupied space, the entire workbench support block, the side table, the cropped foreground block on the left, and the shelving occlusion band on the right.",
+        "Throughout the video, use a single fixed, closed, headless and limbless rigid body with unequal width and depth and an asymmetric front and back."
+      ],
+      "rubric_id": "L1_C0064_RB001"
+    },
+    {
+      "id": "L1_C0064_CP003",
+      "title": "Right shelving occlusion band and perspective",
+      "criterion": "Represent the repeated right shelving as one cuboid occlusion band with the reference's overall depth, strong back-to-front diagonal boundary and cropped upper and lower-right extents. Preserve its volumetric perspective rather than substituting a flat wall; individual shelf levels and edges are not retained.",
+      "time_scope": "Entire video.",
+      "query_quotes": [
+        "`right_shelf_band`: Combine the repeated shelving on the right into a single cuboid occlusion band, preserving its overall volume and diagonal boundary extending along the right wall from the background into the foreground and cropped at the top and lower right of the frame. Do not model individual shelf levels, slotted rails, or brackets, or retain the tools, boxes, containers, and coils on it."
+      ],
+      "rubric_id": "L1_C0064_RB002"
+    },
+    {
+      "id": "L1_C0064_CP004",
+      "title": "Opening shelf orientation and slight overhangs",
+      "dimension": "Initial board layout",
+      "criterion": "Initially the shelf board lies flat on the left with its long direction front-to-back, and both its camera-near end and left side extend slightly beyond the corresponding workbench edges.",
+      "time_scope": "Time zero.",
+      "query_quotes": [
+        "Initially, it lies flat on the left side of the workbench, with its long direction extending front to back, and its front end and left side extending slightly beyond the bench edges."
+      ],
+      "rubric_id": "L1_C0064_RB001"
+    }
+  ]
+}

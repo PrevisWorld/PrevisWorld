@@ -1,0 +1,562 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_020",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP03",
+        "CP08"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.469,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.368,
+            "end": 1.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查右脚语义参考区域接近至1.602秒切镜后的P01低位→向上控制转换，辨别无因提前升起；不检查实际脚网格、服装或隐藏接触深度。；补齐语义右足接近前态源帧34–35。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.67,
+            "end": 4.571,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.17,
+            "end": 3.503,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐低前景弧线与离地净空，含源帧79–80、82–83。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.434,
+          1.101,
+          1.368,
+          1.602,
+          1.969,
+          3.17,
+          4.071
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_020_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP12",
+        "CP21",
+        "CP22"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 8.976,
+            "end": 10.343,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.718,
+            "end": 9.843,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查腾空恢复末段至9.843秒硬切边界，确认可见落地未在切前确立。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.775,
+            "end": 9.976,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.309,
+            "end": 9.976,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          8.275,
+          8.809,
+          9.476,
+          9.843
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_020_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP13"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 3.571,
+            "end": 5.672,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.071,
+            "end": 4.371,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查H01整体从地面进入飞行弧线的短暂离地边界，不检查右脚支撑身份。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.805,
+            "end": 5.172,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查H01整体下降并返回原落地区域的飞行结束边界，不检查足底触地或缓冲姿态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.071,
+          5.172
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_020_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP18",
+        "CP27",
+        "CP32",
+        "CP45"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 5.439,
+            "end": 7.507,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.291,
+            "end": 6.542,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查滚杆转下降连续镜中短方向变化及端点中间状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.648,
+            "end": 20.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.148,
+            "end": 15.516,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查P01接近右语义参考区域、进入并在约15.350秒建立右控制的相邻状态，不能提前跳接；不检查手指闭合网格。；24fps检查接杆旋转至胸前近水平的短方向变化及两端中间路径。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.48,
+            "end": 16.55,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第一次右控制释放至颈肩参考支撑的短边界，与后续第二右控制加入分开；不检查真实手指。；24fps检查右控制释放至颈肩参考区支持的短事件及刚性轨迹边界；人体接触面仍为SEMANTIC_ONLY。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.72,
+            "end": 16.884,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查颈肩支撑后的左参考接收和左刚性控制建立；不检查实际掌面接触或手指包握。；24fps检查左控制接收下降杆身的短事件及控制转移边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.94,
+            "end": 18.485,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps覆盖18.020秒右参考接近、18.050–18.080秒第二右控制成立及其后双控制状态，检查左控制无提前释放。；24fps检查第二控制加入至交叉圈杆的快速方向变化及端点缩短投影。；24fps检查圈杆经过18.280–18.350秒额上近水平状态并下降至右前肩的连续端点路径。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.49,
+            "end": 18.55,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查左控制释放的短边界，同时右刚性控制继续，并衔接低位收势；不检查真实手指松开细节。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.125,
+            "end": 19.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐低位持杆转向的源帧460–461。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          5.939,
+          6.406,
+          7.007,
+          15.148,
+          15.349,
+          15.516,
+          16.116,
+          16.55,
+          16.884,
+          17.418,
+          17.818,
+          18.118,
+          18.485,
+          18.719,
+          19.019,
+          19.52,
+          20.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_020_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP19"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 6.507,
+            "end": 8.775,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.007,
+            "end": 7.374,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H01固定体中心由低位进入第二次独立腾空弧线的短转换；不要求实际左脚离地或剪刀腿解剖。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.741,
+            "end": 8.024,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查修正后的返回阶段边界及中心降低至低位的连续状态；左脚先落地仅为语义时序参考，不检查实际脚接触。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          7.007,
+          7.274,
+          7.741,
+          8.275
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_020_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP23"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.343,
+            "end": 11.144,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.411,
+            "end": 10.644,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "P01在同一左脚语义区域由后高位收回的短过程，检查可见轴线经过连续相邻方向。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          9.843,
+          10.411,
+          10.644
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_020_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP25",
+        "CP33",
+        "CP35"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 17.618,
+            "end": 18.985,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.28,
+            "end": 18.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "P01局部杆身达到额上语义高度、轴线近水平且金端左黑端右的短相位。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.985,
+            "end": 20.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.594,
+            "end": 18.844,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps对照18.719秒硬切前腰侧下降末态与切后腹前低扫起态，不检查跨切插值。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.219,
+            "end": 19.519,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.719,
+            "end": 18.844,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查收尾镜头硬切后较宽正面中远景及原底边裁切边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          17.818,
+          18.05,
+          18.08,
+          18.118,
+          18.28,
+          18.35,
+          18.485,
+          18.49,
+          18.55,
+          18.719,
+          19.019,
+          19.52,
+          20.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_020_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP28",
+        "CP29",
+        "CP30"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 11.679,
+            "end": 16.616,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.179,
+            "end": 12.312,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查P01从左脚语义控制区释放至首次独立翻转飞行，关键释放约12.250–12.310秒。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.913,
+            "end": 13.247,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查首次下降飞行转入右脚语义承接区的关键边界及承接后路径，不以语义区邻接证明真实脚部接触。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.348,
+            "end": 14.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查P01由右脚语义控制区脱离并进入第二次独立抛飞的短释放事件。；补齐第二次独立释放的即时后邻帧346–347，不将窗外帧当作14.350–14.380秒内部证据。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.349,
+            "end": 15.641,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps覆盖接后短暂近横携杆及15.516秒硬切前后的携杆到前刺边界，比较P01实际刚体位置和轴向。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          12.179,
+          12.312,
+          12.913,
+          13.247,
+          13.614,
+          14.081,
+          14.348,
+          14.648,
+          15.148,
+          15.349,
+          15.516,
+          16.116
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_020_TG008"
+    }
+  ]
+}

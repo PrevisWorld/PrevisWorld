@@ -1,0 +1,2297 @@
+[
+  {
+    "id": "CP04",
+    "title": "约0.417秒P1整体位置开始受明显的向上牵引，随之上移与开伞事件先后相容",
+    "criterion": "P1整体位置开始受明显的向上牵引，随之上移与开伞事件先后相容；不要求可见绳、伞、手臂胸膝足姿态或柔翼余摆。",
+    "time_scope": "0.333–0.833秒：开伞牵引阶段，比较受牵前后的位置变化及上移与开伞的先后关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.333,
+          "end": 0.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验开伞牵引短事件中P1整体位置的受牵前态、约0.417秒开始向上牵引及随后上移的先后连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.333,
+        0.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "身体姿态与连接交互",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "0–1.417秒云海为滚转倾斜参照，相机滚转飞离P1，固定人物因摄影远离",
+    "criterion": "0.000–0.333秒与0.333–0.833秒均适用：云海为滚转倾斜参照，0.333–0.833秒，相机滚转飞离P1，固定人物因摄影远离缩小、在0.833–1.417秒留高远并退出；0.333–0.833秒，城市地平线开始透出，0.833–1.417秒，连续下前俯冲，城市扩大、云天退上、屋顶入下。各列出区间均适用：伞的同退仅语义，不要求伞几何。",
+    "time_scope": "0.000–0.333秒: 云海上方侧面跟拍；0.333–0.833秒: 开伞牵引与滚转飞离；0.833–1.417秒: 离人俯冲城市；比较滚离与随后俯冲的连续衔接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.333,
+          "end": 0.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖相机快滚转飞离的短阶段，核验固定人物因摄影远离缩小与约0.667秒城市地平线开始透出的先后关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.875,
+          "end": 1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补0.875–1.000秒源帧22、23及邻态，核验云天退出、屋顶初入方向及连续下前俯冲。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.333,
+        0.833,
+        1.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "相机与投影连续性",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "2.583–8.333秒P2前P3后，独立身份持续",
+    "criterion": "2.583–4.750秒，P2前P3后；2.583–8.333秒，独立身份持续；6.250–8.333秒，争后P3落后。各列出区间均适用：头发发带衣层、探脚/髋肩/展臂平衡不评分。",
+    "time_scope": "2.583–4.750秒：比较P2前P3后的关系；2.583–8.333秒：比较独立身份持续性；6.250–8.333秒：比较争后P3落后的位置关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.083,
+          "end": 8.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.583,
+        4.75,
+        6.25,
+        8.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "人物相对关系与动作",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "8.333–10.333秒P2保持原蓄力侧转的宏观yaw朝向连续",
+    "criterion": "P2保持原蓄力侧转的宏观yaw朝向连续；不要求臂开长步、髋关节或右腿高随挥。",
+    "time_scope": "8.333–10.333秒：慢速蓄力环绕阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.833,
+          "end": 10.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.208,
+          "end": 8.458,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖8.333秒蓄力建立边界前后各0.125秒，核验P2原蓄力侧转宏观yaw朝向的连续衔接。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.333,
+        10.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "全身动作衔接",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "约10.333秒射球作用时机后，10.375秒主球已由P2附近作用区沿屋",
+    "criterion": "射球作用时机后，主球已由P2附近作用区沿屋顶前向偏左上飞，离地前后路径连续；不评脚背接触、左右腿或高随挥。",
+    "time_scope": "10.333–10.583秒：射球作用至离地飞行的短事件阶段，比较作用前后与离地前后的球路衔接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.833,
+          "end": 11.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.333,
+          "end": 10.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验射球作用后主球离地、10.375秒的飞行状态及前后路径连续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.333,
+        10.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "精确交互窗口",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "1.417–2.583秒相机楼间俯冲，连续显露P2/P3和同一球",
+    "criterion": "1.417–2.583秒，相机楼间俯冲，连续显露P2/P3和同一球；2.583秒，机位到球高前方。2.583–4.750秒，球夸张近前景，人物近大远小；8.333–10.333秒，低位弧绕改变墙楼遮挡，由低侧绕至较正面。",
+    "time_scope": "1.417–2.583秒：楼间俯冲并显露P2/P3与同一球，2.583秒到球高前方；2.583–4.750秒：球前景与人物近远占幅；8.333–10.333秒：蓄力环绕，低侧绕至较正面并改变墙楼遮挡；比较对应阶段和边界的视点、占幅与遮挡衔接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.917,
+          "end": 10.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.417,
+          "end": 2.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验约2.542秒纵向甩镜换向及2.583秒到球高前方退拍的后态和连续衔接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.417,
+        2.583,
+        4.75,
+        6.25,
+        8.333,
+        10.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "摄影及空间视差",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "1.417–10.583秒换角显露部分的粗楼侧背面延续同一围合体",
+    "criterion": "在各段换角显露的部分，粗楼侧背面延续同一围合体。窗洞/露台板栏/设备外观不评分。",
+    "time_scope": "1.417–2.583秒：屋顶接近；2.583–4.750秒：屋顶带球；4.750–6.250秒：争抢阶段；6.250–8.333秒：沿高墙阶段；8.333–10.333秒：蓄力环绕；10.333–10.583秒：射球起始。比较各阶段换角显露的粗楼侧背面与同一围合体的衔接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.917,
+          "end": 11.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.417,
+        2.583,
+        4.75,
+        6.25,
+        8.333,
+        10.333,
+        10.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "背景几何与装配",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "10.333–11.75秒追射球，同一屋顶与高楼沿圆盘边上卷并随镜头旋转",
+    "criterion": "10.333–10.583秒追射球，相机追球加速，屋顶边缘开始卷曲；10.583–11.750秒，同一屋顶与高楼沿圆盘边上卷并随镜头旋转，楼体关系持续，盘心渐成有白矩形线的绿场，主球居中心由脏红蓝大分区转黑白拼片，场形与投影同步展开，镜头连续冲盘心；11.750秒衔接处开始接入常规场地透视。各列出区间均适用：不评窗格。",
+    "time_scope": "10.333–10.583秒: 追射球加速，屋顶边缘开始卷曲；10.583–11.750秒: 屋顶与高楼沿圆盘边卷曲、盘心绿场展开及镜头冲盘心；比较两段卷曲衔接及11.750秒开始接入常规场地透视的边界状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.833,
+          "end": 12.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.625,
+          "end": 11.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补10.625–11.375秒卷盘连接全部源帧及11.750秒边界邻帧，覆盖256、257和近黑阶段邻态，核验同楼持续、绿场逐成与常规透视接入。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.708,
+          "end": 11.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补10.625–11.375秒卷盘连接全部源帧及11.750秒边界邻帧，覆盖256、257和近黑阶段邻态，核验同楼持续、绿场逐成与常规透视接入。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.333,
+        10.583,
+        11.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "非物理投影与附属连续性",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "11.75–12.458秒近主球黑白多角粗拼片/主要暗缝随滚转稳定可读",
+    "criterion": "近主球黑白多角粗拼片/主要暗缝随滚转稳定可读；镜头锁球逼近遮大部分视野，后方绿地线退，白球门/围挡与两小人保持后方深度和小尺度。",
+    "time_scope": "11.750–12.458秒：绿场近大足球滚转、镜头锁球逼近至遮住大部分视野的阶段，比较逼近前后的球体与后景关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.25,
+          "end": 12.958,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.75,
+        12.458
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "球面几何与前景遮挡",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "13.125–13.75秒作用窗后主球连续升高离人向天飞，球路连贯",
+    "criterion": "作用窗后主球连续升高离人向天飞，前后路径连贯。不评足支撑、踢腿长度/关节、鞋底接触或包带回摆。",
+    "time_scope": "13.125–13.750秒：比较13.375秒作用窗前后及主球离人升天过程中的球路衔接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.625,
+          "end": 14.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.25,
+          "end": 13.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验13.375秒作用窗前后整体升降与主球离人升高的单次连贯因果及球路连续性；不检查鞋底接触、肢段或包带。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.125,
+        13.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "动作与触发因果",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "12.458–14.167秒大球遮挡后P4显露、低迎转仰随与砖巷通路视差",
+    "criterion": "在12.458–13.125秒，主球遮大幅后P4显，相机极低迎人球，在13.125–13.750秒后仰随升球。12.458–13.125秒、13.125–13.750秒、13.750–14.167秒各段共同适用：两侧砖楼石框/必要门洞围出通路，粗楼体随换角有视差/遮挡；在13.750–14.167秒，楼顶必要边界框天。各列出区间均适用：不评悬衣线/小杂物/白弧尾迹。",
+    "time_scope": "12.458–13.125秒：主球遮大幅后P4显露，相机极低迎人球；13.125–13.750秒：后仰随升球。12.458–13.125秒、13.125–13.750秒、13.750–14.167秒分别检查砖楼石框/必要门洞通路及换角视差、遮挡；13.750–14.167秒：楼顶必要边界框天，比较低迎至仰拍的换角衔接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.25,
+          "end": 14.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.417,
+          "end": 12.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验12.542秒主球遮大幅前后的绿场残留、砖巷接入与P4随后显露顺序。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.042,
+          "end": 14.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验14.125秒仍为巷顶、14.167秒才切太空；保留边界帧并用padding内切后帧比较。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.75,
+        12.458,
+        13.125,
+        13.75,
+        14.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "转场摄影与背景几何",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "14.167–14.75秒粗轴舱穿有净空粗环，必要少量辐向支撑与大太阳板",
+    "criterion": "14.167–14.375秒、14.375–14.750秒各段共同适用：粗轴舱穿有净空粗环，必要少量辐向支撑与大太阳板保持相容装配层次；地球粗弧球面的大分区/概括云体保持层次。不评球腹细接头、环厚薄段或板细格。",
+    "time_scope": "14.167–14.375秒: 切入太空的短宽景；14.375–14.750秒: 站体近掠换角；比较两阶段的站体与地球层次。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.667,
+          "end": 15.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.167,
+          "end": 14.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验短太空宽景中粗轴舱、净空粗环、必要辐支与大太阳板的装配层次及同景地球大分区/概括云体层次；不检查细接头、环厚薄段或板细格。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.167,
+        14.375,
+        14.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "结构几何及实体边界",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "17.125–18.125秒主球相对P5和粗蓝桌路径连续、前后布局平稳",
+    "criterion": "17.125–18.125秒适用：主球相对P5和粗蓝桌位置路径连续，球桌人前后布局平稳衔接。",
+    "time_scope": "17.125–18.125秒：主球相对P5与粗蓝桌位置路径连续，球桌人前后布局平稳。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.625,
+          "end": 18.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.0,
+          "end": 18.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "18.125秒起挥前后球、桌、网位与P5的快速布局衔接，以24fps检查主球路径连续。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.125,
+          "end": 17.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补17.125–17.375秒源帧412、413、415、416及邻态，核验蓄拍初段球桌人布局往返是否连续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.125,
+        18.125,
+        18.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "运动与空间连续性",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "14.167秒硬切后短宽景站体中右、地球下、球左下前景来",
+    "criterion": "在14.167–14.375秒，硬切后短宽景站体中右、地球下、球左下前景来；在14.375–15.250秒，追球增大前景并连续推进尺度。在14.375–15.250秒，仍轴环旁、左板边退/下地球退、站体退出；随后球旁太阳/椭圆带/行星显出，稍拉开令太阳到球后。",
+    "time_scope": "14.167–15.250秒: 短宽景至追球近掠、站体退场及太阳展开；14.167–14.375秒: 硬切后的短宽景；14.375–15.250秒: 追球近掠、站体退场至太阳展开；比较两阶段的尺度衔接及近掠、退场、太阳展开的先后关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.667,
+          "end": 15.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.167,
+          "end": 14.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "14.167秒硬切后的短宽景仅持续约0.208秒，以24fps检查站体、地球与主球的初始布局。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.625,
+          "end": 15.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps检查14.625秒仍轴环旁、14.750秒左板边与下地球退场、15.000秒站体退出及相邻尺度衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.375,
+          "end": 14.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补14.375–14.625及15.125–15.250秒局部源帧，覆盖364、365，核验微幅拉开及太阳由球旁至球后的对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.125,
+          "end": 15.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补14.375–14.625及15.125–15.250秒局部源帧，覆盖364、365，核验微幅拉开及太阳由球旁至球后的对应。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.167,
+        14.375,
+        15.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "摄影时序与对象连续性",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "15.25–16.792秒主球近大慢滚转灰褐分区/粗凸缝并部分遮太阳",
+    "criterion": "15.250–16.792秒：主球近大慢滚转灰褐分区/粗凸缝并部分遮太阳；右土黄带环球宽扁环前段遮球、后段被球遮，轨道前后遮挡相容。镜头滚转绕近，右地球状/带环球变近，左褐白大球保持后深；粗尘带前后关系保留，末段轨道投影拉长。不评细尘颗粒。",
+    "time_scope": "15.250–16.792秒：行星阵列中主球慢滚、镜头滚转绕行后逼近的阶段，比较绕近前后的遮挡与深度关系；粗尘带前后关系保留，末段检查轨道投影拉长。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.75,
+          "end": 17.292,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.5,
+          "end": 16.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补16.500–16.792秒轨道末段全部源帧，区分投影拉长与放大裁切，不使用转场后态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.25,
+        16.792
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "复杂空间关系及投影",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "16.792–17.125秒约16.875秒急滚转，暖区放射连接冷白球与可辨蓝桌",
+    "criterion": "连接中急滚转，短几何放射大带从暖区转冷白，球乳白；球与场景连续可辨，小蓝桌已可辨。",
+    "time_scope": "16.792–17.125秒：行星阵列经放射连接进入乒乓场的短转场，比较转场前后的连接与球、场景的连续可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.292,
+          "end": 17.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.792,
+          "end": 17.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约0.333秒的放射变场转场以24fps采样，检查约16.875秒急滚转近掠、暖区转冷白、球与场景持续可辨及16.958秒桌已可辨。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.792,
+        17.125
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "规定转场及相机阶段",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "17.125–19.125秒粗蓝桌白边可读，挥拍段中线可读、蓄拍段两端网柱原位置",
+    "criterion": "17.125–18.125秒、18.125–19.125秒均适用：粗蓝桌白边可读。18.125–19.125秒中线可读；17.125–18.125秒两端网柱保持原位置。不要求夹座细件、独立桌腿架或柔网面。",
+    "time_scope": "17.125–18.125秒: 乒乓球前景与蓄拍；18.125–19.125秒: 挥拍翻面越桌角；比较挥拍及越桌角前后。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.625,
+          "end": 19.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.125,
+        18.125,
+        19.125
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "细节装配与支撑",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "17.125–19.125秒P5归属一只红黑两面粗拍及挥击段翻面、离拍球路",
+    "criterion": "17.125–18.125秒及18.125–19.125秒两段共同要求：P5归属一只红黑两面粗拍。18.125–19.125秒挥击段：粗拍于18.125秒附近实际前挥转面，18.375秒红面朝镜，球从挥击窗拍近处离向桌前/镜头。两段均不评握拍腕臂、左臂展开或过胸姿态，不硬定接触帧。",
+    "time_scope": "17.125–18.125秒和18.125–19.125秒均检查P5归属一只红黑两面粗拍；18.125–19.125秒挥击段检查18.125秒附近前挥转面、18.375秒红面朝镜及球从挥击窗拍近处离向桌前/镜头，不硬定接触帧。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.625,
+          "end": 19.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.0,
+          "end": 19.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖18.125秒附近粗拍前挥起点、18.375秒红面朝镜及挥击窗内球由拍近处离开的关键接触/分离边界和随球越桌角；接触帧不固定，整窗保留离拍连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.125,
+        18.125,
+        19.125
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "侧别与操作时序",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "19.125–21.125秒主球双粗弯缝加深，19.375秒下左绿区、1",
+    "criterion": "在19.125–20.125秒，主球保主要双粗弯缝，下左绿区、横绿带随滚转；在19.125–20.125秒至20.125–21.125秒的衔接中，绿区/缝退、粗浅坑初现，后方绿场网墙退。在20.125–21.125秒，白球为少量较大实际凹坑几何，近球滚转后场快退。19.125–20.125秒及20.125–21.125秒各列出区间均不要求密坑或绿色字。",
+    "time_scope": "19.125–20.125秒：网球与绿分区；20.125–21.125秒：凹坑球；比较两阶段的绿区/缝退去、粗浅坑初现与后场退移。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.625,
+          "end": 21.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.0,
+          "end": 20.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验网球末段绿区/双粗弯缝退去、粗浅坑初现及20.250秒少量较大实际凹坑几何的短转化。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.875,
+          "end": 21.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验21秒附近坑开始退、红弯缝将现及21.125秒红缝初现仍余少坑的状态衔接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.125,
+        20.125,
+        21.125
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "球面几何及状态时序",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "21.542–21.625秒粗红弯缝附属于球壳、完整主球轮廓接入小馆",
+    "criterion": "粗红弯缝持续附属于壳，共同保持完整主球轮廓接入小馆。",
+    "time_scope": "21.542–21.625秒：检查粗红弯缝附壳、完整主球轮廓和接入小馆边界前后连续性。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.042,
+          "end": 22.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.542,
+          "end": 21.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖纵向收束短事件及接入小馆边界，核验白球壳稍退时粗红弯缝仍附属于壳、完整主球轮廓连续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.542,
+        21.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "球面细节与连接主体",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "21.125–21.625秒及23.458–24.125秒封闭大馆结构环",
+    "criterion": "21.125–21.625秒封闭大馆结构环/看台粗带/绿蓝区/浅星地标/黄杆保持原组合布局；23.458–24.125秒大馆可见粗结构及看台保持该段原布局。两段跟球摄影均有后退视差和粗装配关系。不评密看台/小屏细件。",
+    "time_scope": "21.125–21.625秒: 红缝球穿过综合馆，检查该段结构与布局；23.458–24.125秒: 正面收球时大馆重现，检查该段可见粗结构与布局；各段分别检查跟球摄影中的前后关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.625,
+          "end": 22.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.958,
+          "end": 24.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.125,
+        21.625,
+        23.458,
+        24.125
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "场馆结构及换角",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "21.625–21.958秒及23.25–23.458秒橙主球主要黑线为",
+    "criterion": "21.625–21.958秒及23.250–23.458秒内，主球呈橙沟篮球状态时，主要黑线为粗凹沟，布局随球面相容、边界可读；21.625–21.958秒内允许按原时序转为黄色分片，不要求橙沟篮球状态贯穿该段。",
+    "time_scope": "21.625–21.958秒: 小篮球馆橙球；23.250–23.458秒: 转篮球后再次呈现橙球。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.125,
+          "end": 22.458,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.75,
+          "end": 23.958,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.625,
+          "end": 21.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验小馆短暂橙主球的主要黑线粗凹沟、球面相容布局与可读边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.25,
+          "end": 23.458,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验再次篮球短暂子段中橙主球的主要黑线粗凹沟、球面相容布局与可读边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.625,
+        21.958,
+        23.25,
+        23.458
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "球面几何与色区时序",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "小篮球馆七个实施身份与粗场馆边界",
+    "criterion": "小馆原约六七年轻组按七个实施身份，后篮板圈/墙垫窗粗边界可见；不评柔网或左前伸手。",
+    "time_scope": "21.625–21.958秒：短暂小篮球馆阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.125,
+          "end": 22.458,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.625,
+          "end": 21.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验短暂小馆窗口的七个实施身份及后篮板圈/墙垫窗粗边界可见性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.625,
+        21.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "群体与空间身份",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "21.958–22.333秒黄色主球近转，沙地/粗棕榈冠后退",
+    "criterion": "黄色主球近转，沙地/粗棕榈冠后退；原约五人按五个实施身份，近者背向。近人球前后遮挡成立。不评低蹲伸臂或脚边沙粒飞散。原右侧两名成人须保持可区分的独立身份。",
+    "time_scope": "21.958–22.333秒：海滩主窗口；22.125秒为近人球前后遮挡节点，比较该时点前后的遮挡关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.458,
+          "end": 22.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.958,
+          "end": 22.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验海滩短时主球近转、沙地/粗棕榈冠后退、五个实施身份、近者背向及右侧两成人独立身份，并覆盖22.125秒近人球前后遮挡关键边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.958,
+        22.125,
+        22.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "人物姿态及遮挡",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "25.750–26.917秒画内低长车体、后半车体及轮边粗外轮廓连续完整",
+    "criterion": "画内低长车体/后半车体及轮边粗外轮廓连续完整；不要求车镜/镜杆/轮圈。",
+    "time_scope": "25.750–26.917秒：车外近前侧跟拍，比较前后可见车体的归属与轮廓连续性。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.25,
+          "end": 27.417,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.208333333333332,
+          "end": 26.291666666666668,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短遮挡前、遮挡中及恢复相邻状态以24fps比较四轮及后半车体的同一归属与显露粗外轮廓连续性，区分正常遮挡与实体闪断。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.75,
+        26.917
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何完整性与相机净空",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "22.333–22.750秒独立厚扁粗棒的板面和厚侧边",
+    "criterion": "厚扁粗棒有板面和厚侧边，作为独立道具；白裤腿仅局部语义，不补全人，不评草屑/尘点。",
+    "time_scope": "22.333–22.750秒：独立厚扁粗棒的板面、厚侧边可辨。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.833,
+          "end": 23.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.333,
+          "end": 22.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "厚扁粗棒横扫仅持续约0.417秒，以24fps检查自身相邻棒位变化及板面、厚侧边，确认独立道具实际横扫。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        22.333,
+        22.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "道具形体与动作",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "21.125–21.625秒白球粗红弯缝/双线在21.375秒明确",
+    "criterion": "在21.125–21.625秒，白球粗红弯缝/双线明确；在22.125–23.375秒内，22.125–22.333秒，黄分片褪白，在22.333–22.750秒，白粗弯缝/局部凸线，白暗缝；在22.750–23.375秒，随后暗红棕，深弯缝、宽缝带；旧缝退橙扩展，成为橙篮球，位置连续。21.125–21.625秒及22.125–23.375秒各列出区间均不评双排针脚。",
+    "time_scope": "21.125–21.625秒: 综合馆红缝球；22.125–23.375秒: 海滩末褪白、草地白缝球至暗红球转篮球；其中22.125–22.333秒: 海滩末褪白；22.333–22.750秒: 草地白缝球；22.750–23.375秒: 暗红球转篮球；比较相邻阶段的转化与球位连续性。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.625,
+          "end": 23.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.125,
+          "end": 22.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黄分片褪白并形成白粗弯缝/局部凸线的短转化以24fps检查必要相邻球面状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.625,
+          "end": 22.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "白暗缝转为暗红棕球及深弯缝的短转化以24fps检查必要相邻球面状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.125,
+          "end": 23.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "宽缝带后旧缝退、橙扩展直至橙篮球的短转化以24fps检查相邻球面及球位连续性。",
+          "scope_role": ""
+        },
+        {
+          "start": 23,
+          "end": 23.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补23.000–23.125秒源帧553、554及邻态，核验暗红球快速缩小左移的连续路径。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.125,
+        21.625,
+        22.125,
+        22.333,
+        22.75,
+        23.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "主球形态时序",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "23.458–24.125秒P6居中在球后，23.75秒球先在控制点稳定",
+    "criterion": "23.458–24.125秒，P6居中在球后，球先在控制点稳定再向胸腹语义位置收拢，降前景下，球与粗人边界独立、路径连续。24.875–25.625秒，同一驾驶身份前的方向盘可辨；两个区间均不评手掌包球、屈肘、双手握盘或盘按钮分区。",
+    "time_scope": "23.458–24.125秒：正面收球，比较控制点稳定后向胸腹语义位置收拢、降至前景下的连续阶段；24.875–25.625秒：同一驾驶身份前方向盘可辨。两主段比较P6身份对应。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 22.958,
+          "end": 26.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.625,
+          "end": 23.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps检查23.750秒控制点稳定前后及随后向胸腹收拢，比较球位、球与粗人独立边界和连续路径。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.916,
+          "end": 24.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps检查23.958秒球降前景下的前后邻态，核验球降低处时路径连续及与可见粗人边界独立。",
+          "scope_role": ""
+        },
+        {
+          "start": 24,
+          "end": 24.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补24.000–24.125秒源帧577、578及邻态，核验球向下离画及整个收球路径连续；左右转盘细节已删。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.458,
+        24.125,
+        24.875,
+        25.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "接触控制与因果",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "24.125–24.875秒同一P6中心位置与宏观前向连续，低处球保持头",
+    "criterion": "同一P6中心位置与宏观前向连续，低处球保持头前语义空区，真实驾驶舱层次逐渐出现；不评头脸/头盔开口包头或站坐解剖衔接。",
+    "time_scope": "24.125–24.875秒：同一球员转为驾驶员的阶段，比较转化前后P6中心位置与宏观前向的连续性。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.625,
+          "end": 25.375,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.125,
+          "end": 24.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查同一P6宏观中心连续、24.208秒云路覆盖看台与驾驶舱层次出现的短转化前后；不检查服饰、头盔生成或站坐解剖。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.125,
+        24.875
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "身份中心与转化先后",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "24.125–24.875秒桶椅/粗防滚杆逐渐进入，24.875–25.",
+    "criterion": "24.125–24.875秒，桶椅/粗防滚杆逐渐进入，在24.125–24.875秒和24.875–25.625秒两个区间内，按本镜已显露部分，座体背侧承托、X杆、可转方向盘和空座保持固定装配及前后层次。两个区间均不评服饰变装、盔壳颊垫、安全带或仪表按钮。",
+    "time_scope": "24.125–24.875秒: 驾驶舱装配逐渐进入；24.875–25.625秒: 小幅转向时已显露的驾驶舱装配。比较进入过程与小幅转向阶段已显露部分的固定装配及前后关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.625,
+          "end": 26.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.625,
+          "end": 24.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查24.625–24.875秒桶椅/粗防滚杆进入画面的短阶段，与24.875–25.625秒已显露部分的固定装配比较；不加密服饰、盔壳或安全带生成。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.125,
+        24.875,
+        25.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "驾驶舱层次与装配",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "24.875–25.75秒及28.583–29.458秒车窗功能透明",
+    "criterion": "24.875–25.625秒，前挡功能透明，可见P6、后防滚架；25.625–25.750秒拉出前挡延伸中，25.708秒仍透前挡见P6。28.583–29.458秒，侧近镜中，侧窗功能透明并透见近防滚架。",
+    "time_scope": "24.875–25.625秒：前挡功能透明，可见P6和后防滚架；25.625–25.750秒：拉出前挡延伸，25.708秒仍透前挡见P6，25.750秒转车外视角的边界后态仅作上下文。28.583–29.458秒：侧近镜中侧窗透明并透见近防滚架。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.375,
+          "end": 26.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.083,
+          "end": 29.958,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.667,
+          "end": 25.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验25.708秒仍透前挡见P6及25.750秒窗口退出前后；后态仅作可见性边界上下文。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.875,
+        25.625,
+        25.708,
+        25.75,
+        28.583,
+        29.458
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "透明边界及前后遮挡",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "多场景粗几何持续可辨",
+    "criterion": "天空、屋顶卷盘/绿场、砖巷、站体/行星、乒乓与多球形态、馆海滩草地、接球转驾驶及公路各段/短连接保持可辨粗场景几何。",
+    "time_scope": "0.333–0.833秒: 伞张开牵引；0.833–1.417秒: 离人俯冲城市；4.750–6.250秒: 屋顶并肩争抢；10.583–11.750秒: 屋顶卷盘；11.750–12.458秒: 绿场展开；13.125–13.750秒: 砖巷高踢；14.167–14.375秒: 站体短宽景；14.375–15.250秒: 掠站体；15.250–16.792秒: 行星阵列；16.792–17.125秒: 放射接乒乓；17.125–18.125秒: 乒乓前景与蓄拍；18.125–19.125秒: 挥拍翻面越桌角；19.125–20.125秒: 网球与绿分区；20.125–21.125秒: 凹坑球；21.125–21.625秒: 综合馆；21.625–21.958秒: 小篮球馆；21.958–22.333秒: 海滩；22.333–22.750秒: 草地；22.750–23.458秒: 暗红球转篮球；24.125–24.875秒: 接球后转驾驶；24.875–25.625秒: 驾驶舱小幅转向；25.625–25.750秒: 拉出前挡连接；26.917–27.833秒: 公路驶近擦身转后；27.833–28.250秒: 后视远去；28.583–29.458秒: 侧近右弯；29.458–30.000秒: 滚转结束。比较各短场景与两侧连接及遮挡前后的可见粗场景。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.25,
+          "end": 6.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.083,
+          "end": 26.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.417,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.125,
+          "end": 14.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查14.167秒短太空宽景切入及追球前后，区分巷景与可辨站体空间。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 16.792,
+          "end": 17.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查放射短连接前后行星场景至球桌空间的几何可辨性。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.625,
+          "end": 21.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖仅0.333秒的小篮球馆粗几何及两侧场景连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.958,
+          "end": 22.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖短海滩场景及向草地连接的可辨粗几何。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.667,
+          "end": 25.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较25.708秒前挡内可辨舱景与25.750秒车外连接后态，仅核验粗几何。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 27.667,
+          "end": 27.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查近前侧至急拉转后视的短场景变化与可辨后态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.458,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖末段快速滚转各可见场景面及29.958秒结束前态的粗几何。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.333,
+        0.833,
+        1.417,
+        4.75,
+        6.25,
+        10.583,
+        11.75,
+        12.458,
+        13.125,
+        13.75,
+        14.167,
+        14.375,
+        15.25,
+        16.792,
+        17.125,
+        18.125,
+        19.125,
+        20.125,
+        21.125,
+        21.625,
+        21.958,
+        22.333,
+        22.75,
+        23.458,
+        24.125,
+        24.875,
+        25.625,
+        25.75,
+        26.917,
+        27.833,
+        28.25,
+        28.583,
+        29.458,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "完整结果可读性",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP45",
+      "CP45_geometry_sky",
+      "CP45_geometry_roof_alley",
+      "CP45_geometry_space",
+      "CP45_geometry_sports",
+      "CP45_geometry_driver",
+      "CP45_geometry_road"
+    ]
+  },
+  {
+    "id": "CP45_ball",
+    "title": "屋顶争逐至P6收球的同一主球串接",
+    "criterion": "各列出区间及阶段转化前后、短连接均适用：屋顶争逐至P6收球由同一主球连续串接。",
+    "time_scope": "1.417–2.583秒: 屋顶换向；2.583–4.750秒: 领跑；4.750–6.250秒: 争抢；6.250–8.333秒: 沿墙拉开；8.333–10.333秒: 蓄力；10.333–10.583秒: 射球；10.583–11.750秒: 屋顶卷曲；11.750–12.458秒: 绿场；12.458–13.125秒: 遮挡接砖巷；13.125–13.750秒: 高踢与升空；13.750–14.167秒: 球升空；14.167–14.375秒: 太空宽景；14.375–15.250秒: 掠站体；15.250–16.792秒: 行星阵列；16.792–17.125秒: 放射过渡；17.125–18.125秒: 乒乓蓄拍；18.125–19.125秒: 乒乓挥拍；19.125–20.125秒: 网球；20.125–21.125秒: 凹坑球；21.125–21.625秒: 综合馆；21.625–21.958秒: 短暂小篮球馆；21.958–22.333秒: 海滩；22.333–22.750秒: 草地；22.750–23.458秒: 暗红球转篮球；23.458–24.125秒: P6收球。各阶段、转化前后及短连接中的同一主球连续串接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.917,
+          "end": 24.625,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.417,
+          "end": 2.708,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查甩镜换向前、2.542秒短遮换向及2.583秒清楚后态的同球连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.292,
+          "end": 10.458,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较10.333秒作用区与10.375秒主球离地后态，核验同球由推进转为上飞。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.292,
+          "end": 13.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较13.375秒高踢作用区附近与随后球离人升天，核验一次连贯高踢中的主球串接。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.792,
+          "end": 17.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查放射过渡中主球至乒乓场的短连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.125,
+          "end": 18.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查挥拍翻面前后同球离拍越桌角的宏观连接，不硬定精确接触瞬间。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.5,
+          "end": 23.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较23.625秒P6控制主球与23.750秒稳定后收球，核验主球串接终态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.625,
+          "end": 22.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验短小馆主球橙沟篮球到海滩金黄分片的快速交叠连接，区分主球与独立背景黄球、侧橙球。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.125,
+          "end": 23.458,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补23.125–23.458秒暗红球转篮球至P6前短连接全部源帧，涵盖556、557、559、560帧，核验出画重入连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.417,
+        2.583,
+        4.75,
+        6.25,
+        8.333,
+        10.333,
+        10.583,
+        11.75,
+        12.458,
+        13.125,
+        13.75,
+        14.167,
+        14.375,
+        15.25,
+        16.792,
+        17.125,
+        18.125,
+        19.125,
+        20.125,
+        21.125,
+        21.625,
+        21.958,
+        22.333,
+        22.75,
+        23.458,
+        24.125
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "完整结果可读性",
+    "rubric_id": "RB20",
+    "source_checkpoint_id": "CP45",
+    "source_l3_checkpoint_ids": [
+      "CP45_ball"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "25.750–28.583秒荒原、暗山、公路与同车布局遮挡及驶近转后远去",
+    "criterion": "25.750–26.917秒、26.917–27.833秒、27.833–28.583秒各区间均适用：原公路视图中，低荒原、暗山、公路与同车保持布局和前后遮挡。26.917–27.833秒宽弯道段同车由小沿路驶近并经擦身转后；27.833–28.583秒仅后视段同车沿路连续远去，28.542秒后视末态仍可辨远车云山。各阶段内的出现/退出由连续摄影与遮挡衔接；26.917秒按硬切连接，各视图中的同车、景观身份和车路关系保持对应；27.833秒前后的擦身转后与远去连续衔接。",
+    "time_scope": "25.750–26.917秒: 近前侧；26.917–27.833秒: 宽弯道驶近并擦身转后；27.833–28.583秒: 后视远去。各阶段内布局、遮挡及出现/退出连续对应；26.917秒为硬切边界，27.833秒前后为连续摄影衔接，28.583秒为本项结束的硬切边界。驶近仅26.917–27.833秒，连续远去仅27.833–28.583秒后视段；28.542秒后视末态仍可辨远车云山。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.25,
+          "end": 29.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.708,
+          "end": 27.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查擦身转后的必要相邻状态，核验车与云山布局、遮挡及连续衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.5,
+          "end": 28.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查28.542秒远车云山仍可辨及切回侧近前的相邻末态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.625,
+          "end": 27.708,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补27.625–27.708333秒源帧664及邻态，核验擦身至斜后视的急拉转镜与连续摄影。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.75,
+        26.917,
+        27.833,
+        28.542,
+        28.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "背景身份与构图持续",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "25.625秒舱末相机加速正面退，露顶架/左空座，25.708秒前盖入下",
+    "criterion": "25.625–25.750秒舱末相机加速正面退，露顶架/左空座，25.708秒前盖入下；25.750–26.917秒低前侧跟车，轮转与行进相容、近车稳定路荒原后掠，前侧末态仍前侧。27.833–28.583秒后视段后看车尾；29.458–30.000秒末段急滚转绕前角经侧至略高侧后，弧顶窗/侧体/后轮尾翼依次显。29.958秒末态仍近斜侧后、车头右前，运动续至终点。",
+    "time_scope": "25.625–25.750秒：舱末相机加速正面后退，25.625秒起加速，25.708秒前盖入画；25.750–26.917秒：低前侧相对运动与轮转、近车稳定路荒原后掠及前侧末态；27.833–28.583秒：后视车尾；29.458–30.000秒：急滚转绕前角经侧至略高侧后，弧顶窗/侧体/后轮尾翼依次显，29.958秒仍近斜侧后、车头右前，运动延续至30.000秒。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.125,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.625,
+          "end": 25.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查加速正面拉出、顶架/左空座揭示、25.708秒前盖入下及接低前侧的相邻状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.375,
+          "end": 29.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查明确短右弯，区分切前道路右弯与29.458秒切后视图。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.458,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查急滚转的依次揭面、近斜侧后方向及29.958秒至终点的运动延续。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.542,
+          "end": 25.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补25.625秒加速起点前613、614帧，并密采25.750–26.917秒同一轮体源帧以核验轮转和行进相容。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.75,
+          "end": 26.917,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补25.625秒加速起点前613、614帧，并密采25.750–26.917秒同一轮体源帧以核验轮转和行进相容。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.625,
+        25.708,
+        25.75,
+        26.917,
+        27.833,
+        28.583,
+        29.375,
+        29.417,
+        29.458,
+        29.958,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "摄影时序与可见范围",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "车镜段三处规定硬切及前挡/急拉转后连续衔接",
+    "criterion": "26.792–27.042秒、28.458–28.708秒、29.333–29.583秒内，仅在三处规定边界（分别为26.917秒、28.583秒、29.458秒）硬切；25.708–25.750秒前挡接外前侧、27.708–27.875秒前侧到急拉转后连续，25.708–25.750秒、27.708–27.875秒两段均保持连续运动/遮挡匹配连接。",
+    "time_scope": "25.708–25.750秒: 前挡接外前侧的连续衔接；26.792–27.042秒: 26.917秒硬切；27.708–27.875秒: 前侧到急拉转后的连续衔接；28.458–28.708秒: 28.583秒硬切；29.333–29.583秒: 29.458秒硬切。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.208,
+          "end": 26.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.292,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.708,
+          "end": 25.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短前挡到外前侧连接的必要相邻状态，区分连续衔接与硬切。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.875,
+          "end": 26.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较26.917秒近前侧接宽弯道硬切前后的可见状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.708,
+          "end": 27.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查27.708秒前侧、27.750秒急拉转向及接车后的连续相邻状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.542,
+          "end": 28.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较28.583秒后视远车接侧近硬切前后的可见状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.417,
+          "end": 29.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较29.458秒侧近接车前硬切前后的可见状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.708,
+        25.75,
+        26.792,
+        26.917,
+        27.042,
+        27.708,
+        27.875,
+        28.458,
+        28.583,
+        28.708,
+        29.333,
+        29.458,
+        29.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "全片衔接及成片连续性",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP54",
+    "title": "P2独立粗体身份",
+    "criterion": "2.583–4.750秒屋顶带球期间，P2领跑身份的固定无头无肢体粗主体须可辨；以2.583–4.750秒主核为参照，在2.583–10.583秒内比较后续至10.583秒，同一P2形体和身份保持连续对应。2.583–10.583秒全段均适用：衣发、发带仅身份语义，不建几何。",
+    "time_scope": "2.583–10.583秒: 同人形体与身份连续对应，以2.583–4.750秒主核为参照，比较后续至10.583秒；2.583–4.750秒: 屋顶带球为形体可辨主核。后续以P2为中心的视图允许P3正常局部遮挡与裁切，不要求两人每帧全身同框。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.083,
+          "end": 11.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.583,
+        10.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "人物相对关系与动作",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP55",
+    "title": "P3独立粗体身份",
+    "criterion": "2.583–4.750秒屋顶带球期间，P3追赶身份的固定无头无肢体粗主体须可辨；以2.583–4.750秒主核为参照，在2.583–10.583秒内比较后续至10.583秒，同一P3形体和身份保持连续对应。2.583–10.583秒全段均适用：衣发、发带仅身份语义，不建几何。",
+    "time_scope": "2.583–10.583秒: 跨段形体与身份连续对应，以2.583–4.750秒主核为参照，比较后续至10.583秒；2.583–4.750秒: 屋顶带球为P3追赶形体可辨主核。后续以P2为中心的视图允许P3正常局部遮挡与裁切，不要求两人每帧全身同框。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.083,
+          "end": 11.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.583,
+        10.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "人物相对关系与动作",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP55"
+    ]
+  },
+  {
+    "id": "CP51",
+    "title": "跑车前侧粗形体装配",
+    "criterion": "25.750–26.917秒低前侧结构可辨主核中，同一跑车的低宽长前盖、粗轮体、两固定弹灯粗块须可辨；25.750–30.000秒各规定车外视图均适用，以25.750–26.917秒主核为参照比较后续至30.000秒，上述结构保持同车归属与对应。",
+    "time_scope": "25.750–30.000秒: 同车结构归属与对应比较；25.750–26.917秒: 低前侧结构可辨主核；以主核为参照，比较后续至30.000秒的同车结构归属与对应。各规定视图允许原局部裁切，不要求每镜完整全车面。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.25,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.75,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "车辆详细结构",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP51"
+    ]
+  },
+  {
+    "id": "CP52",
+    "title": "跑车尾翼与后灯",
+    "criterion": "27.833–28.583秒后部装配可辨主核中，同车的一宽尾翼粗板及后每侧一对红色区保持归属并可辨；28.583–29.458秒侧近镜中，固定宽尾翼在近处画内。25.750–30.000秒各车面均适用，同车后部结构对应保持。",
+    "time_scope": "25.750–30.000秒: 同车后部结构对应；27.833–28.583秒: 后部装配可辨主核；28.583–29.458秒: 尾翼侧近显露段；25.750–30.000秒: 各车面保持同车后部结构对应，允许原视角裁切。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.25,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.875,
+          "end": 28,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补27.875–28.000秒后车尾源帧，涵盖27.916667、27.958333秒，核验每侧两个红区及跨视图对应。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.75,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "车辆详细结构",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP52"
+    ]
+  },
+  {
+    "id": "CP53",
+    "title": "跑车轮后粗雾",
+    "criterion": "各列出区间（26.917–27.833秒、27.833–28.583秒、29.458–30.000秒）均适用：同一跑车轮后粗雾范围从轮附近向后拖，范围与车/道路的前后遮挡相容；不要求写实粒子、水珠或湿反光。",
+    "time_scope": "26.917–27.833秒；27.833–28.583秒；29.458–30.000秒：轮后粗雾后拖及其车路遮挡关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.25,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.75,
+        26.917,
+        27.833,
+        28.583,
+        29.458,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "车辆详细结构",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP53"
+    ]
+  }
+]

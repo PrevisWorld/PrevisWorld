@@ -1,0 +1,2638 @@
+[
+  {
+    "id": "CP01",
+    "title": "Thin board and necessary through-openings",
+    "dimension": "Board geometry",
+    "criterion": "The following requirements apply in both 4.333–5.400 s and 11.833–13.333 s, whenever the board and openings are visible: The board is a light gray thin rectangular plate, clearly thinner than the component heights. It retains larger mounting holes and coarse openings needed for pins and mounting tabs. The large hole at the empty end is a through-opening revealing the blue work surface.",
+    "time_scope": "4.333–5.400 s: Board and visible openings during the camera sweep; 11.833–13.333 s: Board and visible openings during board tilting.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333,
+        5.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scene is a circuit board resting on a flat surface, onto which a pair of hands inserts components one by one in close-up. The background uses only a blue matte plane filling the frame, with no environment added beyond the tabletop. The board is a light gray thin rectangular plate, preserving its length-to-width ratio and a thickness clearly thinner than the component heights. The empty end retains one connected through-slot, made up of a central circular opening and narrow slots extending toward both ends along the same straight line; the entire opening boundary is closed, its long dimension is clearly greater than one edge of an adjacent single can top, and the blue background is visible through it when empty. Coarse openings preserve the larger mounting holes and the hole positions needed for subsequent pins and mounting tabs; the two transformer positions at the front retain simple rectangular mounting areas and corresponding hole rows, with the rectangular areas being only coarse boundaries for positioning the operations. Other dense small holes, rings around holes, fine chamfers, and silkscreen with no event purpose are not reproduced individually. Holes that need to be inserted into or seen through must not be filled solid, and devices must not be inserted at positions without corresponding openings."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP02",
+    "title": "Long slot with a closed perimeter at the empty end",
+    "dimension": "Board geometry",
+    "criterion": "The empty end retains a connected through-slot bounded on all sides, with a central circular opening and narrow slots extending along one straight line toward both ends. Nearby coarse openings needed for later alignment remain present.",
+    "time_scope": "4.333–14.917 s: From the empty end entering the frame until the square component covers it.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.233,
+          "end": 14.916667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "方形组件逐渐覆盖长槽，检查可见开孔边界至遮挡的衔接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scene is a circuit board resting on a flat surface, onto which a pair of hands inserts components one by one in close-up. The background uses only a blue matte plane filling the frame, with no environment added beyond the tabletop. The board is a light gray thin rectangular plate, preserving its length-to-width ratio and a thickness clearly thinner than the component heights. The empty end retains one connected through-slot, made up of a central circular opening and narrow slots extending toward both ends along the same straight line; the entire opening boundary is closed, its long dimension is clearly greater than one edge of an adjacent single can top, and the blue background is visible through it when empty. Coarse openings preserve the larger mounting holes and the hole positions needed for subsequent pins and mounting tabs; the two transformer positions at the front retain simple rectangular mounting areas and corresponding hole rows, with the rectangular areas being only coarse boundaries for positioning the operations. Other dense small holes, rings around holes, fine chamfers, and silkscreen with no event purpose are not reproduced individually. Holes that need to be inserted into or seen through must not be filled solid, and devices must not be inserted at positions without corresponding openings."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "Two coarse rectangular mounting areas and hole rows",
+    "dimension": "Board-surface structure",
+    "criterion": "During both 0.000–5.400 s and 5.900–8.533 s, B6 and B7 at the front retain simple rectangular mounting areas and corresponding hole rows. Coarse boundaries, while visible in both listed intervals, provide board-mounted positioning references, follow the board's perspective, and during 5.900–8.533 s, become occluded by seated components.",
+    "time_scope": "0.000–5.400 s: Uncovered mounting areas and visible positioning lines; 5.900–8.533 s: Visible positioning lines before coverage and occlusion by seated components.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.5,
+          "end": 6.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "B6落座前后，检查矩形安装区及孔排由可见到被组件遮挡。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.833,
+          "end": 8.133,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "B7落座前后，检查矩形安装区及孔排被组件遮挡并与已落座B6对照。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.4,
+        5.9,
+        8.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The scene is a circuit board resting on a flat surface, onto which a pair of hands inserts components one by one in close-up. The background uses only a blue matte plane filling the frame, with no environment added beyond the tabletop. The board is a light gray thin rectangular plate, preserving its length-to-width ratio and a thickness clearly thinner than the component heights. The empty end retains one connected through-slot, made up of a central circular opening and narrow slots extending toward both ends along the same straight line; the entire opening boundary is closed, its long dimension is clearly greater than one edge of an adjacent single can top, and the blue background is visible through it when empty. Coarse openings preserve the larger mounting holes and the hole positions needed for subsequent pins and mounting tabs; the two transformer positions at the front retain simple rectangular mounting areas and corresponding hole rows, with the rectangular areas being only coarse boundaries for positioning the operations. Other dense small holes, rings around holes, fine chamfers, and silkscreen with no event purpose are not reproduced individually. Holes that need to be inserted into or seen through must not be filled solid, and devices must not be inserted at positions without corresponding openings.",
+      "Do not produce board text, component numbers, symbols, fine silkscreen lines, trademarks, or decorations. The red-core, yellow-core, black-core, white-core and B6, B7 below serve only to specify persistent identity and mounting position; text is not required to appear on screen. Ignore irrelevant overlays such as platform watermarks, account names, added subtitles, bullet comments, and stickers; do not model, texture, or composite them, nor substitute them with blank bars or color-block masks. Ignore sound; do not read or transcribe the audio track or infer visual facts from it, do not produce dialogue, music, or sound effects; the final video has no audio track."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP04",
+    "title": "Four cans arranged in front and rear rows",
+    "dimension": "Component spatial relationships",
+    "criterion": "During the opening at 0.000–0.667 s, the red-core can is left and the yellow-core can right, with both front-row can positions empty. During 0.667–1.667 s, the white-core can seats in front of yellow core; during 2.167–4.333 s, black core is aligned and seated in front of red core. By the end of 3.833–4.333 s, four cans form two rows: red/yellow behind and black/white in front.",
+    "time_scope": "0.000–4.333 s: From the opening layout with both front-row positions empty, through white-core seating, to the completed layout after black-core installation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.333,
+          "end": 1.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "白芯罐落座阶段，检查其在黄芯罐前的位置与落座关系。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.833,
+          "end": 4.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黑芯罐短促下压至稳定落座，检查其在红芯罐前的位置及完成后的四罐双排布局。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        4.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The four cans are each represented by a light gray box of noticeable height, with the top faces distinguished by simple circular auxiliary color patches as red core, yellow core, black core, and white core; each circle is about two-thirds of the box-top width. At the start, red core is already on the left and yellow core on the right; black core later lands in front of red core, white core first lands in front of yellow core, ending in two rows, front and back, for four in total. At the bottom, only coarse short pin legs for hole alignment, pressing down, and support are kept. Remove the round-face single slot, fine folded edges, seams, grain, tiny marks, and metallic reflections; reflections must not be built as extra solids. The box height and occlusion range, and the side and top-face orientations during picking and placing, must still be preserved."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "Tall box volumes of the four cans",
+    "dimension": "Detailed component geometry",
+    "criterion": "The following requirements apply in all listed intervals (0.667–1.667 s, 2.167–5.400 s, and 11.833–13.333 s), whenever each can's housing faces are visible: All four cans are light gray boxes with noticeable height. Side and top orientations and their occluding volumes remain clear.",
+    "time_scope": "0.667–1.667 s: Visible housing faces during white-core entry; 2.167–5.400 s: Visible housing faces during black-core entry and seating, and the camera sweep; 11.833–13.333 s: Visible housing faces during board tilting.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        1.667,
+        2.167,
+        5.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The four cans are each represented by a light gray box of noticeable height, with the top faces distinguished by simple circular auxiliary color patches as red core, yellow core, black core, and white core; each circle is about two-thirds of the box-top width. At the start, red core is already on the left and yellow core on the right; black core later lands in front of red core, white core first lands in front of yellow core, ending in two rows, front and back, for four in total. At the bottom, only coarse short pin legs for hole alignment, pressing down, and support are kept. Remove the round-face single slot, fine folded edges, seams, grain, tiny marks, and metallic reflections; reflections must not be built as extra solids. The box height and occlusion range, and the side and top-face orientations during picking and placing, must still be preserved."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "Identity color patches on the four can tops",
+    "dimension": "Detailed component geometry",
+    "criterion": "The following requirements apply in both 0.000–5.400 s and 11.833–13.333 s, whenever each can's top face is visible: Simple circular auxiliary patches in red, yellow, dark gray, and white on the four light gray can tops consistently distinguish identity. Each circle is about two-thirds of the box-top width.",
+    "time_scope": "0.000–5.400 s: Visible can-top identity patches during the initial view, entries, and camera sweep; 11.833–13.333 s: Visible can-top identity patches during board tilting.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The four cans are each represented by a light gray box of noticeable height, with the top faces distinguished by simple circular auxiliary color patches as red core, yellow core, black core, and white core; each circle is about two-thirds of the box-top width. At the start, red core is already on the left and yellow core on the right; black core later lands in front of red core, white core first lands in front of yellow core, ending in two rows, front and back, for four in total. At the bottom, only coarse short pin legs for hole alignment, pressing down, and support are kept. Remove the round-face single slot, fine folded edges, seams, grain, tiny marks, and metallic reflections; reflections must not be built as extra solids. The box height and occlusion range, and the side and top-face orientations during picking and placing, must still be preserved."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "Coarse package blocks with three-leg supports",
+    "dimension": "Small-component geometry",
+    "criterion": "The following requirements apply in both 0.000–5.400 s and 11.833–13.333 s, at angles where each three-leg package is visible: Each existing small package is a dark gray cube with three coarse legs supporting its height above the board. Blocks and legs stay connected as they move with the board.",
+    "time_scope": "0.000–5.400 s: Visible three-leg packages during the initial view, can entries, and camera sweep; 11.833–13.333 s: Visible three-leg packages during board tilting.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The board originally has seven smaller black three-leg packages, each represented by a dark gray small cube and three coarse legs; the legs keep their standoff height above the board, and the D-shaped specific shell outline is not restored. Two are in front of the red and yellow cans, another two are respectively outside black core and between the black and white cans toward the front, and the remaining three are farther forward, of which two are between the two transformer mounting areas and one is near the outer board edge. There are also four cylindrical capacitors, represented by dark gray cylinders and necessary short legs, located respectively outside yellow core, in front of white core, outside black core toward the front, and near the front outer corner; individual slightly tilted poses are kept, and top vent grooves, fine printing, and sleeve details are removed. These already-installed components keep fixed positions relative to the board throughout the film."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "Specified board positions of the seven small packages",
+    "dimension": "Small-component spatial relationships",
+    "criterion": "In 0.000–0.667 s, 4.333–5.400 s, 6.833–7.333 s, and 8.133–8.533 s, the seven three-leg packages include the following placements: one outside the black-core can, one between the black- and white-core cans toward the front, two between the transformer mounting areas. In 0.000–0.667 s, the black- and white-core references are their empty mounting positions. These relative positions persist across the listed visible layouts.",
+    "time_scope": "0.000–0.667 s: Visible layout at the opening; 4.333–5.400 s: Visible layout during the camera sweep; 6.833–7.333 s: Visible layout in the hold after B6 installation; 8.133–8.533 s: Visible layout in the hold after B7 installation. These relative positions persist across all listed intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.833,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.333,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.667,
+        4.333,
+        5.4,
+        6.833,
+        7.333,
+        8.133,
+        8.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The board originally has seven smaller black three-leg packages, each represented by a dark gray small cube and three coarse legs; the legs keep their standoff height above the board, and the D-shaped specific shell outline is not restored. Two are in front of the red and yellow cans, another two are respectively outside black core and between the black and white cans toward the front, and the remaining three are farther forward, of which two are between the two transformer mounting areas and one is near the outer board edge. There are also four cylindrical capacitors, represented by dark gray cylinders and necessary short legs, located respectively outside yellow core, in front of white core, outside black core toward the front, and near the front outer corner; individual slightly tilted poses are kept, and top vent grooves, fine printing, and sleeve details are removed. These already-installed components keep fixed positions relative to the board throughout the film."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "Layout and tilt of cylindrical capacitors",
+    "dimension": "Small-component geometry and layout",
+    "criterion": "In 0.000–5.400 s and 11.833–13.333 s, at angles where the capacitors are visible, dark gray cylindrical capacitors sit outside yellow core, in front of white core, outside black core toward the front, and near the front outer corner. Can-relative locations refer to the cans' board mounting positions, including while the white- or black-core can is absent or entering during 0.000–5.400 s. Cylindrical volumes, necessary short legs, and the slightly tilted poses of individual capacitors are retained.",
+    "time_scope": "0.000–5.400 s: All angles where the cylindrical capacitors are visible; 11.833–13.333 s: All angles where the cylindrical capacitors are visible.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The board originally has seven smaller black three-leg packages, each represented by a dark gray small cube and three coarse legs; the legs keep their standoff height above the board, and the D-shaped specific shell outline is not restored. Two are in front of the red and yellow cans, another two are respectively outside black core and between the black and white cans toward the front, and the remaining three are farther forward, of which two are between the two transformer mounting areas and one is near the outer board edge. There are also four cylindrical capacitors, represented by dark gray cylinders and necessary short legs, located respectively outside yellow core, in front of white core, outside black core toward the front, and near the front outer corner; individual slightly tilted poses are kept, and top vent grooves, fine printing, and sleeve details are removed. These already-installed components keep fixed positions relative to the board throughout the film."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "Resistor poses and coarse bent-rod supports",
+    "dimension": "Small-component geometry and support",
+    "criterion": "In all listed intervals, the following requirements apply: Light-colored short cylindrical resistors retain upright, horizontal, and diagonal placements. A few coarse bent rods express the directions, height above the board, and board contacts needed for arches, return bends, or bridges.",
+    "time_scope": "0.000–5.400 s: While resistors and their leads are visible; 11.833–13.333 s: While resistors and their leads are visible.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Other small components are expressed only with simple placeholder bodies and supports: resistors are light-colored short cylinders, keeping their distribution of upright, lying horizontally, and lying diagonally, with their leads reduced to a few coarse bent rods, keeping the height and contact needed for arching, folding back, or bridging; small capacitors are thin cylinders or thin wafers in different orientations, located in the gaps between larger components, with a few more small discs of the same kind near red core. Three very small cylindrical devices are each kept as coarse short posts with connecting rods, two of them outside black core and the other at the front. Remove color bands, glass appearance, fine wire gauges, and fine printed patterns. Resistors and small discs without a given exact count are not assigned exact numbers; keep the placeholder range they form, the gaps, local occlusion, and support with the board, without merging them into an unstructured surface texture."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "Small capacitor plate forms and orientations",
+    "dimension": "Detailed small-component geometry",
+    "criterion": "In all listed intervals, the following requirements apply: Small capacitors are thin cylinders or plates in varied orientations between larger components. A few similar small discs remain near red core, with necessary support from the board.",
+    "time_scope": "0.000–5.400 s: While disc capacitors are visible; 11.833–13.333 s: While disc capacitors are visible.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Other small components are expressed only with simple placeholder bodies and supports: resistors are light-colored short cylinders, keeping their distribution of upright, lying horizontally, and lying diagonally, with their leads reduced to a few coarse bent rods, keeping the height and contact needed for arching, folding back, or bridging; small capacitors are thin cylinders or thin wafers in different orientations, located in the gaps between larger components, with a few more small discs of the same kind near red core. Three very small cylindrical devices are each kept as coarse short posts with connecting rods, two of them outside black core and the other at the front. Remove color bands, glass appearance, fine wire gauges, and fine printed patterns. Resistors and small discs without a given exact count are not assigned exact numbers; keep the placeholder range they form, the gaps, local occlusion, and support with the board, without merging them into an unstructured surface texture."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "Coarse short-post forms",
+    "dimension": "Detailed small-component geometry",
+    "criterion": "In all listed intervals, the following requirements apply: Very small cylindrical devices appear as coarse short posts.",
+    "time_scope": "0.000–5.400 s: While the small cylindrical devices are visible; 11.833–13.333 s: While the small cylindrical devices are visible.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Other small components are expressed only with simple placeholder bodies and supports: resistors are light-colored short cylinders, keeping their distribution of upright, lying horizontally, and lying diagonally, with their leads reduced to a few coarse bent rods, keeping the height and contact needed for arching, folding back, or bridging; small capacitors are thin cylinders or thin wafers in different orientations, located in the gaps between larger components, with a few more small discs of the same kind near red core. Three very small cylindrical devices are each kept as coarse short posts with connecting rods, two of them outside black core and the other at the front. Remove color bands, glass appearance, fine wire gauges, and fine printed patterns. Resistors and small discs without a given exact count are not assigned exact numbers; keep the placeholder range they form, the gaps, local occlusion, and support with the board, without merging them into an unstructured surface texture."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "Small-component spacing and local occlusion",
+    "dimension": "Local spatial relationships",
+    "criterion": "In all listed intervals (4.333–5.400 s; 5.900–8.533 s; 11.833–13.333 s), the following requirements apply: Small components retain separate coarse occupied volumes and supports rather than merging into unstructured texture. Their board-relative gaps and heights remain stable, while visible front-back occlusion changes coherently with camera movement, installation, and whole-board tilting, allowing stable pauses and normal occlusion.",
+    "time_scope": "4.333–5.400 s: Camera sweep; 5.900–8.533 s: Before and after installation occlusion; 11.833–13.333 s: Whole-board tilting.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333,
+        5.4,
+        5.9,
+        8.533,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Other small components are expressed only with simple placeholder bodies and supports: resistors are light-colored short cylinders, keeping their distribution of upright, lying horizontally, and lying diagonally, with their leads reduced to a few coarse bent rods, keeping the height and contact needed for arching, folding back, or bridging; small capacitors are thin cylinders or thin wafers in different orientations, located in the gaps between larger components, with a few more small discs of the same kind near red core. Three very small cylindrical devices are each kept as coarse short posts with connecting rods, two of them outside black core and the other at the front. Remove color bands, glass appearance, fine wire gauges, and fine printed patterns. Resistors and small discs without a given exact count are not assigned exact numbers; keep the placeholder range they form, the gaps, local occlusion, and support with the board, without merging them into an unstructured surface texture."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "Three-block transformer layering and grip ends",
+    "dimension": "Detailed component geometry",
+    "criterion": "Each transformer comprises a blue long block, a white support block below, and a darker central placeholder block. It is low and long overall, wider than one can top. Both white-block ends remain exposed for gripping.",
+    "time_scope": "5.900–8.533 s: During each transformer's entry and after seating.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.4,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.5,
+          "end": 6.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "B6粗短杆脚从对孔下降到约6.667秒落座，检查杆脚与板面接触和落座状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.833,
+          "end": 8.133,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "B7约8.000秒已落座，检查粗短杆脚对孔后的接触与稳定落座状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.9,
+        8.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two later-installed blue-and-white transformers are located in the two front rectangular mounting areas B6 and B7. Each consists of a horizontal blue long block, a white support block beneath it, and a darker central placeholder block; it is wider than a single can top and overall low and long. Both ends of the white block keep exposed end portions available for gripping, and coarse short pin legs underneath express hovering, hole alignment, and seating; remove comb-tooth notches, paint highlights, winding details, and thin metal layers. B6 extends lengthwise horizontally, B7 is to its right with its length oriented more vertically; the two are nearly perpendicular on the board surface and must not be copied into the same orientation; the second is often partly cropped by the right frame edge."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "Differing transformer orientations",
+    "dimension": "Component spatial relationships",
+    "criterion": "During 5.900–8.533 s, assess each transformer only when present in its installation or hold phase: the transformers occupy the coarse rectangular B6 and B7 mounting areas, with B6 extending crosswise and B7 to its right with a more longitudinal long axis. Their nearly perpendicular layout applies when both are present (7.333–8.533 s).",
+    "time_scope": "5.900–8.533 s: B6 installation (5.900–6.833 s) and subsequent holds (6.833–8.533 s); B7 installation (7.333–8.133 s) and subsequent hold (8.133–8.533 s). Assess the two-transformer layout only when both are present (7.333–8.533 s).",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.4,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.9,
+        6.833,
+        7.333,
+        8.133,
+        8.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two later-installed blue-and-white transformers are located in the two front rectangular mounting areas B6 and B7. Each consists of a horizontal blue long block, a white support block beneath it, and a darker central placeholder block; it is wider than a single can top and overall low and long. Both ends of the white block keep exposed end portions available for gripping, and coarse short pin legs underneath express hovering, hole alignment, and seating; remove comb-tooth notches, paint highlights, winding details, and thin metal layers. B6 extends lengthwise horizontally, B7 is to its right with its length oriented more vertically; the two are nearly perpendicular on the board surface and must not be copied into the same orientation; the second is often partly cropped by the right frame edge.",
+      "Another blue-white part enters from the right frame edge, with both the hand and the component partly cropped by the edge. With its long axis oriented more vertically, it is aligned with B7, lowered, and pressed into the hole positions, located to the right of the first one, with the original small black block and thin round disc remaining between the two. By about 00:08.000 the hand has withdrawn and the right part is stable on the board; the two keep a nearly perpendicular layout."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "Round component thick-cylinder and thin-disc proportions",
+    "dimension": "Detailed component geometry",
+    "criterion": "In both listed intervals (9.500–11.400 s; 11.833–13.333 s), the following requirements apply: The round component has a thick dark gray short cylinder with a thin light gray disc on top. The circular face is slightly wider than a can top. The relationship between body thickness and the thin disc remains readable.",
+    "time_scope": "9.500–11.400 s: Round component entry and installed state; 11.833–13.333 s: Board tilting after installation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        11.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The later-installed round shafted part is placed on the side of the empty end near the blue-and-white transformers, and it and the square part that enters later are two independent objects. The round part is represented by a thicker dark gray short cylinder, a thin light gray disc on top, and a short cylindrical shaft in the center; its round face is slightly wider than one can top. On the side, keep three coarse narrow legs side by side and wider bent-plate mounting tabs used for hole alignment and for supporting it raised off the board surface; the front mounting tab keeps a simple round hole. Remove the hex nut detail, the small dark hole and slot at the shaft end, layered ring lines, and realistic metal material. After seating, the body thickness, thin disc, and the support space of the mounting tabs remain distinguishable; the central shaft is kept for the later touch-back positioning, and no shaft rotation demonstration is added."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "Central short shaft on the round component",
+    "dimension": "Detailed component geometry",
+    "criterion": "In all listed intervals (9.500–11.400 s; 11.400–11.833 s; 11.833–13.333 s), while the disc and shaft end are visible, the following requirements apply: A short cylindrical shaft remains at the center of the round component's disc for later return-touch positioning. No independent shaft-rotation demonstration is added.",
+    "time_scope": "9.500–11.400 s: Round component entry and installed state; 11.400–11.833 s: Brief return touch on the disc; 11.833–13.333 s: Board tilting. While the disc and shaft end are visible within all listed intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.6,
+          "end": 11.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂回触时中央短轴的定位关系及无独立转轴动作。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        11.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The later-installed round shafted part is placed on the side of the empty end near the blue-and-white transformers, and it and the square part that enters later are two independent objects. The round part is represented by a thicker dark gray short cylinder, a thin light gray disc on top, and a short cylindrical shaft in the center; its round face is slightly wider than one can top. On the side, keep three coarse narrow legs side by side and wider bent-plate mounting tabs used for hole alignment and for supporting it raised off the board surface; the front mounting tab keeps a simple round hole. Remove the hex nut detail, the small dark hole and slot at the shaft end, layered ring lines, and realistic metal material. After seating, the body thickness, thin disc, and the support space of the mounting tabs remain distinguishable; the central shaft is kept for the later touch-back positioning, and no shaft rotation demonstration is added."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "Round component side legs and mounting tabs",
+    "dimension": "Detailed component geometry and support",
+    "criterion": "During angled entry and seating at 9.500–11.400 s and board tilting at 11.833–13.333 s, the round component has three coarse narrow side legs in a row and wider bent-plate mounting tabs for hole alignment and support above the board. In the seated state reached within 9.500–11.400 s and during board tilting at 11.833–13.333 s, the support space remains readable.",
+    "time_scope": "9.500–11.400 s: Angled round component entry and seating; 11.833–13.333 s: Board tilting of the round component.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.625,
+          "end": 9.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "倾斜入场时三根粗窄侧脚的短暂显露。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        11.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The later-installed round shafted part is placed on the side of the empty end near the blue-and-white transformers, and it and the square part that enters later are two independent objects. The round part is represented by a thicker dark gray short cylinder, a thin light gray disc on top, and a short cylindrical shaft in the center; its round face is slightly wider than one can top. On the side, keep three coarse narrow legs side by side and wider bent-plate mounting tabs used for hole alignment and for supporting it raised off the board surface; the front mounting tab keeps a simple round hole. Remove the hex nut detail, the small dark hole and slot at the shaft end, layered ring lines, and realistic metal material. After seating, the body thickness, thin disc, and the support space of the mounting tabs remain distinguishable; the central shaft is kept for the later touch-back positioning, and no shaft rotation demonstration is added."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Square component thick box and shafted face",
+    "dimension": "Detailed component geometry",
+    "criterion": "The square component is wider than a can top and lower than a can body during 13.333–14.233 s. One face is a thin beige panel with a central short cylindrical shaft throughout 13.333–14.233 s; during 13.333–13.833 s, that face and shaft face the camera, and during 13.833–14.233 s, the thick box's side is discernible.",
+    "time_scope": "13.333–14.233 s: Square component initial display and quick flip; 13.333–13.833 s: Initial display with the beige face and shaft facing the camera; 13.833–14.233 s: Quick flip and visible side view. The face-and-shaft camera-facing requirement applies only to the initial display.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.833,
+          "end": 14.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速翻转中厚盒侧面短暂可见及带轴面的朝向变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.333,
+        13.833,
+        14.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The square part that enters last is represented by a thick square box wider than a can top and lower than a can body, lowered toward the large long slot hole at the empty end near the red core can. Both faces stay on the same box body: one face is a thin beige auxiliary-color panel with a central short cylindrical shaft, the other is a light-colored flat face without a shaft. These two faces and the shaft direction express the flip during a single grip; no transparent or semi-transparent material is made, the interior is not shown through, and the closed side walls are not opened up. Remove adjustment screws, fastening points, decorative small holes, shallow bosses, the hollow and slot at the shaft end, steps, and internal details. Along one side, keep three wide flat coarse legs and their simple root bends; these are the parts needed for the final hole alignment and orientation judgment. When lowering, the shafted face faces the large hole on the board, the shaftless light face faces the camera, and the three legs face the small holes on the side of the large hole near the red core can; the box thickness and its progressive occlusion of the large hole must not be lost.",
+      "The right hand brings a square part in from the right side, positioned in front of the large hole in the board surface and closer to the camera than the board. First the beige flat face and its central short shaft face the camera, with three wide, flat feet extending from the same side. The left hand continues to support the board, and the installed circular shafted part remains behind at the upper right."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "Closed, opaque faces of the square component",
+    "dimension": "Detailed component geometry",
+    "criterion": "The square component remains one closed thick box, with a light-colored shaftless flat face opposite its shafted face. Side thickness and the relationship of its two faces are maintained; it is opaque, does not show its interior through the housing, and has no openings added to the side walls.",
+    "time_scope": "13.833–14.917 s: During the square component's flip, lowering, and held final state.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.333,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速翻转中同一封闭厚盒两面的接续关系与侧面厚度。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The square part that enters last is represented by a thick square box wider than a can top and lower than a can body, lowered toward the large long slot hole at the empty end near the red core can. Both faces stay on the same box body: one face is a thin beige auxiliary-color panel with a central short cylindrical shaft, the other is a light-colored flat face without a shaft. These two faces and the shaft direction express the flip during a single grip; no transparent or semi-transparent material is made, the interior is not shown through, and the closed side walls are not opened up. Remove adjustment screws, fastening points, decorative small holes, shallow bosses, the hollow and slot at the shaft end, steps, and internal details. Along one side, keep three wide flat coarse legs and their simple root bends; these are the parts needed for the final hole alignment and orientation judgment. When lowering, the shafted face faces the large hole on the board, the shaftless light face faces the camera, and the three legs face the small holes on the side of the large hole near the red core can; the box thickness and its progressive occlusion of the large hole must not be lost."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "Three coarse legs on the same side of the square component",
+    "dimension": "Detailed component geometry",
+    "criterion": "Three broad, flat coarse legs remain along one side of the square component. Side turning reveals their orientation for the final hole alignment.",
+    "time_scope": "13.333–14.917 s: During initial display, the side view of the flip, and the final segment.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.833,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速翻转中粗引脚的宽面、厚度、根部弯折及最终对孔朝向接续",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The square part that enters last is represented by a thick square box wider than a can top and lower than a can body, lowered toward the large long slot hole at the empty end near the red core can. Both faces stay on the same box body: one face is a thin beige auxiliary-color panel with a central short cylindrical shaft, the other is a light-colored flat face without a shaft. These two faces and the shaft direction express the flip during a single grip; no transparent or semi-transparent material is made, the interior is not shown through, and the closed side walls are not opened up. Remove adjustment screws, fastening points, decorative small holes, shallow bosses, the hollow and slot at the shaft end, steps, and internal details. Along one side, keep three wide flat coarse legs and their simple root bends; these are the parts needed for the final hole alignment and orientation judgment. When lowering, the shafted face faces the large hole on the board, the shaftless light face faces the camera, and the three legs face the small holes on the side of the large hole near the red core can; the box thickness and its progressive occlusion of the large hole must not be lost."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "Partial hand-block connections and coordinated coarse grip changes",
+    "dimension": "Coarse hand structure and motion",
+    "criterion": "The following requirements apply during each grip, press, return touch, board hold, and flip within all listed intervals (0.667–1.667 s; 2.167–4.333 s; 5.900–6.833 s; 7.333–8.133 s; 9.500–11.400 s; 11.400–11.833 s; 11.833–13.333 s; 13.333–14.917 s). Each hand consists of a partial palm block and the minimum opposing gripping blocks, with only the movable coarse segments needed for pinching, release, return touches, and board support. The blocks and represented segments retain their shapes, distinct opposing boundaries, and continuous connections without unintended self-penetration or disconnection. the existing movable segments change direction and bend within ranges consistent with the changing grip and held-object orientation; they do not reverse-fold, twist abnormally, or lose their corresponding connections.",
+    "time_scope": "0.667–1.667 s: White-core can grip, pressing, and release; 2.167–4.333 s: Black-core can grip, adjustment, pressing, and release; 5.900–6.833 s: B6 grip, lowering, pressing, and release; 7.333–8.133 s: B7 grip, lowering, pressing, and release; 9.500–11.400 s: Round-component grip, alignment, pressing, and release; left-hand board support; 11.400–11.833 s: Disc return touch and movement toward the board edge; left-hand board support; 11.833–13.333 s: Two-hand board hold and tilting; 13.333–14.917 s: Square-component grip, flip, and final pressing; left-hand board support.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 4.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.4,
+          "end": 8.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.0,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.542,
+          "end": 1.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "白罐释放和撤手时粗手块的连接与协调弯曲",
+          "scope_role": ""
+        },
+        {
+          "start": 4.042,
+          "end": 4.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黑罐短压、释放和撤手时粗手块的连接与协调弯曲",
+          "scope_role": ""
+        },
+        {
+          "start": 6.542,
+          "end": 6.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "B6落座与松开时对向粗手块的连接和姿态变化",
+          "scope_role": ""
+        },
+        {
+          "start": 7.875,
+          "end": 8.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "B7释放与撤手时粗手块的连接和姿态变化",
+          "scope_role": ""
+        },
+        {
+          "start": 11.075,
+          "end": 11.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "圆件按压至首次释放时粗手块的连接和姿态变化",
+          "scope_role": ""
+        },
+        {
+          "start": 11.5,
+          "end": 11.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短暂回触及离开圆盘时现有活动粗段的连接和协调弯曲",
+          "scope_role": ""
+        },
+        {
+          "start": 11.733,
+          "end": 12.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右手由回触转为板边支撑时粗手块的连接和握持变化",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "方件快速翻转时同一夹持中粗段的协调弯曲和连接",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        1.667,
+        2.167,
+        4.333,
+        5.9,
+        6.833,
+        7.333,
+        8.133,
+        9.5,
+        11.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Each hand is represented by a partial palm block and the minimal opposing gripping blocks serving the thumb and index finger functions, with a few movable coarse finger segments where needed to perform pinching, releasing, touching back, and supporting the board edge.",
+      "no skin texture, fingerprints, fingernails, muscles, or soft skin deformation are made.",
+      "Maintaining the same pinch grip, the square part is carried slightly toward the right frame edge, then flipped back in front of the board.",
+      "For joints, moving parts, or deformations that the task requires to be retained, check whether their direction, range, and coordination are reasonable.",
+      "For example, an existing moving part bending backward at a joint incorrectly, twisting abnormally, or becoming disconnected are possible manifestations of this type of problem."
+    ],
+    "observation_limits": "Assess only visible partial palm blocks, opposing gripping blocks, and the coarse movable segments required by the target query. Allow normal occlusion, frame cropping, and reasonable overlaps at connections. Do not infer hidden joint angles, impose numerical angle limits, require extra segments or a complete hand/person, or restore fingernails, anatomical knuckles, finger-pad curvature, or soft contact flattening.",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "Opposing coarse-block grips and transfer of support",
+    "dimension": "Contact and support interaction",
+    "criterion": "In each listed interval (0.667–1.667 s; 2.167–4.333 s; 5.900–6.833 s; 7.333–8.133 s; 9.500–11.400 s; 13.333–14.917 s), for its corresponding component: The white- and black-core cans, B6/B7, the round component, and the square component are contacted on opposite sides by opposing coarse gripping blocks. Within each seating-to-release interval (0.667–1.667 s; 2.167–4.333 s; 5.900–6.833 s; 7.333–8.133 s; 9.500–11.400 s): The first five, which require release, are seated stably before the grip opens and withdraws, leaving them supported on the board. In 13.333–14.917 s: The square component remains pinched and pressed in the final state.",
+    "time_scope": "0.667–1.667 s: White-core can holding, seating, and release; 2.167–4.333 s: Black-core can holding, seating, and release; 5.900–6.833 s: B6 holding, seating, and release; 7.333–8.133 s: B7 holding, seating, and release; 9.500–11.400 s: Round-component holding, seating, and release; 13.333–14.917 s: Square-component holding and assembly through the final pinched-and-pressed state.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 4.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.4,
+          "end": 8.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.0,
+          "end": 11.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.833,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.542,
+          "end": 1.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "白罐落稳后松开、撤手及转为板上支撑的接触边界",
+          "scope_role": ""
+        },
+        {
+          "start": 4.042,
+          "end": 4.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黑罐短压落稳后松开、撤手及转为板上支撑的接触边界",
+          "scope_role": ""
+        },
+        {
+          "start": 6.542,
+          "end": 6.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "B6落座后解除粗块夹持并转为板上支撑",
+          "scope_role": ""
+        },
+        {
+          "start": 7.875,
+          "end": 8.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "B7解除夹持与撤手后的稳定支撑",
+          "scope_role": ""
+        },
+        {
+          "start": 11.075,
+          "end": 11.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "圆件按压至首次释放、撤手并转为板上支撑的接触边界",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "方件快速翻转时对向粗块接触和随姿态调整的连续性",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        1.667,
+        2.167,
+        4.333,
+        5.9,
+        6.833,
+        7.333,
+        8.133,
+        9.5,
+        11.4,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Show only the partial hands entering the close-up, without completing full human figures. Each hand is represented by a partial palm block and the minimal opposing gripping blocks serving the thumb and index finger functions, with a few movable coarse finger segments where needed to perform pinching, releasing, touching back, and supporting the board edge. A stable light matte color distinguishes hands from components; no skin texture, fingerprints, fingernails, muscles, or soft skin deformation are made. The installing hand mainly enters from the right, the two gripping blocks establish actual contact on opposite sides of the component, and the hand's volume may occlude component corners and adjacent small components. In the second half, the left hand supports the board edge from the lower left, the right hand moves to the right edge, and both hands together lift and tilt-swing the board; installed parts always move with the board and do not slide on it. In the final segment, when the right hand again grips the new square part, the left hand continues supporting the board.",
+      "The right hand keeps gripping the square part and moves it down toward the large long slot hole, making small adjustments to its angle and left-right position so the three wide, flat feet approach the small holes beside the large hole, and the thick square box gradually covers the large hole through which the blue background was previously visible. By about 00:14.667 it is nearly flat; the light-colored top face, the box's side thickness, and the coarse feet near the red-core box are still visible. One gripping block presses on the upper edge and the other supports the lower edge, occluding part of the surface and corners. Frame 358 reaches and holds this final state, still being pinched and pressed, until the end; do not add a post-release state."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Three continuous hand-and-component entries across frame edges",
+    "dimension": "Motion continuity",
+    "criterion": "During 0.667–1.667 s: The white-core can and gripping hand enter from the right edge, during 2.167–3.833 s, the black-core can and hand from the upper right, and during 7.333–8.133 s, B7 and hand from the right edge. In all three listed entry intervals (0.667–1.667 s; 2.167–3.833 s; 7.333–8.133 s): Paths across the frame boundary and into their arrival positions remain continuous for coarse hand blocks and held components.",
+    "time_scope": "0.667–1.667 s: White-core can and hand entry from the right edge, beginning at 0.667 s; 2.167–3.833 s: Black-core can and hand entry from the upper right, beginning at 2.167 s; 7.333–8.133 s: B7 and hand entry from the right edge, beginning at 7.333 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 4.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.833,
+          "end": 8.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.667,
+          "end": 1.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "白罐与粗手块从右框边短暂跨入的路径及到达方向连续性",
+          "scope_role": ""
+        },
+        {
+          "start": 2.167,
+          "end": 2.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黑罐与粗手块从右上框边短暂跨入的路径及到达方向连续性",
+          "scope_role": ""
+        },
+        {
+          "start": 7.333,
+          "end": 7.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "B7与粗手块从右框边短暂跨入的路径及到达方向连续性",
+          "scope_role": ""
+        },
+        {
+          "start": 1.1666666667,
+          "end": 1.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐1.166667–1.500秒源帧，包含29、31、32、34、35以核验白罐携带手的入场路径。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        1.667,
+        2.167,
+        3.833,
+        7.333,
+        8.133
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The right hand, gripping the white-core box, enters from the right frame edge, with most of the hand and box near or beyond the right edge. First the taller side face and the coarse feet on the bottom are seen; then the white circular top-surface block turns toward the camera. The coarse feet are aligned with the white-core hole positions in front of the yellow core, with small tilting swings and downward pressing; the hand occludes part of the adjacent small black square block. By the end of this segment, the hand releases and withdraws; the white-core box remains on the board, and the central black-core position is still empty.",
+      "The right hand brings the black-core box in from the upper right, first showing its side obliquely, then turning the dark gray circular top surface upward. The gripping blocks enter the close shot substantially, and the box moves toward the empty black-core position in front of the red core. Keeping the pinch grip, it tilts slightly left and right, lifts one side and lowers it again, seeking alignment between the bottom feet and the holes, and gradually lowers the box bottom. The surrounding small cylinder, thin-disc, and short-post components stay in place, avoiding interpenetration with one another.",
+      "Another blue-white part enters from the right frame edge, with both the hand and the component partly cropped by the edge. With its long axis oriented more vertically, it is aligned with B7, lowered, and pressed into the hole positions, located to the right of the first one, with the original small black block and thin round disc remaining between the two. By about 00:08.000 the hand has withdrawn and the right part is stable on the board; the two keep a nearly perpendicular layout."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "Right hand changes from board support to taking the square component",
+    "dimension": "Contact and motion continuity",
+    "criterion": "As board tilting (11.833–13.333 s) transitions to square-component installation (13.333–13.833 s), the right hand changes from supporting the board's right edge to gripping the new square component. Throughout 11.833–13.833 s, across both listed stages: Release, departure, and re-entry remain continuous, while the left hand keeps supporting the board through the transition.",
+    "time_scope": "11.833–13.833 s: Continuous transition from board tilting to square-component entry; 11.833–13.333 s: Board-edge support during board tilting; 13.333–13.833 s: New square-component entry and gripping. The transition proceeds from board tilting in 11.833–13.333 s to square-component entry in 13.333–13.833 s; continuity and left-hand support apply across both stages.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.333,
+          "end": 14.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.875,
+          "end": 13.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右手放开板边、分离退出及换持接续的短接触边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.833,
+        13.333,
+        13.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Show only the partial hands entering the close-up, without completing full human figures. Each hand is represented by a partial palm block and the minimal opposing gripping blocks serving the thumb and index finger functions, with a few movable coarse finger segments where needed to perform pinching, releasing, touching back, and supporting the board edge. A stable light matte color distinguishes hands from components; no skin texture, fingerprints, fingernails, muscles, or soft skin deformation are made. The installing hand mainly enters from the right, the two gripping blocks establish actual contact on opposite sides of the component, and the hand's volume may occlude component corners and adjacent small components. In the second half, the left hand supports the board edge from the lower left, the right hand moves to the right edge, and both hands together lift and tilt-swing the board; installed parts always move with the board and do not slide on it. In the final segment, when the right hand again grips the new square part, the left hand continues supporting the board.",
+      "The right hand brings a square part in from the right side, positioned in front of the large hole in the board surface and closer to the camera than the board. First the beige flat face and its central short shaft face the camera, with three wide, flat feet extending from the same side. The left hand continues to support the board, and the installed circular shafted part remains behind at the upper right.",
+      "Within the permitted range of overall or local motion, maintain the coherence of path, orientation, speed changes, arrival, dwelling, departure, and the order of actions, so that motion is consistent with the specified events and timing. For example, unintended teleporting, jitter, sudden flips, interpolation overshoot, or errors in joining multiple motion phases are only some of the manifestations to watch for. Local coordinated motion required by the main text should be completed; gaits, pose changes, or secondary motion that the main text permits to be omitted are not added for \"lack of naturalness.\" Preserve the specified degrees of freedom of motion, shape restrictions, and intentional discontinuous changes."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "White-core turning, hole alignment, release, and short pause",
+    "dimension": "Installation action and timing",
+    "criterion": "At its partly cropped entry from the right, the white-core can first shows its tall side and coarse legs, then turns its white circular top toward the camera. Its legs align with holes in front of yellow core as it tilts slightly and presses down; hand blocks partly occlude a neighboring small block. The hand releases and withdraws. White core remains stable, black core and B6/B7 remain empty, and neighboring coarse supports are revealed.",
+    "time_scope": "0.667–2.167 s: White-core installation and withdrawal, followed by the post-installation pause.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.542,
+          "end": 1.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "白芯罐落稳后的放手与撤离接触解除边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.875,
+          "end": 1.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐0.875–1.667秒全部源帧，核验侧面到圆面次序、短暂倾摆与粗腿对孔。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        2.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The right hand, gripping the white-core box, enters from the right frame edge, with most of the hand and box near or beyond the right edge. First the taller side face and the coarse feet on the bottom are seen; then the white circular top-surface block turns toward the camera. The coarse feet are aligned with the white-core hole positions in front of the yellow core, with small tilting swings and downward pressing; the hand occludes part of the adjacent small black square block. By the end of this segment, the hand releases and withdraws; the white-core box remains on the board, and the central black-core position is still empty.",
+      "Maintain the oblique overhead close shot; the white-core box is stable on the right, and the front B6 and B7 mounting areas are still empty. The frame drifts slightly; after the hand leaves, the empty black-core position and the surrounding support feet are briefly revealed; no other actions are added."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "Repeated black-core grip adjustments and firm seating",
+    "dimension": "Installation action and timing",
+    "criterion": "The black-core can first shows its side obliquely, then turns its top upward and reaches the empty position in front of red core. Coarse blocks keep pinching as it tilts left and right, lifts an edge and lowers it again, and gradually descends into hole alignment. A quick press seats it firmly; the hand withdraws. All four cans stand stably, black core's top and side are exposed, and adjacent coarse small components remain supported in place.",
+    "time_scope": "2.167–4.333 s: Black-core installation, including grip adjustments, seating, and withdrawal, followed by the installed state.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.667,
+          "end": 4.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.042,
+          "end": 4.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黑芯罐短促下压落稳及撤手的关键接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.167,
+          "end": 3.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐2.167–3.833秒全部源帧，核验黑罐初始侧面、左右倾摆与脚部到孔的过程。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.167,
+        4.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The right hand brings the black-core box in from the upper right, first showing its side obliquely, then turning the dark gray circular top surface upward. The gripping blocks enter the close shot substantially, and the box moves toward the empty black-core position in front of the red core. Keeping the pinch grip, it tilts slightly left and right, lifts one side and lowers it again, seeking alignment between the bottom feet and the holes, and gradually lowers the box bottom. The surrounding small cylinder, thin-disc, and short-post components stay in place, avoiding interpenetration with one another.",
+      "Continuing the fine adjustment, a short, quick downward press stabilizes the black-core box, and the hand withdraws at about 00:04.167. The red, yellow, black, and white boxes all stand on the board; the black core's side and top surfaces are fully revealed, and the adjacent small components and support feet maintain their original support."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "Coarse gripping contacts and clearance around the black-core can",
+    "dimension": "Geometric and spatial plausibility",
+    "criterion": "The following contact-and-boundary requirement applies to can gripping in 0.667–1.667 s and 2.167–4.333 s, and to disc return touch, square-component holding, and board pinching in 11.400–14.917 s: When gripping cans, touching back on the disc, holding the square component, or pinching the board, coarse hand blocks, objects, and board edges retain their own boundaries and actual contact without penetration that breaks those relationships. During 2.167–4.333 s: The black-core can descends clear of nearby coarse small components.",
+    "time_scope": "0.667–1.667 s: White-core can gripping contacts; 2.167–4.333 s: Black-core can gripping contacts and descent clear of nearby coarse small components; 11.400–14.917 s: Disc return touch, board pinching, and square-component holding.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 4.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.9,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.542,
+          "end": 1.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "白芯罐撤手时的短接触解除边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.042,
+          "end": 4.292,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黑芯罐短下压与撤手时的接触边界及邻近粗略组件净空。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.6,
+          "end": 11.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "圆盘短暂回触轻压的接触建立与解除。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.875,
+          "end": 13.583,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右手放开板边及转为持握方件时的接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "方件快速翻转期间的粗略持握接触与物体边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        1.667,
+        2.167,
+        4.333,
+        11.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Show only the partial hands entering the close-up, without completing full human figures. Each hand is represented by a partial palm block and the minimal opposing gripping blocks serving the thumb and index finger functions, with a few movable coarse finger segments where needed to perform pinching, releasing, touching back, and supporting the board edge. A stable light matte color distinguishes hands from components; no skin texture, fingerprints, fingernails, muscles, or soft skin deformation are made. The installing hand mainly enters from the right, the two gripping blocks establish actual contact on opposite sides of the component, and the hand's volume may occlude component corners and adjacent small components. In the second half, the left hand supports the board edge from the lower left, the right hand moves to the right edge, and both hands together lift and tilt-swing the board; installed parts always move with the board and do not slide on it. In the final segment, when the right hand again grips the new square part, the left hand continues supporting the board.",
+      "The right hand brings the black-core box in from the upper right, first showing its side obliquely, then turning the dark gray circular top surface upward. The gripping blocks enter the close shot substantially, and the box moves toward the empty black-core position in front of the red core. Keeping the pinch grip, it tilts slightly left and right, lifts one side and lowers it again, seeking alignment between the bottom feet and the holes, and gradually lowers the box bottom. The surrounding small cylinder, thin-disc, and short-post components stay in place, avoiding interpenetration with one another.",
+      "Maintain the proportions, entity boundaries, connections, containment, support, passage, and occlusion relationships required by the current representation, and avoid unintended interpenetration, self-intersection, penetration, or geometric anomalies that break these relationships. For example, an object entering an entity that should block it, passing through a closed boundary during motion, or sinking into a support surface for no reason are all problems to be identified on this basis. Normal occlusion, passing through holes, container containment, and reasonable overlaps needed to compose the same model are not directly judged as interpenetration. Inspection centers on the spatial relationships the task requires and does not require filling in the full thickness, internal structure, or surface detail of the real object for this purpose."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "Continuous sweep after can installation and empty end at upper left",
+    "dimension": "Camera path and composition",
+    "criterion": "The same close-up continuously pulls back slightly, lowers the overhead angle, and sweeps a short distance around the board, showing more of the tall can sides. The visible board edge changes from low-left/high-right to high-left/low-right; the empty end with the large slot enters at upper left. B6/B7 stay empty, and all four cans and small components remain fixed to the board.",
+    "time_scope": "4.333–5.400 s: Continuous close-up sweep after can installation; compare the board-edge orientation from the start to the end and check the empty end as it enters view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333,
+        5.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Within the same close shot, the viewing angle changes continuously: the camera pulls back slightly and lowers its overhead angle, sweeping a short distance around the board to reveal more of the boxes' tall side faces. The board edge in the frame gradually changes from low-left/high-right to high-left/low-right, and the blank end with the large long slot hole enters the upper left. The two transformer mounting areas are still empty, and the four boxes and small components do not move relative to the board."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "First full-frame fade and hovering-component composition",
+    "dimension": "Shot transition and state continuity",
+    "criterion": "The whole frame rapidly fades dark, approaching full black, then fades up in a new oblique overhead close-up. It emphasizes black core and the front B6 area, with red/yellow behind and white to the right. The first transformer already hovers over the front area.",
+    "time_scope": "5.400–5.900 s: Fade-out through near-black, composition change, then fade-in to the new hovering-component composition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.9,
+          "end": 6.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.4,
+          "end": 5.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短淡黑、换构图及淡入末尾悬停状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.4,
+        5.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The entire frame darkens rapidly, nearing full black at about 00:05.633, then fades up into a new oblique overhead close shot. The new composition emphasizes the black-core box and the front-side B6 mounting area; the red and yellow boxes are still at the back, and the white core is on the right. At the tail of the fade-in, the right hand has already brought the first blue-white proxy part, hovering above the empty front mounting area."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Second fade and lower-left board-support composition",
+    "dimension": "Shot transition and state continuity",
+    "criterion": "The entire frame fades dark, nears black, then fades into a new composition at normal brightness. The component face still faces the camera. The empty end is right, the large slot lower right, red core lower left, black core middle left, one transformer upper left, and another column is cropped at the left edge. The lower-left hand block already supports the board.",
+    "time_scope": "8.533–9.500 s: Second fade-out through near-black, composition change, then fade-in to the new board-support composition at normal brightness.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.033,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.842,
+          "end": 9.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次短黑场及暗中换构图的前后状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.533,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The entire frame fades to dark again, nearing black from about 00:08.967 to 00:09.000; then a new composition fades in, returning to normal brightness by the end of this segment. The component side of the board still faces the camera, but the compositional orientation has changed: the blank end is on the right, the large long slot hole is at the lower right, the red core is at the lower left, the black core is at the middle left, one blue-white part is at the upper left, and another column of components is cropped more by the left frame edge. The board occupies the upper and middle areas, leaving a large area of blue flat surface below, and a hand at the lower left supports the board edge."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "B6 hovering, straightening, insertion, and stability",
+    "dimension": "Installation action and timing",
+    "criterion": "Two gripping blocks pinch B6's exposed white end and side. It first hovers above B6 and straightens slightly, then descends and receives fine adjustments. Blue long block, white support, and dark central layering remain present. It seats and the hand is out. It stays crosswise and stable while B7 remains empty.",
+    "time_scope": "5.900–7.333 s: B6 hovering and straightening, insertion and seating, then hand withdrawal and the stable post-installation pause with B7 empty.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.4,
+          "end": 7.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.542,
+          "end": 6.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "B6落座、接触解除和撤手完成的关键边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.9166666667,
+          "end": 6.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐5.916667–6.500秒全部源帧，核验B6小幅旋正与调整，区别于镜头漂动。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.9,
+        7.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two gripping blocks pinch the white end and the side of the first blue-white part, straightening it slightly above B6. Retain the long blue block, the white support block, the darker middle section, and the downward-extending coarse feet facing the hole positions. The component first hovers, then descends, is fine-adjusted, and is pressed in; by about 00:06.667 it is seated, the hand begins to move away, and by the end of this segment it has fully withdrawn.",
+      "The first blue-white part lies stably crosswise on the front side of the board; its feet and the lower edge of the white support block stay close to the mounting area, and B7 on the right is still empty. The camera is fairly stable, and the four boxes and the dark gray small block in the middle maintain their front-to-back layering."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "Longitudinal B7 installation and the two-component pause",
+    "dimension": "Installation action and timing",
+    "criterion": "During entry, B7 and the coarse hand blocks are partly cropped at the right edge. With a longitudinal orientation, B7 is positioned to the right of B6, descends, and presses firm. The original small black block and thin disc remain between the two. The hand withdraws; both components stay stable in different orientations, with continuous front-back occlusion.",
+    "time_scope": "7.333–8.533 s: Longitudinal B7 installation and the two-component pause",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.833,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.875,
+          "end": 8.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验撤手接触解除及两组件撤手后的稳定支撑。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.333,
+          "end": 7.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐7.333–7.500秒全部源帧，包含178、179以核验B7入场裁切状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.333,
+        8.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Another blue-white part enters from the right frame edge, with both the hand and the component partly cropped by the edge. With its long axis oriented more vertically, it is aligned with B7, lowered, and pressed into the hole positions, located to the right of the first one, with the original small black block and thin round disc remaining between the two. By about 00:08.000 the hand has withdrawn and the right part is stable on the board; the two keep a nearly perpendicular layout.",
+      "Hold the composition for a brief pause; the two blue-white parts, the four boxes, and the small components are stable, and the long blue block on the right is still partly out of frame."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "Round component angled entry from upper right and leveling",
+    "dimension": "Installation action and orientation",
+    "criterion": "The lower-left hand block continues supporting the board. The right hand brings the round component from upper right, initially oblique with its thin disc and short shaft facing the camera slightly to the right. It moves to the empty position above the large slot beside the transformer and turns its disc upward, preserving the thin disc.",
+    "time_scope": "9.500–10.367 s: Round component angled entry from upper right and leveling",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 10.867,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.75,
+          "end": 9.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐9.750–9.875秒源帧，核验圆部件跨画边入场方向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        10.367
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The lower-left hand continues to support the board. At about 00:09.733, the right hand, gripping a dark gray circular part, enters from the upper right, first holding it at an oblique attitude, with the light gray disc and short shaft facing toward the camera and slightly right, and three coarse, narrow feet on the side extending to the left. It is moved above the large long slot hole to the empty position next to the blue-white part, then gradually turned so the disc faces up, preserving the relationship between the short cylinder's thickness and the thin disc."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "Round component lowering and alignment with the large slot still empty",
+    "dimension": "Installation contact and timing",
+    "criterion": "The component is lowered slowly, bringing coarse side legs and mounting tabs to the corresponding board holes. The disc gradually levels and the short shaft stands upright. It is firmly pressed. By the end of this segment, it is stable in the upper half of the reserved end, with its front coarse tab hole visible and the large slot below still empty.",
+    "time_scope": "10.367–11.400 s: Round component lowering and alignment with the large slot still empty",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.867,
+          "end": 11.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.2,
+          "end": 11.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验末压至放手的盘缘接触解除与释放后的稳定安装。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.75,
+          "end": 11.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐10.750–11.125秒源帧，核验露出的粗腿、安装耳与板孔对应。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.367,
+        11.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The two gripping blocks keep contact with opposite edges of the disc, lowering it slowly and making small left-right alignment adjustments so the side feet and mounting ears drop toward the corresponding board holes. The disc gradually levels out and the short shaft stands upright; at about 00:11.200 it is still being pressed, then released. By the end of this segment, the circular part remains mounted on the upper half of the reserved empty end, the coarse mounting ear with a hole at the front is visible, and the large long slot hole below is still empty."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Return touch on the disc followed by movement to the board edge",
+    "dimension": "Contact action and order",
+    "criterion": "The right hand first leaves the round component. The coarse thumb-function block returns beside the central shaft for a brief light press, then moves toward the board's right edge. The round component remains in place, without added independent shaft-core rotation.",
+    "time_scope": "11.400–11.833 s: Return touch on the disc followed by movement to the board edge",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.9,
+          "end": 12.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.475,
+          "end": 11.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验先离后回、短回触的接触建立与解除以及触后朝右侧板边移动。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.4,
+        11.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The right hand first leaves the circular part; then, from about 00:11.600 to 00:11.733, the coarse gripping block corresponding to the thumb returns beside the central shaft of the disc, makes a brief light-pressing contact, and then moves toward the right edge of the board. The circular part stays in place; only the returning touch is shown, without adding any action of independently rotating the shaft core."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "Two-handed board lift and tilt with installed components moving together",
+    "dimension": "Support and coordinated motion",
+    "criterion": "Both hand blocks pinch the left and right board edges, lift the whole board slightly, and tilt it back and forth, first noticeably oblique and then back to a nearly frontal oblique overhead attitude. All installed components move with the board. Cylinder side thickness and wide tabs become visible as angles change. The board's back does not face the camera. It settles, leaving space at the lower-right large hole for the next installation.",
+    "time_scope": "11.833–13.333 s: From the pronounced tilt through settling.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Both hands pinch the left and right board edges, lift the whole board slightly, and tilt it back and forth, first turning it noticeably oblique, then returning to a nearly frontal oblique overhead attitude. All installed parts move together with the board, and the side thickness and wide mounting ears of the circular part are revealed as the angle changes. The camera follows the composition slightly; the back of the board does not flip toward the camera. After about 00:13.233 it settles, leaving space for the next installation at the large hole on the lower right."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "Shafted square-face display with both components remaining independent",
+    "dimension": "Spatial and state correspondence",
+    "criterion": "The right hand brings the square component from the right, closer to the camera than the board. Its beige face and central short shaft face the camera, with three coarse legs extending from the same side. The left hand continues supporting the board; the installed round component stays behind at upper right. Round and square components remain independent.",
+    "time_scope": "13.333–13.833 s: Shafted square-face display with both components remaining independent",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.833,
+          "end": 14.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.333,
+        13.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The right hand brings a square part in from the right side, positioned in front of the large hole in the board surface and closer to the camera than the board. First the beige flat face and its central short shaft face the camera, with three wide, flat feet extending from the same side. The left hand continues to support the board, and the installed circular shafted part remains behind at the upper right."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "Rapid flip of the same square box",
+    "dimension": "Motion and orientation transition",
+    "criterion": "During the same coarse-block pinch, the square component flips quickly back in front of the board, exposing the thick box side. Its light-colored shaftless face faces the camera, its legs are on the red-core side. It remains the same object.",
+    "time_scope": "13.833–14.233 s: Brief side exposure during the flip; retained face and leg orientations in the post-flip phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.333,
+          "end": 14.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速翻转中同一方件、粗略侧厚和三条腿的接续及翻转后朝向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.833,
+        14.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Maintaining the same pinch grip, the square part is carried slightly toward the right frame edge, then flipped back in front of the board. In between, the side of the thick square box and the three wide, flat feet are briefly shown. When the flip ends, the light-colored shaftless face of the same box faces the camera, the three feet are on the side near the red-core box, and the shaft on the beige face now points toward the large opening in the board; do not split it or swap in a different object."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Square-component lowering and final orientation",
+    "dimension": "Installation path and spatial relationships",
+    "criterion": "The right hand keeps gripping the square component as it descends toward the large slot, making small angle and left-right adjustments. Toward the end of lowering, it is nearly flat, with the light-colored shaftless face toward the camera, the shafted face toward the board opening, and side thickness visible.",
+    "time_scope": "14.233–14.917 s: Lowering process.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.733,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.25,
+          "end": 14.6666666667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐14.250–14.666667秒全部源帧，包含343–344、346–347、349–350以核验角度和左右调整。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.233,
+        14.917
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The square part that enters last is represented by a thick square box wider than a can top and lower than a can body, lowered toward the large long slot hole at the empty end near the red core can. Both faces stay on the same box body: one face is a thin beige auxiliary-color panel with a central short cylindrical shaft, the other is a light-colored flat face without a shaft. These two faces and the shaft direction express the flip during a single grip; no transparent or semi-transparent material is made, the interior is not shown through, and the closed side walls are not opened up. Remove adjustment screws, fastening points, decorative small holes, shallow bosses, the hollow and slot at the shaft end, steps, and internal details. Along one side, keep three wide flat coarse legs and their simple root bends; these are the parts needed for the final hole alignment and orientation judgment. When lowering, the shafted face faces the large hole on the board, the shaftless light face faces the camera, and the three legs face the small holes on the side of the large hole near the red core can; the box thickness and its progressive occlusion of the large hole must not be lost.",
+      "The right hand keeps gripping the square part and moves it down toward the large long slot hole, making small adjustments to its angle and left-right position so the three wide, flat feet approach the small holes beside the large hole, and the thick square box gradually covers the large hole through which the blue background was previously visible. By about 00:14.667 it is nearly flat; the light-colored top face, the box's side thickness, and the coarse feet near the red-core box are still visible. One gripping block presses on the upper edge and the other supports the lower edge, occluding part of the surface and corners. Frame 358 reaches and holds this final state, still being pinched and pressed, until the end; do not add a post-release state."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "Coarse blocks still pinching and pressing at the final frame",
+    "dimension": "Final contact and visibility",
+    "criterion": "One coarse gripping block presses the square component's upper edge and the other supports its lower edge, occluding part of the faces and corners. The light-colored upper face, side thickness, and coarse legs on the red-core side remain visible.",
+    "time_scope": "14.667–14.917 s: From near-level placement through the end of frame 358’s display.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.167,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.667,
+        14.917
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The right hand keeps gripping the square part and moves it down toward the large long slot hole, making small adjustments to its angle and left-right position so the three wide, flat feet approach the small holes beside the large hole, and the thick square box gradually covers the large hole through which the blue background was previously visible. By about 00:14.667 it is nearly flat; the light-colored top face, the box's side thickness, and the coarse feet near the red-core box are still visible. One gripping block presses on the upper edge and the other supports the lower edge, occluding part of the surface and corners. Frame 358 reaches and holds this final state, still being pinched and pressed, until the end; do not add a post-release state."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Stable identities and forms across occlusion and transitions",
+    "dimension": "Whole-video consistency",
+    "criterion": "Across all listed intervals (4.333–5.900 s; 8.533–9.500 s; 11.833–13.333 s; 13.833–14.917 s), the following requirements apply throughout, especially before and after occlusion and both fade transitions. The board and components retain their original identities, counts, and installed states. Component proportions remain stable; legs and mounting tabs remain attached to their respective components. Auxiliary-color identities stay stable, without unexplained flicker beyond normal illumination changes. Identity, count, and installed-state continuity is assessed after hand occlusion, angle changes, and tilting within these ranges. Prescribed fades are excluded from unexplained-flicker assessment.",
+    "time_scope": "4.333–5.900 s: Identity, count, installed-state, form, and auxiliary-color continuity; 8.533–9.500 s: Identity, count, installed-state, form, and auxiliary-color continuity; 11.833–13.333 s: Identity, count, installed-state, form, and auxiliary-color continuity; 13.833–14.917 s: Identity, count, installed-state, form, and auxiliary-color continuity. Throughout these ranges, especially before and after occlusion and both fade transitions. Identity, count, and installed-state continuity is assessed after hand occlusion, angle changes, and tilting within these ranges. Prescribed fades are excluded from unexplained-flicker assessment.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 6.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.033,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.5,
+          "end": 5.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一次淡黑换角边界前后核对既有组件身份及安装状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.833333,
+          "end": 9.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次淡黑换角边界前后核对既有组件身份及安装状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速翻转中核对同一方件的形体、粗脚归属和辅助色连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333,
+        5.9,
+        8.533,
+        9.5,
+        11.833,
+        13.333,
+        13.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The four cans are each represented by a light gray box of noticeable height, with the top faces distinguished by simple circular auxiliary color patches as red core, yellow core, black core, and white core; each circle is about two-thirds of the box-top width. At the start, red core is already on the left and yellow core on the right; black core later lands in front of red core, white core first lands in front of yellow core, ending in two rows, front and back, for four in total. At the bottom, only coarse short pin legs for hole alignment, pressing down, and support are kept. Remove the round-face single slot, fine folded edges, seams, grain, tiny marks, and metallic reflections; reflections must not be built as extra solids. The box height and occlusion range, and the side and top-face orientations during picking and placing, must still be preserved.",
+      "The board originally has seven smaller black three-leg packages, each represented by a dark gray small cube and three coarse legs; the legs keep their standoff height above the board, and the D-shaped specific shell outline is not restored. Two are in front of the red and yellow cans, another two are respectively outside black core and between the black and white cans toward the front, and the remaining three are farther forward, of which two are between the two transformer mounting areas and one is near the outer board edge. There are also four cylindrical capacitors, represented by dark gray cylinders and necessary short legs, located respectively outside yellow core, in front of white core, outside black core toward the front, and near the front outer corner; individual slightly tilted poses are kept, and top vent grooves, fine printing, and sleeve details are removed. These already-installed components keep fixed positions relative to the board throughout the film.",
+      "Show only the partial hands entering the close-up, without completing full human figures. Each hand is represented by a partial palm block and the minimal opposing gripping blocks serving the thumb and index finger functions, with a few movable coarse finger segments where needed to perform pinching, releasing, touching back, and supporting the board edge. A stable light matte color distinguishes hands from components; no skin texture, fingerprints, fingernails, muscles, or soft skin deformation are made. The installing hand mainly enters from the right, the two gripping blocks establish actual contact on opposite sides of the component, and the hand's volume may occlude component corners and adjacent small components. In the second half, the left hand supports the board edge from the lower left, the right hand moves to the right edge, and both hands together lift and tilt-swing the board; installed parts always move with the board and do not slide on it. In the final segment, when the right hand again grips the new square part, the left hand continues supporting the board.",
+      "Before and after motion, turning, occlusion, entering/exiting the frame, and camera changes, objects should maintain the specified correspondences of identity, count, ownership, shape, and state; appearance attributes that need to be retained should also be stable, and justified changes occur as described. For example, entities appearing or disappearing for no reason, drift in shape or scale, confused attachment relationships, and unjustified state jumps are some of the manifestations of temporal consistency failure. Judge based on the attributes that should be retained in the current representation; do not require an appearance upgrade because simple shapes, uniform materials, or omitted textures are used. Distinguish changes in the object itself from on-screen changes caused by camera movement, perspective, or time handling explicitly specified in the main text."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Portrait overhead view, scanning, and clear fast actions",
+    "dimension": "Camera and finished-video appearance",
+    "criterion": "Across all listed intervals (0.000–0.667 s; 1.667–2.167 s; 4.333–5.400 s; 6.833–7.333 s; 8.133–8.533 s; 11.833–13.333 s; 13.833–14.233 s; 14.667–14.917 s), the camera maintains a portrait oblique overhead view. Scanning of the operation is retained during 0.000–0.667 s and 4.333–5.400 s. During 11.833–13.333 s (board tilts) and 13.833–14.233 s (square-component flip), tilts and flips retain their quick rhythm; throughout all listed intervals, motion blur or focus changes do not conceal coarse contact boundaries.",
+    "time_scope": "0.000–0.667 s: Initial view with slight pullback and oblique-direction change; 1.667–2.167 s: Post-white-core installation hold; 4.333–5.400 s: Continuous sweep and lowering of the overhead angle; 6.833–7.333 s: First blue-white part resting stably in a fairly stable view; 8.133–8.533 s: Post-installation composition hold for both blue-white parts; 11.833–13.333 s: Board tilt and settling; 13.833–14.233 s: Quick square-component flip; 14.667–14.917 s: Final near-flat state held while still gripped and pressed. Throughout the non-black-frame phases within these ranges.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.833,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.333,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.333,
+          "end": 5.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "连续短距离扫镜中检查镜头扫描节奏与可见粗接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.833,
+          "end": 13.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速往返倾板中检查动作节奏、轻随构图和粗接触边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "方件快速翻转中检查动作节奏与粗接触边界清晰度。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.667,
+        1.667,
+        2.167,
+        4.333,
+        5.4,
+        6.833,
+        7.333,
+        8.133,
+        8.533,
+        11.833,
+        13.333,
+        13.833,
+        14.233,
+        14.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The camera keeps a vertical-format oblique overhead close-up with close-range perspective; in the early part, the board surface and components nearly fill the frame width, and the whole board is not required to stay in frame throughout. Keep slight drift, short-distance scanning, composition following, and the downward-angle changes described in the text; do not substitute changing subject scale or erroneous translation for camera movement. Basic light from the upper front, slightly to the left, illuminating the coarse forms is sufficient; remove specular highlights, colored reflections, optical softening, and motion blur. The two full-frame fades to dark and the angle change between them are completed per the timing below; the fades act on the whole frame and must not be changed into local lights switching on the board. Other segments are joined as continuous action, and time segmentation does not add cuts."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "Coarse-form readability through matte materials and basic light",
+    "dimension": "Material, lighting, and readability",
+    "criterion": "Across all listed intervals (4.333–5.400 s; 11.833–13.333 s; 13.833–14.917 s), the following requirements apply throughout the phases outside fades to dark. The board, components, and hand blocks use simple matte materials. Basic light from the upper front, slightly left, makes top faces and side walls clearly readable.",
+    "time_scope": "4.333–5.400 s: Matte materials and coarse-form readability outside fades to dark; 11.833–13.333 s: Matte materials and coarse-form readability outside fades to dark; 13.833–14.917 s: Matte materials and coarse-form readability outside fades to dark. Throughout the phases outside fades to dark within these ranges.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.333,
+          "end": 5.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速扫镜中检查顶面、侧壁和粗接触关系的光照可读性。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.833,
+          "end": 13.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速倾板中检查侧壁、粗脚及支撑关系的光照分离。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "方件快速翻转中检查面、侧厚与粗脚的光照可读性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333,
+        5.4,
+        11.833,
+        13.333,
+        13.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Materials use only simple matte and stable auxiliary colors to distinguish shapes, identities, and the orientation of the two faces; colors are written into the Base Color of the materials actually used in Cycles rendering, not merely set as viewport display colors. Basic lighting makes coarse volumes and contacts readable; realistic metal, reflection, refraction, transparency, complex textures, emission lighting the environment, volumetrics, depth of field, focus changes, motion blur, or fine simulation are not required. The original quick actions are still executed on schedule; the two full-frame fades to dark are retained as described in the main text. Do not guess unknown interiors, backs, or models, and do not add unsupported parts.",
+      "The camera keeps a vertical-format oblique overhead close-up with close-range perspective; in the early part, the board surface and components nearly fill the frame width, and the whole board is not required to stay in frame throughout. Keep slight drift, short-distance scanning, composition following, and the downward-angle changes described in the text; do not substitute changing subject scale or erroneous translation for camera movement. Basic light from the upper front, slightly to the left, illuminating the coarse forms is sufficient; remove specular highlights, colored reflections, optical softening, and motion blur. The two full-frame fades to dark and the angle change between them are completed per the timing below; the fades act on the whole frame and must not be changed into local lights switching on the board. Other segments are joined as continuous action, and time segmentation does not add cuts."
+    ],
+    "observation_limits": "Inspect only the coarse geometry, macroscopic motion, and visible spatial relationships permitted by the target query.",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  }
+]

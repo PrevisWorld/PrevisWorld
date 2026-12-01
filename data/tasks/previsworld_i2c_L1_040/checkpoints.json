@@ -1,0 +1,172 @@
+{
+  "case": "case0066",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0066_CP001",
+      "title": "Uniform neutral palette without colored identity or state cues",
+      "criterion": "Every visible geometric entity reads as belonging to the same neutral white or light-gray palette. Vehicle identities and states are not encoded through colored paint or colored lights. Slight gray-white brightness differences are allowed, and the ground and enclosure may be slightly darker light gray.",
+      "time_scope": "Throughout the rendered eight-second shot; 8 seconds is the end boundary",
+      "query_quotes": [
+        "All geometry throughout the video must use the same family of neutral white / light gray matte materials (pure plain clay model): do not use colors, texture maps, textures, text, emission, transparency, glass, or metal materials; the ground and background enclosure may use slightly darker light gray to distinguish layers.",
+        "all people and entities uniformly use neutral white / light gray matte, with identities distinguished only by position, size, contour, and slight differences in gray-white brightness.",
+        "Do not set identity colors, light-state colors, transparent glass, image textures, textures, or emission."
+      ],
+      "rubric_id": "L1_C0066_RB001"
+    },
+    {
+      "id": "L1_C0066_CP002",
+      "title": "Accessory-free minimum interior foreground",
+      "criterion": "The retained dashboard and framing blocks have plain undecorated surfaces. The foreground contains no dashboard vents, buttons, extra layered surfaces, expanded cabin structures, or added large left-side frame that obscures the reference's open road view. The unassigned lower-right triangular contour, small glass-edge patches, and tiny markings are omitted without invented attachment structures.",
+      "time_scope": "Interior foreground throughout the shot; reference-constrained edge coverage from the initial frame",
+      "query_quotes": [
+        "Do not create dashboard vents, layered small surfaces, or buttons.",
+        "Do not expand them into a complete cabin or add a large left-side frame that obscures the road in the original image.",
+        "The small triangular contour of unknown origin at the lower right, small patches at the glass edge, and tiny markings must have zero geometry; do not interpret their functions or invent attachment structures."
+      ],
+      "rubric_id": "L1_C0066_RB002"
+    },
+    {
+      "id": "L1_C0066_CP003",
+      "title": "Persistent open-road enclosure composition",
+      "criterion": "Both retaining-wall sides, sky, and road remain visible components of the forward road view throughout the approach and in the final valid frame. The road continues visibly toward a distant vanishing point; the ending does not become a cropped vehicle close-up or an enclosure-filled view that loses the road-space composition.",
+      "time_scope": "Throughout 0–8 seconds, with an explicit final-frame check",
+      "query_quotes": [
+        "The final valid frame remains in the same in-vehicle wide-angle composition: the walls on both sides, sky, road, bottom dashboard, and narrow hood edge remain continuously present, the road extends toward the distant vanishing point, and neither the left vehicle nor the three vehicles on the right has left the frame."
+      ],
+      "rubric_id": "L1_C0066_RB003"
+    },
+    {
+      "id": "L1_C0066_CP004",
+      "title": "Initial block-model interior road composition",
+      "criterion": "At time zero, the camera looks forward from inside the ego vehicle near driver eye height toward a near-central, slightly leftward road vanishing point. A tall continuous wall and major canopy-occlusion band occupy the outer left. The right has continuous curb and layered wall volumes, with the major building occluder behind them at the upper right. Dashboard and narrow hood blocks form the bottom foreground, wiper blocks occupy the foreground, and interior frame blocks remain marginal.",
+      "time_scope": "Initial frame",
+      "query_quotes": [
+        "Fix the camera near driver eye height inside the ego vehicle, facing forward along the road.",
+        "Key checks: the left vehicle is in the left lane; the right-side vehicle group is distant and slightly right of center; the road's vanishing point is near the center of the image and slightly to the left; the left wall occupies a large area on the left; the right wall has a layered arrangement that is low in front and high behind; a major building occluder is present at the upper right; interior edges remain present at the bottom; in the first frame, one wiper diagonally occupies the left side while the other is lower.",
+        "Merge the prominent tree canopies above the left wall into one major occlusion band, constraining only the extent of the left-side sky occluded in the image."
+      ],
+      "rubric_id": "L1_C0066_RB004"
+    },
+    {
+      "id": "L1_C0066_CP005",
+      "title": "Thick continuous left retaining-wall block",
+      "criterion": "The tall left retaining wall is one continuous roadside volume with real thickness and sufficient longitudinal extension. Its projection converges into the distance and preserves the large left-side enclosure.",
+      "time_scope": "Left wall visible",
+      "query_quotes": [
+        "One continuous tall retaining wall on the left, preserving real thickness and convergence along the road.",
+        "the left wall occupies a large area on the left;"
+      ],
+      "rubric_id": "L1_C0066_RB005"
+    },
+    {
+      "id": "L1_C0066_CP006",
+      "title": "Three-layer right retaining-wall primitives",
+      "criterion": "A low vertical roadside block, a broader tilted cuboid facing, and a tall rear-wall block form three distinct terraces. They preserve thickness, main height differences, staggered front-to-back occlusion, and connected joins without false passageways.",
+      "time_scope": "Right terraces visible",
+      "query_quotes": [
+        "One primitive each for the low vertical wall near the road on the right, the broader sloped facing, and the tall wall behind. Express the main height difference of the sloped facing using a single tilted cuboid, without subdivision. The three layers must create staggered depth and occlusion throughout the video and cannot be merged into one vertical panel; their joins must not leave false passageways."
+      ],
+      "rubric_id": "L1_C0066_RB005"
+    },
+    {
+      "id": "L1_C0066_CP007",
+      "title": "Left canopy occlusion band",
+      "criterion": "One coherent major occlusion band occupies the canopy region above the left wall. Its overall extent preserves the amount and location of left-side sky occlusion, without requiring individual tree structures.",
+      "time_scope": "Left canopy region visible on approach",
+      "query_quotes": [
+        "Merge the prominent tree canopies above the left wall into one major occlusion band, constraining only the extent of the left-side sky occluded in the image."
+      ],
+      "rubric_id": "L1_C0066_RB006"
+    },
+    {
+      "id": "L1_C0066_CP008",
+      "title": "Final hatchback scale and complete rear visibility",
+      "criterion": "In the final valid frame, the left hatchback is prominent ahead on the left at approximately one seventh of the frame width. Its entire rear and right rear side remain visible, and the camera car has not completely overtaken it.",
+      "time_scope": "Final valid frame, frame 240",
+      "query_quotes": [
+        "The left vehicle becomes a prominent subject ahead on the left.",
+        "In the final frame, its width occupies approximately 1/7 of the image width, its complete rear and right rear side remain visible, and the ego vehicle has not fully passed it.",
+        "The final state falls on frame 240, with 8 seconds as the end boundary of the final video."
+      ],
+      "rubric_id": "L1_C0066_RB007"
+    },
+    {
+      "id": "L1_C0066_CP009",
+      "title": "Final right-group primitive readability",
+      "criterion": "In the final state, the taller vehicle, middle small car, and rightmost small car are all larger than initially. Their individual rear-facing volumes remain readable, with stable identities and coherent occlusion relationships.",
+      "time_scope": "Final valid frame",
+      "query_quotes": [
+        "The tall vehicle, middle small car, and rightmost small car on the right are all clearly larger than at the start, continuing to retain their respective identities, same-direction rear-facing orientation, and occlusion relationships; do not add towing, accidents, or new movement events."
+      ],
+      "rubric_id": "L1_C0066_RB008"
+    },
+    {
+      "id": "L1_C0066_CP010",
+      "title": "Early diagonal block passages and low return",
+      "criterion": "Around 1.250 and 1.750 seconds, the two wiper blocks pass diagonally across the lower-middle and rightward view, briefly obscuring the road ahead. By around 2.250 seconds, both return to the low position.",
+      "time_scope": "Around 1.250, 1.750, and 2.250 seconds",
+      "query_quotes": [
+        "Around 1.250 seconds and 1.750 seconds, the combined arm-and-blade placeholders of the two wipers sweep diagonally across the lower-middle and rightward field of view, briefly occluding the view ahead; around 2.250 seconds, they return to the low position."
+      ],
+      "rubric_id": "L1_C0066_RB009"
+    },
+    {
+      "id": "L1_C0066_CP011",
+      "title": "Middle high-left block sweeps and reopened view",
+      "criterion": "Around 2.750 seconds, the wiper blocks reach a higher position on the left; around 4.250 seconds, they sweep toward the upper left. Around 4.750 seconds, the view is more open after their downward return, and around 5.250 seconds, a wiper block crosses diagonally through the lower-middle rightward area.",
+      "time_scope": "Around 2.750, 4.250, 4.750, and 5.250 seconds",
+      "query_quotes": [
+        "Around 2.750 seconds, the wipers again reach a higher position on the left and then return downward; around 3.250-3.750 seconds, they mainly pass along the bottom or briefly rest there.",
+        "Around 4.250 seconds, the wipers sweep toward the upper left and then return downward; around 4.750 seconds, the view ahead is more open; around 5.250 seconds, they again pass diagonally across the lower-middle area toward the right."
+      ],
+      "rubric_id": "L1_C0066_RB009"
+    },
+    {
+      "id": "L1_C0066_CP012",
+      "title": "Late low return and leftward rise",
+      "criterion": "Around 6.250 seconds, the wipers return low down; around 6.750 seconds, they rise toward the left again.",
+      "time_scope": "Around 6.250 and 6.750 seconds",
+      "query_quotes": [
+        "Around 5.750 seconds, the wipers sweep diagonally across the foreground; around 6.250 seconds, they return to the low position; around 6.750 seconds, they rise toward the left again."
+      ],
+      "rubric_id": "L1_C0066_RB009"
+    },
+    {
+      "id": "L1_C0066_CP013",
+      "title": "Intermediate and final lower-edge wiper passages",
+      "criterion": "Around 3.250–3.750 seconds, the wipers mainly pass along the bottom or briefly rest there. Around 5.750 seconds, they sweep diagonally across the foreground. Around 7.250–7.750 seconds, they mainly pass along the lower edge before continuing into the next sweep.",
+      "time_scope": "Around 3.250–3.750 seconds, 5.750 seconds, and 7.250–7.750 seconds",
+      "query_quotes": [
+        "around 3.250-3.750 seconds, they mainly pass along the bottom or briefly rest there.",
+        "Around 5.750 seconds, the wipers sweep diagonally across the foreground;",
+        "Around 7.250-7.750 seconds, the wipers mainly pass along the lower edge, then continue into the next sweep."
+      ],
+      "rubric_id": "L1_C0066_RB009"
+    },
+    {
+      "id": "L1_C0066_CP014",
+      "title": "Marginal right and upper-right interior frame blocks",
+      "criterion": "One right-edge interior frame block and one upper-right-edge interior frame block remain confined to their respective margins according to the input image and preserve different clipping directions.",
+      "time_scope": "Interior foreground visible throughout 0–8 seconds; edge coverage constrained by the initial frame at 0 seconds",
+      "query_quotes": [
+        "Use one minimum occlusion block each for the right interior frame edge and the upper-right frame edge, limiting their edge coverage according to the input image. Each block must retain its clipping boundary in a different direction.",
+        "Use primitives to match the positions, scales, orientations, and occlusions of the entities in the image, and actually render the reconstructed 3D scene."
+      ],
+      "rubric_id": "L1_C0066_RB010"
+    },
+    {
+      "id": "L1_C0066_CP015",
+      "title": "Retained primitive integrity and required joins",
+      "criterion": "Retained vehicle, wall, curb, building, occlusion-band, interior, and wiper primitives remain intact and spatially coherent. There are no unintended duplicate or detached blocks, broken required joins, false passageways, unintended intersections, gross mesh distortions, or accidental bridges between independent entities. This does not require connectors or detailed assemblies that the level removes.",
+      "time_scope": "Visible retained primitives in reviewed states",
+      "query_quotes": [
+        "All visible geometry must belong to the whitelist; do not merge small parts into a mesh and treat it as a single primitive.",
+        "Vehicle bodies must not actually interpenetrate, and the central forward passage must retain sufficient clearance throughout.",
+        "The three layers must create staggered depth and occlusion throughout the video and cannot be merged into one vertical panel; their joins must not leave false passageways.",
+        "Each wiper has only one fixed mesh. Do not simulate sweeping through visibility changes, stretching, straight-line translation, or shape replacement."
+      ],
+      "rubric_id": "L1_C0066_RB011"
+    }
+  ]
+}

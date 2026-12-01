@@ -1,0 +1,2043 @@
+[
+  {
+    "id": "CP01",
+    "title": "Fixed continuous cabin viewpoint",
+    "criterion": "The following requirements apply in each listed interval (7.091–8.967 s; 10.219–12.300 s; 28.900–30.042 s): One continuous wide-angle view remains fixed at the center behind the empty front seats toward the windshield of the left-hand-drive ego vehicle. Cabin-relative camera position, orientation and field of view remain fixed; interior framing is stable while forward travel makes the exterior recede and right turns make it sweep left.",
+    "time_scope": "7.091–8.967 s: First right-turn phase; 10.219–12.300 s: Second right-turn phase; 28.900–30.042 s: Third right-turn phase through the final displayed state.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.591,
+          "end": 9.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.719,
+          "end": 12.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.4,
+          "end": 30.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.091,
+        8.967,
+        10.219,
+        12.3,
+        28.9,
+        30.042
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Fixed continuous cabin viewpoint",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "Stable coarse center screen",
+    "criterion": "The horizontal center screen remains a distinct stable coarse page area; that screen remains identifiable.",
+    "time_scope": "3.128–3.587 s: During the inspection-light-corridor passage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.628,
+          "end": 4.087,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.128,
+        3.587
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Bounded center screen and layout",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "Glovebox open-hold-close event",
+    "criterion": "The glovebox door flips downward, remains open, and flips upward closed.",
+    "time_scope": "2.085–4.212 s: The glovebox opening–hold–closure event.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.585,
+          "end": 4.712,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.5,
+          "end": 2.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Glovebox downward-opening transition at the end of the opening phase.",
+          "scope_role": ""
+        },
+        {
+          "start": 4.005,
+          "end": 4.212,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Glovebox upward-closing transition about 4.130 seconds.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.085,
+        4.212
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Glovebox open-hold-close event",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "Left mirror geometric rear view",
+    "criterion": "The bounded left exterior-mirror coarse view shows the corresponding rear geometry of the same factory scene. Rear light frames remain visible during 5.672–6.298 s.",
+    "time_scope": "0.417–0.959 s; 1.460–1.668 s; 4.000–4.050 s; 4.212–5.255 s; 7.091–8.967 s; 16.000–20.000 s: Bounded rear-factory view; 5.672–6.298 s: Rear light-frame presentation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.168,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.5,
+          "end": 9.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.5,
+          "end": 20.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.417,
+          "end": 0.542,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Left-mirror rear view changes with the rapid left-door opening.",
+          "scope_role": ""
+        },
+        {
+          "start": 0.793,
+          "end": 0.959,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Left-mirror rear view restores with the rapid left-door closure.",
+          "scope_role": ""
+        },
+        {
+          "start": 1.46,
+          "end": 1.668,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Left-mirror rear geometry follows the brief repeated left-door opening and closure.",
+          "scope_role": ""
+        },
+        {
+          "start": 4.0,
+          "end": 4.05,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Left-mirror rear view follows the short left-door opening and closure.",
+          "scope_role": ""
+        },
+        {
+          "start": 4.212,
+          "end": 4.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Left-mirror rear view changes at the renewed left-door opening boundary.",
+          "scope_role": ""
+        },
+        {
+          "start": 4.875,
+          "end": 5.255,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Left-mirror rear view restores through the rapid left-door return and closure.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.417,
+        0.959,
+        1.46,
+        1.668,
+        4.0,
+        4.05,
+        4.212,
+        5.255,
+        5.672,
+        6.298,
+        7.091,
+        8.967,
+        16.0,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Left mirror geometric rear view",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "Right mirror geometric rear view",
+    "criterion": "The right exterior mirror contains a bounded coarse view of the corresponding rear geometry of the same factory scene.",
+    "time_scope": "0.417–0.667 s; 3.837–4.212 s; 5.255–5.672 s; 7.091–8.967 s: Bounded right exterior-mirror rear view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.337,
+          "end": 4.712,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.755,
+          "end": 6.172,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.591,
+          "end": 9.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.417,
+          "end": 0.584,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "初始右门约0.459秒快速关闭时镜内后景同步和恢复",
+          "scope_role": ""
+        },
+        {
+          "start": 3.837,
+          "end": 4.087,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门约3.88秒开、3.96秒关时镜内后景同步",
+          "scope_role": ""
+        },
+        {
+          "start": 4.087,
+          "end": 4.212,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门再开、4.17秒仍开并在段末关闭时镜内后景同步",
+          "scope_role": ""
+        },
+        {
+          "start": 5.255,
+          "end": 5.672,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门短摆与右镜同步",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.417,
+        0.667,
+        3.837,
+        4.212,
+        5.255,
+        5.672,
+        7.091,
+        8.967
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Right mirror geometric rear view",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "Mirror views without added identities",
+    "criterion": "The following requirements apply jointly in each listed interval (0.667–1.668 s; 3.837–5.672 s; 7.091–8.967 s; 16.000–20.000 s): Both bounded exterior-mirror views contain corresponding rear-factory fixture/light/vehicle geometry from the same registered scene. Any represented workers are the existing rear-scene identities; no additional person or passage is created.",
+    "time_scope": "0.667–1.668 s; 3.837–5.672 s; 7.091–8.967 s; 16.000–20.000 s: Bounded corresponding rear-factory geometry and existing-identity constraints.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 2.168,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.337,
+          "end": 6.172,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.591,
+          "end": 9.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.5,
+          "end": 20.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.46,
+          "end": 1.668,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门短摆时检查两侧镜像边界与同场景同步。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.837,
+          "end": 4.087,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门快速重开闭时检查两侧镜像同步。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.087,
+          "end": 4.212,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门再次开闭时检查两侧镜像同步。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.879,
+          "end": 5.255,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门快速关闭时检查两侧镜像同步。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.255,
+          "end": 5.672,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门连续短摆时检查两侧镜像边界与同步。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.918,
+          "end": 0.959,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门快速闭合期间逐源帧核对镜像与门体转动的同步。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        1.668,
+        3.837,
+        5.672,
+        7.091,
+        8.967,
+        16.0,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Exterior mirror person restriction",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "Continuous short-passage shutter",
+    "criterion": "The continuous coarse roller-shutter wall shifts into the left side-window view during 7.091–8.967 s.",
+    "time_scope": "7.091–8.967 s: First-turn shutter appearance; 8.967–10.219 s: Adjacent straight-passage comparison following the first-turn appearance.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.591,
+          "end": 10.719,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.091,
+        8.967,
+        10.219
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Continuous short-passage shutter",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "Steering-wheel counterclockwise preparation spoke state",
+    "criterion": "During 6.298–7.091 s, the unheld left steering wheel rotates noticeably counterclockwise until its coarse asymmetric spokes point lower-right, holds, then begins reversing.",
+    "time_scope": "6.298–7.091 s: Counterclockwise preparation, hold and reversal onset. The required content must be sufficiently readable in this phase; absence throughout the phase does not exempt it. Normal query-prescribed local occlusion and cropping remain allowed, without requiring every part to be unobscured in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.798,
+          "end": 7.591,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.775,
+          "end": 7.025,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约6.9秒保持结束并进入反向过渡，辨清前后转向",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.298,
+        7.091
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Counterclockwise preparation spoke state",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "First raised-hood view gaps",
+    "criterion": "During 3.837–4.087 s, the hood occludes the lead car/light corridor in the central windshield while leaving lower-edge and side gaps; during closure at the end of 3.837–4.087 s, with the restored view continuing through 4.087–4.212 s, closure restores the forward view.",
+    "time_scope": "3.837–4.087 s: First raised-hood phase through closure. 4.087–4.212 s: Closed-hood phase with restored forward view. The required content must be sufficiently readable in each stated phase; absence throughout a phase does not exempt it. Normal query-prescribed local occlusion and cropping remain allowed, without requiring every part to be unobscured in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.337,
+          "end": 4.712,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.837,
+          "end": 4.087,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次机盖短暂抬起遮挡、下缘与两侧留隙及末端闭合恢复视野",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.837,
+        4.087,
+        4.212
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "First raised-hood view gaps",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "Final right-turn steering-wheel orientation change",
+    "criterion": "During 28.900–30.030 s, the left steering wheel changes its coarse asymmetric orientation.",
+    "time_scope": "28.900–30.030 s: Coarse asymmetric steering-wheel orientation changes during the final right-turn phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.4,
+          "end": 30.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.9,
+          "end": 30.03,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第三次右转期间方向盘快速转动的方向变化及末帧前相邻源帧，确认末帧仍在转动。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.9,
+        30.03
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Continuing final steering-wheel rotation",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Exit-sign carrier without readable lettering",
+    "criterion": "Readable lettering on the coarse exit-sign carrier is excluded.",
+    "time_scope": "5.672–6.298 s: Exit-sign carrier lettering restriction.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.172,
+          "end": 6.798,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.672,
+        6.298
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Exit-sign right-window passage",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "Second-turn workstation car pass",
+    "criterion": "The fixed workstation vehicle passes through the right side-window view as the ego vehicle turns.",
+    "time_scope": "10.219–12.300 s: The workstation-vehicle passage occurs during the ego vehicle’s second right turn.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.719,
+          "end": 12.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.219,
+        12.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Second-turn silver-white car pass",
+    "rubric_id": "RB26",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "Front-door hinge rotation and clearance",
+    "criterion": "For every front-door swing within 0.000–1.668 s and 3.837–5.672 s, including the early swing phases at 0.417–0.667 s and 1.460–1.668 s and left-door closure at 0.918–0.959 s, the following requirements apply in all listed intervals: The door rotates about its front hinge with clearance from adjacent solid structures.",
+    "time_scope": "0.000–1.668 s: Every early front-door swing. 3.837–5.672 s: Every later front-door swing. 0.417–0.667 s: Early front-door swing phase within 0.000–1.668 s. 1.460–1.668 s: Early front-door swing phase within 0.000–1.668 s. 0.918–0.959 s: Left-door closure within 0.000–1.668 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.168,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.337,
+          "end": 6.172,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.417,
+          "end": 0.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前门与外后视镜同步开闭及相邻实体间隙",
+          "scope_role": ""
+        },
+        {
+          "start": 0.793,
+          "end": 0.959,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门闭合时门镜同步及相邻实体间隙",
+          "scope_role": ""
+        },
+        {
+          "start": 1.46,
+          "end": 1.668,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门再次短开闭时门镜同步及相邻实体间隙",
+          "scope_role": ""
+        },
+        {
+          "start": 3.837,
+          "end": 4.421,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两侧前门多次短开闭时门镜同步及相邻实体间隙",
+          "scope_role": ""
+        },
+        {
+          "start": 4.879,
+          "end": 5.255,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门回摆闭合时门镜同步及相邻实体间隙",
+          "scope_role": ""
+        },
+        {
+          "start": 5.255,
+          "end": 5.672,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门三次短开闭时门镜同步及相邻实体间隙",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.417,
+        0.667,
+        0.918,
+        0.959,
+        1.46,
+        1.668,
+        3.837,
+        5.672
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Whole-door and mirror hinge assembly",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Ego-vehicle early irregular front-door sequence",
+    "criterion": "During 0.000–1.668 s: The ego vehicle’s front doors follow this sequence: initially the right door is open and left closed; the left opens and both are briefly open together before the right closes. The left starts closing and is shut, then opens again and remains open during approximately 1.50–1.54 s; it is already closed again at about 1.58 s while the right stays closed.",
+    "time_scope": "0.000–1.668 s: Early front-door sequence. 1.50–1.54 s: Approximate subsequent left-door open state within 0.000–1.668 s, with the door already closed again at about 1.58 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.168,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.417,
+          "end": 0.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门开启、双门短暂同开及右门闭合",
+          "scope_role": ""
+        },
+        {
+          "start": 0.793,
+          "end": 0.959,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门由开放转为闭合的边界",
+          "scope_role": ""
+        },
+        {
+          "start": 1.46,
+          "end": 1.668,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门再次开启、短暂保持开放及再次闭合",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5,
+        1.54,
+        1.58,
+        1.668
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Early irregular door sequence",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "Ego-vehicle later irregular front-door sequence",
+    "criterion": "The ego vehicle’s front doors follow this later workstation sequence: the right briefly opens and closes; the left opens and closes. The right reopens, remains open and closes. The left opens, remains open, swings back and closes. The right opens and closes, then executes two more open-close swings before remaining closed.",
+    "time_scope": "3.837–5.672 s: The later workstation front-door sequence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.337,
+          "end": 6.172,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.837,
+          "end": 4.087,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门和左门先后短暂开启与闭合",
+          "scope_role": ""
+        },
+        {
+          "start": 4.087,
+          "end": 4.212,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门再次开启、保持开放与闭合",
+          "scope_role": ""
+        },
+        {
+          "start": 4.212,
+          "end": 4.421,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门开启并保持开放的起始边界",
+          "scope_role": ""
+        },
+        {
+          "start": 4.875,
+          "end": 5.255,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左门回摆及闭合边界",
+          "scope_role": ""
+        },
+        {
+          "start": 5.255,
+          "end": 5.422,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门第一次短开闭",
+          "scope_role": ""
+        },
+        {
+          "start": 5.422,
+          "end": 5.672,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右门后两次快速开闭及最终闭合",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.837,
+        5.672
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Later irregular door sequence",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "Red hood with two timed raise-lower cycles",
+    "criterion": "During the two-cycle interval 3.837–4.421 s: The ego vehicle’s red hood first rises and lowers. It rises for the second time and occludes the central windshield during approximately 4.25–4.38 s; it lowers within 3.837–4.421 s and remains closed throughout 4.421–30.030 s. Across both main intervals (3.837–4.421 s and 4.421–30.030 s), including the approximately 4.25–4.38 s occlusion, the following requirements apply: The hood remains one connected panel; the specified lower and side view gaps remain allowed.",
+    "time_scope": "3.837–4.421 s: Two hood cycles. 4.421–30.030 s: Hood closed thereafter through 30.030 s. 4.25–4.38 s: Approximate second central-windshield occlusion within 3.837–4.421 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.337,
+          "end": 30.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.837,
+          "end": 4.087,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "机盖第一次升降与铰链连接连续性",
+          "scope_role": ""
+        },
+        {
+          "start": 4.212,
+          "end": 4.421,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "机盖第二次升降、中央风挡遮挡及闭合边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.837,
+        4.25,
+        4.38,
+        4.421,
+        30.03
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Attached red hood with two timed raise-lower cycles",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "Dark lead-car tailgate cycles",
+    "criterion": "During 0.000–2.085 s: The same dark lead car ahead of the ego vehicle starts with its tailgate raised and closes it into its rear-window/rear-body outline at about 1.75 s. During 3.587–3.837 s: The tailgate lifts again and remains open, then pivots downward and closes at about 3.75–3.80 s.",
+    "time_scope": "0.000–2.085 s: Initial raised tailgate and closure around 1.75 s; 3.587–3.837 s: Second lift, open state and downward closure around 3.75–3.80 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.585,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.087,
+          "end": 4.337,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.668,
+          "end": 1.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次尾门闭合及后窗重新显露。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.587,
+          "end": 3.837,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次尾门短开合及后窗遮挡与显露。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.75,
+        2.085,
+        3.587,
+        3.63,
+        3.71,
+        3.75,
+        3.8,
+        3.837
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Lead-tailgate cycle and occlusion",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "Same dark lead car departs right",
+    "criterion": "The same dark lead car ahead of the ego vehicle progressively moves during 4.879–5.672 s from straight ahead toward the right exit, maintaining one continuous vehicle identity across both 2.085–3.587 s and 4.879–5.672 s; its earlier relative framing during 2.085–3.587 s follows the query without requiring an additional straight-ahead driving event. The required content must be sufficiently readable in the stated phase; absence throughout that phase does not exempt it. Normal query-prescribed local occlusion and cropping remain allowed, without requiring every part to be unobscured in every frame.",
+    "time_scope": "2.085–3.587 s: earlier framing reference; 4.879–5.672 s: right-departure phase. The earlier framing precedes the right departure; one continuous vehicle identity applies across both intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.585,
+          "end": 4.087,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.379,
+          "end": 6.172,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.085,
+        3.587,
+        4.879,
+        5.672
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Same lead-car forward and right departure",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Dark lead-car horizontal red taillight state sequence",
+    "criterion": "During 1.668–2.085 s, the dark lead car ahead of the ego vehicle has its horizontal red taillight lit until about 2.04 s. During 4.421–5.255 s, the same horizontal red taillight is prominent around 5.17 s while the car departs to the right.",
+    "time_scope": "1.668–2.085 s: Horizontal red taillight lit until about 2.04 s; 4.421–5.255 s: Prominent horizontal red taillight around 5.17 s during right departure.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.585,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.921,
+          "end": 5.755,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.915,
+          "end": 2.085,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约2.04秒水平红尾灯转暗。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.754,
+          "end": 4.879,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "阶段末水平红尾灯再次变亮。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.045,
+          "end": 5.255,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约5.17秒右驶期间水平红尾灯明显。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.668,
+        2.04,
+        2.085,
+        4.421,
+        4.879,
+        5.17,
+        5.255
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Horizontal lead-light state sequence",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "First and second right-turn steering",
+    "criterion": "The ego vehicle follows a right arc into the short passage during 7.091–8.967 s. Its wheel during 7.091–8.967 s rapidly reverses from the preceding counterclockwise preparation within 6.298–7.091 s into the opposite direction, shows successive coarse asymmetric spoke orientations and returns near straight as the car aligns with the short lane.",
+    "time_scope": "6.298–7.091 s: preceding wheel preparation as the direction reference; 7.091–8.967 s: first right arc and reversal/return relative to that preparation. The required first-turn content must be sufficiently readable during 7.091–8.967 s; absence throughout that phase does not exempt it. Normal query-prescribed local occlusion and cropping remain allowed, without requiring every part to be unobscured in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.798,
+          "end": 9.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.775,
+          "end": 7.216,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约6.9秒进入反向及7.091秒第一转快速反转的方向比较与连续粗略辐条方位。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.091,
+          "end": 8.967,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一右转中的快速反向转动及辐条连续方位变化，逐源帧辨认反转方向与经过的方位，并与近直行回正状态对照。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.298,
+        7.091,
+        8.967
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "First and second right-turn steering",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Elevated gray-car lift support",
+    "criterion": "The elevated gray car at the right-hand lift remains visibly supported by that lift, preserving car-to-lift contact as the ego vehicle passes. Normal query-prescribed local occlusion and cropping remain allowed, without requiring every part of the car and lift to be unobscured in every frame.",
+    "time_scope": "24.000–28.900 s: Approach to the later factory workstations, including the ego vehicle’s passage past the right-hand lift.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.5,
+          "end": 29.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.0,
+        28.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Elevated gray-car lift support",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Cabinet occlusion and open-station reveal",
+    "criterion": "A large gray cabinet begins occluding the right parked-car row during 12.3–16 s. During 20–24 s the view shows an open coarse workstation/bench frame and white car, and the nearby red car side; those white/red cars remain parked throughout 20–24 s while the ego vehicle advances.",
+    "time_scope": "12.300–16.000 s: Cabinet onset of occlusion; 20.000–24.000 s: Open workstation and stationary white/red-car presentation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.8,
+          "end": 24.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.3,
+        24.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Cabinet occlusion and open-station reveal",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "Persistent center-screen page",
+    "criterion": "The horizontal center-screen coarse page remains unchanged within and between all listed intervals (0.667–1.460 s; 2.085–3.587 s; 3.837–4.879 s; 8.967–10.219 s).",
+    "time_scope": "0.667–1.460 s: page persistence; 2.085–3.587 s: page persistence; 3.837–4.879 s: page persistence; 8.967–10.219 s: page persistence. Page persistence within and between the selected cabin-view phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 5.379,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.467,
+          "end": 10.719,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.667,
+          "end": 0.959,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：短右侧伸手与撤回前中后核验页面保持。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.085,
+          "end": 1.335,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：约1.21秒左侧短伸手与回撤前中后核验页面保持。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.837,
+          "end": 4.087,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：短工位探身与撤出前中后核验页面保持。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.212,
+          "end": 4.421,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：约4.25秒探身与4.30秒撤回前中后核验页面保持。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        1.46,
+        2.085,
+        3.587,
+        3.837,
+        4.879,
+        8.967,
+        10.219
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Unchanging screen page and trigger scope",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "Empty seats, unheld wheel and applicable reach clearance",
+    "criterion": "Across all listed intervals: Both front seats remain empty and the left steering wheel remains unheld.",
+    "time_scope": "0.667–1.460 s: empty-seat and unheld-wheel persistence; 3.837–5.672 s: empty-seat and unheld-wheel persistence; 6.298–8.967 s: empty-seat and unheld-wheel persistence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 1.96,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.337,
+          "end": 9.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.667,
+          "end": 0.959,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：短右侧伸手与撤回前中后核验空座及未握轮。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.085,
+          "end": 1.335,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：约1.21秒白手套伸至左门板扶手附近的短操作窗口，核验空座及未握轮。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.837,
+          "end": 4.087,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：短工位探身与撤出前中后核验空座及未握轮。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.212,
+          "end": 4.421,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：约4.25秒探身及4.30秒撤回的短边界核验不入座、不握轮。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        1.46,
+        3.837,
+        5.672,
+        6.298,
+        8.967
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Worker interaction boundaries",
+    "rubric_id": "RB24",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "Continuing final factory turn",
+    "criterion": "The factory end-door wall with bright windows sweeps left, while the side and black windows of a nearby red parked car grow larger and pass through the ego vehicle’s right side-window view. The ego vehicle continues turning inside the factory.",
+    "time_scope": "28.900–30.030 s: Final right turn, continuing through the final frame at 30.030 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.4,
+          "end": 30.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.9,
+        30.03
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Continuing final factory turn",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP51",
+    "title": "Coarse cabin boundaries and pedal state",
+    "criterion": "The footwell/cabin shell retains its visible floor/side boundaries, allowing intended openings and normal assembly overlap; no pedal press is added.",
+    "time_scope": "0.000–0.667 s: Initial cabin and door-opening phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "quality",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP51"
+    ]
+  },
+  {
+    "id": "CP53",
+    "title": "Coarse upper cabin framing",
+    "criterion": "The coarse roof boundary and slanted left/right A-pillars maintain volumetric windshield and side-opening framing.",
+    "time_scope": "0.000–0.417 s: Initial upper-cabin framing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Volumetric upper cabin framing",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP53"
+    ]
+  },
+  {
+    "id": "CP54",
+    "title": "Coarse interior-mirror boundary and bright region",
+    "criterion": "The interior mirror retains a coarse frame boundary and the small upper bright region; no face image or L3 rounded sculpting is added.",
+    "time_scope": "0.000–0.417 s: Initial interior-mirror boundary and upper bright region.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Rounded interior mirror assembly",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP58",
+    "title": "Glovebox local geometry",
+    "criterion": "The passenger-side glovebox retains a real horizontal recessed cavity and an independently hinged thin door. The existing unknown light-colored thin block inside the cavity is visible during the open hold; it remains unspecified and is not retrieved. After closure the cavity and inner block need not stay exposed.",
+    "time_scope": "2.500–4.212 s: Closed at about 2.500 s, opening by 2.544 s, open hold until closure about 4.13 s, then the closed state.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.0,
+          "end": 4.712,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.5,
+          "end": 2.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查闭态至开启边界及紧邻开态的凹腔与薄铰接门。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.087,
+          "end": 4.212,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约4.13秒闭合边界及闭合前后凹腔和内块的可见性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.5,
+        2.544,
+        4.13,
+        4.212
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Glovebox local geometry",
+    "rubric_id": "RB22",
+    "source_l3_checkpoint_ids": [
+      "CP58"
+    ]
+  },
+  {
+    "id": "CP59",
+    "title": "Bounded coarse exterior mirrors",
+    "criterion": "Both exterior mirrors retain distinct coarse shells and bounded mirror-view regions; the right uses its stable implementation color.",
+    "time_scope": "0.000–0.667 s: Initial coarse mirror-shell and bounded-view presentation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.417,
+          "end": 0.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查初始短促门摆动期间粗镜壳和有界镜面区域的连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Exterior-mirror frame geometry",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP59"
+    ]
+  },
+  {
+    "id": "CP60",
+    "title": "Open wheel and door clearance",
+    "criterion": "The left steering wheel retains a coarse open ring and asymmetric U/V spokes/hub with real gaps.",
+    "time_scope": "6.298–7.091 s: Primary coarse wheel structure.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.798,
+          "end": 7.591,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.298,
+        7.091
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Detailed steering-wheel assembly and door clearance",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP60"
+    ]
+  },
+  {
+    "id": "CP61",
+    "title": "Wheel clearance from solid left door in all rotations",
+    "criterion": "During each actual steering-wheel rotation within the listed intervals, the coarse wheel maintains clearance from the solid left door. Normal query-prescribed local occlusion and cropping are allowed, without requiring every part to be unobscured in every frame; the required clearance must remain sufficiently readable during the actual rotation phases.",
+    "time_scope": "6.298–8.967 s: preparation and first right turn; 10.219–30.030 s: second right turn, straight-travel corrections and final right turn. Actual steering-wheel rotation phases: 6.298–7.091 s: preparation; 7.091–8.967 s: first right turn; 10.219–12.300 s: second right turn; 12.300–28.900 s: small corrections during straight travel; 28.900–30.030 s: final right turn. Straight travel does not require continuous wheel rotation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.798,
+          "end": 9.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.719,
+          "end": 30.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.966,
+          "end": 8.967,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查首次右转边界、快速反向转动及回正期间方向盘与实体左门的间隙。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.9,
+          "end": 30.03,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查末段短促快速转向至最后一帧的方向盘与实体左门间隙。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.219,
+          "end": 12.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第二次右转的大幅顺时针旋转及回正过程中方向盘与实体左门的间隙。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.298,
+        7.091,
+        8.967,
+        10.219,
+        12.3,
+        28.9,
+        30.03
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Detailed steering-wheel assembly and door clearance",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP61"
+    ]
+  },
+  {
+    "id": "CP62",
+    "title": "Whole-door white regions and continuity",
+    "criterion": "During 0.000–0.667 s: The two whole doors retain their coarse white panel regions. During 0.417–0.667 s: The left white region stays attached continuously to its whole door. In both listed intervals: Normal occlusion is allowed.",
+    "time_scope": "0.000–0.667 s: primary whole-door white regions; 0.417–0.667 s: left-opening region continuity.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.375,
+          "end": 0.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对左门快速外摆前后白色区域随整门运动及连续附着。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.417,
+        0.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Bent wedge door inlays and left-panel continuity",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP62"
+    ]
+  },
+  {
+    "id": "CP65",
+    "title": "Open side-window boundaries",
+    "criterion": "Both side-window openings genuinely remain open above the door-panel boundaries.",
+    "time_scope": "0.000–0.667 s: primary side-window openings.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Open side-window upper edges",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP65"
+    ]
+  },
+  {
+    "id": "CP70",
+    "title": "Second right-turn wheel/body and window passage",
+    "criterion": "During 10.219–12.300 s: The wheel turns substantially clockwise then is near center as the green door/gray wall ahead sweep left and long-aisle depth is established (around 11.700–12.000 s).",
+    "time_scope": "10.219–12.300 s: Second-turn clockwise rotation followed by a near-center wheel state, with synchronized exterior passage; 11.700–12.000 s: Long-aisle depth established around this interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.719,
+          "end": 12.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.219,
+          "end": 10.583333333333334,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对第二转起始快速顺时针大转的连续角态与相邻后态，区分转动方向及大转幅度。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.583333333333334,
+          "end": 12.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核对第二次右转其余过程的轮角变化、转向回正的方向转折及与车外左扫的同步关系。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.219,
+        11.7,
+        12.0,
+        12.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "First and second right-turn steering",
+    "rubric_id": "RB26",
+    "source_l3_checkpoint_ids": [
+      "CP70"
+    ]
+  }
+]

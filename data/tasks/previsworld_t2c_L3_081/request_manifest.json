@@ -1,0 +1,1403 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L3/previsworld_t2c_L3_081",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP01",
+        "CP13",
+        "CP14",
+        "CP15",
+        "CP48"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.45,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短时抬离与双手支撑转换",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 2.834,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.9,
+            "end": 3.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.4,
+            "end": 2.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps 逐源帧核验靠近对齐、短距离推进的先后及逐渐建立接触的过程。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 1.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.45,
+            "end": 1.4,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps source-frame sampling resolves the alternating thumb, index-finger, and middle-finger grip changes and their coordination with Yi's slight rolling turn.",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.45,
+          1.4,
+          2.0,
+          2.334,
+          2.65
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP02",
+        "CP17",
+        "CP18",
+        "CP19",
+        "CP44"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.75,
+            "end": 8.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.667,
+            "end": 7.167,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "保留食指向交叉区接近、6.833秒短触及随后解除，按源24fps逐帧采样该局部事件；判分范围不变。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.9,
+            "end": 8.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.4,
+            "end": 7.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "返回翻转末端食指脱离并悬停",
+            "scope_role": ""
+          },
+          {
+            "start": 7.15,
+            "end": 9.45,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.65,
+            "end": 7.775,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右指返回乙右端的轻支撑建立；对7.650秒阶段边界取±0.125秒并裁入判分段，源边界帧及外扩上下文提供接触前态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.5,
+            "end": 8.95,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "保留同版qwen38的8.5–8.9秒松握、opus55的8.583秒离件及gpt6的8.875–8.958秒短解除；24fps覆盖末段松握至阶段边界，自动源边界帧与外扩上下文提供解除后态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 10.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.15,
+            "end": 26.05,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.1,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.45,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "初始短暂分离的接触前、离开与左手稳定支持相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.4,
+            "end": 2.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "甲乙槽口接近、对齐及短推入的指木边界和支持交接相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.25,
+            "end": 7.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短腕翻转、食指短接触和翻回的连续外轮廓及左手支撑前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.95,
+            "end": 10.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丙离垫时的手指接触、垫面支撑解除及左手独立支撑甲乙的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.65,
+            "end": 25.55,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁拾取时手指接触建立、垫面支撑解除及原三件结构持续受左手支撑的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.6,
+            "end": 28.15,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁短暂试放接触及开始退出时的实体边界、手指支撑与左手支撑相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.15,
+            "end": 28.85,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁退出接触后的手指承托及食指短触、回撤时的实体边界和持续支撑相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.85,
+            "end": 29.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁再次短插时接触建立、指木实体边界及两手支撑相邻状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.45,
+          1.4,
+          2.65,
+          6.25,
+          7.4,
+          7.65,
+          8.95,
+          10.3,
+          24.65,
+          25.55,
+          27.6,
+          28.15,
+          28.85,
+          29.65,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP03",
+        "CP20",
+        "CP21"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.45,
+            "end": 10.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 20.35,
+            "end": 23.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 20.85,
+            "end": 22.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "Observe the faster mid-turn and transition to the oblique stop at source-frame resolution for motion smearing and form readability.",
+            "scope_role": ""
+          },
+          {
+            "start": 8.95,
+            "end": 9.208,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "取丙起段完全释放之后才上伸的短交接；9.083秒同版释放/上伸前态附近取±0.125秒并涵盖8.950秒阶段起点，24fps保留脱离间隙与上伸先后。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.25,
+            "end": 9.792,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "同版opus55/qwen38的9.25秒起短袖口环边及gpt6的9.5–9.792秒短露，按源24fps保留进入/离框和抓丙边界，不对稳定独托整段加密。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.45,
+          8.95,
+          10.3,
+          20.85,
+          22.5
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP04",
+        "CP06",
+        "CP07",
+        "CP16",
+        "CP50_turns"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 2.15,
+            "end": 8.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.05,
+            "end": 28.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 1.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 20.35,
+            "end": 25.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 8.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.15,
+            "end": 6.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.8,
+            "end": 15.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.15,
+            "end": 23.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.4,
+            "end": 15.45,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丙件由轻微摆动、滚转转入阶段末快速向右外摆；24fps保留腕掌指组在外摆前、快速运动及阶段交界处的必要相邻源帧，核对速度变化与联动连续性。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.45,
+          1.4,
+          2.583,
+          2.65,
+          3.292,
+          6.25,
+          7.65,
+          10.3,
+          13.4,
+          15.45,
+          17.65,
+          20.85,
+          22.5,
+          24.65,
+          25.55,
+          27.6
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP22",
+        "CP23",
+        "CP28",
+        "CP44_2"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.8,
+            "end": 15.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 20.35,
+            "end": 23.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.8,
+            "end": 13.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.9,
+            "end": 15.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.958,
+            "end": 15.45,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "gpt6同版15.083秒快速右外摆的±0.125秒邻域与opus55同版15.200–15.450秒快速末摆联合覆盖；源24fps保留外摆、转侧和收回准备的短动作及末边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.15,
+            "end": 21.35,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.45,
+            "end": 26.05,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.1,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.45,
+            "end": 16.4,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丙快速短弧接近并短推入的必要相邻状态，区分正常槽内通行与闭面穿越。",
+            "scope_role": ""
+          },
+          {
+            "start": 20.85,
+            "end": 22.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短时整体转动中段较快，需连续比较持握驱动、实体边界及转动停止前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.45,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "乙向上向右离开甲时的相邻状态，核对分离过程中手指支撑、正常遮挡及实体边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.95,
+            "end": 10.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丙从垫面被手指抓取并抬离时的接触与支撑转换，同时比较甲乙转为左手单独支撑的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.4,
+            "end": 15.45,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "阶段末丙快速向右摆出与左手转动甲乙时的相邻状态，核对持握驱动及实体边界；事件未另给内部数字界点。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.4,
+            "end": 17.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右手离开丙下端并重新抓握时的接触转换，核对左手持续支撑、丙保持嵌合及实体边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 22.5,
+            "end": 24.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "阶段末右手放开、左手单独承重时的接触解除与支撑转换；事件未另给内部数字界点。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.65,
+            "end": 25.55,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁从垫面被抓取并抬离时的接触建立、垫面接触解除与手指支撑转换。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.6,
+            "end": 28.15,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁短暂接触组件并立即开始退出时的相邻状态，区分真实接触、手指遮挡和闭面穿越。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.15,
+            "end": 28.85,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁脱离接触点后由右手其余手指托持、食指短暂接触并收回的相邻状态，核对甲乙丙持续支撑及正常遮挡。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.85,
+            "end": 29.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁重新对齐槽口并短推入时接触建立的相邻状态，区分实际槽内通行与实体边界穿越。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.45,
+          8.95,
+          10.3,
+          13.4,
+          15.45,
+          16.4,
+          17.65,
+          20.85,
+          22.5,
+          24.65,
+          25.55,
+          27.6,
+          28.15,
+          28.85,
+          29.65,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP09",
+        "CP34",
+        "CP35",
+        "CP36",
+        "CP44_3"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 24.15,
+            "end": 28.65,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.05,
+            "end": 28.1,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.125,
+            "end": 26.541666666666668,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "保留丁件滚离槽面的方向转换及前后相邻状态，与下摆、回立阶段比较翻转速度变化。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.166666666666668,
+            "end": 27.333333333333332,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "保留丁件下倾转折及前后相邻状态，与滚离槽面和回立阶段比较翻转速度变化。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.1,
+            "end": 28.65,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.6,
+            "end": 28.15,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁的短暂试触及立即退出",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.45,
+            "end": 10.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.15,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.45,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "开场乙提起并与甲分离时的手指支撑、实体边界及接触转换相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.95,
+            "end": 10.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丙抓取离垫时手指接触建立、垫面接触解除及实体边界相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.65,
+            "end": 25.55,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁抓取离垫时手指接触建立、垫面接触解除及左手支撑三件结构的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.6,
+            "end": 28.15,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁短试放的接近、短接触和开始退出相邻状态，以及指尖与木件闭合实体面的边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.15,
+            "end": 28.85,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁退出及食指短触的接触/分离前后状态，同时核对右指托丁与左持原三件各自运动。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.85,
+            "end": 29.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁再嵌入时槽口对齐、接触建立及短推后的实体边界相邻状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.45,
+          8.95,
+          10.3,
+          24.65,
+          25.55,
+          27.6,
+          28.15,
+          28.85,
+          29.65,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP10",
+        "CP11",
+        "CP12",
+        "CP43",
+        "CP50_reaches"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 3.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.15,
+            "end": 10.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.95,
+            "end": 18.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.45,
+            "end": 16.4,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丙沿短弧快速前扫并短推接入三件结构，逐24fps核对身份、件数和已接状态在快速遮挡/接合边界连续。；明确的短时快速扫入并短推，核对腕掌指组在接近、进入和短推之间的必要相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 22.0,
+            "end": 26.05,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.1,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.6,
+            "end": 28.85,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丁短暂试放接触并立即撤回，覆盖完整短试放及28.150秒解除边界±0.125秒，逐24fps核对原三件不解体和丁身份连续。；短暂试放接触后立即撤回，保留腕掌指组从进入接触到撤离的必要相邻状态，不将接触稳定段整段加密。；有限短指示动作包含食指伸直、靠近触碰、轻移和收回，核对各状态间腕掌指组联动。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.875,
+            "end": 29.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "glm未决连续复插缺694–695帧，补28.875–29.000 s邻接实际源帧，判定连续快动或跳变。",
+            "scope_role": "evidence_completion"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.45,
+          1.4,
+          2.65,
+          7.65,
+          8.95,
+          10.3,
+          15.45,
+          16.4,
+          17.65,
+          22.5,
+          24.65,
+          25.55,
+          27.6,
+          28.15,
+          28.85,
+          28.875,
+          29.0,
+          29.65,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP24",
+        "CP25"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 14.95,
+            "end": 16.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.45,
+            "end": 15.9,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "完整覆盖同版gpt6的15.458–15.833秒、opus55的15.458–15.900秒及qwen38的15.458–15.750秒快速短弧扫入；源24fps保留从右到前/稍左的弧形中间态，不把稳定后态整段加密。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.5,
+            "end": 16.167,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "同版gpt6的15.500–16.000秒和opus55的15.750–16.167秒接近、短推及接触建立，源24fps保留槽对齐至丙中段跨乙的完整快速边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.275,
+            "end": 16.4,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "丙推入后建立三片接触",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          15.45,
+          16.4
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP26",
+        "CP27"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 15.9,
+            "end": 18.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.75,
+            "end": 17.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "完整保留同版历史定位的下端松开、上右移动至重新接触建立；该段需源24fps核对接触转换及丙持续接合，余下稳定展示保留8fps。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          16.4,
+          17.65
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP29",
+        "CP46"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 20.35,
+            "end": 23.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 21.0,
+            "end": 21.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "源24fps覆盖21.000–21.375秒跨双端新握建立、21.083–21.458秒及21.250–21.750秒较快倾转；合并相交动态段，不延长判分。",
+            "scope_role": ""
+          },
+          {
+            "start": 22.333,
+            "end": 22.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "源24fps保留历史明确的短减速停住段，核对转动结束与三个端头最终分开方向；与前段分开，不填平稳定小调间隔。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.75,
+            "end": 8.15,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          6.25,
+          7.65,
+          20.85,
+          22.5
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG010"
+    },
+    {
+      "group_id": "TG011",
+      "checkpoint_ids": [
+        "CP31",
+        "CP32",
+        "CP50"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.45,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "deepseek未决丁原始第二身份，增加0.000–0.450 s开场行列作为身份前态，不将拿丁动作扩大到开场。",
+            "scope_role": "evidence_completion"
+          },
+          {
+            "start": 22.0,
+            "end": 26.05,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.975,
+            "end": 24.225,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "同版记录约24.100秒右手开始离开上取，以事件点±0.125秒预设源24fps，核对原握解除及左手承重前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.375,
+            "end": 24.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "完整覆盖同版24.375–24.650秒释放上移，以及24.625–24.708秒右指展开在判分窗内的末端部分；后邻状态由±0.5秒基础外扩与源帧边界补充，密帧不越过判分终点。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.666666666666668,
+            "end": 24.791666666666668,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "腕掌朝向及食中指组在相邻源帧间的变化与回转；24fps保留F592–F595，用于区分正常快速运动与不连续重定位。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.45,
+          22.5,
+          24.65,
+          24.667,
+          24.75,
+          25.55
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG011"
+    },
+    {
+      "group_id": "TG012",
+      "checkpoint_ids": [
+        "CP37",
+        "CP38",
+        "CP39"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 27.65,
+            "end": 29.35,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.25,
+            "end": 28.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "食指短暂伸直及开始回屈的必要相邻手姿；不加密随后稳定托持。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.75,
+            "end": 28.85,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "食指短回缩到重新横捏丁的必要相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.25,
+            "end": 28.65,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "食指接近、丙前下方端面短触及关键相邻指尖状态；覆盖同轴gpt6短触和opus55建立接触。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.75,
+            "end": 28.85,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短触结束到食指离开/收回的相邻状态，不用稳定接触后态推断短触。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.25,
+            "end": 28.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短指示落点、凹口显露与食指回屈先后的相邻状态，区分端块触碰与相邻凹口触碰。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.6,
+            "end": 28.85,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "指尖由端面小幅向内移动、凹口接近/接触及随后离开的必要相邻状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          28.15,
+          28.85
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG012"
+    },
+    {
+      "group_id": "TG013",
+      "checkpoint_ids": [
+        "CP40",
+        "CP41",
+        "CP42",
+        "CP45"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 28.35,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.85,
+            "end": 29.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "重新横举后的槽口对齐、渐进建立接触和短直推必要相邻状态；同轴gpt6缓合/短推只有28.875–29.0。；再插短推起始的拇指贴合变化是关键接触：同轴gpt6帧693–698在28.875–29.083333333333332呈现末端接触并随短推改变贴合，需保留必要相邻状态；只加密该短窗口，后续稳定握持仍8fps。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.15,
+            "end": 29.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "同轴opus55对齐靠合及短推的关键槽口/固体边界相邻状态；完成后的稳定接触仍用8fps。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.375,
+            "end": 29.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "qwen未决拇指接触与微调缺晚配合邻接帧，补29.375–29.625 s实际源帧，检验具体接触及独立局部调节。",
+            "scope_role": "evidence_completion"
+          },
+          {
+            "start": 29.65,
+            "end": 30.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末段右手向上换握",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          28.85,
+          29.375,
+          29.625,
+          29.65,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG013"
+    },
+    {
+      "group_id": "TG014",
+      "checkpoint_ids": [
+        "CP49"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 2.083,
+            "end": 3.792,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.583,
+            "end": 3.292,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确的接合后右拇指换握连续性检查",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          2.583,
+          2.65,
+          3.292
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_081_TG014"
+    }
+  ]
+}

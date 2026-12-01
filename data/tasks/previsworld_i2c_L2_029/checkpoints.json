@@ -1,0 +1,622 @@
+{
+  "case": "case0049",
+  "level": "L2",
+  "checkpoints": [
+    {
+      "id": "L2_C0049_CP001",
+      "title": "Seven-person roster with a distinct top pedestrian",
+      "criterion": "The first frame contains exactly A, B, C, D, G, W, and a separate T at the stair top. C is heavily occluded but remains identifiable through subsequent emergence, and T is distinct from A. These seven identities remain persistent, with no additional passersby appearing anywhere in the video.",
+      "time_scope": "First-frame inventory and identity continuity throughout the shot",
+      "query_quotes": [
+        "The first frame contains **seven visible people**: four visitors traveling together, a guard in the left foreground, a sweeping worker far along the left branch road, and an independent pedestrian at the top of the stone stairs.",
+        "One member of the traveling group is heavily occluded in the first frame but must actually exist; the independent pedestrian at the top must not be merged into the leading visitor.",
+        "Do not add any other passersby anywhere in the video."
+      ],
+      "rubric_id": "L2_C0049_RB001"
+    },
+    {
+      "id": "L2_C0049_CP002",
+      "title": "Independent top pedestrian's rightward occluded departure",
+      "criterion": "T begins as a distant segmented figure near the stair top with a single raised back block. During the opening segment, T independently walks toward the platform's right side and becomes progressively occluded by upper facilities, wall, railing, or vegetation, becoming essentially invisible by the segment's end. T remains separate from the four visitors and does not return to them.",
+      "time_scope": "Initial state and departure during 0–1.7 seconds; continued separation afterward",
+      "query_quotes": [
+        "Represent T as a distant segmented human figure with a single raised block on the back.",
+        "T independently walks toward the right side of the platform, becomes occluded by the top wall, railing, or vegetation, and exits the frame without returning to the four-person group.",
+        "T walks toward the platform's right side and is gradually occluded by the upper-right facilities and vegetation, becoming essentially no longer visible by the end of this segment."
+      ],
+      "rubric_id": "L2_C0049_RB001"
+    },
+    {
+      "id": "L2_C0049_CP003",
+      "title": "Basic volumetric proxy clay reconstruction",
+      "criterion": "Represent the scene with actual three-dimensional L2 proxy geometry: featureless head volumes, torso and pelvis blocks, segmented limbs, hand and foot blocks, and simple geometric environmental masses. Preserve coarse proportions and the structures needed for passage, support, contact, occlusion, and actions rather than restoring detailed L3 modeling.",
+      "time_scope": "Visible scene",
+      "query_quotes": [
+        "The target is **L2 basic geometric proxy clay model**, not a detailed geometric clay model or a reproduction of instance appearance.",
+        "Use featureless head volumes, torso and pelvis blocks, segmented limbs, and hand and foot blocks for people; use boxes, ellipsoids, cylinders, thin plates, and simple combinations for the environment.",
+        "Retain only the structures necessary to express coarse proportions, passage, support, contact, occlusion, and actions."
+      ],
+      "rubric_id": "L2_C0049_RB002"
+    },
+    {
+      "id": "L2_C0049_CP004",
+      "title": "Matte auxiliary colors and readable proxy forms",
+      "criterion": "Use simple matte-looking surfaces with stable auxiliary color regions. Character identities remain distinguishable through coarse proportions and stable colors, while props, roads, stairs, walls, and vegetation masses have readable distinctions. Basic lighting keeps block forms and visible contact relationships legible in both distant and close views, without requiring the reference's original palette or photographic lighting.",
+      "time_scope": "Throughout the visible shot",
+      "query_quotes": [
+        "Use only simple matte materials and stable auxiliary colors to distinguish character identities, props, roads, stairs, walls, and vegetation masses;",
+        "Distinguish identities through persistent identifiers, coarse proportions, and stable auxiliary colors, not text, facial features, detailed hairstyles, or clothing patterns.",
+        "Basic lighting should make forms and contact relationships readable, rather than reproduce an overcast photographic appearance or subtle lighting details."
+      ],
+      "rubric_id": "L2_C0049_RB002"
+    },
+    {
+      "id": "L2_C0049_CP005",
+      "title": "Text-free scene without overlays or masking strips",
+      "criterion": "Visible sign plates, character surfaces, props, and other scene surfaces remain free of ordinary text, trademarks, map details, and decorative graphics. The picture contains no watermarks, corner icons, promotional or account text, decorative borders, subtitles, or added graphic overlays, and does not replace excluded source decorations with blank strips or mask-like color blocks.",
+      "time_scope": "All output views, including the first frame",
+      "query_quotes": [
+        "Ignore irrelevant watermarks, corner icons, promotional text, account text, and decorative borders in the input image: do not model, texture, or composite them, and do not replace them with blank strips or color blocks used as masks.",
+        "Remove all ordinary text, trademarks, map details, and decorative graphics within the scene, retaining only the relevant sign carriers, dimensions, positions, and occlusion relationships.",
+        "Keep the entire video silent, without subtitles or other graphics or text added afterward."
+      ],
+      "rubric_id": "L2_C0049_RB002"
+    },
+    {
+      "id": "L2_C0049_CP006",
+      "title": "Continuous road fork and optional flat leaf proxies",
+      "criterion": "Preserve the midground road fork using continuous coarse paved planes: the left branch curves along the hedge and mountain foot, and the ahead-right branch connects to the stairs through the entrance platform. Maintain coherent road-to-terrain connections without lane markings or modeled paving joints. If fallen leaves are indicated, use only a few small flat blocks resting on the road, without leaf shapes or veins.",
+      "time_scope": "Initial road layout and subsequent views while the road branches are visible",
+      "query_quotes": [
+        "Represent the foreground road with continuous coarse planes, without lane markings.",
+        "The road forks in the midground: the left branch curves along the hedge and mountain foot, while the branch ahead to the right connects to the stone stairs through a short paved platform.",
+        "The sweeping area may retain a few small flat blocks to indicate the distribution of fallen leaves, without leaf shapes or veins."
+      ],
+      "rubric_id": "L2_C0049_RB003"
+    },
+    {
+      "id": "L2_C0049_CP007",
+      "title": "Two coarse entrance-paving regions",
+      "criterion": "Retain the short paved platform before the stairs and preserve the positions and extents of its two original paving regions. Coarse surface blocks may distinguish the regions; do not model individual bricks, paving-stone subdivisions, or joints.",
+      "time_scope": "Entrance platform when visible",
+      "query_quotes": [
+        "The road forks in the midground: the left branch curves along the hedge and mountain foot, while the branch ahead to the right connects to the stone stairs through a short paved platform.",
+        "Preserve the positions and extents of the platform's original two paving regions, which may be distinguished with coarse surface blocks; do not create individual brick joints."
+      ],
+      "rubric_id": "L2_C0049_RB003"
+    },
+    {
+      "id": "L2_C0049_CP008",
+      "title": "Scheduled platform-arrival view with coarse paving regions",
+      "criterion": "During 5.7–7.1 seconds, reach the paved platform near the stair foot with enlarged steps ahead-right while retaining the stair foot, both coarse paving regions, and the left branch road together in view. Preserve the regions' positions and extents without individual brick or slab joints.",
+      "time_scope": "5.7–7.1 seconds",
+      "query_quotes": [
+        "### [00:05.700–00:07.100] Approach the paved platform as the guard leaves along the left side",
+        "The camera reaches the paved platform near the stair foot. The steps ahead to the right grow noticeably larger, while the stair foot, the platform's two paving regions, and the left branch road remain visible.",
+        "Preserve the positions and extents of the platform's original two paving regions, which may be distinguished with coarse surface blocks; do not create individual brick joints."
+      ],
+      "rubric_id": "L2_C0049_RB003"
+    },
+    {
+      "id": "L2_C0049_CP009",
+      "title": "High right wall blocks and mounted railing",
+      "criterion": "Initially place the taller right retaining wall in the middle and lower right, extending uphill. Use large thick blocks preserving its diagonal silhouette, height, wall-top position, occupied space, and occlusion rather than individual irregular stones or mortar. Mount a simple railing on top, running diagonally toward the upper right with posts, a continuous coarse upper edge, necessary horizontal connections, and visible geometric thickness.",
+      "time_scope": "Initial right-wall placement and visible wall/fence structure",
+      "query_quotes": [
+        "The left side of the staircase has a supporting wall that rises with the stair flight and carries the handrail above it; the right side has a taller retaining wall extending uphill, initially occupying the middle and lower right area and becoming an important close foreground side edge as the camera approaches.",
+        "Represent walls with large, thick geometric blocks, preserving diagonal silhouettes, wall heights, wall-top positions, occupied space, and occlusion; do not recreate individual masonry stones, mortar joints, or rough cross-sections.",
+        "The left handrail rises diagonally along the stone stairs, using segmented posts and a continuous coarse upper edge; as the camera approaches, it forms a strong perspective line pointing from the lower left toward the visitors.",
+        "The right railing is on top of the high wall and runs diagonally toward the upper right.",
+        "Preserve simple vertical bars and actual gaps on both sides that produce the original degree of openness and occlusion rhythm, along with necessary horizontal connections; do not turn them into solid panels, glass panels, or an excessively sparse handful of bars."
+      ],
+      "rubric_id": "L2_C0049_RB004"
+    },
+    {
+      "id": "L2_C0049_CP010",
+      "title": "Connected proxy rails, real gaps, and vegetation layering",
+      "criterion": "Retain connected uphill left-handrail sections with segmented posts, a continuous coarse upper edge, necessary horizontal connections, and actual thickness. Both stair boundaries use simple vertical bars with real gaps, preserving the required openness and relatively dense occlusion rhythm even in close views, rather than solid panels, glass, or sparse bars. Nearby vegetation blocks may layer in front of, behind, or within openings while remaining physically distinct from solid railing members.",
+      "time_scope": "Visible stair boundaries, including upper-fence foliage overlap and closer rail views",
+      "query_quotes": [
+        "The left handrail rises diagonally along the stone stairs, using segmented posts and a continuous coarse upper edge; as the camera approaches, it forms a strong perspective line pointing from the lower left toward the visitors.",
+        "Preserve simple vertical bars and actual gaps on both sides that produce the original degree of openness and occlusion rhythm, along with necessary horizontal connections; do not turn them into solid panels, glass panels, or an excessively sparse handful of bars.",
+        "Use simple cylinders or square bars for vertical bars, without fine horizontal ridges, connectors, weathering, or surface color variation.",
+        "Represent climbing vegetation near the entrance to the right wall with coarse blocks or hanging blocks close to the wall, preserving its coverage and occlusion; do not use a green coating or model individual leaves.",
+        "Retain only the structures necessary to express coarse proportions, passage, support, contact, occlusion, and actions."
+      ],
+      "rubric_id": "L2_C0049_RB004"
+    },
+    {
+      "id": "L2_C0049_CP011",
+      "title": "Continuous broad-tread, low-riser stair flight",
+      "criterion": "Retain a long, continuous flight of actual step blocks with relatively broad treads and low risers, using reference-proportioned geometry established at 0 seconds. The flight has sufficient width for the four visitors' staggered arrangement rather than forcing single-file passage, and remains recognizably stepped in subsequent visible views.",
+      "time_scope": "Initial geometry at 0 seconds and subsequent views whenever the staircase is visible",
+      "query_quotes": [
+        "The long stone staircase begins toward the right of the midground and rises toward the upper center of the image, wide enough for four people to walk in a staggered arrangement.",
+        "Construct it from continuous actual step blocks, preserving relatively wide treads and low risers."
+      ],
+      "rubric_id": "L2_C0049_RB004"
+    },
+    {
+      "id": "L2_C0049_CP012",
+      "title": "Rising left supporting wall beneath the handrail",
+      "criterion": "Retain the left staircase supporting wall as thick coarse blocks rising with the flight and carrying the handrail above it. Preserve its reference-grounded diagonal silhouette, height, wall-top position, occupied space, and occlusion at 0 seconds, with the same coarse assembly remaining coherent in later visible views.",
+      "time_scope": "Initial assembly at 0 seconds and subsequent views whenever the left stair boundary is visible",
+      "query_quotes": [
+        "The left side of the staircase has a supporting wall that rises with the stair flight and carries the handrail above it;",
+        "Represent walls with large, thick geometric blocks, preserving diagonal silhouettes, wall heights, wall-top positions, occupied space, and occlusion; do not recreate individual masonry stones, mortar joints, or rough cross-sections."
+      ],
+      "rubric_id": "L2_C0049_RB004"
+    },
+    {
+      "id": "L2_C0049_CP013",
+      "title": "Dual-compartment waste-bin proxy",
+      "criterion": "Retain the boxy waste bin in front of and below the two entrance signs, using two side-by-side compartment blocks and simple sloped lids. Preserve its overall proportions, dual-compartment relationship, and fixed position. Omit labels, opening interiors, and side-panel details.",
+      "time_scope": "Waste bin before it leaves view",
+      "query_quotes": [
+        "In front of and below the two vertical signs is a dual-compartment waste collection bin.",
+        "Use side-by-side box blocks and simple sloped lids, preserving the overall boxy mass, dual-compartment relationship, and fixed position.",
+        "Do not create labels, opening interiors, or side panel details."
+      ],
+      "rubric_id": "L2_C0049_RB005"
+    },
+    {
+      "id": "L2_C0049_CP014",
+      "title": "Opening bin exit followed by information-sign cropping",
+      "criterion": "During 0–1.7 seconds, the waste bin leaves past the lower-right edge first, and the wide information sign subsequently begins being cropped by the right edge. Preserve this order before the entrance signs complete their right-edge departures during 1.7–3.7 seconds. These changes result from camera advance; the bin and entrance signs remain fixed in their entrance locations.",
+      "time_scope": "Opening interval 0–1.7 seconds and ordering relative to the 1.7–3.7-second sign exits",
+      "query_quotes": [
+        "The dual-compartment waste bin moves out through the lower-right frame edge first, and the wide information sign then begins to be cropped by the right edge.",
+        "The wide information sign and narrow vertical sign leave through the right edge, and the waste bin is already out of frame; these facilities remain fixed at their original entrance positions.",
+        "These facilities remain fixed in the scene throughout. Their visibility may change only because of camera movement and occlusion; they must not slide away on their own or appear out of nowhere."
+      ],
+      "rubric_id": "L2_C0049_RB005"
+    },
+    {
+      "id": "L2_C0049_CP015",
+      "title": "Warning-carrier exit near the stair foot",
+      "criterion": "As the camera nears the stair foot during 3.7–5.7 seconds, the right-wall warning carrier approaches the right edge and leaves view.",
+      "time_scope": "3.7–5.7 seconds",
+      "query_quotes": [
+        "### [00:03.700–00:05.700] Approach the stair foot as the guard turns sideways toward the camera",
+        "The right wall's horizontal warning sign approaches the right edge and then leaves the frame, while the relationship between the left hedge and the road bend remains clear."
+      ],
+      "rubric_id": "L2_C0049_RB005"
+    },
+    {
+      "id": "L2_C0049_CP016",
+      "title": "Entrance and wall sign-carrier proxy geometry",
+      "criterion": "The entrance sign pair consists of adjacent upright thick rectangular plates, one wider and one narrower, with minimal supports and image-grounded widths, heights, and fixed positions in front of the right wall. The horizontal warning carrier is a small rectangular plate mounted flush against the wall's middle-lower area. A separate prohibition-sign carrier is mounted on the railing above and becomes progressively prominent during approach and stair entry while remaining fixed.",
+      "time_scope": "Initial carrier geometry and subsequent visible approach and stair-entry projections",
+      "query_quotes": [
+        "Two adjacent vertical signs are fixed in front of the wall on the right side of the entrance: one wider and one narrower.",
+        "Represent them with thick rectangular plates and minimal supports, preserving the widths, heights, adjacency, and fixed positions constrained by the input image.",
+        "A horizontal warning sign sits flush against the middle-lower part of the right retaining wall.",
+        "The railing above also has a prohibition sign; preserve its sign carrier, fixed position, and increasingly prominent projection as the camera approaches, without a circle-slash symbol, small pictures, or text.",
+        "The fixed prohibition-sign carrier on the upper railing gradually becomes prominent, without added graphics or text."
+      ],
+      "rubric_id": "L2_C0049_RB005"
+    },
+    {
+      "id": "L2_C0049_CP017",
+      "title": "Anchored upper-platform facilities",
+      "criterion": "While visible, the upper platform's left horizontal thin-plate facility, independent structural blocks, and separate right sign remain anchored in their established positions relative to the platform. Their changing visibility follows camera movement and occlusion rather than independent sliding or spontaneous appearance.",
+      "time_scope": "Upper-platform facilities whenever visible throughout the shot",
+      "query_quotes": [
+        "At the top of the stone stairs, preserve a short platform, the thin-plate occupancy of a low horizontal fabric-like facility on the left, a few independent structural blocks, and a small sign on the right.",
+        "These facilities remain fixed in the scene throughout. Their visibility may change only because of camera movement and occlusion; they must not slide away on their own or appear out of nowhere."
+      ],
+      "rubric_id": "L2_C0049_RB006"
+    },
+    {
+      "id": "L2_C0049_CP018",
+      "title": "Prominent left tree's coarse trunk and branches",
+      "criterion": "Retain the prominent left tree's trunk and a few coarse branches defining its main silhouette. Preserve the major branching directions and visible openings without requiring a detailed multilevel branch skeleton, twigs, or leaf clusters.",
+      "time_scope": "Prominent left tree when visible",
+      "query_quotes": [
+        "Preserve the trunk and a few branches that define the main silhouette of the prominent large tree on the left.",
+        "Do not create twigs or leaves, or mechanically fill the background with identical spheres."
+      ],
+      "rubric_id": "L2_C0049_RB007"
+    },
+    {
+      "id": "L2_C0049_CP019",
+      "title": "Continuous roadside hedge-and-curb proxy",
+      "criterion": "Retain the continuous row of coarse hedge blocks along the road in the left foreground, above a coarse curb, with a nearly horizontal upper edge and rounded corners. Preserve its reference-constrained initial placement and assess its subsequent appearance whenever visible. Use coarse masses without modeled leaves or leaf-cluster detail.",
+      "time_scope": "Initial composition at 0 seconds and subsequent views whenever the roadside hedge is visible",
+      "query_quotes": [
+        "Preserve a continuous row of hedge blocks along the road in the left foreground, with a nearly horizontal upper edge, rounded corners, and a coarse curb underneath.",
+        "Do not create twigs or leaves, or mechanically fill the background with identical spheres.",
+        "The input image constrains the subjects, entity counts, geometric proportions, relative positions, poses, and initial composition at 0 seconds; subsequent actions, cinematography, and timing are specified by this query."
+      ],
+      "rubric_id": "L2_C0049_RB007"
+    },
+    {
+      "id": "L2_C0049_CP020",
+      "title": "Supported vegetation masses and entrance gaps",
+      "criterion": "Retain coarse dense vegetation occupancy on both sides of the scene. Between the ginkgo and stairs, use a few canopy blocks preserving passage boundaries, interleaving layers, and silhouette gaps. Where plant bases are visible beside the stairs, maintain plausible terrain support and coarse overhangs without restoring slender leaves, detailed drooping branches, or fine foliage contours.",
+      "time_scope": "Initial stair-side vegetation and subsequent visible entrance and dense-foliage views",
+      "query_quotes": [
+        "Represent the dense vegetation to the right of the ginkgo and left of the stairs with a few canopy blocks, retaining passage boundaries, interleaving, and silhouette gaps.",
+        "Represent the woods behind them with trunk rods and a few canopy blocks of varying sizes and heights, preserving overall density, canopy spread, and visible gaps.",
+        "Represent climbing vegetation near the entrance to the right wall with coarse blocks or hanging blocks close to the wall, preserving its coverage and occlusion; do not use a green coating or model individual leaves.",
+        "Retain only the structures necessary to express coarse proportions, passage, support, contact, occlusion, and actions."
+      ],
+      "rubric_id": "L2_C0049_RB008"
+    },
+    {
+      "id": "L2_C0049_CP021",
+      "title": "Coarse hanging vegetation over the right wall",
+      "criterion": "Retain climbing vegetation near the right-wall entrance as coarse blocks or hanging blocks close to the wall. Preserve its coverage and layered occlusion over wall portions rather than replacing it with a flat color coating; omit vine paths and individual leaf shapes.",
+      "time_scope": "Right-wall plants when visible",
+      "query_quotes": [
+        "Represent climbing vegetation near the entrance to the right wall with coarse blocks or hanging blocks close to the wall, preserving its coverage and occlusion; do not use a green coating or model individual leaves."
+      ],
+      "rubric_id": "L2_C0049_RB008"
+    },
+    {
+      "id": "L2_C0049_CP022",
+      "title": "Lower-center valley profile",
+      "criterion": "Preserve a background valley contour that is lower in the center and rises on both sides.",
+      "time_scope": "Background valley when visible",
+      "query_quotes": [
+        "Construct the background mountains from large blocks forming a valley silhouette that is lower in the center and rises on both sides; preserve a few irregular rock masses on the upper-right ridge."
+      ],
+      "rubric_id": "L2_C0049_RB009"
+    },
+    {
+      "id": "L2_C0049_CP023",
+      "title": "Coarse ridge rocks and retained final landscape",
+      "criterion": "Retain a few irregular coarse rock masses on the upper-right ridge when visible. During the final interval, keep background canopy blocks, forested hillsides, the central fog band, and neutral sky visible behind the visitors without requiring detailed ridge surfaces or a specifically visible ginkgo crown.",
+      "time_scope": "Visible upper-right ridge; final interval 10.5–12.8 seconds",
+      "query_quotes": [
+        "Construct the background mountains from large blocks forming a valley silhouette that is lower in the center and rises on both sides; preserve a few irregular rock masses on the upper-right ridge.",
+        "Background canopy blocks, hillsides, the central fog band, and sky remain visible.",
+        "The sky is a simple neutral background."
+      ],
+      "rubric_id": "L2_C0049_RB009"
+    },
+    {
+      "id": "L2_C0049_CP024",
+      "title": "Layered mountain woodland canopy blocks",
+      "criterion": "Build mountain forest cover from three-dimensional groups of undulating canopy blocks, preserving hillside heights, varying density, and front-to-back slope layers. Do not use a flat mountain landscape image or camera-facing image cards, and do not restore leaf subdivision.",
+      "time_scope": "Forested mountain slopes when visible",
+      "query_quotes": [
+        "Merge the woods into groups of undulating canopy blocks, maintaining hillside heights, density variation, and front-to-back layers; do not use a flat mountain landscape image.",
+        "Use featureless head volumes, torso and pelvis blocks, segmented limbs, and hand and foot blocks for people; use boxes, ellipsoids, cylinders, thin plates, and simple combinations for the environment.",
+        "Do not create twigs or leaves, or mechanically fill the background with identical spheres."
+      ],
+      "rubric_id": "L2_C0049_RB009"
+    },
+    {
+      "id": "L2_C0049_CP025",
+      "title": "Pale matte fog blocks or coarse curved surfaces",
+      "criterion": "Represent low fog across the central valley and right hillside with a few pale matte blocks or coarse curved surfaces defining local occlusion. Keep the geometric boundaries coherent as the camera moves; restrained large-scale changes are allowed. Do not require rounded L3 fog shapes or use realistic volumetric scattering.",
+      "time_scope": "Distant fog geometry whenever visible",
+      "query_quotes": [
+        "Represent low fog with a few pale matte low blocks or coarse curved surfaces defining local occlusion across the central valley and right hillside, with slight large-scale changes allowed.",
+        "Do not create volumetric scattering or dense smoke columns, and do not let the fog proxies cover the entire image."
+      ],
+      "rubric_id": "L2_C0049_RB009"
+    },
+    {
+      "id": "L2_C0049_CP026",
+      "title": "Initial rear-facing visitors and C's occlusion",
+      "criterion": "Begin with the four visitors directed uphill with their backs toward the camera. Place D on the group's right-wall side and keep C mostly occluded by B and D, with only intermittent portions of C's body and carried bag block visible. Preserve these relationships using proxy bodies and persistent identifiers rather than reproduced clothing or hair appearance.",
+      "time_scope": "Initial frame",
+      "query_quotes": [
+        "The input image constrains the subjects, entity counts, geometric proportions, relative positions, poses, and initial composition at 0 seconds; subsequent actions, cinematography, and timing are specified by this query.",
+        "A is farthest left and farther ahead, B is in the middle, D is on the right, and C is heavily occluded by companions.",
+        "**C, middle-right bag-carrying visitor, corresponding to the original visitor in a pink jacket**: initially mostly occluded by B and D, then gradually becomes visible and moves ahead of B to the right.",
+        "A leads, B supports the parcel block with the left arm, D follows, and C's body and carried bag block are visible only intermittently."
+      ],
+      "rubric_id": "L2_C0049_RB010"
+    },
+    {
+      "id": "L2_C0049_CP027",
+      "title": "Opening entry onto the lowest step blocks",
+      "criterion": "During 0–1.7 seconds, show the four entering the lower steps with natural offset strides: A leads, B supports the parcel block with the left arm, D follows, and C's body and bag block remain intermittently visible.",
+      "time_scope": "0–1.7 seconds",
+      "query_quotes": [
+        "### [00:00.000–00:01.700] Approach from the road as the four enter the long stone staircase",
+        "The four step onto the lower steps with natural, offset strides. A leads, B supports the parcel block with the left arm, D follows, and C's body and carried bag block are visible only intermittently."
+      ],
+      "rubric_id": "L2_C0049_RB010"
+    },
+    {
+      "id": "L2_C0049_CP028",
+      "title": "Staggered visitor formation and intermediate relative paths",
+      "criterion": "Initially keep A farthest left and relatively forward, with B near A in the middle-left. Preserve staggered lateral positions and offset walking rhythms throughout the visible climb rather than synchronized single file, with A remaining inside the left rail. During 1.7–3.7 seconds, B follows behind and to A's right, C gradually emerges beside D and advances ahead and right of B, and D continues uphill along the right-wall side without passing companions on their left. Once C emerges, D normally remains slightly behind C. During 3.7–5.7 seconds, A is several steps above the others and C walks ahead of B and D. During 5.7–7.1 seconds, C is fully visible in the middle-right, slightly ahead of B.",
+      "time_scope": "Initial formation; intermediate approach relationships during 1.7–7.1 seconds; continuing staggered order and offset gait",
+      "query_quotes": [
+        "mainly in the middle-left of the traveling group, initially near A.",
+        "A is farthest left and farther ahead, B is in the middle, D is on the right, and C is heavily occluded by companions.",
+        "A moves uphill inside the left handrail, B is behind and to A's right, and the parcel block supported by B's left arm is clearly visible.",
+        "C gradually emerges beside D and begins to move ahead of B to the right; the right-hand bag block swings gently with the gait.",
+        "D continues uphill on the wall side without crossing past companions on the left.",
+        "on the right-wall side, usually slightly behind C, with a clear look-back action followed by resumed uphill walking.",
+        "A is already several steps higher than the other three. C walks ahead of B and D, with clear foot-block lifting, landing on steps, and support relationships.",
+        "C's body is fully visible in the middle-right, slightly ahead of B.",
+        "Offset each person's gait; do not use completely synchronized copied animation.",
+        "Preserve the four visitors' relative walking order and changes in occlusion; do not force them into a neat single file."
+      ],
+      "rubric_id": "L2_C0049_RB010"
+    },
+    {
+      "id": "L2_C0049_CP029",
+      "title": "Coherent coarse visitor torso and leg volumes",
+      "criterion": "Retain coherent coarse torso, pelvis, shoulder-back, and hip-to-leg volumes for B, C, and D. D keeps relatively loose coarse leg masses and foot blocks, without abnormal swelling or collapsed articulation. Use segmented proxy limbs and feet rather than modeled garment collars, cuffs, hems, folds, quilting, sneaker components, or required original clothing colors.",
+      "time_scope": "Visible visitor torso, pelvis, limb, and foot proxies, including closer bent-knee poses",
+      "query_quotes": [
+        "All people use featureless head volumes, torso blocks, pelvis blocks, segmented upper arms and forearms, thighs and lower legs, and hand and foot blocks.",
+        "Distinguish identities through persistent identifiers, coarse proportions, and stable auxiliary colors, not text, facial features, detailed hairstyles, or clothing patterns.",
+        "Preserve the relatively loose coarse leg masses and foot blocks, without English text, sleeve stripes, trouser folds, or sneaker structures.",
+        "Do not restore facial features, finger details, clothing folds, hair strands, stone surface granules, masonry joints, leaves, decorations, or other fine modeling because something is close to the camera, looks better, or is \"more like the real object.\""
+      ],
+      "rubric_id": "L2_C0049_RB011"
+    },
+    {
+      "id": "L2_C0049_CP030",
+      "title": "B's left-arm parcel support with hand blocks",
+      "criterion": "Keep B's parcel block supported by the left forearm and arm, using a hand block where visible contact is needed. Maintain coherent object-arm boundaries and support rather than floating or penetration. The parcel follows the left arm with slight gait-related sway; do not create palm-and-finger detail or invent hidden gripping structures.",
+      "time_scope": "Visible left-arm support throughout carrying",
+      "query_quotes": [
+        "The backpack is an independent coarse block; the left arm supports a somewhat flat, slightly irregular parcel-like object represented by a simple combination of blocks.",
+        "Hand blocks suffice for ordinary carrying and gripping; do not create complete fingers.",
+        "B's parcel remains supported by the left arm, C's bag block remains attached to the right hand, and G's bag block remains on G's left side, without floating, changing hands, or transferring to another person.",
+        "Bag blocks, parcel blocks, and rear-head silhouette blocks may show restrained motion through simple rigid-body follow-through or coarse deformation, without precise cloth or hair simulation."
+      ],
+      "rubric_id": "L2_C0049_RB012"
+    },
+    {
+      "id": "L2_C0049_CP031",
+      "title": "C's persistent right-hand bag block",
+      "criterion": "C carries a simple flat bag-like block attached to the right hand. While visible, its grip remains coherent and the bag hangs and swings gently with C's gait, including during the brief glance, with restrained follow-through and a stable carrying side.",
+      "time_scope": "C's bag throughout its visible portions",
+      "query_quotes": [
+        "The right hand carries a soft bag-like object represented by a simple flat block, preserving the grip and gait-driven swinging, without cloth folds, quilting, hair bundles, or shoe details.",
+        "B's parcel remains supported by the left arm, C's bag block remains attached to the right hand, and G's bag block remains on G's left side, without floating, changing hands, or transferring to another person.",
+        "The right-hand bag block continues hanging and swinging; C does not stop or turn back as a result."
+      ],
+      "rubric_id": "L2_C0049_RB012"
+    },
+    {
+      "id": "L2_C0049_CP032",
+      "title": "Backpacks remain attached through climbing motion",
+      "criterion": "While visible, A's and B's backpack blocks remain coherently attached at their shoulder/back regions and move with their owners' torsos through leaning and stepping, with only restrained small follow-through relative to the torso. Any exposed support strips are minimal, wide, and coarse.",
+      "time_scope": "A's and B's visible backpack portions throughout the climb",
+      "query_quotes": [
+        "Visitor backpacks remain connected to the shoulders and backs, with minimal wide strips allowed to express support; bag bodies have restrained small follow-through motion.",
+        "The four continue climbing, with restrained small follow-through motion of backpacks, the parcel, and bag blocks."
+      ],
+      "rubric_id": "L2_C0049_RB012"
+    },
+    {
+      "id": "L2_C0049_CP033",
+      "title": "Early-climb visibility of B's left-arm parcel",
+      "criterion": "During 1.7–3.7 seconds, B's parcel block is clearly visible at the left-arm carrying position in the group view, making the carried object's occupancy readable during this medium-distance climbing stage.",
+      "time_scope": "Early climb during the road approach, 1.7–3.7 seconds",
+      "query_quotes": [
+        "A moves uphill inside the left handrail, B is behind and to A's right, and the parcel block supported by B's left arm is clearly visible."
+      ],
+      "rubric_id": "L2_C0049_RB012"
+    },
+    {
+      "id": "L2_C0049_CP034",
+      "title": "Foreground guard scale, cropping, and pre-turn orientation",
+      "criterion": "Initially place the guard near the left foreground hedge, matching the input image's large foreground occupancy and lower-body cropping, with the back toward the camera. Keep the guard visible on the left and mainly facing away before the scheduled sideways turn.",
+      "time_scope": "Initial frame and period before the 3.7–5.7-second turn",
+      "query_quotes": [
+        "The input image constrains the subjects, entity counts, geometric proportions, relative positions, poses, and initial composition at 0 seconds; subsequent actions, cinematography, and timing are specified by this query.",
+        "Establish the L2 initial composition from the input image in the first frame: G is in the left foreground near the hedge, facing away from the camera, and W is far along the left branch road; the four-person group is toward the right of the midground near the stair foot.",
+        "G remains mainly facing away from the camera; W's broom handle angles toward the ground in the distance, with the broom head moving in contact with the road surface."
+      ],
+      "rubric_id": "L2_C0049_RB013"
+    },
+    {
+      "id": "L2_C0049_CP035",
+      "title": "G's left-side hanging bag block",
+      "criterion": "Retain G's hanging bag block on the left side, connected to its carrying position by minimal coarse handles. Preserve its hanging occupancy and restrained follow-through motion without fabric folds, creases, lettering, or detailed straps.",
+      "time_scope": "G's bag while visible",
+      "query_quotes": [
+        "A handheld bag block is on the left side, connected to its carrying position by minimal coarse handles, preserving its hanging occupancy and follow-through motion, without creases, lettering, or arm patches.",
+        "B's parcel remains supported by the left arm, C's bag block remains attached to the right hand, and G's bag block remains on G's left side, without floating, changing hands, or transferring to another person."
+      ],
+      "rubric_id": "L2_C0049_RB013"
+    },
+    {
+      "id": "L2_C0049_CP036",
+      "title": "G's featureless-head turn, return, and left exit",
+      "criterion": "During 3.7–5.7 seconds, continuously turn G's head toward G's own right and rotate the upper body sideways, changing the head projection from rear to side and then toward the front without facial features. Keep the head-body connection coherent and vegetation overlaps as occlusion rather than solid penetration. During 5.7–7.1 seconds, turn back toward the walking direction and walk left along the road edge and hedge with coordinated legs, arms, and bag swing, without crossing before the camera or entering the stairs. During 7.1–8.5 seconds, progressively crop G at the far-left edge until essentially out of view.",
+      "time_scope": "G's turn and departure, 3.7–8.5 seconds",
+      "query_quotes": [
+        "G begins turning the head volume toward G's own right and turning the upper body sideways to look toward the camera. The head projection changes from a rear view to a side view, then reveals more of the front side. Express only head orientation and torso rotation, without facial details. The bag block remains on the left side and sways lightly with the body turn.",
+        "After briefly looking toward the camera, G turns back toward the walking direction and walks along the left road and hedge toward the left frame edge. The segmented leg gait, arms, and bag-block swing are readable. G does not cross in front of the camera or enter the stone stairs.",
+        "G moves to the far left, with the body progressively cropped by the frame edge, and is essentially out of frame by the end of this segment.",
+        "Retain only the structures necessary to express coarse proportions, passage, support, contact, occlusion, and actions."
+      ],
+      "rubric_id": "L2_C0049_RB013"
+    },
+    {
+      "id": "L2_C0049_CP037",
+      "title": "Guard remains fully offscreen after departure",
+      "criterion": "From the 8.5-second ascent segment onward, G is completely outside the composition and remains absent through the final frame, preserving the completed left-side departure.",
+      "time_scope": "8.5 seconds through frame 384",
+      "query_quotes": [
+        "### [00:08.500–00:10.500] Continue following uphill as the worker recedes to the lower-left edge",
+        "G is completely out of frame."
+      ],
+      "rubric_id": "L2_C0049_RB013"
+    },
+    {
+      "id": "L2_C0049_CP038",
+      "title": "Slanted broom rod and broad head block",
+      "criterion": "Retain W's long broom handle as a coarse rod slanting toward the road, with a wider broom-head block at its lower end. Preserve the broad lower-end proportions without modeling twig bundles, grass bundles, forks, or individual stems.",
+      "time_scope": "W's broom when visible",
+      "query_quotes": [
+        "Both hand blocks contact a long handle; the broom uses a coarse rod and a wider broom-head block.",
+        "Preserve the broom head's ground contact, broad sideways sweeps, arm pushing and pulling, slight bending at the waist, and small stance adjustments, without twigs or bundles of grass.",
+        "G remains mainly facing away from the camera; W's broom handle angles toward the ground in the distance, with the broom head moving in contact with the road surface."
+      ],
+      "rubric_id": "L2_C0049_RB014"
+    },
+    {
+      "id": "L2_C0049_CP039",
+      "title": "Distant worker's supported sweeping on the left branch",
+      "criterion": "Initially place W as a small, distant figure far along the left branch road near the ginkgo, separate from the visitors' route. While W is visible, show broad sideways sweeping over the road: both hand blocks remain in contact with the long handle, the arms push and pull it, and the broad broom-head block maintains ground contact through the sweeps. Slight waist bending and small, road-supported stance adjustments accompany the action. W continues working on the left branch rather than following the visitors onto the stairs.",
+      "time_scope": "Initial working location and W's visible portions before the lower-left exit",
+      "query_quotes": [
+        "**W, sweeping worker**: far along the left branch road near the ginkgo, separate from the visitors' route.",
+        "Both hand blocks contact a long handle; the broom uses a coarse rod and a wider broom-head block.",
+        "Preserve the broom head's ground contact, broad sideways sweeps, arm pushing and pulling, slight bending at the waist, and small stance adjustments, without twigs or bundles of grass.",
+        "W sweeps sideways across the fallen-leaf area with the broad broom head. Both hand blocks move together with the long handle, and the broom head remains in ground contact rather than hovering.",
+        "G remains visible on the left, and W continues sweeping on the left branch road rather than following the visitors onto the stairs."
+      ],
+      "rubric_id": "L2_C0049_RB014"
+    },
+    {
+      "id": "L2_C0049_CP040",
+      "title": "Proportionate connected proxy bodies and articulation",
+      "criterion": "Give characters readable proxy body volumes and reasonable head-to-body proportions. Coordinate shoulder-elbow-hand and hip-knee-foot chains through continuously evolving poses, keeping segmented parts connected without unintended collapse, stretching, spikes, or detached fragments. Maintain physical separation between D's leg volumes during alternating strides.",
+      "time_scope": "Visible character articulation throughout the shot",
+      "query_quotes": [
+        "All people use featureless head volumes, torso blocks, pelvis blocks, segmented upper arms and forearms, thighs and lower legs, and hand and foot blocks.",
+        "Retain only the structures necessary to express coarse proportions, passage, support, contact, occlusion, and actions.",
+        "The four visitors require alternating knee lifts, foot blocks landing on steps, trailing-foot push-off, slight forward body lean, weight shifts, and natural arm swings.",
+        "Preserve the relatively loose coarse leg masses and foot blocks, without English text, sleeve stripes, trouser folds, or sneaker structures."
+      ],
+      "rubric_id": "L2_C0049_RB015"
+    },
+    {
+      "id": "L2_C0049_CP041",
+      "title": "Coordinated proxy climbing and supported foot landings",
+      "criterion": "Use alternating knee lifts, actual foot-block landings, trailing-foot push-off, slight forward body lean, weight shifts, and natural arm swings coordinated with carrying constraints rather than rigid upright whole-body translation. Poses evolve continuously through offset strides. Stance foot blocks rest on tread surfaces without penetration, and raised feet clear solid step volumes, including during D's alternating placements.",
+      "time_scope": "Tourists' visible climbing motion throughout the shot",
+      "query_quotes": [
+        "The four visitors require alternating knee lifts, foot blocks landing on steps, trailing-foot push-off, slight forward body lean, weight shifts, and natural arm swings.",
+        "Walking and stair climbing must not consist solely of translating rigid whole bodies.",
+        "Offset each person's gait; do not use completely synchronized copied animation.",
+        "Do not replace it with a smooth ramp; foot blocks must land on actual tread surfaces without penetrating the steps.",
+        "D maintains a natural forward lean and alternating foot placements."
+      ],
+      "rubric_id": "L2_C0049_RB015"
+    },
+    {
+      "id": "L2_C0049_CP042",
+      "title": "Independent climbing without handholding or rail use",
+      "criterion": "The four visitors climb independently without holding hands or using either handrail for gripping or support. Where companions overlap in projection, the overlap reads as coherent occlusion rather than body or limb volumes passing through one another.",
+      "time_scope": "The four visitors' visible movement throughout the shot",
+      "query_quotes": [
+        "The four do not hold hands, use the handrails, or interpenetrate one another."
+      ],
+      "rubric_id": "L2_C0049_RB015"
+    },
+    {
+      "id": "L2_C0049_CP043",
+      "title": "D's and C's directed proxy-head backward glances",
+      "criterion": "During 5.7–7.1 seconds, D begins slowing slightly and turning the featureless head backward. During 7.1–8.5 seconds, D briefly looks toward the following camera with a slight torso twist, shortened stride, and one hand block near the lower back or hip. Keep the segmented arm and head-body connections coherent and foot blocks supported, with the lower body directed uphill rather than rotating the whole person in place. D then returns uphill and resumes climbing. During 8.5–10.5 seconds, C briefly turns the head toward the left rear with slight torso follow-through, without stopping or turning back; C ends the glance and continues uphill in the final interval. Do not restore facial or finger detail.",
+      "time_scope": "D's turn onset and glance, 5.7–8.5 seconds; C's glance and return, 8.5–12.8 seconds",
+      "query_quotes": [
+        "D is near the right wall and begins to slow slightly and turn the head volume backward.",
+        "D briefly looks back while climbing: the head volume turns toward the camera behind, the upper body twists slightly with it, the stride shortens, and one hand block approaches the lower back or hip. Maintain foot-block support on the steps; do not rotate the entire person in place. The head volume and body then turn back uphill and resume climbing.",
+        "C briefly turns the head volume toward the left rear to look toward a companion or behind, with only slight upper-body follow-through. The right-hand bag block continues hanging and swinging; C does not stop or turn back as a result.",
+        "C ends the brief look back and continues climbing forward.",
+        "Hand blocks suffice for ordinary carrying and gripping; do not create complete fingers."
+      ],
+      "rubric_id": "L2_C0049_RB016"
+    },
+    {
+      "id": "L2_C0049_CP044",
+      "title": "Visitor gestures remain within the prescribed actions",
+      "criterion": "The four visitors' incidental motion stays within natural uphill gait, carrying-related poses, and restrained follow-through. Deliberate gestures beyond the prescribed look-back and body actions are absent, including added nods, hand raises, or expression-substitute turns; ordinary gait sway and path-following orientation remain allowed.",
+      "time_scope": "Throughout the four visitors' visible actions",
+      "query_quotes": [
+        "Only the look-back and body actions specified in the original text may occur; do not add nods, hand raises, turns, or other actions as substitutes for expressions or appearance details.",
+        "The following is the sole timeline."
+      ],
+      "rubric_id": "L2_C0049_RB016"
+    },
+    {
+      "id": "L2_C0049_CP045",
+      "title": "Road-approach composition and entrance-sign exits",
+      "criterion": "Initially place the stair foot and tourist group in the middle distance right of center, with the flight rising toward the upper center; allocate the upper half to valley and distant occlusion layers and the lower half to road, people, stair foot, and wall. During 1.7–3.7 seconds, continue toward the stair foot with the four mainly in the right half and woodland and central distant layers above, while both entrance signs leave through the right edge from their fixed entrance locations. During 3.7–5.7 seconds, approach the entrance's right side and lower framing slightly to increase road, platform, and step occupancy while retaining woodland above and a legible hedge-road bend.",
+      "time_scope": "Initial frame and road approach through 5.7 seconds",
+      "query_quotes": [
+        "The long stone staircase begins toward the right of the midground and rises toward the upper center of the image, wide enough for four people to walk in a staggered arrangement.",
+        "Use natural wide-angle perspective, initially around chest to eye height, looking slightly upward, with the valley and mountains in the upper half and the road, people, stair foot, and walls below.",
+        "The wide information sign and narrow vertical sign leave through the right edge, and the waste bin is already out of frame; these facilities remain fixed at their original entrance positions.",
+        "The projections of the right wall and horizontal warning sign grow larger, the left handrail extends toward the middle of the image, and the four remain mainly in the right half.",
+        "Preserve the mountain and central fog-band layers in the upper half, without suddenly changing to a close-up of the people.",
+        "The camera approaches the right side of the stair entrance and lowers the framing slightly, increasing the share of nearby road, paved platform, and steps; the mountains remain above.",
+        "The right wall's horizontal warning sign approaches the right edge and then leaves the frame, while the relationship between the left hedge and the road bend remains clear."
+      ],
+      "rubric_id": "L2_C0049_RB017"
+    },
+    {
+      "id": "L2_C0049_CP046",
+      "title": "Proxy stair-follow framing and close side boundaries",
+      "criterion": "At corridor entry, rapidly enlarge the left rail into a foreground diagonal and bring the right wall close to the image's right side. During 10.5–12.8 seconds, follow progressively closer behind four central full-body rear figures without overtaking or cutting: A left near the rail, B center-left with the parcel, C ahead-right, and D farthest right. Keep foot blocks, steps ahead, mountains, and woods visible. Frame the left rail as a large lower-left uphill diagonal and the coarse right wall and relatively dense vertical-bar railing as a high side boundary, retaining the prohibition-sign carrier in its fixed location without requiring masonry relief or original railing colors.",
+      "time_scope": "Corridor-entry framing and final interval 10.5–12.8 seconds",
+      "query_quotes": [
+        "The left handrail rapidly grows larger and forms a foreground diagonal, while the right wall sits close along the right side of the image.",
+        "The image is dominated by full-body rear views of the four visitors: A continues near the left handrail, B is in the center-left carrying the parcel block, C is ahead to B's right, and D is farthest right.",
+        "The camera continues actually climbing and gradually closes the distance, without overtaking the four or cutting.",
+        "In the final segment, the people are noticeably larger than in the first frame, but foot blocks, steps ahead, and background mountains and woods remain visible.",
+        "The left handrail extends diagonally upward from the large lower-left foreground, while the right wall and railing with relatively dense vertical bars form a high side edge; the railing sign remains in its original fixed position."
+      ],
+      "rubric_id": "L2_C0049_RB017"
+    },
+    {
+      "id": "L2_C0049_CP047",
+      "title": "Mid-ascent recentring and lowered roadside projection",
+      "criterion": "During 8.5–10.5 seconds, gradually bring the four visitors from the right-side composition toward the central area, retaining A left, B center-left, C center-right and farther ahead, and D farthest right. The visible left road, hedge, and ginkgo canopy masses spread below the higher viewpoint as the camera ascends.",
+      "time_scope": "8.5–10.5 seconds",
+      "query_quotes": [
+        "The four visitors gradually move from the right-side composition into the central area, maintaining A on the left, B in the center-left, C in the center-right and farther ahead, and D farthest right.",
+        "The left road, hedge, and ginkgo canopy blocks spread out below the higher viewpoint."
+      ],
+      "rubric_id": "L2_C0049_RB017"
+    },
+    {
+      "id": "L2_C0049_CP048",
+      "title": "Natural ongoing ascent at the final frame",
+      "criterion": "The closing motion leads continuously into frame 384, which shows the four visitors naturally continuing to step upward. The scene remains visibly present and the action remains ongoing at the endpoint rather than ending in a held pose, fade-out, or sudden stop.",
+      "time_scope": "Closing segment and the terminal state at frame 384",
+      "query_quotes": [
+        "Frame 384 shows a natural state of the four continuing to step upward; do not end with a freeze, fade-out, or sudden stop."
+      ],
+      "rubric_id": "L2_C0049_RB017"
+    },
+    {
+      "id": "L2_C0049_CP049",
+      "title": "Landscape widescreen picture",
+      "criterion": "Present the visible shot in a landscape 16:9 frame throughout, consistent with the specified 1280x720 proportions.",
+      "time_scope": "Entire output picture",
+      "query_quotes": [
+        "The final video must be **1280x720, landscape, 100% output scale, constant 30 fps, 12.8 seconds, totaling 384 frames**"
+      ],
+      "rubric_id": "L2_C0049_RB017"
+    },
+    {
+      "id": "L2_C0049_CP050",
+      "title": "Mid-approach handrail reach and wall-sign growth",
+      "criterion": "During 1.7–3.7 seconds, the right retaining wall and its horizontal warning plate grow larger in projection, while the left handrail visibly extends toward the middle of the image. These projection relationships are readable during the road approach, before the later stair-entry foreground framing.",
+      "time_scope": "Road approach toward the stair foot, 1.7–3.7 seconds",
+      "query_quotes": [
+        "The projections of the right wall and horizontal warning sign grow larger, the left handrail extends toward the middle of the image, and the four remain mainly in the right half."
+      ],
+      "rubric_id": "L2_C0049_RB017"
+    },
+    {
+      "id": "L2_C0049_CP051",
+      "title": "Opening tiny bird block and stable neutral sky",
+      "criterion": "Use a simple neutral sky. During 0–1.7 seconds, a single extremely small distant bird proxy, represented by a simple block, flies rightward across the upper sky and exits. Afterward, retain coherent sky-background boundaries and visibility changes caused by continuous scene motion and occlusion, without unexplained appearances or returns. Do not add flocks, foreground animals, or feather details.",
+      "time_scope": "Opening bird pass during 0–1.7 seconds; stable sky after exit through 12.8 seconds",
+      "query_quotes": [
+        "The sky is a simple neutral background.",
+        "At the start, a single extremely small distant-bird proxy appears in the upper sky. Use a simple small block that briefly flies rightward and exits the frame. Maintain its distant scale; do not add a flock, foreground animals, or feather details.",
+        "The extremely small distant-bird proxy flies rightward across the upper sky and exits the frame."
+      ],
+      "rubric_id": "L2_C0049_RB018"
+    }
+  ]
+}

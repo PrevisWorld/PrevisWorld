@@ -1,0 +1,1798 @@
+[
+  {
+    "id": "CP01",
+    "title": "Thin board and functional elongated hole revealing blue",
+    "dimension": "Board geometry",
+    "criterion": "In both 4.333–5.400 s and 11.833–13.333 s, when the board and H0 are visible and H0 is empty and unobstructed, the following requirements apply: PCB retains thin rectangular-box thickness and close-up frame coverage, clearly thinner than the cans. H0 at the empty end is an elongated through-hole through which the blue work surface below is visible while it is empty.",
+    "time_scope": "4.333–5.400 s: board and H0 during the sweep; 11.833–13.333 s: board and H0 during the board tilt-swing. In both intervals, observe the board and H0 when visible; assess the opening while empty and unobstructed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333,
+        5.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- W00: a flat work surface, blue filling the background, with no off-table environment appearing in the frame. PCB: a thin rectangular-box circuit board, keeping the thin plate thickness and the original close-up frame coverage, without making a heavy base. Use one simple coarse elongated through-hole H0 to express the large hole at the empty end, its long dimension greater than one side of the adjacent can; the hole must go all the way through and show the blue surface below. Other non-event hole rows, hole-surrounding ring edges, fine lines, and decorations have zero geometry."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP02",
+    "title": "H0 closed-perimeter elongated-hole proportions and connectivity",
+    "dimension": "Board geometry",
+    "criterion": "H0 is a simple coarse elongated through-hole with a closed perimeter that permits passage. The visible opening retains the same shape and board-relative position before and after the sweep, transitions, and tilt-swing.",
+    "time_scope": "4.333–14.917 s: From the empty end entering the frame until the square component covers it; compare the visible opening before and after the sweep, transitions, and tilt-swing, up to occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.4,
+          "end": 5.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短转场两侧可见H0的形状及板上位置对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.533,
+          "end": 9.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第二次短转场两侧可见H0的形状及板上位置对应。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- W00: a flat work surface, blue filling the background, with no off-table environment appearing in the frame. PCB: a thin rectangular-box circuit board, keeping the thin plate thickness and the original close-up frame coverage, without making a heavy base. Use one simple coarse elongated through-hole H0 to express the large hole at the empty end, its long dimension greater than one side of the adjacent can; the hole must go all the way through and show the blue surface below. Other non-event hole rows, hole-surrounding ring edges, fine lines, and decorations have zero geometry.",
+      "H0 is the only visible opening in this example. During the continuous sweep at 00:04.333–00:05.400, the empty end and the blue surface inside the hole enter the upper left; after the transition at 00:08.533–00:09.500 the hole is at the lower right, and at 00:10.367–00:13.333, while R01 is installed and the board is tilted and swung, H0 is still empty; at 00:14.233–00:14.917 the coarse shaft on face A of F01 descends into the hole, and the housing gradually covers the blue surface inside the hole. Closing H0 would simultaneously destroy this key reveal/occlusion and the real entry clearance for F01, so a simple elongated through-hole bounded by a closed perimeter is retained; the original hole row is not replicated. The hole shape, shaft diameter and board thickness are implementation choices compatible with the source proportions, and the clearance must be genuinely verified. H0 keeps the same topology apart from finally being occluded by F01, and does not change shape when switching angles."
+    ],
+    "observation_limits": "This item assesses visible hole shape, board-relative position, and what is revealed through the hole. Other micro-holes are not assessed.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "Actual empty B6/B7 areas and mounting gap",
+    "dimension": "Board-surface structure",
+    "criterion": "During 0.000–5.400 s and 5.900–8.533 s, B6 and B7 at the front of PCB are separate actual mounting areas, each empty before its transformer is seated. Once T_B6 and T_B7 are seated sequentially during 5.900–8.533 s, they retain their specified board positions and the mounting gap between the two boxes during both 5.900–8.533 s and 11.833–13.333 s, whenever visible.",
+    "time_scope": "0.000–5.400 s: empty B6/B7 mounting areas before seating; 5.900–8.533 s: each mounting area empty before its transformer is seated, sequential B6 and B7 seating, and post-seating positions and gap; 11.833–13.333 s: seated positions and gap during the tilt-swing whenever visible. Seated positions and gap are retained in both 5.900–8.533 s after seating and 11.833–13.333 s whenever visible.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.5,
+          "end": 6.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查B6落座边界前的空位和落座后的指定板上位置。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.833,
+          "end": 8.133,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查B7落座边界前的空位及落座后的两盒安装间隙。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.4,
+        5.9,
+        8.533,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Start from an oblique overhead angle close to C_RED, with the top of C_RED most prominent, C_YELLOW on the right near the frame edge, and the C_BLACK/C_WHITE mounting vacancies and the front B6/B7 empty area visible. The camera pulls back slightly and changes its oblique direction so that the red and yellow cans and more of the board enter the frame. SEMANTIC_ONLY: the small parts originally on the board stay fixed to the board throughout; the bit of the right hand originally at the upper right approaches the yellow can and then exits, and the local hand and small-part occlusion are not observable.",
+      "The camera is relatively stable; T_B6 is stably seated transversely at the front side, and the B7 area on the right is still empty; the four cans and T_B6 provide front-to-back layering, and all installed visible components remain still. The position and occlusion of the original small package in the middle are retained only semantically; T_B7 must not be added early.",
+      "T_B7 enters from the right frame edge and is partly cropped, and H_RIGHT maintains the semantic grip. The long direction of T_B7 is closer to longitudinal; it aligns with the B7 local coordinate, then lowers, is fine-adjusted and pressed to the board surface, located to the right of T_B6; the installation gap between the two coarse boxes is preserved, and the positions of the original small package and small disc in between are SEMANTIC_ONLY. By about 00:08.000 the right hand has exited, T_B7 is stable on the board, and the two transformers keep different long directions that are nearly perpendicular."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP02B",
+    "title": "H0 opening and F01 coarse-form continuity",
+    "dimension": "Actual geometry and passage",
+    "criterion": "During all three listed intervals (4.333–5.400 s, 11.833–13.333 s and 14.233–14.917 s), while H0 is exposed, the exposed H0 perimeter and depth retain a coherent opening in PCB. During 14.233–14.917 s, through the visible lowering endpoint until the box occludes the interface, F01 keeps its coarse box and integral-shaft form.",
+    "time_scope": "4.333–5.400 s: exposed H0 during the sweep; 11.833–13.333 s: exposed H0 during the tilt-swing; 14.233–14.917 s: F01 coarse-box and integral-shaft form during lowering, through the visible lowering endpoint until the box occludes the interface. In all three intervals, exposed H0 retains a coherent perimeter and depth.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.233,
+          "end": 14.916667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查整体轴对准、下降入孔和盒体遮住接口前的暴露轴与PCB面或孔缘边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333,
+        5.4,
+        11.833,
+        13.333,
+        14.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "H0 is the only visible opening in this example. During the continuous sweep at 00:04.333–00:05.400, the empty end and the blue surface inside the hole enter the upper left; after the transition at 00:08.533–00:09.500 the hole is at the lower right, and at 00:10.367–00:13.333, while R01 is installed and the board is tilted and swung, H0 is still empty; at 00:14.233–00:14.917 the coarse shaft on face A of F01 descends into the hole, and the housing gradually covers the blue surface inside the hole. Closing H0 would simultaneously destroy this key reveal/occlusion and the real entry clearance for F01, so a simple elongated through-hole bounded by a closed perimeter is retained; the original hole row is not replicated. The hole shape, shaft diameter and board thickness are implementation choices compatible with the source proportions, and the clearance must be genuinely verified. H0 keeps the same topology apart from finally being occluded by F01, and does not change shape when switching angles.",
+      "H_RIGHT continues pinching and pressing F01, moving it down toward H0 while slightly adjusting the angle and left-right position, so that the coarse shaft on face A enters along the real hole channel; the coarse box gradually covers the blue surface inside the hole, and the PCB and R01 stay in place. By about 00:14.667 F01 is nearly level, with face B toward the camera and the coarse body's side thickness still readable. SEMANTIC_ONLY: the fixing pins approach the small holes of H0 on the red-can side, a finger pad presses the upper edge and another finger supports the lower edge, occluding part of face B; the hand and hole arrays are not restored. Frame 358 reaches the final state of still being pinched and pressed and holds it until the end; no release is added, and it is not claimed that support after release has been observed."
+    ],
+    "observation_limits": "Judge exposed opening and shaft/PCB boundaries. Covering by F01 is allowed, and projection overlap alone is not penetration. No concealed-interface reveal or micro-hole/fine-pin insertion is required.",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02",
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP04",
+    "title": "Four-can installation layout in two rows",
+    "dimension": "Component spatial relationships",
+    "criterion": "C_RED is on the left and C_YELLOW on the right, and both front-row can positions are empty. C_WHITE is seated in front of C_YELLOW and C_BLACK in front of C_RED, forming four cans in two rows: red/yellow at the back and black/white at the front.",
+    "time_scope": "0.000–4.333 s: Follow the layout from the opening through completion of the black-can installation. Apply the first sentence only at the opening. Observe white-can seating, then black-can seating, and compare the opening empty-front-row layout with the completed four-can layout.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        4.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- C_RED, C_YELLOW, C_BLACK, C_WHITE: four single coarse boxes, each with noticeable height. At the start C_RED is on the left and C_YELLOW on the right, both already installed; C_BLACK is installed in front of C_RED, and C_WHITE is installed in front of C_YELLOW, ending with four in two rows, front and back. Positional relationships are board-local relationships, projected accordingly after camera changes. The shell, top, and fixed attachments are merged into one continuous envelope, without restoring fixed small structures piece by piece."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "Tall coarse can boxes and stable identities",
+    "dimension": "Coarse form and space",
+    "criterion": "In each of 0.667–1.667 s, 2.167–5.400 s and 11.833–13.333 s, for the cans present and visible in that view, the following requirements apply: Each of the four cans is one coarse box with noticeable height and a continuous envelope. Each whole can uses one stable matte identity color: low-saturation red, yellow, dark gray, or near-white respectively; top and side faces are revealed as rigid-body poses and the camera change.",
+    "time_scope": "0.667–1.667 s: visible can surfaces during the first entry; 2.167–5.400 s: visible can surfaces during the subsequent entry and sweep; 11.833–13.333 s: visible can surfaces during the tilt-swing. Coarse shape, continuous envelope, stable whole-can matte identity color, and top/side reveal requirements apply in all three intervals to the cans present and visible in each view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        1.667,
+        2.167,
+        5.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- C_RED, C_YELLOW, C_BLACK, C_WHITE: four single coarse boxes, each with noticeable height. At the start C_RED is on the left and C_YELLOW on the right, both already installed; C_BLACK is installed in front of C_RED, and C_WHITE is installed in front of C_YELLOW, ending with four in two rows, front and back. Positional relationships are board-local relationships, projected accordingly after camera changes. The shell, top, and fixed attachments are merged into one continuous envelope, without restoring fixed small structures piece by piece.",
+      "Auxiliary colors are used to distinguish entity identity and must be implemented in the material Base Color actually used for Cycles rendering, not merely set as the viewport display color. The board uses a low-saturation light warm gray-brown, and the work surface uses a stable low-saturation blue; the four cans each use one low-saturation red, yellow, dark gray, or near-white, as the identity correspondence for the red-core, yellow-core, black-core, and white-core, without separately building or separately coloring top faces. The two transformers each use a stable pale blue-gray, and the round part and the square part use neutral grays of different lightness. Each entity has one stable matte material, and color is not used to restore internal parts. Use a wide soft light from the top front, slightly to the upper left, to clearly read top faces, side faces, real openings, and supports. Exact color matching, metallic reflections, skin texture, textures, microsurfaces, refraction, volumes, emission lighting the environment, depth of field, motion blur, or reproduction of original shadows are not required. The square part uses an opaque single coarse body; transparency or separate coloring is not used to restore its interior. Do not guess unclear or occluded interiors, backs, or model numbers, and do not add unfounded decoration."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "Two independent low, elongated coarse transformer boxes",
+    "dimension": "Coarse form and space",
+    "criterion": "Across 5.900–8.533 s, the requirements apply to each transformer only when it is present and visible: T_B6 and T_B7 are each a stable low, elongated coarse box wider than one can top. They appear and are seated sequentially (T_B6 during 5.900–7.333 s, already hovering at the start of this interval; followed by T_B7 during 7.333–8.533 s), retaining independent identities and fixed coarse shapes from their respective appearances. Partial cropping of T_B7 by the right frame edge is allowed.",
+    "time_scope": "5.900–8.533 s: sequential transformer appearance, seating and seated display; 5.900–7.333 s: T_B6 already hovering at the start, lowering, seating and seated display; 7.333–8.533 s: subsequent T_B7 entry, seating and seated display, with T_B6 remaining seated. Coarse-box form, independent identities and fixed coarse shapes apply to each transformer from its respective appearance, only to its visible portions; T_B7 may remain partly cropped by the right frame edge.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.4,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.9,
+        7.333,
+        8.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- T_B6, T_B7: two transformers installed one after the other, each a low, elongated coarse box, wider than a single can top. B6/B7 is a board-surface local installation coordinate area, without drawing a rectangular frame or rows of holes. T_B6 is horizontal at the front, and T_B7 is to its right, oriented more longitudinally, its long direction nearly perpendicular; keep the original installation spacing between the two coarse boxes and the composition in which T_B7 is partly cropped by the right frame edge, with the fixed small parts in between keeping only the positional semantics above. Fixed crossbeams, wrapping, frames, and legs are merged into the continuous envelope, without separately building multicolored layers, comb teeth, windings, or fine leads."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "Transformer local coordinates, differing directions, and gap",
+    "dimension": "Component spatial relationships",
+    "criterion": "During 5.900–8.533 s, after its installation in 5.900–7.333 s, T_B6 is seated transversely at the front, while during 7.333–8.533 s, after its installation, T_B7 is on its right with a more longitudinal orientation; during 7.333–8.533 s, after both have seated, their long directions are nearly perpendicular. During 7.333–8.533 s, after both have seated, The two boxes retain their mounting gap.",
+    "time_scope": "5.900–8.533 s: Sequential transformer installation and seated holds; 5.900–7.333 s: T_B6 installation and seated hold; 7.333–8.533 s: T_B7 installation and subsequent hold; compare both transformers after both have seated.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.4,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.9,
+        8.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- T_B6, T_B7: two transformers installed one after the other, each a low, elongated coarse box, wider than a single can top. B6/B7 is a board-surface local installation coordinate area, without drawing a rectangular frame or rows of holes. T_B6 is horizontal at the front, and T_B7 is to its right, oriented more longitudinally, its long direction nearly perpendicular; keep the original installation spacing between the two coarse boxes and the composition in which T_B7 is partly cropped by the right frame edge, with the fixed small parts in between keeping only the positional semantics above. Fixed crossbeams, wrapping, frames, and legs are merged into the continuous envelope, without separately building multicolored layers, comb teeth, windings, or fine leads."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "R01 single-cylinder coarse proportions",
+    "dimension": "Coarse form and space",
+    "criterion": "In each listed interval (9.500–11.400 s and 11.833–13.333 s), R01 is one independent short, thick cylinder; its circular face is slightly wider than one can top and it is thicker than the thin PCB. The short cylinder's thickness is discernible.",
+    "time_scope": "9.500–11.400 s: Round-component entry and installed state; 11.833–13.333 s: Tilt-swing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        11.4,
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- R01: a round component with a shaft, represented by a short, thick cylinder, its circular face slightly wider than a single can top and thicker than the thin board. It is installed on the side of the empty end near the transformers, ending up above H0; the central action point is represented by the surface local coordinate r_touch. The original fixed shaft, nut, ring lines, lugs, and fine leads are merged into the single-body envelope, with no independent action added. The return touch acts only near r_touch, with no added shaft-rotation demonstration.",
+      "Maintain the lower-left support semantics and the new oblique overhead composition. At about 00:09.733, H_RIGHT brings in R01 pinched from the upper right; R01 is first set at an angle, its round face toward the camera and offset to the right, then moves above the mounting vacancy over H0 near the transformer, gradually turning round-face-up; the thickness of the short, stout cylinder is revealed as it turns, and R01 is not the same object as F01, which has not yet entered. The orientation of the fixing thin pins is retained only in non-geometric installation semantics; no attachments are added to the coarse cylinder."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "F01 coarse-box proportions and integral short shaft",
+    "dimension": "Coarse form and space",
+    "criterion": "Throughout 13.333–14.233 s, including both 13.333–13.833 s and 13.833–14.233 s, F01 is a coarse flat box wider than a can top and lower than the can body, with an integral short, thick shaft at the center of shaft face A. Its shape and dimensions are fixed.",
+    "time_scope": "13.333–14.233 s: Initial square-component display and flip side views; 13.333–13.833 s: Initial square-component display; 13.833–14.233 s: Side views during the flip.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.833,
+          "end": 14.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速翻转时核验粗盒侧面比例与一体短轴的形态连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.333,
+        13.833,
+        14.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "- F01: the last square component, a coarse flat box wider than a can top and lower in thickness than the cans, always independent of R01. Keep the semantic correspondence of shaft face A and the opposite adjustment face B; the whole uses one material. Only at the center of face A is one short, thick shaft kept, as needed to pass through H0, made as a continuous coarse protrusion integral with the main body; other fixed attachments are merged into the envelope. This asymmetric axial direction is used to prove the rigid-body flip; do not build layers inside the cover or precise surface structures. When it is lowered with face B toward the camera, the face A shaft points toward the board's H0."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "F01 closed single coarse body and its two faces",
+    "dimension": "Coarse form and space",
+    "criterion": "Throughout 13.833–14.917 s, including both 13.833–14.233 s and 14.233–14.917 s, F01 is a closed, opaque coarse body of constant form with one material and discernible side thickness. Throughout those same intervals, Shaft face A and opposite face B always belong to the same component; during 13.833–14.233 s, continuous flipping changes which face is presented.",
+    "time_scope": "13.833–14.917 s: F01 flip, lowering and final state; 13.833–14.233 s: Two-face transition during the flip; 14.233–14.917 s: Lowering and final state; assess the resulting state through 14.917 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.333,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速翻转时核验同一粗体两面的连续转换与侧厚可辨性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.833,
+        14.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Auxiliary colors are used to distinguish entity identity and must be implemented in the material Base Color actually used for Cycles rendering, not merely set as the viewport display color. The board uses a low-saturation light warm gray-brown, and the work surface uses a stable low-saturation blue; the four cans each use one low-saturation red, yellow, dark gray, or near-white, as the identity correspondence for the red-core, yellow-core, black-core, and white-core, without separately building or separately coloring top faces. The two transformers each use a stable pale blue-gray, and the round part and the square part use neutral grays of different lightness. Each entity has one stable matte material, and color is not used to restore internal parts. Use a wide soft light from the top front, slightly to the upper left, to clearly read top faces, side faces, real openings, and supports. Exact color matching, metallic reflections, skin texture, textures, microsurfaces, refraction, volumes, emission lighting the environment, depth of field, motion blur, or reproduction of original shadows are not required. The square part uses an opaque single coarse body; transparency or separate coloring is not used to restore its interior. Do not guess unclear or occluded interiors, backs, or model numbers, and do not add unfounded decoration.",
+      "- F01: the last square component, a coarse flat box wider than a can top and lower in thickness than the cans, always independent of R01. Keep the semantic correspondence of shaft face A and the opposite adjustment face B; the whole uses one material. Only at the center of face A is one short, thick shaft kept, as needed to pass through H0, made as a continuous coarse protrusion integral with the main body; other fixed attachments are merged into the envelope. This asymmetric axial direction is used to prove the rigid-body flip; do not build layers inside the cover or precise surface structures. When it is lowered with face B toward the camera, the face A shaft points toward the board's H0.",
+      "Continuing the same gripping action, F01 is brought slightly toward the right frame edge and then briskly flipped back in front of the board, revealing the coarse box's side thickness midway; the original camera is maintained. At the end face B faces the camera, the coarse shaft on face A now points toward H0, and the semantic orientation of the original fixing-pin side is toward the red can. The geometry must actually flip the same constant shape; faces or objects must not be swapped at a cut point; the hand, internal layering and fixing-pin details are not observable."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Continuous entry of the white can, black can, and B7 component",
+    "dimension": "Motion continuity",
+    "criterion": "During 0.667–1.667 s, C_WHITE enters from the right frame edge, during 2.167–3.833 s, C_BLACK from the upper right, and during 7.333–8.133 s, T_B7 from the right frame edge. Each coarse body has a continuous trajectory from crossing the frame edge to arrival, with unchanged identity and shape; assess the portion within its corresponding listed interval (0.667–1.667 s for C_WHITE, 2.167–3.833 s for C_BLACK, and 7.333–8.133 s for T_B7).",
+    "time_scope": "0.667–1.667 s: C_WHITE entry from 0.667 s through arrival; 2.167–3.833 s: C_BLACK entry from 2.167 s and continued approach toward arrival; 7.333–8.133 s: T_B7 entry from 7.333 s through arrival. Assess trajectory continuity, identity and shape within each corresponding interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 4.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.833,
+          "end": 8.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.667,
+          "end": 1.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "白罐短暂跨框边过程中核验连续轨迹、进入方向及形态不变。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.167,
+          "end": 2.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黑罐短暂跨框边过程中核验连续轨迹、进入方向及形态不变。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.333,
+          "end": 7.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "T_B7短暂跨框边过程中核验连续轨迹、进入方向及形态不变。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.875,
+          "end": 8.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐7.875–8.125秒B7入场全部源帧，包含190–191、193–194以核验连续路径。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        1.667,
+        2.167,
+        3.833,
+        7.333,
+        8.133
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The semantic action of H_RIGHT gripping C_WHITE triggers the component to enter from the right edge, with most of the body approaching or crossing the right frame edge; the coarse box first shows its taller side to the camera, then turns to show its top to the camera. The component reaches the board-surface mounting coordinate in front of the yellow can, makes a small tilt-swing, descends and is briefly pressed, and by the end of the segment remains on the PCB and is held there; the black can position is still empty. Finger occlusion of nearby small packages and withdrawal of the hand are only SEMANTIC_ONLY; fine pin insertion is not replaced by a coarse body passing through the board.",
+      "The semantic grip of H_RIGHT bringing C_BLACK in from the upper right continues. C_BLACK first shows its side wall obliquely, then turns top-up, moves toward the board-surface mounting area in front of the red can, repeatedly makes small left-right tilt-swings, raises one side then lowers it, and gradually descends while seeking its seat. The camera keeps the original close shot; the installed red, yellow and white cans do not move from their set positions, and the black can must not pass into them or into the solid board. SEMANTIC_ONLY: the original nearby packages, capacitors and resistors stay in place and are avoided; their precise collision avoidance, the large close-up finger occlusion and the alignment of thin pins with holes are not observable, and the repeated fine-adjustment process must not be deleted.",
+      "T_B7 enters from the right frame edge and is partly cropped, and H_RIGHT maintains the semantic grip. The long direction of T_B7 is closer to longitudinal; it aligns with the B7 local coordinate, then lowers, is fine-adjusted and pressed to the board surface, located to the right of T_B6; the installation gap between the two coarse boxes is preserved, and the positions of the original small package and small disc in between are SEMANTIC_ONLY. By about 00:08.000 the right hand has exited, T_B7 is stable on the board, and the two transformers keep different long directions that are nearly perpendicular."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "White-can reorientation, tilt-swing, seating, and brief pause",
+    "dimension": "Installation action and timing",
+    "criterion": "C_WHITE first shows its tall side at the right-edge crop, then turns its top toward the camera. It moves in front of C_YELLOW, makes a small tilt-swing, descends and makes a brief downward movement, then remains on PCB. It stays stable, with the C_BLACK position and B6/B7 still empty and slight drift in the close-up.",
+    "time_scope": "0.667–2.167 s: C_WHITE entry, reorientation and seating, followed by the seated pause.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.167,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.542,
+          "end": 1.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "白罐短促下移与随后保持在PCB上的状态边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.667,
+        2.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The semantic action of H_RIGHT gripping C_WHITE triggers the component to enter from the right edge, with most of the body approaching or crossing the right frame edge; the coarse box first shows its taller side to the camera, then turns to show its top to the camera. The component reaches the board-surface mounting coordinate in front of the yellow can, makes a small tilt-swing, descends and is briefly pressed, and by the end of the segment remains on the PCB and is held there; the black can position is still empty. Finger occlusion of nearby small packages and withdrawal of the hand are only SEMANTIC_ONLY; fine pin insertion is not replaced by a coarse body passing through the board.",
+      "Maintain the oblique overhead close shot and slight drift; the white can is stable on the right, and B6/B7 is still empty. The tops and sides of the cans are revealed as the viewpoint changes, and the black can vacancy is briefly clearly visible; the reveal of the original nearby small parts and pin gaps is only SEMANTIC_ONLY. The semantic state that the right hand has exited is maintained, with no new action added."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "Repeated black-can fine adjustment and seated hold",
+    "dimension": "Installation action and timing",
+    "criterion": "C_BLACK first shows its side obliquely, then turns top-up and moves in front of C_RED, repeatedly tilting left/right, raising one side and lowering it again, and gradually descending. All four cans stand steadily with the black can's top and side revealed. Existing red, yellow, and white cans retain their positions, and the coarse body does not penetrate them or the solid PCB.",
+    "time_scope": "2.167–4.333 s: C_BLACK reorientation and repeated fine adjustment during descent, followed by seating and the stable four-can hold.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.667,
+          "end": 4.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.833,
+          "end": 4.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "黑罐短促下移至安装位置及四罐落稳状态",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.167,
+        4.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The semantic grip of H_RIGHT bringing C_BLACK in from the upper right continues. C_BLACK first shows its side wall obliquely, then turns top-up, moves toward the board-surface mounting area in front of the red can, repeatedly makes small left-right tilt-swings, raises one side then lowers it, and gradually descends while seeking its seat. The camera keeps the original close shot; the installed red, yellow and white cans do not move from their set positions, and the black can must not pass into them or into the solid board. SEMANTIC_ONLY: the original nearby packages, capacitors and resistors stay in place and are avoided; their precise collision avoidance, the large close-up finger occlusion and the alignment of thin pins with holes are not observable, and the repeated fine-adjustment process must not be deleted.",
+      "Continuing directly from the previous segment, C_BLACK is briefly pressed down to the board-surface mounting coordinate, and at about 00:04.167 H_RIGHT withdraws. All four cans now stand on the PCB, and the side and top of the black can are fully revealed. The support and positions of the surrounding fixed small parts remain semantically unchanged; the hand withdrawal and fine contact are SEMANTIC_ONLY, and the seated hold is executed by the coarse bodies."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "Continuous orbiting sweep and upper-left H0 reveal",
+    "dimension": "Camera path and composition",
+    "criterion": "The same close shot lowers its overhead angle and sweeps a short distance around the board to reveal more of the cans' tall sides. The empty end and H0 enter the upper left with blue visible through the hole. The four cans stay fixed relative to PCB and B6/B7 remain empty.",
+    "time_scope": "4.333–5.400 s: Continuous sweep in the same close shot after four-can seating; follow the lowered overhead angle, the reveal of more of the cans' tall sides, and the upper-left empty-end/H0 reveal, with the four cans fixed relative to PCB and B6/B7 empty.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333,
+        5.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Within the same close shot, the camera pulls back slightly, lowers the overhead angle and sweeps a short distance around the board, making the tall sides of the cans more evident. The board edge in frame gradually changes from low-left/high-right to high-left/low-right, the empty end and H0 enter the upper left, and the blue working surface is seen inside the hole. The four cans have no relative motion, B6/B7 is still empty, and the co-moving relation of the original fixed small parts remains semantically unchanged. The sweep path and speed are kept continuous; this stage must not be replaced by a hard cut."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "First fade to dark and hovering B6 composition",
+    "dimension": "Shot transition and state continuity",
+    "criterion": "The full frame fades to dark; near full black, it changes to a new oblique overhead close-up and fades up. The new composition emphasizes C_BLACK and the front-side empty B6 area, with red/yellow behind and white on the right. At the tail of the fade-in, T_B6 hovers above the front area and is not yet seated.",
+    "time_scope": "5.400–5.900 s: Full-frame fade-out, composition change near full black, then fade-in to the new B6 composition; at the tail of the fade-in, T_B6 hovers and is not yet seated.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.9,
+          "end": 6.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.4,
+          "end": 5.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "半秒全帧淡黑换构图及淡入末端悬停状态",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.4,
+        5.9
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The entire frame quickly fades to dark, nearly fully black at about 00:05.633; in the dark it changes to a new oblique overhead close shot and then fades up. The new composition emphasizes the black can and the front-side B6 empty area, with the red and yellow cans behind and the white can on the right. At the tail of the fade-in, T_B6 has already, via the semantic action of the right hand's grip, arrived above the front empty area and hovers there, not yet seated; the transition is not a local lighting change."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Second fade to dark and right-side empty-end composition",
+    "dimension": "Shot transition and state continuity",
+    "criterion": "the full frame fades to dark, approaching black, changes direction in the dark, and fades back to normal brightness. The PCB component side faces the camera; the empty end is on the right, C_RED lower left, C_BLACK middle left, one transformer upper left, and the other column cropped on the left. The board occupies the upper middle, with considerable blue surface below.",
+    "time_scope": "8.533–9.500 s: Fade-out, direction change in the dark, then fade-in to the new composition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.033,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.842,
+          "end": 9.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：短黑场及暗中换构图前后的可见状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.533,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The entire frame fades to dark again, nearly black from about 00:08.967 to 00:09.000; in the dark the direction is changed, then it fades in, returning to normal brightness by the end of this segment. In the new composition the PCB component side still faces the camera, the empty end is on the right, H0 is at the lower right, the red can at the lower left, the black can at the middle left, one transformer at the upper left, and the other column is more cropped by the left frame edge. The board occupies the upper middle of the frame, with considerable blue surface left below. SEMANTIC_ONLY: H_LEFT holds the board edge from the lower left and from here on supports it continuously; no visible stand is added."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "T_B6 straightening, descent, and transverse brief hold",
+    "dimension": "Installation action and timing",
+    "criterion": "During 5.900–6.833 s, T_B6 straightens slightly above B6, descends from mid-air, is fine-adjusted, and seats at the board-surface mounting position, with its top/side relationship changing with tilt. During 6.833–7.333 s, It is seated and remains stable transversely at the front; B7 stays empty and all installed components remain still.",
+    "time_scope": "5.900–6.833 s: Installation; 6.833–7.333 s: Stable transverse hold.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.4,
+          "end": 7.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.542,
+          "end": 6.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：T_B6落座及转入稳定支撑的边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.9,
+          "end": 6.5833333333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐5.900–6.583333秒B6安装早期全部源帧，核验短暂矫正与精调。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.9,
+        6.833,
+        7.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Maintain the new oblique overhead close shot. T_B6 straightens slightly above the B6 coordinate, descends from mid-air, is fine-adjusted and pressed to the board-surface mounting coordinate; the coarse box keeps its wide, low, elongated proportions and a top/side relation that changes with the tilt angle. By about 00:06.667 it is seated, H_RIGHT begins to move away and exits by the end of the segment; T_B6 remains in its transverse position. SEMANTIC_ONLY: the right hand's two fingers pinching the end edge and side, the thin-pin insertion and the subsequent release; no thin pins or hands are created.",
+      "The camera is relatively stable; T_B6 is stably seated transversely at the front side, and the B7 area on the right is still empty; the four cans and T_B6 provide front-to-back layering, and all installed visible components remain still. The position and occlusion of the original small package in the middle are retained only semantically; T_B7 must not be added early."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "T_B7 right-side installation and two-component hold",
+    "dimension": "Installation action and timing",
+    "criterion": "During 7.333–8.133 s, T_B7 enters from the right and is partly cropped, its long direction more longitudinal. After aligning with B7 on the right of T_B6, it lowers and seats on the board. The gap between boxes is retained and T_B7 is stable. During 8.133–8.533 s, Both boxes and all four cans hold, with the right end of T_B7 out of frame and continuous front-to-back layering.",
+    "time_scope": "7.333–8.133 s: Entry and installation; 8.133–8.533 s: Two-component hold.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.833,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.875,
+          "end": 8.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：T_B7落座后稳定支撑的边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.333,
+        8.133,
+        8.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "T_B7 enters from the right frame edge and is partly cropped, and H_RIGHT maintains the semantic grip. The long direction of T_B7 is closer to longitudinal; it aligns with the B7 local coordinate, then lowers, is fine-adjusted and pressed to the board surface, located to the right of T_B6; the installation gap between the two coarse boxes is preserved, and the positions of the original small package and small disc in between are SEMANTIC_ONLY. By about 00:08.000 the right hand has exited, T_B7 is stable on the board, and the two transformers keep different long directions that are nearly perpendicular.",
+      "Hold this composition briefly; both transformers and the four cans are stable, and the semantics that the original fixed small parts do not move are maintained. The right end of T_B7 is still partly out of frame; keep the actual front-to-back layering and occlusion of the coarse boxes and can bodies, and list the local occlusion of the original small parts as not observable."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "Angled R01 entry from upper right and leveling",
+    "dimension": "Installation action and orientation",
+    "criterion": "R01 enters from the upper right, initially angled with its round face toward the camera and offset to the right. It moves toward the vacancy above H0 near the transformer, gradually turning round-face-up. Reorientation reveals the short cylinder's thickness; R01 is independent of F01, which has not entered yet.",
+    "time_scope": "9.500–10.367 s: R01 entry, approach, and reorientation before F01 enters.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 10.867,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.608,
+          "end": 9.858,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：R01入画及初始斜向姿态的短事件。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.875,
+          "end": 10.1666666667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐9.875–10.166667秒入场邻帧，包含238–239、241–242以核验圆面初始朝向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        10.367
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Maintain the lower-left support semantics and the new oblique overhead composition. At about 00:09.733, H_RIGHT brings in R01 pinched from the upper right; R01 is first set at an angle, its round face toward the camera and offset to the right, then moves above the mounting vacancy over H0 near the transformer, gradually turning round-face-up; the thickness of the short, stout cylinder is revealed as it turns, and R01 is not the same object as F01, which has not yet entered. The orientation of the fixing thin pins is retained only in non-geometric installation semantics; no attachments are added to the coarse cylinder."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "R01 alignment and seating with H0 still empty",
+    "dimension": "Installation contact and timing",
+    "criterion": "R01 slowly descends with small left-right alignment adjustments; its round face gradually levels and its normal points upward. It is stable in the upper half of the empty end; the coarse body stops at the support surface without penetrating PCB, and H0 below remains empty with blue visible through it.",
+    "time_scope": "10.367–11.400 s: Descent and alignment through stable seating.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.867,
+          "end": 11.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.2,
+          "end": 11.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验R01粗体停止下降、稳定就位及不穿透PCB的就位边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.375,
+          "end": 11.2083333333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐10.375–11.208333秒全部源帧，核验局部左右校正与主接近路径。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.367,
+        11.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Under the semantic constraint of two fingers pinching opposite edges, R01 slowly lowers with small left-right alignment adjustments; the round face gradually levels, the normal of the face corresponding to the original axial direction points up, and the mounting area lies in the upper half of the empty end. Until about 00:11.200 H_RIGHT is still pressing, then releases; at the end of the segment R01 is seated and held, H0 below is still empty and the blue surface is visible. The local insertion of the finger pinch, thin pins and lugs is not observable; the coarse body of R01 stops at the support surface and does not pass through the PCB."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Stable R01 state after seating",
+    "dimension": "Rigid-body state hold",
+    "criterion": "R01 retains its mounting position and overall pose, while the camera maintains the continuing close-up.",
+    "time_scope": "11.400–11.833 s: The short hold immediately after seating lasts through 11.833 s in the continuing close-up.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.9,
+          "end": 12.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.4,
+          "end": 11.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验短暂停留阶段R01的安装位置和整体姿态保持。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.4,
+        11.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "R01 keeps its installed position. SEMANTIC_ONLY: H_RIGHT first leaves R01, then from about 00:11.600 to 00:11.733 the thumb returns beside the central action coordinate r_touch of the round face for a brief light press, then moves to the PCB's right edge; H_LEFT continues to support the board. The camera keeps the continuing close shot; no independent rotation of R01 or spindle rotation is added, and this re-touch event record must not be deleted because there is no hand geometry."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "Whole-board lift and tilt-swing with installed components",
+    "dimension": "Support and coordinated motion",
+    "criterion": "PCB actually lifts slightly and tilts back and forth, first turning noticeably oblique and then returning to a nearly frontal oblique overhead pose. Installed components move rigidly with the board; cylinder thickness is revealed. The board's back does not face the camera. It settles, leaving space for the next installation at lower-right H0.",
+    "time_scope": "11.833–13.333 s: From pronounced tilt-swing through the returned pose and settling.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.333,
+          "end": 13.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.833,
+        13.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The semantic action of H_LEFT/H_RIGHT pinching the left and right edges of the board respectively triggers the PCB to lift slightly and tilt-swing back and forth, first turning noticeably oblique, then returning to a nearly frontal oblique overhead pose. All installed components move rigidly with the board, and the cylinder's thickness and the sides of the four cans are revealed in turn; the camera follows slightly, keeping the relatively fast motion, without turning the back side toward the camera. After about 00:13.233 it settles, leaving space for the next installation at H0 at the lower right. The real two-hand support and the original lug outlines belong to the representation limits; the tilt-swing must not be replaced by a static board."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "Initial F01 shaft-face display and independence of both parts",
+    "dimension": "Spatial and state correspondence",
+    "criterion": "F01 comes from the right to the front of H0, closer to the camera than PCB, with shaft face A and its integral coarse shaft pointing toward the camera and coarse-box side thickness visible. R01 remains behind at the upper right, and the two components remain independent.",
+    "time_scope": "13.333–13.833 s: Entry and the short initial face-A display precede the subsequent flip; component independence holds throughout this phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.833,
+          "end": 14.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.333,
+          "end": 13.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验短暂初始轴面展示及F01与R01的独立空间关系。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.333,
+        13.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "H_LEFT continues to support the board, and H_RIGHT brings F01 from the right side to the front of H0, positioned closer to the camera than the PCB; R01 stays behind at the upper right. F01 first turns face A toward the camera, with the single coarse shaft pointing at the camera and clearly showing its orientation, and the side thickness of the coarse box visible. Maintain the grip semantics, the front-to-back relation between the component and the board, and the original close shot; no fixed fastening points or internal parts are created."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "Rapid rigid-body flip of the same F01",
+    "dimension": "Motion and orientation change",
+    "criterion": "F01 moves slightly toward the right frame edge and then flips briskly back in front of the board, revealing side thickness midway. The same coarse body of constant form actually flips continuously; face B faces the camera and the coarse shaft on face A points toward H0. Swapping faces at a cut or replacing the object cannot substitute for the flip.",
+    "time_scope": "13.833–14.233 s: F01 flip, including the ending orientation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.333,
+          "end": 14.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "F01快速翻转、侧厚显露及两面朝向连续变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.833,
+        14.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Continuing the same gripping action, F01 is brought slightly toward the right frame edge and then briskly flipped back in front of the board, revealing the coarse box's side thickness midway; the original camera is maintained. At the end face B faces the camera, the coarse shaft on face A now points toward H0, and the semantic orientation of the original fixing-pin side is toward the red can. The geometry must actually flip the same constant shape; faces or objects must not be swapped at a cut point; the hand, internal layering and fixing-pin details are not observable."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "F01 lowering and gradual occlusion of the blue hole",
+    "dimension": "Installation path and spatial relationships",
+    "criterion": "F01 moves down toward H0 with small angle and left-right adjustments; the coarse box gradually occludes the blue surface inside the hole. Toward the end of the lowering phase, F01 is nearly level, with face B toward the camera and side thickness readable. PCB and R01 remain in place.",
+    "time_scope": "14.233–14.917 s: Lowering phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.733,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.233,
+          "end": 14.916667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "F01粗轴进入H0及孔内蓝色表面逐渐被粗盒遮挡的边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "H_RIGHT continues pinching and pressing F01, moving it down toward H0 while slightly adjusting the angle and left-right position, so that the coarse shaft on face A enters along the real hole channel; the coarse box gradually covers the blue surface inside the hole, and the PCB and R01 stay in place. By about 00:14.667 F01 is nearly level, with face B toward the camera and the coarse body's side thickness still readable. SEMANTIC_ONLY: the fixing pins approach the small holes of H0 on the red-can side, a finger pad presses the upper edge and another finger supports the lower edge, occluding part of face B; the hand and hole arrays are not restored. Frame 358 reaches the final state of still being pinched and pressed and holds it until the end; no release is added, and it is not claimed that support after release has been observed."
+    ],
+    "observation_limits": "This item assesses F01 descent, facing, and gradual occlusion of the blue hole. Fingers and fixed fine pins are not assessed.",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "Square-component coarse-body final state at frame 358",
+    "dimension": "Final pose",
+    "criterion": "F01 reaches its nearly level lowered final state, with face B facing the camera and the coarse box's side thickness readable; this visible pose holds.",
+    "time_scope": "14.667–14.917 s: From the nearly level pose through the end of frame 358’s display.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.167,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.667,
+          "end": 14.916667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近水平姿态至frame 358结束的短暂最终状态保持。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Use Blender 4.5.3 LTS; rendering and the final export of the clay-model video must use the Cycles engine. All three-dimensional scenes and delivery projects of the final cut use Cycles, and the actual engine identifier is CYCLES. The frame is 720 pixels wide and 1280 pixels high, portrait orientation, with an output scale of 100%, a constant 24 fps, and a frame-rate base of 1. The project runs from frame 1 to frame 358, for a total of 358 frames, and the exact duration is 14.9166666667 seconds. The start time of frame 1 is zero, the start time of frame 358 is 14.875 seconds, and the final state is reached at frame 358. The action maintains a rhythm of 14.900 seconds; the duration difference comes only from whole-frame quantization, and the timeline end shown as 00:14.917 is a rounding of the millisecond display. Round event times in seconds to the nearest one-twenty-fourth-of-a-second sampling start, then number them starting from the first frame, constrained to frames 1 through 358, with cuts falling on integer frame boundaries. Do not change the speed of the whole film by altering only the encoding frame rate, and do not pad the duration with duplicated frames.",
+      "H_RIGHT continues pinching and pressing F01, moving it down toward H0 while slightly adjusting the angle and left-right position, so that the coarse shaft on face A enters along the real hole channel; the coarse box gradually covers the blue surface inside the hole, and the PCB and R01 stay in place. By about 00:14.667 F01 is nearly level, with face B toward the camera and the coarse body's side thickness still readable. SEMANTIC_ONLY: the fixing pins approach the small holes of H0 on the red-can side, a finger pad presses the upper edge and another finger supports the lower edge, occluding part of face B; the hand and hole arrays are not restored. Frame 358 reaches the final state of still being pinched and pressed and holds it until the end; no release is added, and it is not claimed that support after release has been observed."
+    ],
+    "observation_limits": "Assess only F01's actual position, facing, side thickness, and opening occlusion; do not assess hand pinching/pressing, micro-pin insertion, or hand-free stable support after release.",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Stable visible component identities and forms across transitions",
+    "dimension": "Whole-film consistency",
+    "criterion": "Across all listed intervals and their visible before/after states, for the entities visible in each shot, PCB, the four cans, two transformers, R01, and F01 retain their specified identities, counts, dimensions, single coarse forms, and auxiliary colors. Each installed component retains its position relative to PCB in visible before/after states, and F01's integral coarse shaft remains stably connected to its body.",
+    "time_scope": "4.333–5.900 s: Visible states across the sweep and first fade transition; 8.533–9.500 s: Visible states across the second fade transition; 11.833–13.333 s: Visible states during board lift and tilt-swing; 13.833–14.917 s: Visible states during F01 flip, lowering, and final hold. Compare visible before/after states across entering/leaving frame, occlusion, angle changes, tilt-swing, and both transitions.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 6.4,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.033,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.5,
+          "end": 5.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一次淡黑换角前后现有组件身份、粗体形态及安装位置对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.833333,
+          "end": 9.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次淡黑换角前后现有组件身份、粗体形态及安装位置对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "F01快速翻转中的粗体身份、形态及整体粗轴连接连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333,
+        5.9,
+        8.533,
+        9.5,
+        11.833,
+        13.333,
+        13.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Report separately whether the minimal coarse bodies are compliant, whether the macro actions/cinematography are preserved, and which contacts cannot be observed. The number and identities of the visible geometry—one thin board, four cans, two transformers, one round component, one square component, and the work surface—must not be reduced; the seven packages, four cylindrical capacitors, and three small posts have been merged into the PCB envelope as manufacturing details that are pre-installed and move together, and their source quantities and positions must be fully preserved in the semantic records, but it must not be claimed that their independent geometry exists. The local hand, the fixed small components and micro pin holes, internal layers, and related occlusion are unobservable in L0; they are not to be deleted from the key requirements and then claimed as passed. Without an actual scene, renders, and frame-by-frame evidence, only text candidates may be recorded, and no visual, physical, or V2V verification may be declared.",
+      "The tiny pins, corresponding micro-holes and fastening structures of the other installed components do not carry independent rigid-body pass-through: the macroscopic lowering stops at the board-surface mounting coordinates, and coarse bodies must not be inserted through the solid board. The local process of the thin pins actually being inserted is recorded as SEMANTIC_ONLY; the omitted hole arrays must not be turned into textures, shallow dimples or colored dots. From the moment of placement until the end of the whole film, installed components keep a fixed identity, shape and relative transform; as the PCB is lifted, tilted and swung, they do not slide, disappear or fuse into large lumps."
+    ],
+    "observation_limits": "This item assesses identity, form, and relative position in visible before/after states. Records of small parts with zero geometry are not assessed.",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP45B",
+    "title": "Installed-state continuity across board motion and transitions",
+    "dimension": "Actual scene state",
+    "criterion": "Across all listed intervals, for entities exposed in the corresponding shot, Exposed PCB, four cans, two transformers, R01 and F01 retain corresponding coarse shapes, counts and assembly associations across the prescribed transitions. Seated parts maintain visible positions relative to PCB. Across 13.333–13.833 s, 13.833–14.233 s, and 14.233–14.917 s, F01 preserves its box and integral-shaft appearance through entry, flip, lowering and the final visible state, without unexplained duplication, shape changes or replacement-like jumps.",
+    "time_scope": "0.000–0.667 s: Exposed opening red/yellow cans; 1.667–2.167 s: Visible C_WHITE after seating; 4.167–5.400 s: Visible C_BLACK after seating and four-can sweep; 5.900–6.067 s: Visible post-first-fade state with T_B6 above B6; 6.667–7.333 s: Visible T_B6 seating and stable hold; 8.000–8.533 s: Visible T_B7 seating and two-transformer hold; 9.500–9.733 s: Exposed post-second-fade state; 11.200–11.833 s: Visible R01 seating and installed state; 11.833–13.333 s: Exposed states during board lift and tilt-swing; 13.333–13.833 s: F01 entry and shafted-face display; 13.833–14.233 s: F01 flip; 14.233–14.917 s: F01 lowering and final visible state through the end of frame 358’s display. Exposed opening red/yellow cans throughout these stages; visible C_WHITE, C_BLACK, T_B6, T_B7, and R01 portions after seating; compare exposed states on both sides of each fade and during board lift and tilt-swing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.667,
+          "end": 10.233,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.7,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.333,
+          "end": 5.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "连续扫镜中的相邻视角用于比较已就位粗体的形状与装配关联。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.833,
+          "end": 13.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速倾板的相邻姿态用于检查已安装部件与PCB的相对位置连续性。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速翻转中的相邻姿态用于检查F01粗盒与一体轴的同一性和形状连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.667,
+        1.667,
+        2.167,
+        4.167,
+        5.4,
+        5.9,
+        6.067,
+        6.667,
+        7.333,
+        8.0,
+        8.533,
+        9.5,
+        9.733,
+        11.2,
+        11.833,
+        13.333,
+        13.833,
+        14.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The tiny pins, corresponding micro-holes and fastening structures of the other installed components do not carry independent rigid-body pass-through: the macroscopic lowering stops at the board-surface mounting coordinates, and coarse bodies must not be inserted through the solid board. The local process of the thin pins actually being inserted is recorded as SEMANTIC_ONLY; the omitted hole arrays must not be turned into textures, shallow dimples or colored dots. From the moment of placement until the end of the whole film, installed components keep a fixed identity, shape and relative transform; as the PCB is lifted, tilted and swung, they do not slide, disappear or fuse into large lumps.",
+      "Continuing the same gripping action, F01 is brought slightly toward the right frame edge and then briskly flipped back in front of the board, revealing the coarse box's side thickness midway; the original camera is maintained. At the end face B faces the camera, the coarse shaft on face A now points toward H0, and the semantic orientation of the original fixing-pin side is toward the red can. The geometry must actually flip the same constant shape; faces or objects must not be swapped at a cut point; the hand, internal layering and fixing-pin details are not observable.",
+      "### [00:13.333–00:13.833] Showing the shafted face of the square component"
+    ],
+    "observation_limits": "Allow prescribed fades, cropping and occlusion; compare exposed states across them. Do not assess pre-installed small-part semantics or require additional visibility or support after the prescribed grip removal.",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Close perspective, slight drift, and readable coarse motion",
+    "dimension": "Camera and final-video presentation",
+    "criterion": "Across all listed non-black intervals, The camera maintains a portrait oblique overhead close-up and close-range perspective; during early framing in 0.000–0.667 s and 1.667–2.167 s, the board and components nearly fill the frame width. During 0.000–0.667 s, It starts from an oblique overhead angle near C_RED, pulling back slightly and changing oblique direction to bring the red/yellow cans and more board into view. Slight drift, short sweeps, and following of the action area actually occur across the listed intervals as a sequence; tilt-swing during 11.833–13.333 s and flipping during 13.833–14.233 s retain their rapid rhythm with readable coarse-body boundaries.",
+    "time_scope": "0.000–0.667 s: Early red/yellow-can framing and slight pullback; 1.667–2.167 s: Early post-white-can close framing and slight drift; 4.333–5.400 s: Continuous short sweep across the four cans and blank end; 6.833–7.333 s: First-transformer stable close-shot hold; 8.133–8.533 s: Two-transformer stable close-shot hold; 11.833–13.333 s: Board lift and rapid tilt-swing with slight camera following; 13.833–14.233 s: Rapid F01 flip in the maintained close shot; 14.667–14.917 s: Final visible close-shot hold. Portrait oblique overhead close-up and close-range perspective apply across all listed non-black stages; near-full-width board/component framing applies to the two early framing intervals. Slight drift, short sweeps, and camera following occur across the listed sequence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.833,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.333,
+          "end": 9.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.333,
+          "end": 5.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "连续短距离扫镜的路径、节奏及粗体边界需要相邻构图。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.833,
+          "end": 13.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速往返倾板与轻随构图中的粗体边界需要相邻姿态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "F01快速翻转的节奏和粗体边界需要相邻姿态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.667,
+        1.667,
+        2.167,
+        4.333,
+        5.4,
+        6.833,
+        7.333,
+        8.133,
+        8.533,
+        11.833,
+        13.333,
+        13.833,
+        14.233,
+        14.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Maintain a vertical-format, oblique overhead close shot with close-range perspective; in the early part the board surface and components nearly fill the frame width, and the whole circuit board is not required to stay fully in frame at all times. Retain slight handheld-style camera drift, short-distance sweeps, composition changes that occur with the operations, and fast flipping speed; add no motion blur, and do not use defocus to hide coarse-body contact. The base light enters from the top front, slightly toward the upper left. The slight camera drift must actually be executed and must not be changed into a fixed straight-down overhead shot; all in-shot stages are continuous, with no new hard cuts. Both fades to dark act on the entire frame, implemented by a full-frame fade-out, an angle change in the dark, and a fade-in; they must not be changed into a local light source switching on and off.",
+      "Start from an oblique overhead angle close to C_RED, with the top of C_RED most prominent, C_YELLOW on the right near the frame edge, and the C_BLACK/C_WHITE mounting vacancies and the front B6/B7 empty area visible. The camera pulls back slightly and changes its oblique direction so that the red and yellow cans and more of the board enter the frame. SEMANTIC_ONLY: the small parts originally on the board stay fixed to the board throughout; the bit of the right hand originally at the upper right approaches the yellow can and then exits, and the local hand and small-part occlusion are not observable."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "Single matte material and basic-light readability",
+    "dimension": "Material, lighting, and readability",
+    "criterion": "In all listed intervals (4.333–5.400 s; 11.833–13.333 s; 13.833–14.917 s), the following requirements apply to the entities, faces, H0, and support relationships visible in the corresponding shot: Each visible entity uses one stable matte material. A wide soft light from the top front, slightly toward the upper left, makes coarse-body top faces, sides, H0, and macro support relationships clearly readable.",
+    "time_scope": "4.333–5.400 s: Continuous sweep outside fades to dark; 11.833–13.333 s: Board tilt-swing outside fades to dark; 13.833–14.917 s: Square-component flip, lowering, and final hold outside fades to dark.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.833,
+          "end": 5.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 14.916667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.333,
+          "end": 5.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速扫镜中的相邻视角用于检查粗体顶面、侧面与H0的明暗可读性。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.833,
+          "end": 13.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速倾板中的相邻姿态用于检查粗体侧面与宏观支承关系的明暗分离。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "F01快速翻转中的相邻姿态用于检查粗盒顶面与侧面的材质和明暗可读性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.333,
+        5.4,
+        11.833,
+        13.333,
+        13.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Auxiliary colors are used to distinguish entity identity and must be implemented in the material Base Color actually used for Cycles rendering, not merely set as the viewport display color. The board uses a low-saturation light warm gray-brown, and the work surface uses a stable low-saturation blue; the four cans each use one low-saturation red, yellow, dark gray, or near-white, as the identity correspondence for the red-core, yellow-core, black-core, and white-core, without separately building or separately coloring top faces. The two transformers each use a stable pale blue-gray, and the round part and the square part use neutral grays of different lightness. Each entity has one stable matte material, and color is not used to restore internal parts. Use a wide soft light from the top front, slightly to the upper left, to clearly read top faces, side faces, real openings, and supports. Exact color matching, metallic reflections, skin texture, textures, microsurfaces, refraction, volumes, emission lighting the environment, depth of field, motion blur, or reproduction of original shadows are not required. The square part uses an opaque single coarse body; transparency or separate coloring is not used to restore its interior. Do not guess unclear or occluded interiors, backs, or model numbers, and do not add unfounded decoration."
+    ],
+    "observation_limits": "Assess only actually retained coarse bodies, macro poses, spatial relationships, and cinematography; do not assess hands, pre-installed small parts with zero geometry, micro pin holes, or precise contact.",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  }
+]

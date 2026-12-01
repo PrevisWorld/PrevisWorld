@@ -1,0 +1,165 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_007",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP24"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 8.25,
+            "end": 9.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.8,
+            "end": 9.17,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查短时整体四分之一左转的连续yaw及正面到屏幕右侧侧向的完成边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          8.75,
+          9.25
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_007_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP28"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.85,
+            "end": 11.95,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.35,
+            "end": 10.792,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps覆盖较早起转至完成背向的短时整体yaw，检查第二次四分之一转持续同向及完成时刻。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.35,
+          10.792,
+          11.292,
+          11.45
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_007_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP33",
+        "CP37"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 11.25,
+            "end": 12.542,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.75,
+            "end": 12.042,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查一次很低的整体location弧，保留11.790–11.920秒抬升和11.960–12.000秒回地边界前后的邻态；不检查解剖足腿或相对鞋落地细节。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.5,
+            "end": 13.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.292,
+            "end": 12.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H01短时继续整体左转至屏幕左侧斜侧向，同时比较H02/H03/H04尚未整体起转的等待朝向。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.75,
+            "end": 13.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查H02后续短时整体左转、与H01的先后及末姿延伸，并检查H03/H04持续背向。",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          11.75,
+          12.0,
+          12.042,
+          12.958
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_007_TG003"
+    }
+  ]
+}

@@ -1,0 +1,1386 @@
+[
+  {
+    "id": "CP08",
+    "title": "床比例与基本厚度",
+    "criterion": "M长略大于宽、基本厚度的封闭整体主形须可辨，允许正常P遮挡，不改变床真实尺寸；不要求软顶卷沿、绳缝双线或侧竖条。",
+    "time_scope": "5.800–7.767秒：首次高空完整床斜俯拉开的固定主展示阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.3,
+          "end": 8.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.8,
+        7.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "床",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "片头俯视与连续到床",
+    "criterion": "0.000–1.700秒与1.700–3.133秒均保持：基本稳定高俯视中，完整 M 入画；其中0.000–1.700秒，P 从下缘小露向上沿原过毯位置路线到床脚中部；1.700–3.133秒，P 从床脚可达区域连续转入 M 顶的对应承托位置，达到稳定床上位置，不能穿入 M。两段均适用：屈膝坐躺、头上脚下和臂连接仅语义。",
+    "time_scope": "0.000–1.700秒: 走近阶段；1.700–3.133秒: 连续到床阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.575,
+          "end": 1.825,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查段末转背朝床与连续转入床顶承托的阶段边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.775,
+          "end": 2.025,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约1.900秒宏观承托开始前后的位置连续性及不穿入M。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.275,
+          "end": 2.525,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约2.400秒达到稳定床上位置的边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.0,
+          "end": 2.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "源帧49、50、52、53缺失；补2.000–2.250秒跨床脚底面净空的连续源帧",
+          "scope_role": "event_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.7,
+        3.133
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "房",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "初次推眼宏观摄影及遮幕",
+    "criterion": "3.133–4.667秒，相机按原整身至脸眼目标宏观连续急推，保留短近黑的遮幕时序；4.667–5.800秒，从原眼位黑态反向快拉，暖幕覆盖隐藏同 P/M 的卧室至空中转换。两段均适用：实际眼部入瞳/虹膜眼白、睡衣换装和交腿卧姿无几何仅语义。",
+    "time_scope": "3.133–4.667秒: 连续急推及遮幕阶段；4.667–5.800秒: 反向快拉换场阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.633,
+          "end": 6.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.375,
+          "end": 4.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查极暗边、短近黑及边缘再露的遮幕时序。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.045,
+          "end": 5.295,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查约5.170秒暖幕覆盖前后及隐藏同P/M换场的时序。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.133,
+        4.667,
+        5.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "转场",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "云上斜俯相对比例",
+    "criterion": "高空斜俯 M 长边略斜，相机缓退，P/M 的相对宏观位置和比例保持稳定；原头在较上方的具体卧姿只语义。",
+    "time_scope": "5.800–7.767秒：首次云上高空斜俯缓退阶段，沿缓退过程比较人床相对位置与比例。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.3,
+          "end": 8.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.8,
+        7.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "云",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "床角极近与侧厚背景",
+    "criterion": "硬切 M 近角极近，无人物入画；相机轻滑露右后长侧面及真实厚度/粗圆角连续轮廓，远城市保持在角后；边缝零几何只语义。",
+    "time_scope": "7.767–9.100秒：硬切进入床角极近景后的整个轻滑展示阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.267,
+          "end": 9.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.642,
+          "end": 7.892,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验7.767秒硬切进入无人床角极近景的边界。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.767,
+        9.1
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "床",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "头肩摄影后方城云层次",
+    "criterion": "10.800–12.467秒按原头肩斜近摄影锚点，P 后上方保留可辨真实城市和粗云层次；头肩局部占幅按本级表示限制记为不可观察。",
+    "time_scope": "10.800–12.467秒：床上头肩斜近摄影主阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.3,
+          "end": 12.967,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.8,
+        12.467
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "脸",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "撑坐阶段全床云前构图",
+    "criterion": "完整 M 悬于云前、淡蓝桃天空背景，无近楼占该背景；相机略退露前厚侧围和粗圆角，布标仅语义。",
+    "time_scope": "12.467–13.800秒：前侧斜较宽摄影及略退展示阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.967,
+          "end": 14.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.467,
+        13.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "坐",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "坐姿阶段适用床承托",
+    "criterion": "12.467–16.267秒与25.600–27.933秒均适用：P 在同一 M 顶的对应宏观臀部位置持续受床承托；不要求臀压陷、弯膝两足姿态或真实臀脚接触。其中，前窗13.800–14.800秒云全遮期间不补不可见动作。",
+    "time_scope": "12.467–16.267秒: 坐起与侧跟阶段；25.600–27.933秒: 后侧拉远阶段；13.800–14.800秒: 前窗云幕遮挡阶段，云全遮期间不补不可见动作。两窗均适用床顶承托。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.967,
+          "end": 16.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.1,
+          "end": 28.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.467,
+        16.267,
+        25.6,
+        27.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "坐",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "真实近云全遮再显",
+    "criterion": "真实近云位于相机和 P/M 间，以粗边缘渐遮入，几乎全遮，跟拍衔接隐藏其中；同 P/M 再显，云体沿连续移动退去。",
+    "time_scope": "13.800–14.800秒：近云遮入、近全遮及遮挡内跟拍衔接、再显至退云阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.3,
+          "end": 15.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.2,
+          "end": 14.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近全遮与灰桃分区及遮挡内跟拍衔接边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.5,
+          "end": 14.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "同 P/M 淡轮廓再现边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.875,
+          "end": 14.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补跟拍衔接遮满前后及P/M共同再显的缺失连续源帧",
+          "scope_role": "event_context"
+        },
+        {
+          "start": 14.375,
+          "end": 14.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补跟拍衔接遮满前后及P/M共同再显的缺失连续源帧",
+          "scope_role": "event_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.8,
+        14.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "云",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "侧跟人床构图与城市",
+    "criterion": "从侧前跟随同 P/M，人床画中位置与大小较稳定连续，周围真实城市显露；P 睡衣与坐姿细节仅目标允许表征范围内处理。",
+    "time_scope": "14.800–16.267秒：侧前跟拍阶段，比较前后构图的连续性及城市显露。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.3,
+          "end": 16.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.8,
+        16.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "飞",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "人床逐段加速右出",
+    "criterion": "同 P/M 对镜头连续加速向右，P 近右缘、仅床后半、全出；相机在离画过程后保留城市，不能用消失开关代替路径。",
+    "time_scope": "16.267–17.133秒：连续加速右出阶段及离画后城市留画阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.767,
+          "end": 17.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.275,
+          "end": 16.725,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "P 近右缘、仅床后半到人床全出的连续短离画边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.267,
+        17.133
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "飞",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "粗云体核心与层次",
+    "criterion": "5.800–16.267秒与21.533–27.933秒均适用：空中视野，三个不同深度的连续不规则粗云体保持不透明核心及必要空间层次/体间空隙；不要求重复圆团、多壳卷边或细长云带。两段遮挡时均按实际可见部分检查。",
+    "time_scope": "5.800–16.267秒: 前段飞床空中视野；21.533–27.933秒: 后段腿前及后侧空中视野。两段保留近云遮挡、散开与近远视差的变化阶段，遮挡时按实际可见部分检查。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.3,
+          "end": 16.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.033,
+          "end": 28.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.8,
+        16.267,
+        21.533,
+        27.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "云",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "公园持续坐位与适用前景",
+    "criterion": "17.133–18.333秒：Q 在草地位置持续处于坐位宏观承托状态，不站起；19.833–21.533秒：Q 保持同一坐位，不站起；近膝前景、空手腿旁及腕连接无几何仅语义。比较两镜坐位位置的对应关系。",
+    "time_scope": "17.133–18.333秒: 公园坐位阶段；19.833–21.533秒: 公园坐位阶段。比较两镜坐位位置的对应关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.633,
+          "end": 18.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.333,
+          "end": 22.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.133,
+        18.333,
+        19.833,
+        21.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Q",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "公园低仰楼体层次",
+    "criterion": "17.133–18.333秒、19.833–21.533秒各段共同适用：公园低仰摄影中保留画右尖楼、画左近楼，背景空间层次连续；草簇/树群零几何仅语义。",
+    "time_scope": "17.133–18.333秒: 公园低仰镜头；19.833–21.533秒: 公园低仰镜头。比较两段构图及背景空间层次的连续性。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.633,
+          "end": 18.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.333,
+          "end": 22.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.133,
+        18.333,
+        19.833,
+        21.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Q",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "公园高举手机适用关系",
+    "criterion": "17.133–18.333秒：H 保持归属 Q 右侧的高举持机位置，朝画面左上；本段真实右臂掌腕/抬头笑仅语义，不要求手机从低处补演抬起。19.833–21.533秒的惊讶头脸序列亦仅语义，不属于本项持机评分时段。",
+    "time_scope": "17.133–18.333秒：公园举机主镜的持机阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.633,
+          "end": 18.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        17.133,
+        18.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Q",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "手机前近景占幅与适用握持",
+    "criterion": "手机竖向前黑边显示区域占画面中部大部分；掌背托、拇指与其他指两侧包握控制只语义，不凭悬置手机证明手支撑。",
+    "time_scope": "18.333–19.833秒：手机前近景阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.833,
+          "end": 20.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.333,
+        19.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "机",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "屏内外同床掠过",
+    "criterion": "手机内同步显示屏外仰天楼和同一 M 底面；M 从预览右下进、过中央再向左上、离预览，实体底角仍短留屏外左上。",
+    "time_scope": "18.333–19.833秒：手机内外同床掠过阶段，含退出预览后的屏外底角短留。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.833,
+          "end": 20.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.375,
+          "end": 19.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核验退出预览前后及实体底角在屏外左上短留。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.625,
+          "end": 18.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补源帧448、449核对床首次从预览右下入框位置",
+          "scope_role": "event_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.333,
+        19.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "机",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "腿前适用床边构图",
+    "criterion": "从原胸腹附近向脚前摄影目标看，床脚粗边缘留在下画；粉衣下摆、两腿/赤足姿态及踝腿连接均无几何仅语义，脚端鼓条省略。",
+    "time_scope": "21.533–25.600秒：以胸腹附近向脚前的镜头为主阶段，观察该段床缘在下画的构图。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.033,
+          "end": 26.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.533,
+        25.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "腿前",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "腿前云散与城河塔显露",
+    "criterion": "原腿前摄影下，前方厚粗灰白云随 M 前进真实散开，露河、横桥、密楼粗体量和画右更高尖塔，相机随床平稳前行。",
+    "time_scope": "21.533–25.600秒：腿前镜头中，覆盖随床前进的厚云散开至城河桥塔显露的过程。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.033,
+          "end": 26.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.533,
+        25.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "腿前",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "后侧三分之四拉远景观",
+    "criterion": "相机从 P 背后稍高三分之四观察，P 宏观朝画右；相机拉远，M 粗圆角侧围更多显露，P 在画中变小，城市河面远天际占幅增；侧脸/坐姿、绗沟与远山细貌仅语义。",
+    "time_scope": "25.600–27.933秒：后侧稍高三分之四拉远镜，比较拉远前后的侧围显露、人物大小及城河天际占幅；该段止于返回白幕之前。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.1,
+          "end": 28.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.6,
+        27.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "后拉",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "右上白幕回房时序",
+    "criterion": "暖白幕从右上迅速覆盖 M/城市，近全白，幕中衔接原卧室俯视；同 M/P 与房间轮廓渐清，幕退；灯带/服装卧姿仅语义。",
+    "time_scope": "27.933–28.267秒：白幕覆盖、近全白、幕中衔接卧室、轮廓渐清及段末幕退的短转场阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 27.433,
+          "end": 28.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.933,
+          "end": 28.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右上暖白幕覆盖、近全白、房间轮廓渐清及幕退的短转场时序",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        27.933,
+        28.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "转场",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "回房近俯视构图",
+    "criterion": "28.267–29.633秒（以0.000–1.700秒片头俯视作比较参照）：返回卧室俯视比片头近；原画/左几植物裁边和仰躺睁眼微笑无几何，仅语义。",
+    "time_scope": "0.000–1.700秒: 片头俯视比较参照；28.267–29.633秒: 返回卧室俯视主阶段。前段仅作参照，对照两段取景远近。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.767,
+          "end": 30.133,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.7,
+        28.267,
+        29.633
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "房",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "末次急推宏观摄影与终黑",
+    "criterion": "29.633–30.600秒，相机沿原整身至笑脸单眼摄影目标连续急推；脸眼占幅时点只保语义，不判缺失部位显露。29.633–30.600秒，形成黑场，30.600–30.667秒保持，29.633–30.600秒、30.600–30.667秒两段共同适用：宏观推进与黑幕不证明实体入瞳。",
+    "time_scope": "29.633–30.600秒: 末次连续急推及黑场形成阶段；30.600–30.667秒: 尾端黑场保持阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 29.133,
+          "end": 30.666667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 30.445,
+          "end": 30.666667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近黑转黑场及黑场保持至第736帧",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.633,
+        30.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "转场",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "首次城河云慢视差",
+    "criterion": "首次高空斜俯拉远，P/M 下方的不同粗楼、特高尖塔、河面和粗云层具有缓慢真实相对视差。",
+    "time_scope": "5.800–7.767秒：首次高空斜俯拉远主阶段，比较拉远过程中前后相对位置的缓慢变化。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.3,
+          "end": 8.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.8,
+        7.767
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "云",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "床角后景远云",
+    "criterion": "后方保持真实远云的空间层次。",
+    "time_scope": "7.767–9.100秒：M 床角极近镜头的整个时段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.267,
+          "end": 9.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.767,
+        9.1
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "床",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "侧跟近远楼云视差",
+    "criterion": "近楼向床后方快速相对移动，近云相对移动，远楼与尖塔较慢，真实近远视差可读。",
+    "time_scope": "14.800–16.267秒：侧跟 P/M 阶段，连续比较近远景的相对移动。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.3,
+          "end": 16.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.8,
+        16.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "飞",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "腿前近景快移与远塔",
+    "criterion": "原腿前视角，近楼与云快速相对移动，远塔逐渐变大并略横移，变化来自真实空间运动。",
+    "time_scope": "21.533–25.600秒：原腿前视角全段，连续比较近景与远塔的变化，允许前云遮挡。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.033,
+          "end": 26.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.533,
+        25.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "腿前",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP53",
+    "title": "全片同床身份与连续表面",
+    "criterion": "0.000–3.133秒、5.800–7.767秒、18.333–19.833秒、25.600–27.933秒、28.267–29.633秒各段在M实际入框时共同适用：M保持同一实例、同一固定长方形体，粗顶面和侧围连续形成相接表面，底面保持连续；在5.800–7.767秒、25.600–27.933秒两次拉远前后，拉远不改变真实尺寸。",
+    "time_scope": "0.000–3.133秒: 开场卧室；5.800–7.767秒: 首次空中拉开；18.333–19.833秒: 手机内外；25.600–27.933秒: 后侧拉远；28.267–29.633秒: 返回卧室。均在M实际入框时评测，作跨镜比较，并比较两次拉远前后。手机段包含屏内外对应及离开预览后的屏外底角短留。云幕和局部裁切允许，离画或原黑场时不要求完整床展示。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.3,
+          "end": 8.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.833,
+          "end": 20.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.1,
+          "end": 30.133,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.833,
+          "end": 19.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "床底短时经过预览中央，检查同床底面与侧围相接。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.333,
+          "end": 19.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "床底离预览后在屏外左上短露，比较屏内外同床及相接表面。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.133,
+        5.8,
+        7.767,
+        18.333,
+        19.833,
+        25.6,
+        27.933,
+        28.267,
+        29.633
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "床",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP53"
+    ]
+  },
+  {
+    "id": "CP54",
+    "title": "手机外近过床底粗形",
+    "criterion": "手机外同一床底近过时，粗底面保持连续完整，不要求底部压痕。",
+    "time_scope": "18.333–19.833秒：手机外床底实际入框阶段，与屏内同一床底对应，含预览离开后的屏外左上底角短留。不要求额外展示全部底面。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.833,
+          "end": 20.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.875,
+          "end": 19.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约19.000秒床底快速近过，检查粗底面与厚圆角周边的连续完整。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.375,
+          "end": 19.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约19.500秒离开预览后实体底角短留屏外左上，检查同床对应与厚圆角周边。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.333,
+        19.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "床",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP57",
+    "title": "人床全出后宽城粗楼型",
+    "criterion": "16.600–17.133秒人床全出后的宽城市画面中，四个不同深度主要粗体的窄塔、削角厚楼、低宽体量带及远长尖塔轮廓须可辨，河岸地面与中景低宽城市体量带保持纵深，不逐窗逐楼细建。",
+    "time_scope": "16.600–17.133秒：人床向右全出画后的同一连续宽城市固定主展示阶段，保持原相机和城市连续，不以前段床下局部视野代替。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.1,
+          "end": 17.633,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.6,
+        17.133
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "城",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP57"
+    ]
+  }
+]

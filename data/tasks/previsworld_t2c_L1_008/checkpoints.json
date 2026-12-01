@@ -1,0 +1,2375 @@
+[
+  {
+    "id": "CP06",
+    "title": "多瓶重叠边缘与端点分辨",
+    "criterion": "在3.233–3.550秒、9.067–9.300秒及其他多瓶束重叠或经过前上操作区的阶段，以下要求均适用：多瓶束重叠或经过前上方操作区时，各粗瓶的侧缘、底端与嘴端指示保持分别可辨。",
+    "dimension": "功能透明与可读性",
+    "time_scope": "3.233–3.550秒: 右瓶掠过前上方操作区及左三瓶束外展（主阶段）；9.067–9.300秒: 瓶组前侧回收交错（延伸段）。比较重叠前后层次。其他多瓶束重叠或经过前上操作区的阶段同样适用；台沿、腰后及上界裁切仅限制局部隐藏面。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.233,
+          "end": 3.55,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖0.317秒前上方掠瓶及左三瓶束外展，检查四粗瓶的内部空透、侧缘、底端与嘴端指示在重叠中的分立。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.067,
+          "end": 9.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖0.233秒瓶组前侧回收交错，比较瓶体与后方背景的功能空透及重叠边缘。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps辨别双瓶短时错位上升、翻转中侧缘和两端指示的分立。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.633,
+          "end": 4.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps辨别落瓶并入高位双瓶组时各瓶侧缘、底端与嘴端指示的分立。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.533,
+          "end": 7.633,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps观察背后双瓶组释放及肩后显露时可见瓶缘和端点的分立，保留局部隐藏面例外。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.167,
+          "end": 8.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps辨别脸前、胸上操作区短时双瓶上升与其他瓶接近时的可见边缘及前后层次。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.767,
+          "end": 9.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps辨别前侧落瓶并入左双瓶束及右侧落瓶靠近时的可见瓶缘与端点。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.1,
+          "end": 12.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps辨别平衡瓶短时倾入双瓶组形成三瓶束时的可见瓶缘、端点及前后层次。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.233,
+        3.55,
+        9.067,
+        9.3,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每只瓶恰好一块封闭低边长凸体，两端略不等粗以给出长轴正反，固定尺度约0.30m长的实施起点；不加独立瓶颈、壁/内腔、厚底内层、套口或倒酒嘴小件。只在主体既有端面用白色及极小黄主色指示原瓶嘴端，非文字箭头，不新增几何。功能性简化半透明保持四瓶边缘与前后层次可读，无折射/高光/液体/标签；粗瓶外形与实际长颈薄壁差异记录为外观补全。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "吧台粗体结构及低位遮挡",
+    "criterion": "腰高语义处的台沿遮挡最低位置的瓶。 低位瓶进入遮挡及重新显露时，与固定吧台保持相容的前后关系。 H01身前吧台保持数个肩宽的跨度。 吧台保留厚度可读的水平台沿/顶面，下接两端粗支撑；原细柱关系按最少功能支撑表达。 吧台下方保留低位工作区域。不要求实际掌指或被裁切下肢。",
+    "dimension": "场景与遮挡",
+    "time_scope": "0.850–2.350秒：瓶组进入台沿下工作区并重新显露，比较遮挡前、中、后的前后关系并核验吧台结构。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.35,
+          "end": 2.85,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.85,
+        2.35
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "B01最少采用一个厚度可读的上台沿/顶面体和两端粗支撑体，下面留通向台后低位工作区的实际开口。超出一块是为0.85–1.8、3.55–4.033秒台下整理、低位换瓶及后续腰后绕行保留开口与遮挡，不能用实心柜包围盒封住人物/瓶经过的空间。柱数原未确证，两端支撑是本例实施选择，不增加细框架。",
+      "**几何执行：** P01真实降到台沿后下工作区，左三瓶随到较低位置，遮挡时都保留；H01俯身不能压短/埋地，相关姿态遮挡标限制，不加触台事件。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** H01整体向右中部移，R=P01低位，左三瓶上到下胸组；“起身”局部姿态不变体型。",
+      "H01一块固定无头无肢、前后不对称、宽深不等的封闭体，只location/yaw，禁止俯仰翻倒、伸缩、折叠或埋地模拟俯身下沉。实施起点高1.7m、宽0.45、深0.32m；吧台沿按腰高起点约0.95m布置，数个肩宽，非测量。人物宏观横向位移真实执行，局部下沉/臂/头姿态不可观察。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "固定摄影与双高瓶回入",
+    "criterion": "固定横画幅正面远中景略向下见台顶，H01上方留出大抛瓶空间，相机位置与构图稳定。 新双高瓶P01/P04下降回到画内。",
+    "dimension": "镜头与动作空间",
+    "time_scope": "8.367–9.300秒：双高瓶下降及回入阶段，比较下降与回到画内的状态，并核验所选窗口内相机位置与构图的稳定性。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.867,
+          "end": 9.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.475,
+          "end": 8.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖P01/P04约8.600秒触界前后及随后回入的短边界窗口，比较局部越上界与重回画内的顺序，同时检查相机和构图稳定。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.367,
+        9.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "固定横画幅正面远中景，相机对吧台略下看、见顶面；全片无切镜/推拉/跟拍。H01中下部、头上大抛瓶空间，台沿约画面下方1/5处，髋腿脚多被遮挡；8.55–8.65秒P01/P04高点接近或稍越上缘，其余多数瓶高点在画内，不变焦追瓶。人物初始右中、胸脸朝左，先转身回中央、再右中单瓶展开，多瓶发展到中央/左中，右臂平衡时左中，收回到中央，末大摆再左中并随抛瓶回中央。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** P01/P04约8.55–8.65高点临/越上缘，不追镜；R=P02降右髋准备背绕，L=P03前侧，H01微向左、侧背yaw。",
+      "P01、P04 继续高抛，在约 8.55–8.65 s 到达画面上边附近，局部可能短暂越界，再开始下降；保持独立旋转和细白黄嘴端。H01 侧朝画面右并略背向镜头，头大幅上抬，胸向上打开。右手 P02 从脸前向右髋低位摆，准备绕背；左手 P03 在左胸前，肘屈，手掌即将向上翻。骨盆沿台后向画面左推进少量，左右手并非跟着高瓶一起冻结等待。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "开场自由瓶下降及控制转换",
+    "criterion": "P01已在右前上方斜置自由旋转下降。 回收后P01为右侧受控单瓶，P02/P03/P04在左侧下胸至腰前语义区域形成瓶组。",
+    "dimension": "动作与交互",
+    "time_scope": "0.000–0.233秒：开场既有下降瓶接回阶段，比较自由下降、控制建立及接回后的分组状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖完整0.233秒开场短事件，检查P01斜置自由旋转下降、0.133–0.200秒右侧控制建立及右侧单瓶/左侧三独立瓶组的接后状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** H01右中占位；P01已自由旋转下降，0.133–0.200连续到右侧控制区后变right_control，P02/P03/P04在左下胸组保持三独立体；不补初抛。",
+      "H01 位于右中部，上胸和头向画面左转，眼睛上看。右上臂在胸前外侧，肘弯曲，右手张掌停在脸前偏左，掌面朝上并略朝来瓶；左肘贴近腰侧，左手将 P02–P04 保持在下胸前，瓶身朝下分开。P01 起始就在右手前上方，长轴斜向、瓶口偏画面左下，继续旋转下降。约 0.133–0.200 s 右掌指在瓶颈附近闭合并向下小幅随动，接住 P01，段末右手持单瓶、左手持三瓶。骨盆保持稳定支撑下的小幅回收，不补一次片内起抛。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "低持四瓶与同向整体转身",
+    "criterion": "右侧一瓶、左侧三瓶低位靠H01持有，H01整体yaw同向由侧朝画面左，经背向、侧朝画面右再回正，连续呈现中间朝向。",
+    "dimension": "动作与交互",
+    "time_scope": "0.233–0.850秒：开场回收后的低持瓶同向转身阶段，比较连续中间朝向及回正状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.35,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.233,
+        0.85
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** H01真实yaw同向经过0.4背面/侧面至0.8正面，稍移中央；R=P01，L=P02/P03/P04均持有路径无抛。",
+      "右手接稳后向胸腰之间收，左手瓶束保持靠身，不做自由抛掷。H01 顺同一转向从侧朝画面左转到背朝镜头，约 0.4 s 可见后背，再经侧朝画面右，于 0.8 s 附近转回正面。头先带动观察方向，胸肩和骨盆相继跟转，保留中途背面朝向，不用起止两姿态的最短插值抹去这一大转身。被遮挡双脚以原地转轴和短调整步解除扭膝，身体在台后小幅移向中央；衣服背面随躯干短暂朝镜头可见，衣身绕腰扭皱。",
+      "背后瓶必须真实从身体后侧绕过，被躯干/吧台遮挡不代表消失，不能穿腹抄近路。人物转身累计方向以0.4秒背面、0.8秒回正等视图锚点保持，不用最短yaw抹掉大转。台后开口和人物/瓶净空按本例轨迹建立，不为遮挡改镜头。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "低位整理、右移及原分组",
+    "criterion": "右侧单瓶连续进入台沿后下低位工作区整理，左侧三瓶组随到较低位置。 H01整体向画面右中部移，右侧单瓶留低位，左三瓶上到下胸语义区。 保持原右一左三分组。",
+    "dimension": "动作与交互",
+    "time_scope": "0.850–2.350秒：先检查右侧单瓶进入台沿后下低位整理及左三瓶随降，再检查H01整体右移及左三瓶回升后的状态；比较进入遮挡前与重新显露后的持瓶位置和分组。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.35,
+          "end": 2.85,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.85,
+        2.35
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** P01真实降到台沿后下工作区，左三瓶随到较低位置，遮挡时都保留；H01俯身不能压短/埋地，相关姿态遮挡标限制，不加触台事件。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** H01整体向右中部移，R=P01低位，左三瓶上到下胸组；“起身”局部姿态不变体型。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "所选事件中的横向位置连续",
+    "criterion": "各列出区间均适用：H01宏观横向位置在开场转身（0.233–0.850秒）/低位整理（0.850–2.350秒）、早段摆瓶（2.350–3.550秒）、取回平衡瓶（11.933–12.267秒及12.267–12.733秒的随后回收）、近水平旋瓶（12.733–13.567秒）及片尾迎瓶（14.633–14.958秒）事件中连续协调，保持对应经过和回收趋势。头胸肩、臂、真实肘/掌接触均为semantic only，不强加局部人体运动。",
+    "dimension": "时间连续与多部位协调",
+    "time_scope": "0.233–0.850秒: 转身；0.850–2.350秒: 低位整理及右移；2.350–3.550秒: 早段摆瓶；11.933–12.267秒: 取回平衡瓶；12.267–12.733秒: 随后回收；12.733–13.567秒: 近水平旋瓶；14.633–14.958秒: 片尾迎瓶至正式末帧。分别比较宏观横向位置的连续经过与回收趋势，各所列窗口内的相邻抛接、绕行及回收阶段同样核验宏观衔接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.05,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.433,
+          "end": 14.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.133,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.85,
+          "end": 3.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "早段摆瓶中H01向中央回收的0.383秒短子段，24fps核验宏观横向位置的经过及与前后摆瓶阶段的连续衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.933,
+          "end": 12.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "取回平衡瓶的0.334秒短阶段，24fps核验H01宏观横向位置在事件前、经过及结束时的连续性，并与后续回中央趋势比较。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.633,
+          "end": 14.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "片尾迎瓶至末正式帧的0.325秒短阶段，24fps核验H01向中央移动的连续趋势及末帧位置，不将接近过程变为提前收势。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.267,
+          "end": 12.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "取回与旋瓶之间回中央的0.466秒短比较段，24fps核验H01整体横向位置的连续回收趋势。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.233,
+        0.85,
+        2.35,
+        3.55,
+        11.933,
+        12.267,
+        12.733,
+        13.567,
+        14.633,
+        14.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "H01一块固定无头无肢、前后不对称、宽深不等的封闭体，只location/yaw，禁止俯仰翻倒、伸缩、折叠或埋地模拟俯身下沉。实施起点高1.7m、宽0.45、深0.32m；吧台沿按腰高起点约0.95m布置，数个肩宽，非测量。人物宏观横向位移真实执行，局部下沉/臂/头姿态不可观察。",
+      "固定横画幅正面远中景，相机对吧台略下看、见顶面；全片无切镜/推拉/跟拍。H01中下部、头上大抛瓶空间，台沿约画面下方1/5处，髋腿脚多被遮挡；8.55–8.65秒P01/P04高点接近或稍越上缘，其余多数瓶高点在画内，不变焦追瓶。人物初始右中、胸脸朝左，先转身回中央、再右中单瓶展开，多瓶发展到中央/左中，右臂平衡时左中，收回到中央，末大摆再左中并随抛瓶回中央。",
+      "先安排共同时间轴、人物宏观路径与朝向、相机和刚性物事件，再记录逐次脚步/姿态语义。起势、加速、峰值、换向、减速、回收、衔接、非对称性、重复次数和节拍差均按本例时间窗保留，不用泛化舞步替换；人体局部运动不转成代理的周期起伏。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "早段右侧单瓶上提与上送",
+    "criterion": "P01在2.350–2.850秒及3.233–3.550秒两段均保持右侧受控并在2.350–2.850秒从腰侧语义低位上提到前上侧操作区。 在3.233–3.550秒，P01长轴达到近竖朝向。",
+    "dimension": "动作与交互",
+    "time_scope": "2.350–2.850秒: 早段脸侧上提；3.233–3.550秒: 右侧受控及近竖朝向到达。比较各段起止状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.85,
+          "end": 4.05,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.35,
+          "end": 2.85,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "P01由腰侧低位快速上提到前上侧操作区的0.500秒短阶段，24fps保留右侧受控上提的前后位置与快速经过。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.233,
+          "end": 3.55,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "P01经过原脸前语义空间并由斜转近竖的0.317秒短阶段，24fps保留经过路径和长轴朝向变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.35,
+        2.85,
+        3.233,
+        3.55
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** P01从右侧腰位上提到脸侧再外展回低，保持right_control不自由抛，L三瓶位置连续；避免穿过固定体。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** P01经脸前空间到近竖，左三瓶扇开至侧肩位，再分别沿外弧下降；全四瓶存在且无自由阶段。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "平衡前瓶体直立朝向",
+    "criterion": "10.333–10.533秒阶段末，P04嘴端朝上、底端朝下。",
+    "dimension": "自由瓶朝向转换",
+    "time_scope": "10.333–10.533秒：余自由瓶下降接近平衡语义区的阶段，检查阶段末的直立到达状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.833,
+          "end": 11.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.333,
+          "end": 10.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P04短下降阶段从斜横连续转为嘴端朝上、底端朝下，并覆盖10.467–10.533秒到达平衡语义区的关键末端边界；不检查皮肤接触。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.333,
+        10.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** P04由斜横连续转口上底下，10.467–10.533到指定右肘语义位置并减速；其底实际没有皮肤承面，标unobservable，不能补平台/偷改抓颈。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "交错阶段左三瓶外展与扇开",
+    "criterion": "左三瓶受控组外展到画面右侧肩高语义区域。 左三瓶束的嘴端语义端聚在共同控制区，瓶身向外扇开。 外展的三个粗瓶身在控制区外保留各自实体边界。",
+    "dimension": "动作与交互",
+    "time_scope": "3.233–3.550秒：P01经过脸前语义空间与左三瓶外展同时发生的交错阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.733,
+          "end": 4.05,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.233,
+          "end": 3.55,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短交错阶段左三瓶肩高外展、嘴端聚于共同控制区及瓶身扇开的连续状态，同时辨认控制区外三个瓶身的独立实体边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.233,
+        3.55
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** P01经脸前空间到近竖，左三瓶扇开至侧肩位，再分别沿外弧下降；全四瓶存在且无自由阶段。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "初始 P01 已在 H01 右手前上方自由运动，瓶身斜置；P02–P04 在左手下胸至腰前的重叠瓶束中。单瓶常由掌指包住瓶颈或颈肩过渡处，瓶身垂下或斜向外；两瓶、三瓶成组时多个瓶颈并排聚于掌中，下方瓶身呈小扇形展开，彼此保留体积与间隔。快速接瓶允许手顺下降方向收臂缓冲，再握稳，不让物体在接触前吸附或在手掌内互穿。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "右单瓶低弧与连续上送",
+    "criterion": "P01右側受控，从自身右侧语义低位经低弧再上送。 P01沿低弧连续运动。",
+    "dimension": "动作与交互",
+    "time_scope": "2.850–3.233秒：右单瓶低位回弧上送阶段，依次覆盖右侧语义低位、低弧、上送三个连续子阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.35,
+          "end": 3.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.85,
+          "end": 3.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短低弧上送中P01从自身右侧语义低位经身前低弧到上送的顺序，以及瓶体路径的连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.85,
+        3.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** H01小移中央；P01走身前低弧再上送，左三瓶略外展升高，各瓶间有体积净空。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "旋瓶阶段左三瓶低束保持",
+    "criterion": "左三瓶持续保持语义低束；12.733–13.167秒稳在腰前偏左，13.167–13.567秒低束位置允许靠近下胸至腰高。",
+    "dimension": "托转时的双侧控制分工",
+    "time_scope": "12.733–13.567秒：右侧近水平旋瓶期间，左三瓶低束状态适用于整个阶段；腰前偏左位置限定于12.733–13.167秒，13.167–13.567秒允许靠近下胸至腰高。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.233,
+          "end": 14.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.733,
+        13.167,
+        13.567
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** P02在右前控制区近水平连续滚转旋扫，不给无依据精确圈数或高抛；L三瓶稳定，完整rotation曲线不中断。",
+      "右肘在胸前侧屈起，掌面朝上，P02 在右掌和指腹附近滚转、旋扫；长轴大部分接近水平，瓶口从画面一侧扫向另一侧，中间有朝镜头而缩短的投影。手指时而张开、时而靠近瓶身调整，腕与前臂共同改变朝向，瓶保持快速横向旋转。可见的是连续近手旋转，精确转数和微小离掌间隙不明，不额外做高离手抛掷。左手三瓶稳在腰前偏左，略随身体平衡移动，眼睛跟着右瓶走，嘴保持轻抿。",
+      "**几何执行：** P02继续同一旋转并上移眼线以上/向画面左外移，13.567前回颈握控制状态；H01准备向左中，L三瓶保留。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "首轮三条抛线与低瓶先回收",
+    "criterion": "两受控瓶组进入台后低位并逐渐靠近。 右侧P01/P02释放为两条独立高弧，左侧P03沿低短弧送向右侧控制区并留P04受控。 P03低短过瓶先到右侧控制区转受控并上提，P01/P02仍在高处自由飞行。 各受控粗瓶在控制区外保持独立边界。",
+    "dimension": "动作与交互",
+    "time_scope": "3.550–4.367秒：深蓄势、首双高抛与低短过瓶先接阶段，比较低短过瓶先回收与双高瓶仍在高处自由飞行的同时状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.05,
+          "end": 4.867,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P01/P02高弧与P03低短弧释放、P04留受控的短事件边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.3,
+          "end": 4.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P03先到右侧控制区转受控并上提，而P01/P02仍自由飞行的状态边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.55,
+          "end": 4.033,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补低位两组逐渐靠近的前中后态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补源帧103及低短过瓶离控、到达右区与截止前上提。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.55,
+        4.367
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** 两瓶组真实到台后低位靠近，P02从L组连续过共控位置转R；到4.033 R=P01/P02，L=P03/P04，不隐处换瓶或瞬移。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** 4.200–4.267 P01/P02由R连续释放不同高弧（P01左且更高），P03由L释放低短横弧向右区，P04留L，短时三自由瓶真实可数。",
+      "**几何执行：** 4.300–4.367 P03低弧到右控制区缓冲转受控，P01/P02继续高处独立翻飞，P04在L腰位。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "首双高瓶左右与高低排序",
+    "criterion": "首双高抛P01较高长弧位于画面左侧，P02较近低弧靠近画面中央。 近侧P02并入右侧P03双瓶组后，余自由P01仍高于该组并在其画面左侧。",
+    "dimension": "抛物轨迹的相对空间",
+    "time_scope": "4.033–4.750秒：首双高抛期间及近瓶并入后的左右、高低排序比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.533,
+          "end": 5.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查双高瓶释放时P01左高、P02较近中央的短时排序建立。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.633,
+          "end": 4.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较P02并入P03组前后，余自由P01相对该组的左侧与高位延续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.033,
+        4.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** 4.200–4.267 P01/P02由R连续释放不同高弧（P01左且更高），P03由L释放低短横弧向右区，P04留L，短时三自由瓶真实可数。",
+      "**几何执行：** 4.633–4.700 P02下降连续并入R=P03组，双瓶保持间距在高位；P01自由左高弧，P04仍L低位。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "右肩抬起，右肘升到脸侧上方，右手带已持 P03 继续向头顶前方伸。P02 从较近的高弧翻转下降，约 4.633–4.700 s 右掌指在保留 P03 的同时收住 P02 的瓶颈，两瓶在头顶附近并握、瓶身分开。P01 仍高于并偏左于这组手持瓶，继续下降趋势；左手 P04 保持低位，左肘将为上抛屈起。脸朝上、嘴微开，右侧衣袖和腋下褶皱受抬肩牵动。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "首次高位并双及高弧持有",
+    "criterion": "右侧高位控制区保留P03并连续收回下降P02，形成高位双瓶组。 右侧双瓶组由前上高位绕向侧上方。",
+    "dimension": "动作与交互",
+    "time_scope": "4.367–4.967秒：首次高位接入、并双及绕额阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.867,
+          "end": 5.467,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.633,
+          "end": 4.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查保留P03的同时连续收回下降P02、高位双瓶组建立的状态转换边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.367,
+        4.967
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** 4.633–4.700 P02下降连续并入R=P03组，双瓶保持间距在高位；P01自由左高弧，P04仍L低位。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** R=P02/P03持有组绕头前侧不过身体，4.833–4.967 P04由L释放上抛，P01下降到左迎接区，轨迹错时/前后避让。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "左侧先抛后回收的状态次序",
+    "criterion": "P04仍上升，右侧保持P02/P03双瓶，左侧受控P01单瓶，形成右二、左一、自由一。 左侧先将原P04释放上抛，再迎接旧下降P01到左控制区。 P01到左控制区后受控。",
+    "dimension": "动作与交互",
+    "time_scope": "4.700–5.167秒：左侧再抛及旧落瓶接回阶段，保留先抛后接的次序和接回后的同时分组状态比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.2,
+          "end": 5.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.833,
+          "end": 4.967,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P04由左侧受控转上抛自由飞行并先于P01回收的释放边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.033,
+          "end": 5.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查旧下降P01到左控制区并向下缓冲，同时P04仍上升、右侧保持P02/P03的状态转换边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.7,
+        5.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** 5.033–5.100 P01进L控制并下降缓冲，P04仍上升，R两瓶继续外侧高弧；不得错把P04已接。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** R=P02/P03持有组绕头前侧不过身体，4.833–4.967 P04由L释放上抛，P01下降到左迎接区，轨迹错时/前后避让。",
+      "多颈握持、近水平掌指旋瓶的真实接触和俯身造成的人瓶遮挡缺解剖结构；只按瓶轨迹核对四瓶数量、控制状态、自由飞行及连续路径，不把“回到手区”当“抓握通过”。下肢、逐脚步数和足底全片不可见，不创造已确认脚步或跳跃。源明确隐藏映射为3.55–4.033 P02左转右、5.8腰后左接P04、14.167–14.233左组释P04；均保留声明边界。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "自由高瓶下降与进入遮挡",
+    "criterion": "余自由P04从上方下降，随后进入语义遮挡区域。",
+    "dimension": "肩侧瓶路",
+    "time_scope": "5.567–5.933秒：余自由高瓶从上方下降并随后进入遮挡的连续阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.067,
+          "end": 6.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.567,
+          "end": 5.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短时近体下降、最后显露瓶缘及进入腰后遮挡的前后状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.567,
+        5.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** R=P02/P03大外弧下摆；5.800–5.900 P04下降入腰后L区连续并入P01，保持遮挡与数量，末两手各二，不落地/放台。",
+      "右手原双瓶仍清楚地伸向画面左，再从肩高沿大外弧下摆。P04 从上方落至右上臂及躯干附近，随后进入腰后遮挡；左手已带 P01 留在腰后迎接。收瓶指面看不清，固定采用约 5.800–5.900 s 左手在腰后将 P04 并入 P01 的最小连续接回，右手仍持原双瓶。胸由侧倾开始回正，头从高看转向前下，左右手都进入低位回收，段末四瓶为两手各二，无新增落地或放台事件。",
+      "背后瓶必须真实从身体后侧绕过，被躯干/吧台遮挡不代表消失，不能穿腹抄近路。人物转身累计方向以0.4秒背面、0.8秒回正等视图锚点保持，不用最短yaw抹掉大转。台后开口和人物/瓶净空按本例轨迹建立，不为遮挡改镜头。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "腰后回收后的两组各二保持",
+    "criterion": "腰后P04收回后左侧P01/P04双瓶从后方显露回到腰侧语义区，右侧保持P02/P03双瓶。 两受控组各二的可见分组保持。",
+    "dimension": "动作与交互",
+    "time_scope": "5.933–6.300秒：腰后收回后的双瓶显露及两组各二保持阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.433,
+          "end": 6.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.933,
+        6.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** R=P02/P03大外弧下摆；5.800–5.900 P04下降入腰后L区连续并入P01，保持遮挡与数量，末两手各二，不落地/放台。",
+      "**几何执行：** H01中央微移，R两瓶低处绕到前方、L两瓶从腰后回左腰，台沿遮挡阶段不交换ID。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "右双瓶外下弧与低位回摆",
+    "criterion": "右侧双瓶组由肩外语义高位沿自身右侧外下弧下落到低位，再经低处向画面右送。 右双瓶在该外下弧及低位回摆中保持同一右侧受控组。",
+    "dimension": "动作与交互",
+    "time_scope": "5.167–6.300秒：依次检查外下弧下降与随后低位回摆两个子段，比较两段中的受控组是否保持一致。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.667,
+          "end": 6.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.167,
+        6.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** P04约5.267真实到高点后继续翻转下降；R双瓶向画面左外摆，L=P01绕腰后，H01中心小侧移。",
+      "**几何执行：** R=P02/P03大外弧下摆；5.800–5.900 P04下降入腰后L区连续并入P01，保持遮挡与数量，末两手各二，不落地/放台。",
+      "**几何执行：** H01中央微移，R两瓶低处绕到前方、L两瓶从腰后回左腰，台沿遮挡阶段不交换ID。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "第二圈右双瓶高位绕行",
+    "criterion": "右侧P02/P03双瓶组由胸前语义区的画面右侧，经前上方升至高位，再绕向画面左上侧。 P02/P03保持右侧受控并随弧分开底端，左双瓶留低位。",
+    "dimension": "动作与交互",
+    "time_scope": "6.300–6.833秒：第二圈右双瓶先升高、再高位绕行的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.8,
+          "end": 7.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.3,
+        6.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** R=P02/P03持有组经胸前绕额上，再向画面左上，L=P01/P04低位；无新抛掷。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "右双瓶后绕与双背抛",
+    "criterion": "在6.833–7.633秒主段，右侧双瓶组由H01自身右侧低位真实沿身侧绕至后方。 在6.833–7.633秒主段，两瓶独立向前上方双抛。 在6.833–7.758秒全段（含6.833–7.633秒主段及7.633–7.758秒后态比较段），背后双抛中左側原双瓶组持续受控保持。",
+    "dimension": "动作与交互",
+    "time_scope": "6.833–7.758秒: 右双瓶下降、后绕、双背抛及后态比较全段；6.833–7.633秒: 右双瓶下降、后绕及独立向前上方双抛（主段）；7.633–7.758秒: 释放前后同一两瓶可见性的后态比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.333,
+          "end": 8.258,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.533,
+          "end": 7.758,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查双瓶背抛释放、后上侧先后显露及7.633秒截止两侧的同瓶可见性；截止后仅作后态比较。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.833,
+        7.758
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** R组从右外侧经低位蓄背抛，L组腰前保持；H01沿台后向左中推进，通路连续。",
+      "**几何执行：** R=P02/P03真实绕到腰后，7.533–7.633释放背后双抛，经肩后先后显露再上飞；L=P01/P04持续，R空。",
+      "背后瓶必须真实从身体后侧绕过，被躯干/吧台遮挡不代表消失，不能穿腹抄近路。人物转身累计方向以0.4秒背面、0.8秒回正等视图锚点保持，不用最短yaw抹掉大转。台后开口和人物/瓶净空按本例轨迹建立，不为遮挡改镜头。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "双背抛回收和左双再抛次序",
+    "criterion": "先P02入右控制区并连续下收缓冲，再左侧释放P01/P04双抛，后P03入左控制区。 新P01/P04双瓶自由上升，两旧单瓶各在一个分立控制区，其回收通道保持分立。 各瓶在控制区外保留独立实体边界。",
+    "dimension": "动作与交互",
+    "time_scope": "8.167–8.850秒：背抛回收中的先右接、再左双抛、后左接及接回后的分组阶段；瓶体边界要求覆盖左右释放及回收阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.667,
+          "end": 9.35,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.167,
+          "end": 8.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P02先进入右控制区及连续下收缓冲的接回边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.233,
+          "end": 8.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查左侧P01/P04双抛释放在右接之后、左接之前发生。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.3,
+          "end": 8.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P03后进入左控制区及两旧单瓶分区接回的边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.167,
+        8.85
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** 8.167–8.233 P02先入R；8.233–8.300 L释放P01/P04上抛；8.300–8.367 P03再入L，四瓶分配和先后真实执行。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "约 8.167–8.233 s 右手先收住背抛的 P02，右肘屈以缓冲，单瓶仍在头前高位。左手紧接着于约 8.233–8.300 s 把 P01、P04 从前方一同抛向更高位置，释放后立即张掌，并在约 8.300–8.367 s 接住旧背抛对中的 P03。两只手在脸前、胸上方投影靠近，保留各自接瓶通道。新双瓶向上、旧双瓶各在一手，不能把同一瓶同时分配给两个接触。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "新单抛与旧双瓶回收",
+    "criterion": "P03左侧短单抛与P02右侧单抛形成两条新上行线，同时旧P01/P04高瓶下降。 旧下降P01进入控制区，P04进入右侧回前控制区。 回收后右侧控制区一瓶，新P02/P03仍自由。",
+    "dimension": "动作与交互",
+    "time_scope": "8.850–9.300秒：两条新单抛上行线与旧双瓶下降并行，以及旧双瓶回收和回收后右侧单瓶、新双瓶自由的状态比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.35,
+          "end": 9.8,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.933,
+          "end": 9.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P03左前短单抛释放及其新上行线。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.967,
+          "end": 9.033,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P02右背单抛释放及其新上行线。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.905,
+          "end": 9.155,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖约9.030秒P01开始进入左前控制区的前后边界，辨明新瓶释放与旧瓶先左接回。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.067,
+          "end": 9.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P04随后进入右侧回前控制区，以及左、右各一受控而P02/P03仍自由的后态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.85,
+        9.3
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** 8.933–9.000 L=P03前抛，8.967–9.033 R=P02背抛；旧P01/P04下降，约9.03 P01开始进左区，右空控区由背后回前。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** P01入L后P04入R；9.1附近三自由一受控的过渡保留，P02/P03仍新高弧，各ID不消失；H01继续左中微移。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "再次单背抛附近左二右一自由一",
+    "criterion": "左侧P01保持在下颌语义前方控制区，瓶身斜垂于控制区外。 左侧保留P01并收下降P03为双束下收，右侧回前收P02，P04仍自由，形成左二、右一、自由一的平衡准备状态。",
+    "dimension": "动作与交互",
+    "time_scope": "9.300–9.933秒：二次单背抛附近左侧原单瓶保持、随后分组接回及平衡准备后态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.8,
+          "end": 10.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.733,
+          "end": 9.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps比较左侧保留P01的接回前态与9.767–9.933秒收P03、成双束下收的短回收阶段。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.867,
+          "end": 9.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P02进入右侧回前控制区的接回边界及左二、右一、P04自由的分组后态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.3,
+        9.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** R=P04由胸前低摆绕腰后，L=P01抬下颌区，P02/P03保持自由飞行；人无整体腾空。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** L保留P01再收P03，R约9.867–9.933收P02，P04成为唯一自由瓶；全部四瓶路由不换。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "平衡前右单瓶回折路线与左双后绕",
+    "criterion": "右侧P02受控，先向画面右前方伸至肩高语义区，再回折到右内侧操作区。 左侧P01/P03双瓶组由前侧沿H01左侧真实绕回后腰语义区。 P04接近平衡区时，右侧原P02仍斜悬在控制区外。",
+    "dimension": "动作与交互",
+    "time_scope": "9.933–10.533秒：落肘前右单瓶先前伸后回折、左双瓶后绕，以及P04接近平衡区时右侧P02的控制状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.433,
+          "end": 11.033,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.467,
+          "end": 10.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P04进入平衡区边界时P02斜悬位置及P01/P03持续受控，避免短边界状态遗漏。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.933,
+          "end": 10.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补缺失10.041667、10.083333、10.166667、10.208333秒，核验左双前态至左侧后绕。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.933,
+        10.533
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** R=P02先前伸再回折到右内侧操作区，L=P01/P03绕腰后；P04仍旋转下降尚未进入平衡区，H01左中占位。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** P04由斜横连续转口上底下，10.467–10.533到指定右肘语义位置并减速；其底实际没有皮肤承面，标unobservable，不能补平台/偷改抓颈。",
+      "P04 下降到脸前上方，长轴从斜横转为瓶嘴朝上、底朝下；约 10.467–10.533 s 厚平瓶底接触右肘附近朝上的皮肤承接区。H01 同时屈髋膝、稍降低胸肩和右肘，顺下降趋势缓冲，再让承接面趋于稳定。右手仍控制 P02，它的瓶身在右手外侧斜悬；左手两瓶保持腰后。P04 与实际皮肤表面建立支承，不插进肘部，不改为右手抓颈，也不突然失去旋转后瞬移到直立。接触完成时 P04 嘴端约在脸的高度，底部有明确承托。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "两条新单抛的端对端翻转",
+    "criterion": "P03左前短单抛及P02首次右背单抛连续端对端翻转，嘴底交换上下并经过横斜。",
+    "dimension": "自由瓶朝向",
+    "time_scope": "8.933–9.933秒：左前短单抛及首次右背单抛释放后至各自接回前的可见自由飞行阶段，比较连续朝向。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.433,
+          "end": 10.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.933,
+          "end": 9.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P03与P02各自可见短自由段的连续端对端翻转，比较嘴底换位和横斜中间态，并区分释放、接回邻状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.933,
+        9.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** 8.933–9.000 L=P03前抛，8.967–9.033 R=P02背抛；旧P01/P04下降，约9.03 P01开始进左区，右空控区由背后回前。",
+      "右手 P02 从右髋走身后低弧，右肩后缩、肘朝后，约 8.967–9.033 s 从背后单瓶释放，瓶从右肩附近显露并向前上翻。与此同时左手 P03 从胸前作较短的向上释放，约在 8.933–9.000 s 离掌；左肘保持在前、掌指随后张开。先前高抛的 P01、P04 正下降到前方，几只透明瓶短时交错。采用 P01 先进入左前手区、P04 继而进入右前手区的连续映射；9.03 s 附近左手开始收 P01，右空手从背后向前回到其接瓶通道。头仍抬着，胸后仰给背抛留出肩后通道。",
+      "**几何执行：** P01入L后P04入R；9.1附近三自由一受控的过渡保留，P02/P03仍新高弧，各ID不消失；H01继续左中微移。",
+      "**几何执行：** R=P04由胸前低摆绕腰后，L=P01抬下颌区，P02/P03保持自由飞行；人无整体腾空。",
+      "**几何执行：** L保留P01再收P03，R约9.867–9.933收P02，P04成为唯一自由瓶；全部四瓶路由不换。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "直立瓶状态及右侧单瓶控制",
+    "criterion": "P04嘴端朝上、底端在指定右侧平衡语义区保持直立。 直立P04仅作低幅稳定修正。 右侧P02单瓶持续受控。",
+    "dimension": "肘部宏观支撑",
+    "time_scope": "10.533–11.933秒：肘邻直立瓶平衡保持、低幅稳定修正及右侧P02持续受控的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.033,
+          "end": 12.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.533,
+        11.933
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** P04直立保持于右肘语义区至11.933，小幅稳定且不新增抛；R=P02，L=P01/P03腰后，瓶体状态可观察但支撑不可证明。",
+      "REPRESENTATION_LIMITS：固定体没有手、肘或皮肤支承面，10.467–10.533秒P04落到右肘附近、10.533–11.933秒直立平衡不能被验证为真实瓶底—皮肤承托。实际完成瓶下降、转直、保持、12.1–12.233被左侧组接走的位置/状态过程，保留其精确事件窗；该瓶在白模中的支撑证据缺失必须记unobservable，不能解释成允许悬浮或添加假肘平台后说通过。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "平衡瓶连续倾入左三瓶组",
+    "criterion": "左侧原双瓶从腰后沿H01侧面连续绕到平衡P04侧面附近。 P04连续倾入左侧原双瓶组并转为左侧三瓶束。",
+    "dimension": "取回控制顺序与连续性",
+    "time_scope": "11.933–12.267秒：左双瓶绕近肘旁、先控后取及转为三瓶组的连续衔接阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.433,
+          "end": 12.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.1,
+          "end": 12.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P04连续倾入左侧原双瓶组并转成三瓶束的短事件及状态转换边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.933,
+        12.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** L双瓶从腰后绕向P04，12.100–12.233连续接近/倾入/带走，P04从balance_region转L；不弹臂抛接，末L三R一。",
+      "REPRESENTATION_LIMITS：固定体没有手、肘或皮肤支承面，10.467–10.533秒P04落到右肘附近、10.533–11.933秒直立平衡不能被验证为真实瓶底—皮肤承托。实际完成瓶下降、转直、保持、12.1–12.233被左侧组接走的位置/状态过程，保留其精确事件窗；该瓶在白模中的支撑证据缺失必须记unobservable，不能解释成允许悬浮或添加假肘平台后说通过。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "左三右一与整体回中央",
+    "criterion": "左侧P01/P03/P04三瓶束在下胸至腰语义低区扇开，右侧仍受控P02单瓶。 H01整体横移回画面中央。",
+    "dimension": "动作与交互",
+    "time_scope": "12.267–12.733秒：取回后的左三右一分组结果及整体回中央阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.767,
+          "end": 13.233,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.267,
+        12.733
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** H01回中央并yaw正面，L=P01/P03/P04下胸扇开，R=P02抬胸前转近水平准备托转，尺寸身份固定。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "单瓶近水平旋扫与连续转向",
+    "criterion": "12.733–13.167秒，P02在右前控制区近水平连续滚转旋扫，嘴端向两侧扫动并经过朝镜头的短缩投影。 13.167–13.567秒，P02延续同一近水平旋转连续改变朝向，并于13.567秒前回到右侧颈握语义控制状态。 13.567–13.633秒延伸段内，承接12.733–13.567秒内的旋扫收控，P02从旋扫收控接入外侧下摆。",
+    "dimension": "动作与交互",
+    "time_scope": "12.733–13.567秒: 右单瓶旋扫、持续转向及收控衔接；13.567–13.633秒: 接入外侧下摆的延伸段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.233,
+          "end": 14.133,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.733,
+          "end": 13.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速近水平滚转旋扫，检查嘴端两侧扫动及朝镜头的短缩投影。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.167,
+          "end": 13.633,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "后半段延续同一快速旋转并连续改变朝向；覆盖13.567秒前回到右侧颈握语义控制状态及随后接入外侧下摆的边界两侧。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.733,
+        13.567,
+        13.633
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** P02在右前控制区近水平连续滚转旋扫，不给无依据精确圈数或高抛；L三瓶稳定，完整rotation曲线不中断。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "右肘在胸前侧屈起，掌面朝上，P02 在右掌和指腹附近滚转、旋扫；长轴大部分接近水平，瓶口从画面一侧扫向另一侧，中间有朝镜头而缩短的投影。手指时而张开、时而靠近瓶身调整，腕与前臂共同改变朝向，瓶保持快速横向旋转。可见的是连续近手旋转，精确转数和微小离掌间隙不明，不额外做高离手抛掷。左手三瓶稳在腰前偏左，略随身体平衡移动，眼睛跟着右瓶走，嘴保持轻抿。",
+      "**几何执行：** P02继续同一旋转并上移眼线以上/向画面左外移，13.567前回颈握控制状态；H01准备向左中，L三瓶保留。",
+      "**几何执行：** P02由高位经右侧大外弧到腰后，L三瓶也靠左腰后；H01宏观左中位移，局部后仰不pitch/roll。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "末段单瓶外下弧与宏观横移",
+    "criterion": "P02保持右側受控，沿H01自身右侧向外向下大弧至髋部语义低位。 左三瓶受控组连续靠到左腰后语义区。 H01整体根部在末段大摆瓶中向左中作小幅横向调整。",
+    "dimension": "动作与交互",
+    "time_scope": "13.567–14.167秒：末段右单瓶外下弧、左三瓶后靠及身体横移阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.067,
+          "end": 14.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.567,
+        14.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** P02由高位经右侧大外弧到腰后，L三瓶也靠左腰后；H01宏观左中位移，局部后仰不pitch/roll。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "右手 P02 从高位沿自身右侧向外、向下走一个大弧，右肘先伸开后在低处弯曲，瓶身朝下经过右髋外侧并绕到腰后。左手三瓶从左腰外侧也靠向腰后，左肘弯曲，瓶束保留扇形下垂。H01 胸和头先随右手降低，随后头转向画面右上方，身体向画面左中部侧倾并略后仰；根部小幅随之移，不能仅让腰折弯而骨盆完全不动。衣身随躯干倾斜、腰侧褶皱收紧，双手在段末部分被腰背和台沿遮住。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "末次自由瓶连续上行",
+    "criterion": "14.167–14.633秒内（14.633–15.000秒用于后续衔接比较），末次独立自由P04连续向前上方上升。",
+    "dimension": "动作与交互",
+    "time_scope": "14.167–14.633秒: 末次独立自由单瓶连续向前上方上行的主段；14.633–15.000秒: 后续衔接比较段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.667,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.167,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次独立自由P04从侧后方遮挡边缘显露并快速前上行，检查显露前后轨迹连续性。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.233,
+          "end": 14.333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查完整短腰背显露上行阶段，覆盖14.250秒附近由遮挡转为可辨独立自由瓶的显露边界及邻近上行状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.167,
+        14.633
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** 14.167–14.233以明确最小映射由L释P04，从腰背旁连续前上飞；R=P02腰后，L余P01/P03，H01由左中回移。",
+      "一只瓶在约 14.167–14.233 s 从画面右侧腰背附近显露并快速升起，先斜竖、后接近横置，向头前上方翻飞。释放掌与瓶束、腰背重叠，出手侧无法唯一确认。为让随后“右手仍有一瓶、左侧保留两瓶、一瓶自由”的状态以最少隐藏交接衔接，固定采用左手从三瓶束释出 P04，右手 P02 留在腰后，左手余 P01、P03；这一侧别明确是最小制作选择。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "末次单抛画内高点",
+    "criterion": "末次自由P04的高点保持在画面内。",
+    "dimension": "末抛相对高度",
+    "time_scope": "14.333–14.633秒：末次自由瓶高点阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.833,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.5,
+          "end": 14.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps逐源帧覆盖P04高点转折，核验最高位置是否仍在画面内。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.333,
+        14.633
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** P04旋转到约14.5–14.6高点仍画内，双受控组在腰后；H01向中央回移，不加停顿或定格。",
+      "P04 在头前上方沿高弧翻转，约 14.333 s 近横置，14.467–14.500 s 嘴端转向上，随后继续转到斜向，约 14.5–14.6 s 的高点位于头顶数个头高范围内且仍在画内。P02 保留在右手，P01、P03 在左手，双手短时都在腰背后，身体没有停止，胸肩略随向画面右的追视转动。H01 下颌抬高、眼睛跟随自由瓶，根部向中央回移；P04 持续翻转，瓶底和颈口始终可辨。",
+      "H01一块固定无头无肢、前后不对称、宽深不等的封闭体，只location/yaw，禁止俯仰翻倒、伸缩、折叠或埋地模拟俯身下沉。实施起点高1.7m、宽0.45、深0.32m；吧台沿按腰高起点约0.95m布置，数个肩宽，非测量。人物宏观横向位移真实执行，局部下沉/臂/头姿态不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "片尾右侧原单瓶受控保持",
+    "criterion": "右側保持原P02单瓶受控。",
+    "dimension": "片尾掌指姿态",
+    "time_scope": "14.633–14.958秒：片尾迎瓶阶段，从14.633秒延续至正式末帧。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.133,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.633,
+        14.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** R=P02从腰后回前上迎接区，L=P01/P03保持；P04持续下降/翻转到15秒仍free，不提前接成右双瓶、四瓶全收或指尖平衡。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "片尾迎接区路径及未完成终态",
+    "criterion": "右側原P02回到前上迎接区，迎向仍独立下降的P04。 P04与原受控P02保持两个独立轮廓，没有提前转成双瓶回收。",
+    "dimension": "动作与交互",
+    "time_scope": "14.633–14.958秒：片尾未完成迎瓶过程，至正式末帧。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.133,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.633,
+          "end": 14.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "右侧原P02回前迎接与P04独立下降的短过程，检查正式末采样仍未完成接回及两个独立轮廓",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.633,
+        14.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** R=P02从腰后回前上迎接区，L=P01/P03保持；P04持续下降/翻转到15秒仍free，不提前接成右双瓶、四瓶全收或指尖平衡。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "P04 下落过程中继续翻转：约 14.7 s 嘴端朝下，14.8 s 经过近横向，14.9 s 附近嘴端转向上，末个可见时刻又趋向斜横，瓶底和瓶身就在伸出的手指上方继续运动。保留自由瓶与右手原持瓶的两个独立轮廓。末正式采样时刻仍处于接近过程，不能提前做成右手握住两瓶、四瓶全收或稳定指尖平衡。最后不足一个采样间隔仅按既有下降、旋转与迎手趋势延续至 15.0 s，不追加未见的成功接住和收势。",
+      "最后可见姿态样点的时间为 449/30 s，即约 14.966666666666667 s；其后到 T 的 1/30 s 没有新的独立姿态证据。正式最后一帧采样为 359/24 s，早于该末样点 1/120 s。片尾 H01 仍侧朝画面右、抬头迎瓶，右手持一瓶且食指向上，左侧保留两瓶，另一瓶在右指上方旋转下降；没有确认的最终收瓶或结束姿势。保持这个未完成动作切断，不拉长保持、不整体改速。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "多轮独立瓶端对端旋转",
+    "criterion": "4.200–4.367秒内，首双高瓶P01/P02刚释放上行时嘴底分别交换上下。 5.167–5.933秒内，左再抛P04在高点嘴端朝上，随后持续翻转下降。 7.533–8.167秒内，双背抛P02/P03越过H01后上方向前飞至接收高度，嘴端依次向下、横置、向上。 8.367–9.300秒内，新双高瓶P01/P04高点及回落中持续端对端翻转。 9.633–9.767秒内，第二次右背单抛P04刚从后腰释放、经后上侧上行时嘴底沿弧換位。 14.333–14.958秒内，末次P04高点前后由横置转嘴上再转斜，下降继续嘴下、横置、嘴上再转斜横。",
+    "dimension": "自由道具旋转",
+    "time_scope": "4.200–4.367秒: 首次双高瓶释放上行起段；5.167–5.933秒: 左再单抛高点及下降；7.533–8.167秒: 双背瓶越肩前飞至接手高度；8.367–9.300秒: 新双高瓶高点前后可见段；9.633–9.767秒: 第二次右背单抛释放及后肩上行；14.333–14.958秒: 片尾单抛高点前后及末段下降；各轮比较前后朝向。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.7,
+          "end": 6.433,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.033,
+          "end": 10.267,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.833,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首双高瓶P01/P02刚释放上行时各自嘴底交换上下",
+          "scope_role": ""
+        },
+        {
+          "start": 5.167,
+          "end": 5.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左再抛P04约5.267秒高点的短暂嘴端朝上及随后转入翻转下降",
+          "scope_role": ""
+        },
+        {
+          "start": 7.633,
+          "end": 8.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双背抛P02/P03越过H01后上方向前飞至接收高度，嘴端依次向下、横置、向上",
+          "scope_role": ""
+        },
+        {
+          "start": 9.667,
+          "end": 9.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次右背单抛P04从后腰释放并经后上侧上行时嘴底沿弧换位",
+          "scope_role": ""
+        },
+        {
+          "start": 14.333,
+          "end": 14.633,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次P04高点前后由横置转嘴上再转斜的短时相邻朝向",
+          "scope_role": ""
+        },
+        {
+          "start": 14.633,
+          "end": 14.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次P04下降时继续嘴下、横置、嘴上再转斜横",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补首双P02换位的源帧103，不扩截止。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.2,
+        4.367,
+        5.167,
+        5.933,
+        7.533,
+        8.167,
+        8.367,
+        9.3,
+        9.633,
+        9.767,
+        14.333,
+        14.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "**几何执行：** 4.200–4.267 P01/P02由R连续释放不同高弧（P01左且更高），P03由L释放低短横弧向右区，P04留L，短时三自由瓶真实可数。",
+      "H01 伸髋膝起身，胸肩向前上送，两臂由低位向画面左前上方摆，右肘由屈到展开。约 4.200–4.267 s 右掌指放开 P01、P02，二瓶一同上升但路径有错位：P01 较偏画面左且更高，P02 较近中央。两瓶翻转，颈口与底部相继越过对方高度，进入独立抛物线。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。",
+      "**几何执行：** P04约5.267真实到高点后继续翻转下降；R双瓶向画面左外摆，L=P01绕腰后，H01中心小侧移。",
+      "P04 在约 5.267 s 到达这一抛掷的高点，瓶口一度朝上，然后继续翻转下落。右手 P02、P03 从额侧经肩高向画面左侧外摆，右肘逐渐伸开，手离头部越来越远；两瓶颈仍在同一掌中，瓶底在外侧扇开。左手 P01 沿左腰侧向腰后绕，左肩后收、肘弯，隐藏于身体后方。H01 胸稍向画面右侧倾来平衡外伸右臂，眼睛抬向下落瓶，骨盆随小幅侧向移重保持支撑。",
+      "**几何执行：** R=P02/P03大外弧下摆；5.800–5.900 P04下降入腰后L区连续并入P01，保持遮挡与数量，末两手各二，不落地/放台。",
+      "**几何执行：** P02/P03越肩翻转到前上方，7.7口下/7.9横/8.0–8.1口上的朝向过程实际执行；R迎接位置到脸前，L双瓶仍受控。",
+      "P02、P03 越过肩上方向前飞，彼此有横向及前后间隔；约 7.7 s 嘴端偏下，7.9 s 接近横置，8.0–8.1 s 瓶口再次转向上，随后到达接手高度。右手从背后经身侧回到脸前上方，肘屈、掌面向上并朝下降瓶，等待较先到的 P02。左手双瓶仍在下胸附近，左肘逐渐前抬准备下一次抛出。H01 在左中偏中央处向后微仰、下颌抬高，髋膝维持可随接瓶降低的支撑。",
+      "**几何执行：** P01/P04约8.55–8.65高点临/越上缘，不追镜；R=P02降右髋准备背绕，L=P03前侧，H01微向左、侧背yaw。",
+      "P01、P04 继续高抛，在约 8.55–8.65 s 到达画面上边附近，局部可能短暂越界，再开始下降；保持独立旋转和细白黄嘴端。H01 侧朝画面右并略背向镜头，头大幅上抬，胸向上打开。右手 P02 从脸前向右髋低位摆，准备绕背；左手 P03 在左胸前，肘屈，手掌即将向上翻。骨盆沿台后向画面左推进少量，左右手并非跟着高瓶一起冻结等待。",
+      "**几何执行：** 8.933–9.000 L=P03前抛，8.967–9.033 R=P02背抛；旧P01/P04下降，约9.03 P01开始进左区，右空控区由背后回前。",
+      "**几何执行：** 9.667–9.733 P04从R腰后第二次单背抛，R回前；P02/P03下降、L=P01保留，三条自由路径互不穿体。",
+      "约 9.667–9.733 s 右手从腰后释放 P04，瓶在后肩边缘快速上翻，嘴端与瓶底沿弧交换上下。右手随释放短留于后腰，随后向前回摆。左手 P01 保持在胸口至下颌前，另一只旧高瓶接近它；P02、P03 的下降与 P04 的上升在前上方交错。H01 胸再次向后打开，头追上方，颈部不单独承担全部后仰，根与骨盆仍在左中部平稳接重。",
+      "**几何执行：** P04旋转到约14.5–14.6高点仍画内，双受控组在腰后；H01向中央回移，不加停顿或定格。",
+      "P04 在头前上方沿高弧翻转，约 14.333 s 近横置，14.467–14.500 s 嘴端转向上，随后继续转到斜向，约 14.5–14.6 s 的高点位于头顶数个头高范围内且仍在画内。P02 保留在右手，P01、P03 在左手，双手短时都在腰背后，身体没有停止，胸肩略随向画面右的追视转动。H01 下颌抬高、眼睛跟随自由瓶，根部向中央回移；P04 持续翻转，瓶底和颈口始终可辨。",
+      "**几何执行：** R=P02从腰后回前上迎接区，L=P01/P03保持；P04持续下降/翻转到15秒仍free，不提前接成右双瓶、四瓶全收或指尖平衡。",
+      "P04 下落过程中继续翻转：约 14.7 s 嘴端朝下，14.8 s 经过近横向，14.9 s 附近嘴端转向上，末个可见时刻又趋向斜横，瓶底和瓶身就在伸出的手指上方继续运动。保留自由瓶与右手原持瓶的两个独立轮廓。末正式采样时刻仍处于接近过程，不能提前做成右手握住两瓶、四瓶全收或稳定指尖平衡。最后不足一个采样间隔仅按既有下降、旋转与迎手趋势延续至 15.0 s，不追加未见的成功接住和收势。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP51",
+    "title": "四瓶独立刚性结构与嘴端连接",
+    "criterion": "以下要求在各列出区间均适用：四只瓶使用同形的固定粗长体。 四瓶嘴端语义端面保留固定白色及极小黄色方向指示。 各瓶粗体及其嘴端指示保持同一刚性外形和相互位置。",
+    "dimension": "道具形体与连接",
+    "time_scope": "0.000–0.233秒: 开场自由瓶与左三瓶束的主要比较基准；4.033–5.933秒: 持控、转向和自由飞行阶段；6.300–6.833秒: 持控、转向和自由飞行阶段；7.233–9.933秒: 持控、转向和自由飞行阶段；9.933–12.733秒: 持控、转向和自由飞行阶段；12.267–14.167秒: 持控、转向和自由飞行阶段；14.167–15.000秒: 持控、转向和自由飞行阶段。以0.000–0.233秒开场自由瓶与左三瓶束为主要比较基准；后续各持控、转向和自由飞行阶段比较刚性外形与嘴端相对位置。腰后、台沿和约8.6秒上界局部裁切只限制隐藏局部。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.533,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.2,
+          "end": 4.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双瓶短释放前后比较各粗体与固定白黄嘴端的相对位置。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.3,
+          "end": 4.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "低弧瓶转为受控的关键边界，比较粗体外形及嘴端连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.633,
+          "end": 4.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "高瓶并入受控组前后比较两只独立粗体及各自嘴端连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.833,
+          "end": 4.967,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "另一瓶短释放前后比较同一粗体及其固定嘴端。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.033,
+          "end": 5.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "左侧接回前后比较粗瓶轮廓与嘴端相对位置。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.8,
+          "end": 5.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "腰后并瓶边界比较前后可见粗体与固定嘴端，不检查隐藏握指。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.533,
+          "end": 7.633,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双瓶背后短释放比较各自刚性外形和固定嘴端。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.167,
+          "end": 8.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第一只背抛瓶接回边界比较粗体和嘴端连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.233,
+          "end": 8.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "新双瓶短释放比较各瓶独立粗体与嘴端相对位置。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.3,
+          "end": 8.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "另一只背抛瓶接回边界比较同一粗体及固定嘴端。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.933,
+          "end": 9.033,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "相邻前抛与背抛释放窗口比较受控与自由粗瓶的固定嘴端连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.067,
+          "end": 9.3,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "旧高瓶先后接回窗口比较各粗体外形和嘴端相对位置，不指定不可辨接触帧。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.667,
+          "end": 9.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次单瓶背抛短释放比较转向中的刚性粗体与嘴端连接。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.767,
+          "end": 9.933,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "先后接回窗口比较各瓶控制转换前后的刚性外形。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.467,
+          "end": 10.533,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "自由下降转直立保持的关键边界，比较粗体及嘴端刚性，不评判皮肤接触。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.1,
+          "end": 12.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "直立保持转左侧受控组的关键边界，比较粗体及固定嘴端，不评判掌指接触。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.733,
+          "end": 13.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速近水平旋转含投影缩短，比较相邻朝向中的粗体外形与固定嘴端。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.167,
+          "end": 13.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "同一次快速旋转上升外移，比较子段边界两侧及相邻朝向的粗体和嘴端刚性。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.167,
+          "end": 14.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末次短释放比较腰后可见结构与显露后的固定嘴端，不推断隐藏握指。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.233,
+        4.033,
+        5.933,
+        6.3,
+        6.833,
+        7.233,
+        9.933,
+        12.267,
+        12.733,
+        14.167,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "必要实体：H01一名表演者；四只独立刚性瓶P01、P02、P03、P04；B01一个保留下方真实开口的吧台；S01地面承托。旁侧人没有参与交接，不建演员；静置器皿、装饰、文字和背景人群零几何。四瓶任何一只在暗处、背后、台下、空中或平衡时都不删除/替换。",
+      "每只瓶恰好一块封闭低边长凸体，两端略不等粗以给出长轴正反，固定尺度约0.30m长的实施起点；不加独立瓶颈、壁/内腔、厚底内层、套口或倒酒嘴小件。只在主体既有端面用白色及极小黄主色指示原瓶嘴端，非文字箭头，不新增几何。功能性简化半透明保持四瓶边缘与前后层次可读，无折射/高光/液体/标签；粗瓶外形与实际长颈薄壁差异记录为外观补全。",
+      "四瓶分别保持同一object/entity_id，可自由location及刚性rotation，不缩放、不变形。所有抛物线、翻飞、持有成组扇开、背后通路、接回位置、P04直立保持及P02近水平旋转必须在实际瓶上执行，不能因无手删掉道具事件。以独立世界曲线和控制状态表实现right_control/left_control/free/balance_region；转换先到达共控位置、连续转移再释放，不能用瞬间父级跳变。实际手掌、肘承面均不建；瓶状态可观察而接触/施力不可观察。",
+      "本节及单一时间轴中的人体部位、姿态、脚步、掌指/鞋底接触、表情、衣发和柔物变化均为 SEMANTIC_ONLY；其中原有“保留”“实现”“检查”只约束下游真实表演语义，不授予 L0 建人体、布片、骨架或额外运动自由度。位置、相机和独立刚体状态按明确的几何执行条目真实实现。不可观察不算通过，具体未决项仍计入覆盖率。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP51",
+      "CP51_RIGIDITY",
+      "CP51_RIGIDITY_GROUP_TOSSES",
+      "CP51_RIGIDITY_BACK_TOSSES",
+      "CP51_RIGIDITY_ARM_SUPPORT",
+      "CP51_RIGIDITY_ENDING"
+    ]
+  }
+]

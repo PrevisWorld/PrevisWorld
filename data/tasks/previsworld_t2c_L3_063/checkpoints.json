@@ -1,0 +1,1823 @@
+[
+  {
+    "id": "CP02",
+    "title": "Directional arrows and opening flow",
+    "criterion": "The multi-lane ring road retains discernible straight arrows, the visible white road arrow slides downward in the frame, and these markings remain attached to that road layout. Normal edge cropping of these markings is allowed.",
+    "time_scope": "0.000–1.500 s",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "开场白箭快速向下滑出近边，保留短暂同一标记的前后位置；源24fps逐帧覆盖0–0.083333秒可见接续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "road",
+    "rubric_id": "RB04"
+  },
+  {
+    "id": "CP08",
+    "title": "Nearer island-peacock low rear-to-front orbit",
+    "criterion": "The low camera orbits from the rear to the front of the nearer peacock sculpture on the green island.",
+    "time_scope": "1.500–3.250 s: Low orbit around the nearer peacock, from rear view to front view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 3.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        3.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "plant",
+    "rubric_id": "RB02"
+  },
+  {
+    "id": "CP09",
+    "title": "Center-front peacock tail and shrub boundaries",
+    "criterion": "In the prescribed green-island views within 0.000–5.500 s and 21.500–26.500 s, the tail and local tail support of the peacock sculpture identified by its center-front position during the 3.250–5.500 s primary fly-past maintain separate solid boundaries from the independent round-crowned shrubs. These separate solid boundaries and the same static local support remain intact, assessed where visible in those views. Local shrub or feather overlap is allowed without merging the solid boundaries.",
+    "time_scope": "0.000–5.500 s: prescribed low-flight green-island views. 3.250–5.500 s: primary center-front peacock tail/local-support versus round-crowned-shrub reference. 21.500–26.500 s: prescribed distant overhead green-island reappearances; compare the visible boundaries and static support with the low-flight reference, without requiring close-up detail throughout the distant views.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.0,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.25,
+        5.5,
+        21.5,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "plant",
+    "rubric_id": "RB02"
+  },
+  {
+    "id": "CP10",
+    "title": "Vehicles follow roads",
+    "criterion": "The following requirements apply throughout 0.000–10.500 s, with the primary traffic-motion presentation during 0.000–7.500 s. The sedans, white van and buses advance or queue on the multi-lane roundabout surrounding the twin-peacock green island and its connecting roads, keeping their routes on those road surfaces. Opening cars and a bus (during 0.000–1.500 s) advance; background cars and the red-white, blue-roofed bus (during 3.250–5.500 s) pass; roundabout and connecting-road vehicles (during 5.500–7.500 s) advance or queue. Distance may simplify traffic detail and normal occlusion is allowed, without freezing or omitting required traffic motion or inventing exact counts or routes.",
+    "time_scope": "0.000–10.500 s: traffic motion and road-surface routes. 0.000–7.500 s: primary traffic-motion presentation. 0.000–1.500 s: opening advance. 3.250–5.500 s: background passing. 5.500–7.500 s: roundabout/connecting-road advance or queues. 7.500–10.500 s: exterior climb with traffic motion and road-surface routes retained.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 11.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        10.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "traffic",
+    "rubric_id": "RB03"
+  },
+  {
+    "id": "CP12",
+    "title": "Opening forward motion",
+    "criterion": "The camera advances quickly on a low approach along the twin-peacock green island, and the grass edge sweeps past rapidly.",
+    "time_scope": "0.000–1.500 s: Opening fast low approach along the twin-peacock green island, with rapid forward motion present from the first frames and the grass-edge sweep throughout the approach.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "核验首帧与其后连续源帧的快速前进方向、近草缘视差及接续，覆盖0–1/24秒视点变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB04"
+  },
+  {
+    "id": "CP14",
+    "title": "Main-tower background reveal during nearer-peacock orbit",
+    "criterion": "As the low camera orbits the nearer peacock sculpture on the green island, the tall blue-gray main tower becomes identifiable from one side of the background.",
+    "time_scope": "1.500–3.250 s: Main-tower background-reveal phase during the low orbit of the nearer island peacock.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 3.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        3.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB04"
+  },
+  {
+    "id": "CP15",
+    "title": "Center-front island-peacock head and neck bottom exit",
+    "criterion": "The head and neck of the green island peacock initially seen with its back and raised neck at center-front exit through the bottom edge as the camera passes beside it.",
+    "time_scope": "3.250–5.500 s: Fly-past beside the initially center-front peacock, through its head-and-neck bottom exit.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.75,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.0,
+          "end": 4.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "头颈从画面下边缘退出的短事件，逐源帧观察退出过程及前后状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.5,
+          "end": 4.791667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "头颈从画面下边缘退出的短事件，逐源帧观察退出过程及前后状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.25,
+        5.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB04"
+  },
+  {
+    "id": "CP16",
+    "title": "Second peacock tail-eye foreground fly-past",
+    "criterion": "The camera passes beside the green island peacock whose back and raised neck initially occupy center-front; that peacock’s tail-feather eye zones fill the foreground. Normal mutual occlusion is allowed, without excusing complete omission of the required tail-eye presentation.",
+    "time_scope": "3.250–5.500 s: Second-peacock fly-past through the foreground-tail presentation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.75,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.25,
+        5.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB04"
+  },
+  {
+    "id": "CP17",
+    "title": "Road-to-canopy-to-forecourt crossing sequence",
+    "criterion": "The rising flight from the twin-peacock green island toward the blue-gray main tower first crosses the surrounding road, then the tree canopies and the light-paved forecourt.",
+    "time_scope": "5.500–7.500 s: Rising approach through the road, then the tree canopies, then the forecourt, preserving the complete crossing sequence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.0,
+          "end": 8.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.5,
+        7.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB05"
+  },
+  {
+    "id": "CP19",
+    "title": "Blue annex sideways retreat",
+    "criterion": "The blue annex beside the blue-gray main tower recedes toward the side of the frame as the camera climbs and orbits the main tower; it retains the same annex identity.",
+    "time_scope": "7.500–10.500 s: Main-tower climb and orbit through the annex’s sideways-retreat phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.0,
+          "end": 11.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.5,
+        10.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB05"
+  },
+  {
+    "id": "CP21",
+    "title": "Distant city clusters and building gaps",
+    "criterion": "The following requirements apply jointly across the prescribed city accompaniment views during 5.500–30.000 s, from the 5.500–7.500 s tower approach through the 28.000–30.000 s descent, with 19.000–21.500 s as the primary city-unfolding and enlargement presentation. The simplified white-gray building clusters surrounding the blue-gray main tower retain discernible gaps between buildings, with the same clusters and building gaps preserved across the city accompaniment views, without requiring distant fine detail.",
+    "time_scope": "5.500–30.000 s: city accompaniment across the approach, ascent and descent. 19.000–21.500 s: primary city-unfolding and enlargement presentation. 5.500–7.500 s: tower approach. 28.000–30.000 s: descent. Compare the prescribed city accompaniment views across the approach, ascent and descent, from the tower approach through the descent.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.0,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.5,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "city",
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP22",
+    "title": "Green-striped fields in overhead view",
+    "criterion": "As the camera rolls and tilts downward above the blue-gray main tower crown, the green-striped fields in the surrounding ground landscape remain discernible and turn into an overhead view.",
+    "time_scope": "21.500–23.500 s: Roll and downward tilt above the tower crown through the fields’ transition into an overhead view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.0,
+          "end": 24.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.5,
+        23.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "city",
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP23",
+    "title": "Red-brown track in overhead view",
+    "criterion": "As the camera rolls and tilts downward above the blue-gray main tower crown, the red-brown running track in the surrounding ground landscape remains discernible and turns into an overhead view.",
+    "time_scope": "21.500–23.500 s: Roll and downward tilt above the tower crown through the running track’s transition into an overhead view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.0,
+          "end": 24.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.5,
+        23.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "city",
+    "rubric_id": "RB06"
+  },
+  {
+    "id": "CP24",
+    "title": "Sky beside close tower during slot ascent",
+    "criterion": "While the camera climbs close to the blue-gray main tower’s curtain wall and deep vertical slot, sky occupies one side of the tower.",
+    "time_scope": "10.500–13.500 s: Close ascent beside the curtain wall and vertical slot, covering the sky on one side of the tower.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.0,
+          "end": 14.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.5,
+        13.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP26",
+    "title": "Low crown appears during stepped-top reveal",
+    "criterion": "As the camera rises past the blue-gray main tower’s three-column recess, the short cylindrical crown gradually appears behind the tower’s stepped top.",
+    "time_scope": "13.500–16.500 s: Camera rise past the recess into the stepped-top reveal.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.0,
+          "end": 17.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.5,
+        16.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "crown",
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP27",
+    "title": "Cylindrical crown top and adjacent roof revealed below",
+    "criterion": "The cylindrical crown top and the adjacent roof are revealed below.",
+    "time_scope": "23.500–24.750 s: Crown-top and adjacent-roof reveal below.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.0,
+          "end": 25.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.5,
+          "end": 24.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps 逐源帧观察近景尖塔扫过及其后圆柱冠顶与相邻屋顶向下显露的先后关系。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.5,
+        24.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "crown",
+    "rubric_id": "RB08"
+  },
+  {
+    "id": "CP28",
+    "title": "Fixed segmented spire complete against sky",
+    "criterion": "As the camera rises beside the blue-gray main tower’s tall and low cylindrical crowns, the long segmented tapering spire fixed beside the tall crown stands fairly complete against the sky.",
+    "time_scope": "16.500–19.000 s: Crown-side rise during the sky-backed spire view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.0,
+          "end": 19.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.5,
+        19.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "crown",
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP29",
+    "title": "Spire remains lower-middle",
+    "criterion": "As the camera continues rising over the upper end of the long main-tower spire, the spire remains visible in the lower-middle part of the frame.",
+    "time_scope": "19.000–21.500 s: Continued rise over the spire’s upper end, with lower-middle visibility throughout this pass.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.5,
+          "end": 22.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.0,
+        21.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "top",
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP30",
+    "title": "Spire upper-end rise with gentle downward tilt",
+    "criterion": "The camera rises over the upper end of the main-tower spire and gently tilts down.",
+    "time_scope": "19.000–21.500 s: Rise over the spire upper end with a gentle downward tilt.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.5,
+          "end": 22.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.0,
+        21.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "top",
+    "rubric_id": "RB09"
+  },
+  {
+    "id": "CP31",
+    "title": "Near-edge spire exit",
+    "criterion": "The long main-tower spire sweeps diagonally across the near foreground; after the camera passes beside that spire, it exits through the near edge.",
+    "time_scope": "23.500–24.750 s: Near-foreground spire sweep followed by its near-edge exit after the camera passes beside it; the exit occurs within this stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.0,
+          "end": 25.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.25,
+          "end": 24.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "长尖塔带箍近段快速横扫至近边退出；以24fps保留退出边界、退出前状态和阶段尾端。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.5,
+        24.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "sweep",
+    "rubric_id": "RB08"
+  },
+  {
+    "id": "CP32",
+    "title": "Continuous overhead descent to roof",
+    "criterion": "The following phases occur during 23.500–26.500 s. The close diagonal sweep beside the spire at the blue-gray main tower crown (during 23.500–24.750 s) trends toward a straight-down view. The camera (during 24.750–26.500 s) maintains that overhead view across the phase boundary while descending noticeably toward the adjacent low equipment roof, which rapidly enlarges; the camera passes along the equipment roof’s outer edge toward the tower facade.",
+    "time_scope": "23.500–26.500 s: spire sweep and equipment-roof descent. 23.500–24.750 s: spire sweep transitioning toward an overhead view. 24.750–26.500 s: equipment-roof descent and outer-edge passage toward the facade, maintaining the overhead view across the phase boundary.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.0,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.5,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "sweep",
+    "rubric_id": "RB08"
+  },
+  {
+    "id": "CP33",
+    "title": "Main-tower crown-cylinder side rod enters below",
+    "criterion": "The short thick rod attached to a blue-gray main-tower crown cylinder’s side enters the frame from below.",
+    "time_scope": "24.750–26.500 s: Overhead descent beside the crown toward the equipment roof, covering the side rod’s entry from below.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.25,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.25,
+          "end": 25.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短粗侧杆从画面底边进入；以24fps核对杆件末端、入画方向及其与后侧屋面和支架的区别。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.75,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "sweep",
+    "rubric_id": "RB19"
+  },
+  {
+    "id": "CP35",
+    "title": "Equipment-roof components sequential reveal",
+    "criterion": "As the camera descends toward the low equipment roof adjacent to the blue-gray main tower crown, the thick parapet, the cross-bracket groups and long linking rods are revealed one by one in that order.",
+    "time_scope": "24.750–26.500 s: Descent toward the equipment roof, covering the complete sequential reveal from the parapet through the bracket groups to the linking rods.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.25,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.75,
+          "end": 26.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Resolve the successive first appearances of the parapet, cross-bracket groups, and linking rods during the rapidly approaching roof reveal.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.75,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "roof",
+    "rubric_id": "RB19"
+  },
+  {
+    "id": "CP36",
+    "title": "Roof clears into facade dive",
+    "criterion": "The low, long gray equipment roof beside the blue-gray main tower crown and its frames skim past the near bottom edge as the tower’s curtain wall spreads across the large foreground.",
+    "time_scope": "26.500–28.000 s: Equipment-roof clearance transitioning into the exterior facade dive.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.0,
+          "end": 28.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.5,
+          "end": 28.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "屋顶及框架从近底边快速清出，逐源帧核对清出方向、前后状态及幕墙铺满近景的局部过渡。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.5,
+        28.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "roof",
+    "rubric_id": "RB19"
+  },
+  {
+    "id": "CP38",
+    "title": "Side terrace reveal then exit during facade dive",
+    "criterion": "As the camera dives outside the blue-gray main tower’s curtain wall after clearing the low equipment roof, the side recessed terrace is briefly revealed and then exits the frame.",
+    "time_scope": "26.500–28.000 s: Exterior facade dive after equipment-roof clearance, covering the brief terrace reveal followed by its exit within this stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.0,
+          "end": 28.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.5,
+          "end": 28.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核对26.500–28.000 s内露台短暂显露、随后离画的先后状态及28.000 s截止状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.5,
+        28.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "terrace",
+    "rubric_id": "RB10"
+  },
+  {
+    "id": "CP40",
+    "title": "Tower wall foreground during exterior-slot descent",
+    "criterion": "As the camera descends along the outside of the blue-gray main tower’s deep outer-wall slot, the tower wall dominates the foreground.",
+    "time_scope": "28.000–30.000 s: Exterior-slot descent with the tower wall dominating the foreground.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 27.5,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.0,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "final",
+    "rubric_id": "RB11"
+  },
+  {
+    "id": "CP41",
+    "title": "Coherent roll and descent transitions",
+    "criterion": "The continuity requirements apply within each selected phase and across all consecutive phase boundaries in 21.500–30.000 s. Camera position, orientation and speed progress continuously during the selected low island approach (during 0.000–1.500 s) and the blue-gray main tower’s crown roll and tilt (during 21.500–23.500 s), spire pass (during 23.500–24.750 s), equipment-roof descent (during 24.750–26.500 s) and exterior facade dive (during 26.500–30.000 s); the consecutive crown-to-facade phases join continuously. Above the main-tower crown (during 21.500–23.500 s), rolling and downward tilting accelerate into an overhead view.",
+    "time_scope": "0.000–1.500 s: low island approach. 21.500–30.000 s: consecutive crown-to-facade phases. 21.500–23.500 s: crown roll and accelerated downward tilt into an overhead view. 23.500–24.750 s: spire pass. 24.750–26.500 s: overhead equipment-roof descent. 26.500–30.000 s: exterior facade dive. Continuity applies within each selected phase and across all consecutive crown-to-facade phase boundaries.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.0,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.166667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核对开场0.000–0.166667 s快速推进的连续位置、朝向与速度状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.375,
+          "end": 23.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核对23.500 s加速侧滚下倾转入持续侧滚、前进及尖塔近掠时的位置、朝向与速度衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.625,
+          "end": 24.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核对24.750 s尖塔近掠转入俯视屋顶下降时的位置、朝向与速度衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 26.375,
+          "end": 26.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核对26.500 s屋顶下降转入屋顶近底边清出及外墙下潜时的位置、朝向与速度衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.875,
+          "end": 28.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "逐源帧核对28.000 s外墙下潜转入深槽贴墙持续下降时的位置、朝向与速度衔接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.5,
+        21.5,
+        23.5,
+        24.75,
+        26.5,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "motion",
+    "rubric_id": "RB12"
+  },
+  {
+    "id": "CP42",
+    "title": "First peacock five-stalk crest",
+    "criterion": "The nearer static peacock sculpture on the long elliptical green island has exactly five discernible thin crest stalks arranged as a fan, with pointed elliptical leaf-like tips.",
+    "time_scope": "1.500–3.250 s: Prescribed close, clear head-view window during the nearer peacock’s rear-to-front orbit. Normal overlap and specified exits are allowed, provided the required crest presentation occurs within this window.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.0,
+          "end": 3.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.5,
+        3.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB16"
+  },
+  {
+    "id": "CP43",
+    "title": "nearer/first static peacock tail fan subdivisions",
+    "criterion": "The nearer/first static peacock on the long elliptical green island during 0.000–1.500 s and 1.500–3.250 s has a discernible broad tail fan with separately divided strands; its required form remains intact across the low-flight route (0.000–5.500 s).",
+    "time_scope": "0.000–5.500 s: required form remains intact throughout the complete low-flight route. 0.000–1.500 s: peacock and broad-fan establishment. 1.500–3.250 s: primary tail-unfolding detail window. Normal cropping is allowed without excusing complete omission of the required fan presentation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.0,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.5,
+        21.5,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB16"
+  },
+  {
+    "id": "CP44",
+    "title": "Main-tower actual recessed slot depth",
+    "criterion": "The deep vertical slot between the blue-gray main tower’s two outer walls has actual recessed depth.",
+    "time_scope": "10.500–13.500 s",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.0,
+          "end": 17.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.5,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.5,
+        16.5,
+        28.0,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB18"
+  },
+  {
+    "id": "CP45",
+    "title": "Three columns support the main-tower overhang",
+    "criterion": "Exactly three thick cylindrical columns visibly support the overhanging upper block of the blue-gray main tower’s wide rectangular mid-height recess during 13.5–16.5 s; the recess walls and overhang retain thickness, and the same support arrangement and thickness are preserved across the selected views (10.5–13.5 s, 13.5–16.5 s and 28–30 s). Across all these views, Applied black frames cannot substitute for actual depth.",
+    "time_scope": "10.500–16.500 s: angular opening-up and mid-height recess reveal. 28.000–30.000 s: exterior descent past the recess. 10.5–13.5 s: angular opening-up. 13.5–16.5 s: primary presentation during the mid-height recess reveal. 28–30 s: exterior descent past the recess. Compare the opening-up and descent views with the primary presentation. Normal viewpoint occlusion is allowed, but the primary presentation must not be omitted.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.0,
+          "end": 17.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.5,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.5,
+        16.5,
+        28.0,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB18"
+  },
+  {
+    "id": "CP47",
+    "title": "Camera clearance beside the main-tower facade",
+    "criterion": "The camera’s final descent remains in the exterior clearance beside the blue-gray main tower’s curtain-wall glass and the cylindrical columns of its recess, following a route outside those solid surfaces.",
+    "time_scope": "28.000–30.000 s: Assess throughout the final exterior descent beside the main-tower facade.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 27.5,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.0,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps 逐源帧核验最终快速下降掠过幕墙玻璃与凹口圆柱时的外侧净空，捕捉短暂接触或穿越实体表面。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.0,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB11"
+  },
+  {
+    "id": "CP48",
+    "title": "Continuing final descent",
+    "criterion": "The camera continues descending in the preceding direction along the outside of the blue-gray main tower’s deep outer-wall slot while remaining airborne beside the tower above the ground.",
+    "time_scope": "29.750–30.000 s: Final exterior-slot descent window, including the last frame; continuation is judged relative to the preceding descent direction.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 29.25,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.75,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末帧同向下降的短邻域逐帧对照，包含倒数第二帧与最后一帧，辨别末帧停悬或方向变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.75,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB11"
+  },
+  {
+    "id": "CP49",
+    "title": "Orange flower-band lawn boundary",
+    "criterion": "On the twin-peacock green island, the orange flower band follows a discernible lawn boundary.",
+    "time_scope": "3.250–5.500 s: Single landscape-detail window on the twin-peacock green island. Normal mutual occlusion is allowed, but the flower-band boundary presentation must not be omitted from this window.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.75,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.25,
+        5.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB02"
+  },
+  {
+    "id": "CP51",
+    "title": "Gray-white plume-grass primary clusters",
+    "criterion": "On the twin-peacock green island, gray-white plume grass retains discernible primary plume-like leaf clusters.",
+    "time_scope": "3.250–5.500 s: Single landscape-detail window on the twin-peacock green island. Normal mutual occlusion is allowed, but the plume-grass presentation must not be omitted from this window; fine leaf texture is not required.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.75,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.25,
+        5.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB02"
+  },
+  {
+    "id": "CP53",
+    "title": "Blue annex staggered top-edge heights",
+    "criterion": "The blue annex beside the blue-gray main tower has discernible top edges at staggered heights and retains the same annex identity.",
+    "time_scope": "7.500–10.500 s: During the annex’s retreat beside the main tower.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.0,
+          "end": 11.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.5,
+        10.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB05"
+  },
+  {
+    "id": "CP54",
+    "title": "Same distant city shrinks into both lower sides",
+    "criterion": "The same surrounding distant city shrinks into the two lower side regions during 13.500–16.500 s.",
+    "time_scope": "10.500–16.500 s: surrounding distant city during the ascent. 13.500–16.500 s: continued ascent past the main-tower recess toward its crown.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.0,
+          "end": 17.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.5,
+        16.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "flight",
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP55",
+    "title": "Tall-low crown pair and low-crown side bands",
+    "criterion": "The blue-gray main tower has two distinct rounded cylindrical crowns, one tall and one low; the low crown has discernible horizontal ring bands on its side during 16.500–19.000 s, and the same crown forms remain intact across the prescribed crown views (13.500–16.500 s, 16.500–19.000 s, 19.000–21.500 s and 21.500–26.500 s).",
+    "time_scope": "13.500–26.500 s: prescribed crown views and crown-form continuity. 16.500–19.000 s: primary side-view presentation. 13.500–16.500 s: crown reveal. 19.000–21.500 s: upper-end pass. 21.500–26.500 s: overhead/descent views. Compare crown continuity across the reveal, primary side view, upper-end pass and overhead/descent views. Side-band assessment applies to the primary side view, not top-only views.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.0,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.5,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "crown",
+    "rubric_id": "RB07"
+  },
+  {
+    "id": "CP56",
+    "title": "Equipment-roof white bracket spacing",
+    "criterion": "On the low equipment roof adjacent to the blue-gray main tower crown, during 24.750–26.500 s, white cross-bracket groups are spaced along the roof’s central length.",
+    "time_scope": "24.750–26.500 s: White cross-bracket spacing along the equipment roof’s central length.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.25,
+          "end": 28.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.75,
+        28.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "roof",
+    "rubric_id": "RB19"
+  },
+  {
+    "id": "CP57",
+    "title": "Side-terrace green planted-edge contour",
+    "criterion": "The green planted edge of the blue-gray main tower’s side recessed terrace has a discernible contour.",
+    "time_scope": "26.500–28.000 s: Assess within the brief side recessed-terrace reveal.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.0,
+          "end": 28.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.5,
+        28.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "terrace",
+    "rubric_id": "RB10"
+  },
+  {
+    "id": "CP58",
+    "title": "Second peacock five-stalk crest",
+    "criterion": "The second static peacock sculpture on the long elliptical green island has exactly five discernible thin crest stalks arranged as a fan, with pointed elliptical leaf-like tips.",
+    "time_scope": "3.250–5.500 s: Assess the second peacock’s head-and-neck fly-past before its bottom exit. Normal overlap and the specified exit are allowed within this presentation window; no additional close-up is required.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.75,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0,
+          "end": 3.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补足未决子条件指出的短暂动作/姿态连接所缺源帧。",
+          "scope_role": "unresolved_transition"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.25,
+        5.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB17"
+  },
+  {
+    "id": "CP59",
+    "title": "Nearer/first static peacock feather-eye low border frames",
+    "criterion": "The nearer/first static peacock on the long elliptical green island during 1.500–3.250 s has feather eyes with low border frames; its required form remains intact across the low-flight route (0.000–5.500 s).",
+    "time_scope": "0.000–5.500 s: full low-flight form continuity. 0.000–1.500 s: peacock identity establishment. 1.500–3.250 s: primary tail-unfolding detail window. Assess form continuity across the full 0.000–5.500 s low-flight route. Normal cropping is allowed within these views.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.0,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.5,
+        21.5,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB16"
+  },
+  {
+    "id": "CP60",
+    "title": "center-front/second static peacock tail fan subdivisions",
+    "criterion": "The center-front/second static peacock on the long elliptical green island during 3.250–5.500 s has a discernible broad tail fan with separately divided strands; its required form remains intact across the low-flight route (0.000–5.500 s).",
+    "time_scope": "0.000–5.500 s: full low-flight form continuity. 0.000–1.500 s: peacock and fan identity establishment. 3.250–5.500 s: primary foreground-tail detail window. Assess form continuity across the full 0.000–5.500 s low-flight route. Normal cropping is allowed within these views.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.0,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.5,
+        21.5,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB17"
+  },
+  {
+    "id": "CP61",
+    "title": "Center-front/second static peacock feather-eye low border frames",
+    "criterion": "The center-front/second static peacock on the long elliptical green island during 3.25–5.5 s has feather eyes with low border frames; its required form remains intact across the low-flight route (0–5.5 s), and the same static peacock identity is retained in the overhead reappearances (21.5–26.5 s), compared with its opening identity established during 0–1.5 s.",
+    "time_scope": "0.000–5.500 s: complete low-flight route. 21.500–26.500 s: overhead reappearances. 0–1.5 s: opening identity establishment. 3.25–5.5 s: primary foreground-tail detail window. 0–5.5 s: the required form remains intact throughout the complete low-flight route. 21.5–26.5 s: the same static peacock identity is retained in the overhead reappearances, compared with its opening identity. Normal cropping is allowed without omitting the required detail presentation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.0,
+          "end": 27.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        5.5,
+        21.5,
+        26.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB17"
+  },
+  {
+    "id": "CP62",
+    "title": "Main-tower slot bars, floor beams and thick dividers",
+    "criterion": "The deep vertical slot between the blue-gray main tower’s two outer walls during 10.5–13.5 s contains horizontal bars, floor beams and thick horizontal dividers in an actual recessed-slot relationship.",
+    "time_scope": "10.500–13.500 s: Primary slot-member reveal during the close ascent, including horizontal bars, floor beams, thick horizontal dividers and their actual recessed-slot relationship.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.0,
+          "end": 17.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.5,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.0,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末段沿外墙持续下降，凹腔、横杆和分段梁快速由远到近并侧旁掠过；24fps相邻状态用于核对同一槽构件、凹入侧壁深度及可见性变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.5,
+        16.5,
+        28.0,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "detail",
+    "rubric_id": "RB18"
+  }
+]

@@ -1,0 +1,780 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_098",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP01",
+        "CP14",
+        "CP15",
+        "CP25",
+        "CP32"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 27.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.875,
+            "end": 3.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "P1离台短事件中检查指间有无随爪移动的食品代理。；24fps：左爪在P1目标区闭合并抬起的短窗口。；24fps：左臂首次台面取物的短窗口，用于比较左右取物先后。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.0,
+            "end": 13.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "P2夹合起提边界检查指间有无食品代理。；P1越过层板前缘、释放及退离时检查有无食品代理。；P2低层落放、释放及空爪退出时检查有无食品代理。；P3取物夹合及起提时检查可见指间有无食品代理。；24fps：右爪在P2目标区闭合并抬起的边界。；24fps：左爪越过高层板前缘后降低并张开的边界。；24fps：左爪释放后退离高层。；24fps：右爪越过低层板前缘后降低并张开的边界。；24fps：右爪释放后退离低层。；24fps：右爪在P3目标区闭合并抬起至取物阶段末的边界。；24fps：左臂退出高层与右臂开始伸入低层的先后边界。；24fps：右臂退出低层与再次下降到台面取物阶段的先后边界。；左爪越过高层板前缘并接近固定容器，核验与层板、容器的体积关系。；左爪退离高层架，核验指条与层板边缘不互穿。；右爪进入低层架入口，核验与层板及柜口的净空。；右空爪退出低层架，核验与柜口实体不互穿。；补齐层架入口、拉出接触及上门末段647、649源帧，核验局部实体边界。；左爪退离高层架并屈肘上收，核验与待位右臂及自身躯干的交叠不成为互穿。；补齐头旁转臂及背屏快速折臂352、353、355、356等源帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.375,
+            "end": 4.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：右臂首次台面取物的短窗口，用于比较左右取物先后。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 13.083,
+            "end": 13.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：右臂再次台面取物的短窗口，用于确认第三次取物顺序。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 14.625,
+            "end": 15.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐头旁转臂及背屏快速折臂352、353、355、356等源帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.175,
+            "end": 16.425,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "左爪接触中抽屉前唇口，区分表面抓握与指条没入抽屉壁。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.5,
+            "end": 19.825,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "P3入抽屉、释放及退出时检查指间和抽屉内有无食品代理。；右爪经抽屉上口下降，核验指条、腕部与抽屉壁不互穿。；右爪退出抽屉放物区，核验与抽屉壁的净空。；右爪转入抽屉前沿推压，核验正常接触而非没入前板。；补齐层架入口、拉出接触及上门末段647、649源帧，核验局部实体边界。；右臂向左下伸且左前臂在上方收拢让位，核验两臂连杆、夹爪不互相嵌入。",
+            "scope_role": ""
+          },
+          {
+            "start": 22.875,
+            "end": 23.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "最低门开始转动，核验右爪接触处及手腕与门扇扫掠区不互穿。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.875,
+            "end": 24.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "最低门合拢并退爪，核验夹爪与门面只有接触或间隙。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.375,
+            "end": 26.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右爪接触上冷藏门并开始推合，核验夹爪与门板不互穿。；右臂在近侧左前臂与躯干遮挡下转入推上门，区分正常遮挡与自身部件互穿。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.675,
+            "end": 27.083,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "上门斜转，核验手臂、夹爪与门板及门架的空间关系。；补齐层架入口、拉出接触及上门末段647、649源帧，核验局部实体边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.075,
+            "end": 27.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "上门合拢与右爪回撤，核验夹爪未穿入门板。",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.5,
+          4.8,
+          6.5,
+          8.3,
+          10.7,
+          13.8,
+          18.3,
+          19.7,
+          24.3,
+          26.5,
+          27.3
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_098_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP02",
+        "CP07",
+        "CP26",
+        "CP27",
+        "CP29"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 8.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.8,
+            "end": 18.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.8,
+            "end": 27.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 3.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.0,
+            "end": 8.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.8,
+            "end": 28.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.833333,
+            "end": 27.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "固定容器在上门合拢时由可见转为实体遮挡的边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 7.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.2,
+            "end": 16.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.8,
+            "end": 27.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.0,
+            "end": 3.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "左爪在台面取物并收回，核验可见的指条、前臂与台沿及周边器具不互穿。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.375,
+            "end": 4.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右爪在台面目标处闭合并起提，核验夹爪与台面、台沿的体积关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.675,
+            "end": 13.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "右爪完成第三次取物并转入弯腰，核验台沿后方可见部件与锅具、台面不互穿。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.3,
+            "end": 16.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.3,
+            "end": 8.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.3,
+            "end": 18.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.5,
+            "end": 27.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "上门回转至合拢时门架同动、内部逐步遮挡及闭合前后可见状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.5,
+          4.8,
+          6.5,
+          8.3,
+          10.7,
+          13.8,
+          16.3,
+          18.3,
+          24.3,
+          26.5,
+          27.3,
+          28.75
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_098_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP03",
+        "CP04",
+        "CP28",
+        "CP33"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 28.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.375,
+            "end": 8.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短时离台动作中操作臂的连续轨迹。；原要求在全部这些动作段核验速度、位姿和衔接；现有8fps不足以排除单帧跳变，补齐各原动作段及必要2.375–2.500前态源帧，不扩大要求时间范围。；短时离台动作中操作臂进入与离开台面目标的路径。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.8,
+            "end": 28.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "推上门短阶段检查手臂通过正常关节伸展够到门的操作目标。；上门短转动中检查门板形状尺寸及机器人承载和关节接口连接。；左爪转入拉抽屉阶段的接触前后轨迹衔接。；右臂快速下伸放P3时的连续中间状态。；右腕由放物回撤转为抵沿推盒的轨迹衔接。；短时上门回转与操作臂运动的连续中间状态。；原要求在全部这些动作段核验速度、位姿和衔接；现有8fps不足以排除单帧跳变，补齐各原动作段及必要2.375–2.500前态源帧，不扩大要求时间范围。；右臂快速下伸到抽屉上方时的路径与左前臂待位。；右腕从放物区回撤后转向抽屉前沿目标的衔接。；短时上门操作中右臂指向门板及左臂近侧静待。；收尾后退和上调方向未决，补齐片尾连续源帧。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.5,
+          6.5,
+          8.3,
+          10.7,
+          13.8,
+          18.3,
+          19.7,
+          21.7,
+          24.3,
+          26.5,
+          27.3,
+          28.75
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_098_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP05",
+        "CP06",
+        "CP13",
+        "CP16",
+        "CP24"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 3.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.8,
+            "end": 24.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.0,
+            "end": 28.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.8,
+            "end": 27.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.175,
+            "end": 19.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：中抽屉拉开完成至从上口放入的先后边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 21.375,
+            "end": 21.825,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：抽屉完全收回、手腕让开与最低门关闭阶段的前提边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 22.875,
+            "end": 23.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：最低门明显开始合门及旋转中的短窗口。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.875,
+            "end": 24.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：最低门闭合时机。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.375,
+            "end": 27.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：起身后上门关闭及斜转、窄侧面、闭合的短窗口。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.0,
+            "end": 27.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.3,
+            "end": 16.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：中抽屉开始拉出时辨认左臂分工。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.875,
+            "end": 19.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：从抽屉上口放入、张开退离时辨认右臂分工。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.7,
+            "end": 20.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：接触抽屉前沿并开始推回时辨认右臂分工。",
+            "scope_role": ""
+          },
+          {
+            "start": 22.875,
+            "end": 23.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：最低门开始合门及旋转时辨认右臂并确认左臂不参与。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.375,
+            "end": 27.3,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps：上门短促推合阶段辨认右臂并确认左臂不参与。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 21.2,
+            "end": 24.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 22.5,
+            "end": 23.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核对最低门先建立接触再开始转动，接触保持期间夹爪随门移动。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.375,
+            "end": 26.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核对上门推合开始时夹爪先建立接触再推动门转动。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 26.675,
+            "end": 26.925,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核对上门斜转期间保持接触且夹爪随门面共同运动。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          2.5,
+          16.3,
+          18.3,
+          19.7,
+          21.7,
+          24.3,
+          26.5,
+          27.3,
+          28.75
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_098_TG004"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP11",
+        "CP17",
+        "CP23"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 13.3,
+            "end": 24.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.7,
+            "end": 20.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核对夹爪端面先接触前沿再向内推。；补齐484、485源帧，核验先触后推和初始内移边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 21.375,
+            "end": 21.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查推回末段完全收回及转入保持收回状态的边界。；核对抽屉收回到位、夹爪解除推压并退离。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.875,
+            "end": 24.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查最低门由铰接回转到闭合的边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          13.8,
+          16.3,
+          18.3,
+          19.7,
+          21.7,
+          24.3
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_098_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP12",
+        "CP18",
+        "CP19"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 26.0,
+            "end": 27.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.075,
+            "end": 27.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查上冷藏门由铰接回转到闭合的边界。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 23.8,
+            "end": 27.8,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.375,
+            "end": 26.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "起身结束与开始推上门的边界，核对推门开始时躯干已基本直立。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.5,
+            "end": 28.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.875,
+            "end": 24.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "最低门闭合至保持关闭的边界。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 27.083,
+            "end": 27.333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "上冷藏门闭合至保持关闭的边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.625,
+            "end": 28.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "最后可见帧至结束的短边界，核对直接结束且无字幕或黑场。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          24.0,
+          24.3,
+          26.5,
+          27.208,
+          27.3,
+          28.75
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_098_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP20"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 26.8,
+            "end": 28.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          27.208,
+          27.3,
+          28.75
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_098_TG008"
+    }
+  ]
+}

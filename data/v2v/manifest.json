@@ -1,0 +1,92 @@
+{
+  "format": "previsworld-v2v-prompts-v1",
+  "source_date": "2026-11-26",
+  "independent_tasks": 205,
+  "task_versions": 615,
+  "prompt_records": 3690,
+  "unique_prompt_texts": 3555,
+  "code_agents": [
+    "GPT-6 Astra"
+  ],
+  "generator_models": [
+    {
+      "id": "kling4_0",
+      "name": "Kling4.0"
+    },
+    {
+      "id": "minimax_h3",
+      "name": "MiniMax-H3"
+    },
+    {
+      "id": "sd2_5",
+      "name": "SD2.5"
+    },
+    {
+      "id": "wan2_7_videoedit",
+      "name": "Wan2.7 VideoEdit"
+    },
+    {
+      "id": "wan3_0",
+      "name": "Wan3.0"
+    },
+    {
+      "id": "lightx2v_4step_h3",
+      "name": "lightx2v 4-step H3"
+    }
+  ],
+  "counts_by_modality": {
+    "i2c": 900,
+    "t2c": 1890,
+    "v2c": 900
+  },
+  "counts_by_level": {
+    "L1": 1230,
+    "L2": 1230,
+    "L3": 1230
+  },
+  "counts_by_generator": {
+    "kling4_0": 615,
+    "lightx2v_4step_h3": 615,
+    "minimax_h3": 615,
+    "sd2_5": 615,
+    "wan2_7_videoedit": 615,
+    "wan3_0": 615
+  },
+  "records_with_segment_headers": 384,
+  "source_files": {
+    "cases.csv": {
+      "sha256": "69066bcfb65e0768f10fdc1f829cfe67f2cb4508aae49d734be4afe65ba75893"
+    },
+    "prompt_index.csv": {
+      "sha256": "6a42bf33926ead2e197ce5afaaec77c6d8d4eb3e9c0d9394b065fbbd9796f232"
+    },
+    "prompts.zip": {
+      "sha256": "062b1e5043440858db6ab46b062728d9b36e278c9c51c6b09f60d80f4501ddeb"
+    }
+  },
+  "files": {
+    "cases.csv": {
+      "sha256": "911267b9662c1108f5974536861c628546913b166eede0535e23c9635163d5aa",
+      "records": 205
+    },
+    "prompt_index.csv": {
+      "sha256": "9df6f88ff7bc983b8720e950539b0d5e30127794a40f19812d046aadd1a8dc88",
+      "records": 3690
+    }
+  },
+  "prompt_text_bytes_preserved": true,
+  "task_ids_verified_against_frozen_query_hashes": true,
+  "benchmark_images_or_videos_included": false,
+  "text_encoding": "UTF-8",
+  "notes": [
+    "These are the supplied generation prompts for GPT-6 Astra proxy runs across six video backends.",
+    "Select the exact task level and video backend; their prompts can differ.",
+    "Some texts contain ordered per-segment prompts with original source/local time headers; use their corresponding reference segments.",
+    "Prompt text files preserve source bytes; public task/sample IDs replace legacy contributor-based identifiers."
+  ],
+  "usage": [
+    "python tools/prompt_lookup.py previsworld_t2c_L1_001 --generator kling4_0",
+    "python tools/prompt_lookup.py previsworld_t2c_L1_001 --list",
+    "python tools/prompt_lookup.py previsworld_t2c_L1_001 --generator kling4_0 --json"
+  ]
+}

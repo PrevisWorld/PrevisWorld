@@ -1,0 +1,806 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L2/previsworld_t2c_L2_095",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP01",
+        "CP02",
+        "CP03",
+        "CP08",
+        "CP15"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 11.633,
+            "end": 13.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.633,
+            "end": 15.708333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.275,
+            "end": 12.525,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps对照换端跳剪前后主要体块的相对位置和高低关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.275,
+            "end": 12.525,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "固定件两端换位的跳剪两侧板边接口与小器件占位一致",
+            "scope_role": ""
+          },
+          {
+            "start": 12.7,
+            "end": 15.708333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.2,
+            "end": 13.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查塔出现时底部粗固定点与刀头的接触边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          12.133,
+          13.2,
+          15.133,
+          15.708
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_095_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP05",
+        "CP17",
+        "CP18"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 3.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "指段接住独立锁杆顶端并开始绕固定端转动；锁杆转到插座侧边贴伏及末段轻压时与安装块保持独立；扶边松开、顶面露出后的短暂轻触与抬离接触边界；补齐0–0.791667秒全部源帧，核验扶边微调、释放与轻触先后。；指段接住锁杆顶端的短接触建立。；锁杆转至插座侧边及末段轻压确认。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 3.5,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.6,
+          3.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_095_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP06",
+        "CP07",
+        "CP19",
+        "CP20"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 2.5,
+            "end": 6.033,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.0,
+            "end": 5.025,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "盖边轻抬形成可见硬盘上表面的短暂间隙。；盖板离位前后比较独立盖板、层间间隙与露出的硬盘板。；扩展区进入俯视镜头时槽条与圆盘电池的位置连续；换到左端操作前后槽条与圆盘电池的位置一致；检查切入高俯视时刀尖已接触右端粗固定点及另一手压稳盖板。；补齐3.125–4.300秒全部源帧，核验细杆轻晃。；跳剪后的刀尖换位、右端捏抬接触与窄缝形成及末端切换边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          3.0,
+          4.3,
+          4.9,
+          5.533
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_095_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP09",
+        "CP13",
+        "CP28"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.533,
+            "end": 11.6,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.033,
+            "end": 11.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "选定槽两端短板卡扣的接触与外拨，检查其可活动结构。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.4,
+            "end": 6.033,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.033,
+            "end": 11.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "切入拨扣视角及双手必要指段交替弯曲按触的接触边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.033,
+            "end": 11.1,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查左右端指段接触及对应卡扣向外拨开的短动作。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.9,
+          5.533,
+          10.033,
+          11.1
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_095_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP10",
+        "CP30",
+        "CP31"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 10.6,
+            "end": 12.633,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.1,
+            "end": 11.225,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第一条内存短暂近景中的粗形体、厚度和宽侧面。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.275,
+            "end": 11.525,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "换入第二条前后比较第一条身份延续及两条粗形体一致性。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.008,
+            "end": 12.133,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "撤手后短暂露出的双内存厚度、宽侧面及稳定状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.6,
+            "end": 11.9,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.1,
+            "end": 11.4,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查短时下压、下缘进入槽缝及端部短板卡扣到位靠拢的接触边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.9,
+            "end": 12.633,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.4,
+            "end": 12.133,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查第二条短时下压落座、双手松开及向上后方离开的接触解除。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          11.1,
+          11.4,
+          12.133
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_095_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP12",
+        "CP24",
+        "CP36",
+        "CP46",
+        "CP47"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 8.2,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.875,
+            "end": 1.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "处理器轻触与抬指时指段和腕部的接触同步；处理器扶边松指后轻触与抬指的连接及伸弯",
+            "scope_role": ""
+          },
+          {
+            "start": 2.0,
+            "end": 3.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "锁杆低位按压确认至松指时的必要局部联动",
+            "scope_role": ""
+          },
+          {
+            "start": 4.3,
+            "end": 7.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "捏盖短阶段夹持、轻抬与腕部联动；硬盘短按压阶段指段随下压及释放联动；落盖贴合时夹持指段和腕部的接触同步；对齐后夹持释放与双点压盖的指段联动；硬盘空白上表面由窄缝可见转为被盖住及盖板贴合原位的边界。；端部对齐后持盖手解除握持并退开，另一手保留两个接触段压盖。；补齐5.533–5.875秒落盖早期全部源帧，核验盖下窄缝与硬盘露出。；短捏盖阶段夹持段与腕部连接及轻抬活动；落盖贴合时夹持段的接触与腕部活动；对齐微调、持盖手释放与留下双点压盖的指段活动；盖板贴合时两手邻近处的实体边界与遮挡次序；端部微调至持盖手释放时两手交会边界的连续变化",
+            "scope_role": ""
+          },
+          {
+            "start": 9.533,
+            "end": 12.633,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.033,
+            "end": 12.133,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "拨扣短阶段指段交替按触与释放；首条内存短压入阶段指段与腕部联动；第二条内存压实至松指撤手的接触同步；拨扣短阶段必要指段交替伸弯与接触；首条内存短压入阶段掌块与指段活动；第二条内存压实至松指撤手的连接与活动",
+            "scope_role": ""
+          },
+          {
+            "start": 13.433,
+            "end": 15.633,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.808,
+            "end": 14.433,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "跳剪至塔左后及向下接触施力、辅助手压顶边扶侧面",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 13.933,
+            "end": 14.058,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "扶塔与持工具换至左侧后的两手可见边界",
+            "scope_role": ""
+          },
+          {
+            "start": 14.308,
+            "end": 15.133,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短促跳剪至塔左前及斜向下接触施力、扶握持续；跳剪至靠内存侧及从上方压下、塔与底座保持支撑接触；工具换至塔左前方前后两手边界与遮挡次序；工具换至靠内存侧前后两手边界与遮挡次序；扶塔协作结束切镜前两手暴露边界的稳定性",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.6,
+          3.0,
+          4.3,
+          4.9,
+          5.533,
+          7.7,
+          10.033,
+          11.1,
+          12.133,
+          13.933,
+          14.433,
+          14.7,
+          15.133
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_095_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP14",
+        "CP25"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 7.2,
+            "end": 9.467,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.633,
+            "end": 13.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.7,
+            "end": 7.95,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查手动刀杆下探接触固定点及接触后的转柄。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.133,
+            "end": 12.258,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查电动刀头初始接触固定点后的短暂停留施力。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.275,
+            "end": 12.525,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查电动工具由右端换至左端的接触换位及外壳不整体自转。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.75,
+            "end": 8.167,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "刀尖下探至左端粗固定点的接触建立。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.167,
+            "end": 8.967,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "左端固定阶段的快速连续转柄，逐源帧观察握柄实际转动及压盖、盖板接触状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          7.7,
+          8.967,
+          12.133,
+          13.2
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_095_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP16",
+        "CP37",
+        "CP38"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 14.633,
+            "end": 15.708333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.133,
+            "end": 15.708,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "检查短暂转向中宽面到窄侧面的变化及上缘握持位置。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.008,
+            "end": 15.258,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "硬切至低侧面特写及起初塔、手与风扇的前后空间层次",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 15.133,
+            "end": 15.475,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短时向左略向下接近并转窄侧，厚方框表达转向且上缘持握持续",
+            "scope_role": ""
+          },
+          {
+            "start": 15.475,
+            "end": 15.708,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "约15.600秒框贴近塔右侧的接触建立及末帧扶握、静止叶片与接触近景",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          15.133,
+          15.708
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_095_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP21",
+        "CP23"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 4.4,
+            "end": 6.033,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.9,
+            "end": 5.333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "切镜邻帧、指段建立硬盘上表面接触及翘端下降落到支撑块。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.9,
+            "end": 5.533,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "覆盖本段末部短时持盖入场，检查连续路径与盖板移动和握持同步。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.9,
+          5.533
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_095_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP26",
+        "CP27",
+        "CP34",
+        "CP35",
+        "CP39"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 1.1,
+            "end": 5.4,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.9166666667,
+            "end": 3.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查近摄硬切相邻帧的构图变化。；补齐3秒入口前后相邻源帧，包含缺失源帧71以核验硬切。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.175,
+            "end": 4.425,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查同类俯视跳剪相邻帧的位置和尺度。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.775,
+            "end": 4.9,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查近摄结束处硬切相邻帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.467,
+            "end": 10.533,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.842,
+            "end": 9.092,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查右端固定跳剪相邻帧。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 8.967,
+            "end": 9.092,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "相近斜视跳剪后右端刀尖及压盖手的接触状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.575,
+            "end": 10.033,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "工具结束旋转并向上拔离固定点的接触释放。；压盖手抬起撤离至盖板和处理器完整露出。；短撤刀动作中的持握接触、连续向上撤离及可见工具追踪。；24fps检查短暂撤刀撤手及露板时不拉远。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.633,
+            "end": 14.433,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.0416666667,
+            "end": 12.525,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查切入后电动工具竖直接触右端粗固定点的短暂停留。；24fps检查跳剪前后右端到左端的工具接触换位及另一手挪近按稳。；24fps检查宽俯视硬切相邻帧。；24fps检查宽俯视换端跳剪的位置和尺度。；补齐宽俯视入口前后相邻源帧，包含缺失源帧290以核验切入方式。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.075,
+            "end": 13.325,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "硬跳剪前后塔体出现及内存、M.2盖位置延续",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 13.075,
+            "end": 13.933,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查末段工具与手上提时接触解除及处理器顶面可见。；短刀头向下接触右前底部粗固定点并保持施力姿态；24fps检查末段上提时不拉远及结束处切镜。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          1.6,
+          3.0,
+          4.9,
+          8.967,
+          9.875,
+          9.958,
+          10.033,
+          12.133,
+          12.4,
+          13.2,
+          13.933
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L2_095_TG010"
+    }
+  ]
+}

@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "CP02",
+    "title": "从木檐前飞时，近右木柱粗体向画面右侧退去，左家具承托粗体",
+    "criterion": "During 0.000–2.100 seconds, as the camera flies forward from the wooden eave, the near right pillar coarse body recedes toward screen right and the left furniture support coarse body recedes toward screen left, forming outward trajectories on both sides.",
+    "time_scope": "0.000–2.100 seconds: observe the two outward trajectories during departure from the wooden eave. Required objects and motion must be sufficiently discernible within this stage; absence throughout the stage does not exempt them. Retain normal local occlusion and cropping; every part need not be unobstructed in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0,
+          "end": 0.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "家具0秒可见而0.125秒已出框，缺失0.041667和0.083333秒；补早期连续源帧判明向左而非向下退出。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.1
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "出发两侧构图",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP04",
+    "title": "两株入口灌木粗冠体的位置与遮挡",
+    "criterion": "During 0.000–2.100 seconds, the two independent potted entrance shrubs preserve their respective overall positions and occlusion relationships. Separate pot bodies are not mandatory; if pot shapes are present, retain reasonable overall support relationships.",
+    "time_scope": "0.000–2.100 seconds: observe the two entrance shrubs ahead during departure. Required objects must be sufficiently discernible within this stage; absence throughout the stage does not exempt them. Retain normal local occlusion and cropping; every part need not be unobstructed in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.1
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "溪谷与出发环境",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "两桥行人粗代理身份稳定，贴水接近拱口时先只余低部可见、随后被桥遮挡",
+    "criterion": "During 0.000–4.800 seconds and the 4.800–5.800-second extension, the two coarse pedestrian proxies on the bridge retain their identities judged from visible portions and positions around occlusion. During 2.100–4.800 seconds, railing occlusion of the proxies’ lower portions is allowed. During 4.800–5.800 seconds, only their lower portions remain visible before they are occluded by the bridge. Do not require every part to be unobstructed in every frame or infer failure merely from normal occlusion or cropping.",
+    "time_scope": "0.000–4.800 seconds: retain the two bridge-proxy identities through their visible portions, including railing occlusion during 2.100–4.800 seconds. 4.800–5.800 seconds: lower portions remain visible first and are then occluded by the bridge during the arch approach.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.8,
+          "end": 5.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Observe the transition from visible lower portions of the two pedestrian proxies to bridge occlusion, retaining source frames around the visibility change.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.1,
+        4.8,
+        5.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "桥面行人与遮挡",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "由道路转向右溪沟并俯视下降时，道路牌粗载体近擦镜头。",
+    "criterion": "During 2.100–4.800 seconds, while the camera turns from the road toward the stream gully on the right and descends looking down, the coarse road-sign carrier brushes close past the camera.",
+    "time_scope": "2.100–4.800 seconds: observe the close pass of the road-sign carrier during the turn and descent. The required object and motion must be sufficiently discernible within this stage; absence throughout the stage does not exempt them. Retain normal local occlusion and cropping; every part need not be unobstructed in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.6,
+          "end": 5.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.1,
+          "end": 3.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查道路牌短促近擦的近景、擦过与退出边界及前后状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.1,
+        4.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "桥外转降构图",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "贴水接近拱口时，桥上两粗代理先只余低部可见，随后被桥体遮",
+    "criterion": "During 4.800–5.800 seconds, as the camera skims the water toward the arch opening, only the lower portions of the two coarse pedestrian proxies on the bridge remain visible at first, and they are then occluded by the bridge.",
+    "time_scope": "4.800–5.800 seconds: compare the sequence from visible lower portions to bridge occlusion while approaching the arch opening. The required proxies and visibility transition must be sufficiently discernible within this stage; absence throughout the stage does not exempt them. Retain normal local occlusion and cropping; every part need not be unobstructed in every frame, and the specified subsequent bridge occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.3,
+          "end": 6.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.8,
+          "end": 5.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Observe the transition from visible lower portions of the two pedestrian proxies to bridge occlusion, retaining source frames around the visibility change.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.8,
+        5.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "桥面行人与遮挡",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "厚重单跨低圆拱接两岸雪坡，水面位于洞底；穿拱时顶在上、两",
+    "criterion": "At 4.800–7.200 seconds, a thick single-span low round arch connects the snowy banks, with the water at the bottom of the opening. The camera keeps flying forward through a real passage above the water, maintaining clearance from the water and stone surfaces. Within 5.800–7.200 seconds, the arch crown is overhead and the two walls brush close as the camera continues forward through the real space inside the arch. The bridge deck may leave the top of the frame during approach, and the crown and walls may recede in turn on exit; not every bridge part must be fully in frame and unobstructed in every frame.",
+    "time_scope": "4.800–7.200 seconds: the main approach and stone-bridge passage stage, assessed for bridge structure, water level, and the passage above water. Within 5.800–7.200 seconds: the actual arch passage, assessed for the interior passage and close walls, ending at 7.200 seconds.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.3,
+          "end": 7.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.8,
+        5.8,
+        7.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "石拱桥结构与通行",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "全片为一个连续广角飞行镜头；相机真实平移、升降、转弯和滚",
+    "criterion": "Within each assessed interval, 2.100–7.200 seconds and 9.800–11.800 seconds, maintain continuous wide-angle flight with real camera translation and near/far changes in apparent size and relative position. Ascent, descent, turns and roll follow the corresponding timeline stage; all motion types need not occur simultaneously or throughout both intervals. Normal local occlusion and cropping are allowed; not every part must be unobstructed in every frame.",
+    "time_scope": "2.100–7.200 seconds: continuous wide-angle flight, with descent and turning at 2.100–4.800 seconds, travel above water at 4.800–5.800 seconds, and forward arch passage with slight roll and then a maintained heading at 5.800–7.200 seconds. 9.800–11.800 seconds: continuous wide-angle flight while climbing and turning left toward the building, with roll during turns. Compare near/far parallax changes within each assessed interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.6,
+          "end": 7.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.3,
+          "end": 12.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.1,
+        4.8,
+        5.8,
+        7.2,
+        9.8,
+        11.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "连续广角飞行",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "连续飞行的路径、朝向和速度在各阶段衔接处连贯；2.1–4",
+    "criterion": "At 2.100–7.200 seconds, the continuous flight maintains coherent path, orientation and speed across stage transitions. Within 2.100–4.800 seconds, as the bridge railing spans the frame and the camera turns and descends toward the stream gully on the right, composition, aiming direction and roll remain continuous between adjacent frames. Normal local occlusion and cropping are allowed; not every part must be unobstructed in every frame.",
+    "time_scope": "2.100–7.200 seconds: continuity across flight-stage transitions. Within 2.100–4.800 seconds: the turn and descent toward the stream gully on the right, assessed for continuity between adjacent frames.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.6,
+          "end": 7.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.0833333333333335,
+          "end": 4.833333333333333,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps源帧核对2.100–4.800秒转降阶段相邻帧的构图、瞄向与滚转连续性，包含两端floor/ceil源帧邻帧。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.1,
+        4.8,
+        7.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "连续广角飞行",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "左转向橙旅馆时，雪摩托粗体、蓝端短筒、柱和盆粗体依序近擦",
+    "criterion": "At 9.800–11.800 seconds, the coarse snowmobile body, blue-ended short cylinder, pillars and coarse pot bodies pass close in order. Normal local occlusion and cropping are allowed; not every part must be unobstructed in every frame.",
+    "time_scope": "9.800–11.800 seconds: the sequential close passage of props in front of the gallery while crossing the bank and turning left toward the orange inn facade.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.3,
+          "end": 12.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.8,
+          "end": 11.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "蓝端短柱及盆体近擦发生在裁切边缘，缺失9.916667–9.958333、10.791667–10.833333等源帧；补近擦连续源帧判物体和先后。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.8,
+        11.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "廊前接近与屋顶遮挡",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "廊前升高时，稀疏主柱/刚性栏界保持廊体边界，雪廊顶逐步遮",
+    "criterion": "At 7.200–13.600 seconds, sparse main pillars and the necessary rigid main railing boundaries maintain the continuous gallery boundary; do not reconstruct individual railing branches or peeled-bark grain. At 11.800–13.600 seconds, the snowy gallery roof may occlude the area under the eaves during the rise. Necessary pillars and railing boundaries must be sufficiently discernible in the assessed stage, but normal local occlusion and cropping are allowed; not every part must be unobstructed in every frame.",
+    "time_scope": "7.200–13.600 seconds: approach to and rise beside the creekside gallery, assessed for its necessary coarse pillars and rigid main railing boundaries. Within 11.800–13.600 seconds: the snowy gallery roof may occlude the area under the eaves during the rise.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.7,
+          "end": 14.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.2,
+        11.8,
+        13.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "廊前接近与屋顶遮挡",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "五联窄窗中央第三扇持续内开；约16.5秒相机越窗台，经开",
+    "criterion": "The central third sash of the five-light narrow window set opens inward. The camera crosses the sill and enters the first room through the real gap beside the open sash; the frame and sash brush past and recede. The route does not pass through closed glass or a solid frame.",
+    "time_scope": "13.600–16.800 seconds: approach to the central third opening and entry into the first room; the third sash remains open inward throughout the approach and entry. At about 16.5 seconds, the camera crosses the sill. Required objects and actions must be sufficiently discernible in this phase; normal local occlusion and cropping are allowed, without requiring every part to be unobstructed in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.1,
+          "end": 17.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.375,
+          "end": 16.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "相机越窗台、经开扇旁真缺口入室及框与开扇近擦边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.6,
+        16.5,
+        16.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "连续广角飞行",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "成人与两男孩围绕同一本书保持坐位",
+    "criterion": "The adult fixed coarse proxy remains seated with the two boys and the coarse red-orange book.",
+    "time_scope": "16.800–18.400 seconds: the low seated reading position in the first room; cropping as the figures exit left in turn during the close pass is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.3,
+          "end": 18.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.8,
+        18.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "第一房阅读姿态与持书",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "红橙共读书粗薄体不穿入邻接读者粗代理。",
+    "criterion": "The coarse thin red-orange shared reading book does not penetrate the adjacent coarse reader proxies.",
+    "time_scope": "16.300–18.400 seconds: the boundaries between the red-orange shared reading book and the adjacent reader proxies; palm/finger support of the book is semantic only, not a geometric requirement. Local occlusion and cropping are allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.8,
+          "end": 18.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.3,
+        18.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "第一房阅读姿态与持书",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "相机低视点沿首房床粗体前进，约17.5秒从成人与两男孩代",
+    "criterion": "The camera advances at a low viewpoint along the coarse bed in the first room and passes close on the right side of the adult and two boy proxies; the three proxies exit the frame to the left in turn.",
+    "time_scope": "16.800–18.400 seconds: the low flight along the bed in the first room; at about 17.5 seconds, pass close on the right side of the readers, followed by their successive exits to the left within this interval. Local occlusion and cropping caused by this pass are allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.3,
+          "end": 18.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.375,
+          "end": 17.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "约17.5秒从三读者代理右侧近擦",
+          "scope_role": ""
+        },
+        {
+          "start": 17.5,
+          "end": 18.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近擦后三代理依次从画面左侧退出",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.8,
+        17.5,
+        18.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "第一房阅读姿态与持书",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "通过两房开连接门时，台上长颈瓶和蓝罐粗体分别从左侧近擦。",
+    "criterion": "The coarse long-necked bottle and blue can on the table each pass close from the left.",
+    "time_scope": "18.400–19.600 seconds: the close-pass stage while passing through the open connecting door between the two rooms; the cloth bag close pass is semantic background only, with no cloth bag geometry or substitute occlusion block. Local occlusion and cropping are allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.9,
+          "end": 20.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.4,
+          "end": 19.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "穿开连接门时长颈瓶和蓝罐粗体分别从左下近擦",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.4,
+        19.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "连接门周边与定时近擦",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "第二房主要室内空间边界",
+    "criterion": "The main interior spatial boundaries remain discernible and convey the interior spatial layers through their actual enclosure.",
+    "time_scope": "19.600–20.800 seconds: the close bedside view in the second room; retain local occlusion and cropping.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.1,
+          "end": 21.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.6,
+        20.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "第二房床与阅读人物",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "相机近看第二床粗框体并缓慢沿床侧前移。",
+    "criterion": "During 19.600–20.800 seconds, the camera views the coarse structure of the second bed at close range and moves slowly forward along its side. Local occlusion and cropping of the bed structure are allowed; not every part must be unobstructed in every frame.",
+    "time_scope": "19.600–20.800 seconds: close viewing of the second room’s coarse bed structure and slow forward movement along the bedside; bedding and fabric have zero geometry.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.1,
+          "end": 21.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.6,
+        20.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "第二房近擦与出窗通道",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "第二床接近时床头女子及阅读物显露",
+    "criterion": "During 19.600–20.800 seconds, the coarse proxy of the only woman at the headboard and her coarse reading object are revealed. Local occlusion and cropping are allowed; not every part must be unobstructed in every frame.",
+    "time_scope": "19.600–20.800 seconds: revealing the woman at the headboard and her reading object while approaching the second bed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 19.1,
+          "end": 21.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.6,
+          "end": 20.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查床头女子粗代理与展开彩页粗阅读物显露的短事件。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.6,
+        20.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "第二房显露与离画时序",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "女子粗代理及展开彩页阅读物从画面左侧退出。",
+    "criterion": "During 20.800–21.700 seconds, the woman’s coarse proxy and the open color-page reading object exit the frame on the left. Local occlusion and cropping during the exit are allowed; not every part must be unobstructed in every frame.",
+    "time_scope": "20.800–21.700 seconds: the woman and her reading object exit left as the camera flies out through the second room’s window.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.3,
+          "end": 22.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.8,
+          "end": 21.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查女子粗代理及展开彩页阅读物从画面左侧退出的短事件与离画边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.8,
+        21.7
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "第二房显露与离画时序",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP39",
+    "title": "阳台必要粗竖边界、暗顶边、雪扶手和承托板保持；相机调高从",
+    "criterion": "During 23.500–28.500 seconds, retain the balcony's necessary coarse vertical boundaries, snowy handrail, and supporting deck slab. The camera adjusts upward to cross above the side handrail during 23.500–26.600 seconds, flies forward along the balcony during 26.600–27.400 seconds, and rises over the front crossrail during 27.400–28.500 seconds, maintaining real clearance from the railing panels. Necessary objects and actions must be sufficiently discernible in their specified stages; an entirely absent stage is not exempt. Allow normal local occlusion and cropping; not every part must be unobstructed in every frame.",
+    "time_scope": "23.500–28.500 seconds: balcony approach, railing crossings, and forward flight; 23.500–26.600 seconds: side-handrail crossing; 26.600–27.400 seconds: forward flight along the balcony; 27.400–28.500 seconds: front-crossrail crossing. Normal local occlusion and cropping remain permitted.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.0,
+          "end": 29.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.5,
+          "end": 26.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "侧扶手实际越栏及栏板分离边界，24fps。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.4,
+          "end": 28.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "前横栏实际越栏及栏板分离边界，24fps。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        23.5,
+        26.6,
+        27.4,
+        28.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "连续广角飞行",
+    "rubric_id": "RB21",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "两独立杯在接触阶段后分开；两坐客保持椅位、不饮用且液面留在杯内",
+    "criterion": "After the specified 27.400–27.800-second contact phase, the two independent cups actually separate by 28.500 seconds. Arm retraction is semantic only. Throughout 26.600–28.500 seconds, both seated guests remain in their respective chair positions, nobody drinks, and the liquid surface regions remain inside their cups. Preserve normal cropping as each person exits the frame with the passing camera. Necessary objects and actions must be sufficiently discernible in their specified stages; an entirely absent stage is not exempt, and not every part must be unobstructed in every frame.",
+    "time_scope": "26.600–28.500 seconds: maintained seated positions, no drinking, and liquid retained inside the cups. Following the specified contact phase at about 27.400–27.800 seconds through 28.500 seconds: cup separation. Allow the normal successive exits from the frame; no additional offscreen view is required.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.1,
+          "end": 29.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.3,
+          "end": 27.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查杯壁由接近到实际轻碰及接触解除后分离的相邻状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.6,
+        27.4,
+        27.8,
+        28.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "阳台杯与握持",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "两浴客可见上部及池水遮挡",
+    "criterion": "During 28.500–30.030 seconds, retain two fixed coarse bather bodies representing only their source-visible upper portions in the terrace tub. The tub and low water surface define the visible upper-body limit; do not build lower bodies or underwater parts. Necessary upper-body portions must be sufficiently discernible during this stage; an entirely absent stage is not exempt. Allow normal local occlusion and cropping, without requiring every part to be unobstructed in every frame.",
+    "time_scope": "28.500–30.030 seconds: the two bathers' visible upper portions as the separate terrace approaches and the final tub view develops. Allow local occlusion and cropping; no lower-body or underwater geometry is required.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.0,
+          "end": 30.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.5,
+        30.03
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "温池水滴与浴客层次",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP48",
+    "title": "露台接近时，橙旅馆墙面与灰窗主边界仍位于画面右侧。",
+    "criterion": "At 28.500–29.600 seconds, the orange inn wall remains on the right side of the frame.",
+    "time_scope": "28.500–29.600 seconds: the low snowy roof foreground and approach to the separate terrace. The required wall must be sufficiently discernible during this stage; absence throughout the stage is not exempt. Allow the local occlusion and cropping stated in the query; not every part must be unobstructed in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.0,
+          "end": 30.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.5,
+        29.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "露台接近与最终飞行",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP48"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "封闭功能透明栏界与主要柱围合露台渐近，栏界始终隔在镜头与",
+    "criterion": "At 28.500–30.030 seconds, the separate terrace enclosed by the closed, functionally transparent glass railing and main posts gradually approaches, with the railing remaining between the camera and the terrace. The camera continues flying forward in the air outside the railing, without reaching the tub, and the scene remains visible through the final frame. Preserve the allowed occlusion of the bathers’ lower parts by the tub/water surface; umbrella-fabric occlusion is only a representation limit. Hidden or underwater body parts need not be completed.",
+    "time_scope": "28.500–30.030 seconds: approach to the separate terrace and continued flight outside the railing, with the railing between camera and terrace throughout and the final flight state and scene continuing through frame 721. Required objects and motion must be sufficiently discernible during this stage; absence throughout the stage is not exempt. Allow the stated local occlusion and cropping; not every part must be unobstructed in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.0,
+          "end": 30.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.5,
+        30.03
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "露台接近与最终飞行",
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "阳台两杯连续移动",
+    "criterion": "At 26.600–28.500 seconds, the two cups move continuously. As the camera passes over the balcony, each cup may leave the frame toward the lower right; neither cup must be fully visible in every frame.",
+    "time_scope": "26.600–28.500 seconds: continuous movement of the two balcony cups. The required cups and movement must be sufficiently discernible during this stage; absence throughout the stage is not exempt. Allow the local occlusion and cropping stated in the query; not every part must be unobstructed in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.1,
+          "end": 29.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 27.35,
+          "end": 27.85,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查两杯短暂接触与分离边界前后的各自归属及移动连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.6,
+        28.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "阳台杯与握持",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP52",
+    "title": "左侧家具粗体",
+    "criterion": "At 0.000–2.100 seconds, the necessary coarse support bodies of the furniture on the left remain discernible; do not add wood grain, fine railing segmentation, or decoration. As the camera flies forward and the nearby furniture recedes toward the left side of the frame, local cropping is allowed; not every part must be fully visible in every frame.",
+    "time_scope": "0.000–2.100 seconds: the opening view beneath the wooden eaves, evaluating the coarse furniture on the left. Required furniture must be sufficiently discernible during this stage; absence throughout the stage is not exempt. Allow the local occlusion and cropping stated in the query; not every part must be unobstructed in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.6,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.1
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "出发两侧构图",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP52"
+    ]
+  },
+  {
+    "id": "CP54",
+    "title": "廊顶升高遮挡与各坐客身份坐席",
+    "criterion": "At 7.200–13.600 seconds, the two clearly seated guests and the implemented people deeper inside retain their respective identities and basic seat positions. At 11.800–13.600 seconds, the thick snowy gallery roof progressively occludes the furniture and coarse seated bodies beneath the eaves. At 9.800–11.800 seconds, the solid boundaries of the two clearly seated guests do not interpenetrate. Normal occlusion by pillars, railings, and the gallery roof is allowed in all listed intervals; hidden bodies need not be reconstructed.",
+    "time_scope": "7.200–13.600 seconds: gallery approach and rise, with identity and basic seat positions maintained; 9.800–11.800 seconds: solid boundaries of the two clearly seated guests; 11.800–13.600 seconds: progressive roof occlusion of furniture and seated bodies beneath the eaves. Normal pillar, railing, and roof occlusion is allowed in all listed intervals, without reconstructing hidden bodies. Required objects and motion must be sufficiently discernible in their stated stages; absence throughout a required stage is not exempt. Allow stated local cropping; not every part must be unobstructed in every frame.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.7,
+          "end": 14.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.2,
+        9.8,
+        11.8,
+        13.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "廊前接近与屋顶遮挡",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP54"
+    ]
+  },
+  {
+    "id": "CP60",
+    "title": "相机沿床旁真实空隙越窗台，从持续内开的左扇旁缺口出室，不穿床、窗框或闭玻璃",
+    "criterion": "The camera crosses the windowsill through the real clearance beside the bed and exits through the gap beside the inward-opening left sash, without passing through the bed, window frame, or closed window glass.",
+    "time_scope": "20.800–21.700 seconds: passing beside the second room’s bed, crossing the windowsill, and exiting beside the fixed-open left sash.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 20.3,
+          "end": 22.2,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.25,
+          "end": 21.7,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "加速越窗台及左内开扇/窗框近擦，检查越台前的实体边界、通行和越台后净空。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        20.8,
+        21.7
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "第二房近擦与出窗通道",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP60"
+    ]
+  },
+  {
+    "id": "CP62",
+    "title": "两杯内液面区保持近水平。",
+    "criterion": "The liquid surface regions in both cups remain nearly horizontal. Local occlusion and cropping are allowed; not every part must be unobstructed in every frame. Both cups and their liquid surfaces must be sufficiently discernible during the specified phase; absence throughout the entire phase does not exempt them from assessment.",
+    "time_scope": "26.600–28.500 seconds: the two seated balcony guests raising their cups. Handles, palms, and fingers are semantic only; no separate handles or hands are added.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.1,
+          "end": 29.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.6,
+        28.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "阳台杯与握持",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP62"
+    ]
+  },
+  {
+    "id": "CP64",
+    "title": "两杯低边壳的杯外形及壳边界可辨",
+    "criterion": "The two low-edged cup shells provide functional visibility of their cup exteriors and shell boundaries. Local occlusion and cropping are allowed; not every part must be unobstructed in every frame. Both cups and their exteriors and shell boundaries must be sufficiently discernible during the specified phase; absence throughout the entire phase does not exempt them from assessment.",
+    "time_scope": "26.600–28.500 seconds: cup movement by the near woman and the far man on the balcony.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 26.1,
+          "end": 29.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.6,
+        28.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "阳台杯与握持",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP64"
+    ]
+  },
+  {
+    "id": "CP65",
+    "title": "末段森林坡面粗冠体边界",
+    "criterion": "The evergreen tree region uses coherent, non-regularly repeating coarse crown volumes or background crown bands to express the main canopy mass and continuous boundaries. Do not add L3 leaf-by-leaf irregular multilayer foliage clusters, and do not require trees to appear indoors.",
+    "time_scope": "29.600–30.030 seconds: the final reveal of the forested slopes and stream valley; boundaries of the same type of coarse crown remain consistent within this phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 29.1,
+          "end": 30.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.6,
+        30.03
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "露台接近与最终飞行",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP65"
+    ]
+  },
+  {
+    "id": "CP66",
+    "title": "末前小木房低雪顶体量",
+    "criterion": "During 28.500–30.030 seconds, the low snowy roof of the wooden cabin in front retains its overall volume, main roof silhouette, and continuous, stable boundaries where visible. Do not add fine roof tiles or L3-level detailed multi-slope sculpting. Allow the local occlusion and cropping shown by the camera; not every part must be unobstructed in every frame, but the overall volume and main roof silhouette must be sufficiently discernible during this phase, and an absence throughout the phase does not exempt them from evaluation.",
+    "time_scope": "28.500–30.030 seconds: the separate terrace reveal phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.0,
+          "end": 30.041667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        28.5,
+        30.03
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "建筑雪坡屋顶大形",
+    "rubric_id": "RB23",
+    "source_l3_checkpoint_ids": [
+      "CP66"
+    ]
+  }
+]

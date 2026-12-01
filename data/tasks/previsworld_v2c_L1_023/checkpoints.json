@@ -1,0 +1,467 @@
+[
+ {
+  "id": "CP01",
+  "title": "SUV block proportions",
+  "dimension": "Vehicle geometry",
+  "criterion": "The SUV is one rounded-cuboid body retaining the vehicle's overall long, tall proportions and substantial rearward extent. Its front and rear remain distinguishable at the permitted coarse bevel level.",
+  "time_scope": "Readable SUV views, including 10–11 s, 15–21 s, and 32 s through the final sample",
+  "query_quotes": [
+   "For vehicles, use one rounded cuboid body (different front and rear bevels indicate the vehicle's forward direction, at the same level of abstraction as person proxies), without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components.",
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence."
+  ],
+  "rubric_id": "RB01",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP08",
+  "title": "Trailer block scale and elevated envelope",
+  "dimension": "Trailer enclosure geometry",
+  "criterion": "The trailer is one elongated rounded-cuboid block with the reference's overall length and height relative to the SUV, rising substantially above the SUV body's top.",
+  "time_scope": "Readable trailer views, including 4–7 s, 9–11 s, 15–18 s, and parked views",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies",
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence."
+  ],
+  "rubric_id": "RB05",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP11",
+  "title": "Coarse connector and persistent hitch coupling",
+  "dimension": "Mechanical connection",
+  "criterion": "One coarse rigid connector extends from beneath the trailer block toward the SUV rear. It remains connected at a geometrically consistent hitch pivot throughout towing and parking.",
+  "time_scope": "Towing and parked sequences whenever the connection is readable",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB06",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP12",
+  "title": "Motion, rigid-assembly, and occlusion continuity",
+  "dimension": "Temporal and spatial continuity",
+  "criterion": "Within uninterrupted shots, positions and orientations evolve continuously with compatible forward-driving speed changes. Rigid bodies retain their proportions, mechanical attachments retain their permitted constraints, and the touring SUV, trailer, and component identities remain consistent. Relative positions and front-to-back occlusions remain coherent as vehicles and cameras move.",
+  "time_scope": "Uninterrupted driving shots and cross-shot recurrence of touring assemblies",
+  "query_quotes": [
+   "Trajectories must be continuous within shots, without interpolation across hard-cut boundaries; do not remove original events lasting less than one second.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB07",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP13",
+  "title": "Merged and supported rear bicycle load",
+  "dimension": "Load geometry and support",
+  "criterion": "The overlapping group of at least two full-size bicycles is represented by one combined coarse load volume behind the opening SUV. It retains the group's overall frame occupancy and remains supported in its rear-mounted position during motion.",
+  "time_scope": "Opening vehicle samples at 0–1 s",
+  "query_quotes": [
+   "Similar objects in stacks, rows, piles, or columns (including rows of columns / light fixtures / steps / roadside buildings, expanses of woodland, and a group of objects moving synchronously) are combined into one overall volume;",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB08",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP15",
+  "title": "Single opening pole proxy and placement",
+  "dimension": "Entity count and layout",
+  "criterion": "One upright primitive representing the utility pole stands beside the uphill portion of the opening road, preserving its camera-motion-anchor position.",
+  "time_scope": "Opening samples at 0–1 s",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies",
+   "Do not build by default; only entities genuinely required by person counts, main spatial connectivity, camera trajectories/reveals, key occlusion, or key events may enter the visible-geometry whitelist."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP18",
+  "title": "Reservoir-basin and exposed-land block layout",
+  "dimension": "Landscape geometry and layout",
+  "criterion": "A broad flat basin surface fills most of the right and lower panorama. Broad shoreline volumes form a projecting left-foreground peninsula with one merged occlusion mass near its tip. One small low land mound protrudes above the basin surface right of center.",
+  "time_scope": "Reservoir samples at 2–3 s",
+  "query_quotes": [
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "For non-key vegetation and background buildings, retain only overall occlusion bands, without reconstructing individual trees, windows, houses, or decoration.",
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP24",
+  "title": "Coarse background bridge span",
+  "dimension": "Environmental structure",
+  "criterion": "One elongated bridge volume crosses the reservoir basin behind the passing towing blocks, preserving the bridge's overall span and background placement.",
+  "time_scope": "Roadside-pass background at 10–11 s",
+  "query_quotes": [
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB11",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP26",
+  "title": "Connected winding-road corridor",
+  "dimension": "Road-surface integrity",
+  "criterion": "The winding-road aerial retains one continuous connected route surface, without unintended angular gaps or terrain-exposing cutouts.",
+  "time_scope": "Winding-road aerial samples at 25–29 s",
+  "query_quotes": [
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP27",
+  "title": "Compatible winding-road and terrain boundaries",
+  "dimension": "Entity-boundary compatibility",
+  "criterion": "Along the winding-road aerial, adjacent terrain and the paved roadway maintain separate compatible boundaries, leaving the paved edge and surface unobstructed by terrain intrusions.",
+  "time_scope": "Winding-road aerial samples at 25–29 s",
+  "query_quotes": [
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP29",
+  "title": "Low frontal towing track",
+  "dimension": "Driving cinematography",
+  "criterion": "A low frontal three-quarter view places the SUV prominently before the taller trailer. The SUV pulls the trailer forward toward a camera tracking ahead, which keeps their apparent size nearly steady while the roadway moves beneath them.",
+  "time_scope": "First frontal towing samples at 4–7 s",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP30",
+  "title": "Leftward roadside block approach and close pass",
+  "dimension": "Driving cinematography",
+  "criterion": "The roadside pass begins in a wide oblique view from roadside terrain above the road. The towing blocks descend from the upper-right background toward the lower-left foreground as the camera pans left, ending in a close side-three-quarter view in which both vehicles fill most of the frame.",
+  "time_scope": "Roadside-pass samples at 8–11 s",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence.",
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP31",
+  "title": "Close block rear departure and recession",
+  "dimension": "Driving cinematography",
+  "criterion": "The low roadside rear-departure shot begins with the trailer block very close along the right edge and the SUV farther ahead to the left. The combination travels away toward the left-central distance, with the trailer rear becoming dominant as it rapidly shrinks. The uphill bank remains on the left and the reservoir basin lies beyond the downhill road edge on the right.",
+  "time_scope": "Rear-departure samples at 12–14 s",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence.",
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP32",
+  "title": "High side-to-rear towing-camera progression",
+  "dimension": "Aerial cinematography",
+  "criterion": "A high oblique view exposes the upper surfaces of the SUV and trailer blocks and their coarse connector while the combination travels predominantly from screen right to left. The aerial camera progresses from a high side view toward a more rearward three-quarter view.",
+  "time_scope": "High tracking samples at 15–18 s",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence.",
+   "Other functional entities default to one primitive (a cuboid, rounded cuboid, or cylinder; different front and rear bevels may be used to indicate direction), at the same level of abstraction as person proxies"
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP33",
+  "title": "Tight tracking SUV-front block close-up",
+  "dimension": "Close-up cinematography",
+  "criterion": "A tight low front-three-quarter shot is dominated by the front region of the SUV block, with most of its cabin-length extent outside the frame. The camera travels with the SUV while the roadway and retained roadside volumes slide past.",
+  "time_scope": "Front-detail samples at 19–21 s",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence.",
+   "For vehicles, use one rounded cuboid body (different front and rear bevels indicate the vehicle's forward direction, at the same level of abstraction as person proxies), without sculpting the front end, hood, windshield, roof, or rear sloped surfaces; do not separate static wheels, mirrors, windshields, or lights into components."
+  ],
+  "rubric_id": "RB13",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP34",
+  "title": "Low diagonal approach and close right-foreground pass",
+  "dimension": "Driving choreography",
+  "criterion": "In a low wide view, the towing blocks start small at the upper left and approach diagonally toward the right foreground. By 24 seconds, the SUV passes very close across that foreground, with the trailer following on the same route.",
+  "time_scope": "Approach and foreground-pass samples at 22–24 s",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence.",
+   "Ground markings, wall markings, light strips, text, residue, debris, stains, water marks, liquid flows, and smoke receive zero geometry."
+  ],
+  "rubric_id": "RB14",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP36",
+  "title": "Rearward winding-road aerial and upward valley reveal",
+  "dimension": "Aerial cinematography",
+  "criterion": "A high rearward wide view places the towing combination on a winding road descending through open hills. The camera rises or retreats to make the vehicles progressively smaller, while upward valley framing brings the receding combination toward the bottom of the frame.",
+  "time_scope": "Winding-road aerial samples at 25–29 s",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP37",
+  "title": "Leftward winding-road departure",
+  "dimension": "Vehicle route",
+  "criterion": "The towing combination travels away along the winding road into a leftward bend.",
+  "time_scope": "Winding-road aerial samples at 25–29 s",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP38",
+  "title": "Open valley-floor and merged background arrangement",
+  "dimension": "Landscape layout",
+  "criterion": "The widened valley view reveals flatter open ground and connecting route corridors beyond the foreground hills, together with coarse occlusion bands at the tree-group locations and one overall distant settlement mass.",
+  "time_scope": "Widened valley samples, especially 27–29 s",
+  "query_quotes": [
+   "For non-key vegetation and background buildings, retain only overall occlusion bands, without reconstructing individual trees, windows, houses, or decoration.",
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes."
+  ],
+  "rubric_id": "RB15",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP39",
+  "title": "Narrow curb-bounded campground route",
+  "dimension": "Campground geometry and layout",
+  "criterion": "The campground passage uses a narrow ground lane bounded by a simple raised curb. A continuous ground strip separates the lane's left side from the broad flat lake area.",
+  "time_scope": "Campground samples at 30–31 s",
+  "query_quotes": [
+   "For architecture, use the ground, main enclosing volumes, thick walls, major elevation changes, and actual doorways/passages.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB16",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP41",
+  "title": "Coarse campground foreground occlusion",
+  "dimension": "Foreground geometry and layering",
+  "criterion": "Minimum coarse closed occluder volumes occupy the lane-side and upper/right foreground positions, preserving the reference's partial occlusion of the passing SUV and trailer during 30–31 seconds.",
+  "time_scope": "Campground samples at 30–31 s",
+  "query_quotes": [
+   "For plants, use a small number of coherent, closed canopy volumes without regular repetition, providing only necessary close foreground passes, occlusion, and background massing; do not build leaf or branch arrays.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB16",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP42",
+  "title": "Stationary occluder-framed campground recession",
+  "dimension": "Camera and vehicle motion",
+  "criterion": "A stationary curbside view is framed by a large upright foreground occlusion volume on the right. The trailer block passes from the left foreground into the lane's depth as the SUV and trailer move rightward and away at a restrained speed.",
+  "time_scope": "Campground samples at 30–31 s",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence.",
+   "For plants, use a small number of coherent, closed canopy volumes without regular repetition, providing only necessary close foreground passes, occlusion, and background massing; do not build leaf or branch arrays."
+  ],
+  "rubric_id": "RB16",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP43",
+  "title": "Supported vehicle blocks and persistent parked setting",
+  "dimension": "Ground support and final environment",
+  "criterion": "SUV and trailer blocks maintain coherent support on their route or turnout surfaces without conspicuous hovering or sinking. The parked views, including the final closer view, retain a broad nearly level turnout beneath the vehicles, low hill masses, and a narrow visible basin-surface margin behind them.",
+  "time_scope": "Vehicle support throughout; parked setting from 32 s through the final sample",
+  "query_quotes": [
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP44",
+  "title": "Parked hero arrangement and closer final framing",
+  "dimension": "Final-shot cinematography",
+  "criterion": "The connected vehicles remain stationary, with the SUV facing screen right and the trailer extending behind toward screen left. A low-to-eye-level medium-wide front-three-quarter hero view includes the complete SUV and nearly the complete trailer, with gentle lateral camera drift. The final closer view enlarges the SUV and adjacent people while cropping part of the trailer at the left edge.",
+  "time_scope": "Parked samples at 32–34 s and the final closer sample",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence."
+  ],
+  "rubric_id": "RB17",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP45",
+  "title": "Two final person blocks and near-side door ordering",
+  "dimension": "Person identity and spatial layout",
+  "criterion": "Two independent upright person blocks are present. The near-side block is fully visible between the outward-open passenger-door block's outer edge and the camera. The opposite-side block stands near the front-cabin region, with its upper portion visible and its lower portion occluded by the SUV.",
+  "time_scope": "Final adult reveal after the 34-second sample",
+  "query_quotes": [
+   "For each complete person requiring a visible placeholder, use only one closed, broad, blunt solid with unequal width and depth and different front and rear bevels, with local -Y as forward.",
+   "Doors/lids/drawers retain independent moving blocks and real openings only for key state events.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP48",
+  "title": "Outward-open far-side door block",
+  "dimension": "Final mechanical state",
+  "criterion": "An independent rigid door block projects outward from the SUV's far-side front-door position beside the second person block and remains open during the final reveal.",
+  "time_scope": "Final adult reveal",
+  "query_quotes": [
+   "Doors/lids/drawers retain independent moving blocks and real openings only for key state events.",
+   "if the reference video shows only a final state, as fixed in the director plan, do not arbitrarily add opening/closing, waving, or new plot developments."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP49",
+  "title": "Editorial sequence and sampled cut intervals",
+  "dimension": "Editing and timing",
+  "criterion": "Cuts preserve the shot sequence at the sampled intervals: opening rear-load SUV to reservoir panorama between 1–2 s; reservoir to low frontal towing between 3–4 s; frontal tracking to wide roadside descent between 7–8 s; close roadside pass to low rear departure between 11–12 s; rear departure to high tracking between 14–15 s; high tracking to tight SUV-front block close-up between 18–19 s; that close-up to low wide diagonal approach between 21–22 s; close foreground pass to high winding-road departure between 24–25 s; widening valley aerial to foreground-occluder-framed campground lane between 29–30 s; campground travel to stationary turnout between 31–32 s; and the wider parked shot to a closer two-person-block reveal with an outward-open near-side door block between the 34-second and final samples.",
+  "time_scope": "All supplied cut intervals from the opening through the final sample",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan, and the case task's frame format, fps, and duration according to their literal meaning.",
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence."
+  ],
+  "rubric_id": "RB19",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP14",
+  "title": "Opening slopes, uphill route, and merged ridge band",
+  "dimension": "Terrain and scene layout",
+  "criterion": "Low rounded terrain volumes surround one continuous curving route surface extending from the lower foreground through the lower-center SUV position, around a compact rightward uphill bend, and toward the central background. A merged, nearly continuous ridge occlusion band behind the slopes preserves the background group's overall height, extent, and placement without individual conifer geometry.",
+  "time_scope": "Opening meadow shot, from 0 s until the reservoir cut",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence.",
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "For non-key vegetation and background buildings, retain only overall occlusion bands, without reconstructing individual trees, windows, houses, or decoration."
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP17",
+  "title": "Smooth opening block recession and rightward camera follow",
+  "dimension": "Camera and vehicle motion",
+  "criterion": "An elevated wide rear view places the receding SUV block and its merged rear-load volume near the lower center beneath broad hillside and ridge-band volumes. The SUV follows the road's rightward uphill bend while a gentle rightward camera follow keeps it near that screen position and moves the utility-pole proxy left in the frame. Camera motion remains smooth, without abrupt frame-to-frame jitter or violent shaking.",
+  "time_scope": "Opening meadow shot, from 0 s until the reservoir cut",
+  "query_quotes": [
+   "Execute the reference video's shot order, single timeline, cut points, split-screen layout, start and end compositions, viewing direction, elevation changes, roll, trajectory, speed phases, and near-far parallax as shown and fixed in the director plan",
+   "Trajectories must be continuous within shots, without interpolation across hard-cut boundaries; do not remove original events lasting less than one second.",
+   "For vehicles, use one rounded cuboid body"
+  ],
+  "rubric_id": "RB09",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP19",
+  "title": "Major reservoir hills and winding-valley relief",
+  "dimension": "Terrain geometry",
+  "criterion": "The reservoir panorama retains a prominent sloping terrain mass in the left foreground, backed by broad irregular layered ridge volumes. Major hill masses enclose the basin and extend toward the distant horizon. The winding-road aerial retains rounded enclosing hills and major elevation changes around the route corridor, without reconstructing individual gullies or shallow drainage contours.",
+  "time_scope": "Reservoir panorama, including approximately 1.8–2.15 s and samples at 2–3 s; winding-road aerial samples at 25–29 s",
+  "query_quotes": [
+   "Produce a spatial previs for this case using the minimum functional blocks, reproducing the scene in `/workspace/reference/reference.mp4` while retaining the entity identities, the complete cinematographic timeline, actual movement, and the event sequence.",
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes."
+  ],
+  "rubric_id": "RB10",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP23",
+  "title": "Open uphill bank and reservoir-facing downhill edge",
+  "dimension": "Road and terrain layout",
+  "criterion": "The relevant mountain-road views retain a close rising terrain volume on the uphill side and an exposed downhill edge overlooking the reservoir basin wherever that view is visible. Preserve the close bank-to-road and bank-to-overlook arrangement. The uphill bank remains spatially open rather than dominated by a tall continuous roadside occluder band; retained vegetation volumes serve only necessary occlusion and must preserve the reference's reservoir sightlines.",
+  "time_scope": "Relevant mountain-road views, especially 8–18 s and 22–29 s; uphill-bank and occluder arrangement particularly at 12.762–15.366 s",
+  "query_quotes": [
+   "For the background, retain only the ground/major elevation changes, large enclosing walls, actual routes and openings, and important occluding volumes.",
+   "For non-key vegetation and background buildings, retain only overall occlusion bands, without reconstructing individual trees, windows, houses, or decoration.",
+   "For each segment, the director plan lists visible landmarks at the start and end, subjects' screen positions and frame occupancy, foreground/midground/background, occlusion entry and exit, arrival times, actual movement directions, and camera state."
+  ],
+  "rubric_id": "RB11",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "CP28",
+  "title": "Coherent retained meshes and supported road surfaces",
+  "dimension": "Mesh integrity",
+  "criterion": "Visible retained route, terrain, vehicle, and functional-occluder volumes remain free of mesh explosions, anomalous spikes, long stretched sheet-like strips, and unintended connections between separated volumes. Road surfaces remain connected and supported, without detached sheets or raised triangular flaps. This check concerns retained coarse geometry, not fine pavement relief or omitted roadside detail.",
+  "time_scope": "Visible retained surfaces throughout the film, especially road surfaces at 5.644–12.026 s and aerial route/occluder volumes at 25–29 s",
+  "query_quotes": [
+   "L1 is a spatial/cinematographic reference with three-dimensional volume and real parallax.",
+   "Retain geometry that supports entity counts, overall movement, front-to-back relationships, spatial connectivity, openings for passage, occlusion, cinematographic anchors, support, rigid-body states, and final states.",
+   "Reopen the saved project to verify meshes, person channels/dimensions, identity counts, actual output branches for each scene, passage clearance, support, and key states."
+  ],
+  "rubric_id": "RB12",
+  "scored": true,
+  "all_pass_filtered": false
+ },
+ {
+  "id": "H01",
+  "title": "Far-side person-block and door-block non-interpenetration",
+  "dimension": "Person-block–door-block spatial compatibility",
+  "criterion": "During the final reveal, the outward-open far-side front-door block and the far-side upright person block occupy compatible volumes without interpenetration. Any screen-space overlap is ordinary front-to-back occlusion rather than intersecting solids. Judge only the retained person and door blocks, not anatomical parts or window-frame members.",
+  "time_scope": "Final two-person-block reveal after 34 s through the final sample at 34.967 s",
+  "query_quotes": [
+   "For each complete person requiring a visible placeholder, use only one closed, broad, blunt solid with unequal width and depth and different front and rear bevels, with local -Y as forward.",
+   "Doors/lids/drawers retain independent moving blocks and real openings only for key state events.",
+   "Before creation, check the space available to accommodate that identity throughout the video."
+  ],
+  "rubric_id": "RB18",
+  "scored": true,
+  "all_pass_filtered": false
+ }
+]

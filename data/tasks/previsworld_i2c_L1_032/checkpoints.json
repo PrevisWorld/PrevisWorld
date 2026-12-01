@@ -1,0 +1,29 @@
+{
+  "case": "case0053",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0053_CP001",
+      "title": "Projection-grounded closed door boundaries",
+      "criterion": "The closed door position left of the refrigerator is expressed by one thick primitive whose overall dimensions, position, angle, and primary occlusion agree with the input-image projection. The more distant circulation space ends at a solid terminal wall boundary rather than a passable doorway or an opening into an added room.",
+      "time_scope": "First-frame door-boundary projection and later visible right-side circulation views",
+      "query_quotes": [
+        "represent the illustrated closed boundary and primary occlusion at the door position left of the refrigerator with one thick primitive at a fixed angle.",
+        "Check its position, dimensions, and orientation against the input-image projection, and do not change them throughout the video.",
+        "Represent the closed door in the more distant circulation space only with the solid terminal wall boundary; do not add a passable opening."
+      ],
+      "rubric_id": "L1_C0053_RB001"
+    },
+    {
+      "id": "L1_C0053_CP002",
+      "title": "Opening left and central layout at reference scale",
+      "criterion": "At 0 seconds, the large left window is cropped by the frame edge with its wall below, and the empty dining area and smaller rear window are visible beyond the wide wall's right edge. The island is right of center, with the stove behind it and the microwave directly above the stove. In the prescribed primitive representation, the broad left wall/window mass, island, and rear cabinet/appliance group have relative projected sizes, spacing, and primary overlaps consistent with reference 1, rather than merely satisfying their left/right ordering.",
+      "time_scope": "First frame at 0 seconds",
+      "query_quotes": [
+        "Match the positions, scales, and occlusions of the entities in the image at this task's level of granularity, and render them from the reconstructed three-dimensional scene.",
+        "The actual first-frame projection must match the input image: on the left are the large window cropped by the frame edge and the wall below it; behind the right edge of the wide wall section, the empty dining area and its smaller rear-wall window are visible; the island is right of center; the stove is behind the island, with the microwave directly above the stove;"
+      ],
+      "rubric_id": "L1_C0053_RB002"
+    }
+  ]
+}

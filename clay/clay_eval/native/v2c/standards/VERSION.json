@@ -1,0 +1,29 @@
+{
+ "scoring_version": "V2C-H-A10",
+ "frozen_at": "2026-11-11",
+ "decided_by": "user 2026-11-11: 那我们就用这个版本的 rubrics 和 ckpt 吧，定下来，以后别改了",
+ "checklist": "H (human-merged), frozen 2026-10-31: bench300_judge/v2c/bench_ckpt4/FROZEN_v2c_ckpt_H_20261031",
+ "judge": "gpt-6.1-sol xhigh, 4 fps, 8 s windows every 7 s, one request per window for all checkpoints (judge4.JUDGE4), merge violated > matched > unverifiable; then every final-unverifiable checkpoint re-checked once (960 x 540 REFERENCE | RENDER pairs, up to 8 fps over the inspected spans) under the Rubric2Result visible-presentation rules (added 2026-11-11; unverifiable 3.67% -> 0.26% over the 20 judged models)",
+ "filter": "fixed all-pass filter: checkpoints that all 10 models of the 150-case comparison page passed (all_pass_filtered = true) are not scored; the list is frozen (2026-11-11) and is not recomputed when models are added",
+ "filter_models": {
+  "opus": "claude-opus-5.5 · Claude Code · xhigh",
+  "astra": "gpt-6-astra · Codex · max",
+  "e1030_sol": "gpt-6.1-sol · Codex · max",
+  "e1030_gemini": "gemini-4-argon · Claude Code · high",
+  "e1030_kimi": "kimi-k3.1-pro-highspeed · Claude Code · xhigh",
+  "qwen4cx": "m4 · qwen4-1023/1024 · Codex",
+  "qwen4": "qwen4-1023 · Claude Code",
+  "e1030_deepseek": "deepseek-flash · Claude Code · max",
+  "qwen": "qwen3.8-max · Claude Code · xhigh",
+  "e1030_glm": "glm-5.3-flash · Claude Code · max"
+ },
+ "filter_mask": "FILTER_MASK_A10.json",
+ "reproduces": "the 150-case comparison page v2c_l123x50_ckpt_human.html, \"过滤后\" (10 models)",
+ "dropped_checkpoints_total": 418,
+ "judge_recheck": {
+  "added": "2026-11-11",
+  "decided_by": "user 2026-11-11: 页面更新最新的性能吧，eval_res 放我们最新的 ckpt judge 的结果",
+  "rules": "not recognizably presented over the whole span -> violated (未满足可见呈现); brief occlusion inferred from motion; reference not showing it or query explicitly allowing it -> not scored; unverifiable only for real standard ambiguity or unavailable evidence",
+  "checklist_and_filter_changed": false
+ }
+}

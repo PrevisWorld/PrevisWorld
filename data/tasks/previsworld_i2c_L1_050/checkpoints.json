@@ -1,0 +1,147 @@
+{
+  "case": "case0078",
+  "level": "L1",
+  "checkpoints": [
+    {
+      "id": "L1_C0078_CP001",
+      "title": "Readable solid tower and support layers",
+      "criterion": "The solid tower, separate near and far arm volumes, and upper support relationship remain distinguishable under neutral soft lighting. Required local occlusion is preserved without collapsing the entire capture assembly into an unreadable silhouette. Open truss gaps and thin-member layering are not required.",
+      "time_scope": "Tower-side wide shot",
+      "query_quotes": [
+        "Use a single overall block for the tower and one overall block for each arm.",
+        "What is retained is the number of arms, their relative front-to-back positions, the actual passage between them, the gap between the subject and tower, and upper contact.",
+        "Lighting must only follow the unified spatial clay model standard to ensure readability of blocks, grounding, front-to-back occlusion, and contact; do not pursue the source video's lighting or plume illumination."
+      ],
+      "rubric_id": "L1_C0078_RB001"
+    },
+    {
+      "id": "L1_C0078_CP002",
+      "title": "Single booster and six-block functional scene",
+      "criterion": "Across the sequence, wherever uncropped and unoccluded, the scene presents one plain cylindrical booster body, its single upper transverse cuboid support, two independent cuboid arms, the existing single tower volume, and the single flat ground volume. The cylinder has unsegmented sides and plain end faces. No additional people, boosters, engine assemblies, landing legs, fine attachments, or auxiliary capture devices appear. This checks visible allocation, not hidden mesh counts.",
+      "time_scope": "Entire video, subject to intentional cropping and occlusion",
+      "query_quotes": [
+        "The visible mesh whitelist contains six blocks in total; do not create visible meshes beyond these. Each block must use only primitives; do not preserve a detailed model by joining fine parts.",
+        "Its main object, `BoosterBody`, is a closed plain cylinder, whose end faces directly represent the top and engine end.",
+        "The entire video contains only the same booster, a fixed recovery tower, and two independent capture arms, with no people."
+      ],
+      "rubric_id": "L1_C0078_RB001"
+    },
+    {
+      "id": "L1_C0078_CP003",
+      "title": "Fixed slender booster and rigid upper support",
+      "criterion": "The complete booster reads as a long, slender plain cylinder consistent with the stated 9:1 length-to-diameter proportion. Its short transverse support remains near the upper end with an unchanged relative span, offset, and orientation. During tilt correction, descent, and capture, both parts move as one rigid assembly: apparent framing changes do not produce stretching, shortening, deformation, independent support motion, or an identity reset across the cut. Exact internal dimensions and scale channels are not certified.",
+      "time_scope": "Throughout; complete proportions judged in the wide shot",
+      "query_quotes": [
+        "Use meters, with main-cylinder diameter D=1 and main-cylinder length 9D.",
+        "The support block and main cylinder are fixed together; do not independently change its dimensions or shape.",
+        "The main cylinder and support block always form the same rigid body, without resetting identity, dimensions, or pose through a cut."
+      ],
+      "rubric_id": "L1_C0078_RB001"
+    },
+    {
+      "id": "L1_C0078_CP005",
+      "title": "Gradual low ground-horizon reveal",
+      "criterion": "During the later wide shot, the single flat ground block gradually produces a readable approximately horizontal horizon in the lower frame. It rises smoothly with the continuing camera follow rather than appearing through a cut or abrupt ground-level viewpoint change. Ground and background are distinguishable using permitted neutral-gray layering, without a separately modeled or colored sea surface.",
+      "time_scope": "Later wide shot",
+      "query_quotes": [
+        "A low horizon gradually appears at the bottom of the image; do not suddenly cut to a ground-level camera position.",
+        "Object `GroundBody`, a large, flat supporting block that grounds the tower base and provides the low horizon in the latter part of the wide shot.",
+        "the ground and background enclosure may use slightly darker light gray to distinguish layers."
+      ],
+      "rubric_id": "L1_C0078_RB002"
+    },
+    {
+      "id": "L1_C0078_CP006",
+      "title": "Pre-capture clearance from the tower and ground",
+      "criterion": "During the pre-capture wide-shot descent, the main cylinder retains visible lateral separation from the tower body wherever their height ranges overlap. Once the ground and bottom face are exposed, their separation remains readable through the final approach: the booster stays airborne rather than landing, dragging, or sinking into the ground. Assess exposed boundaries only; cropped or occluded distances are not certified.",
+      "time_scope": "Wide-shot descent before the stopped hold; ground clearance assessed when exposed",
+      "query_quotes": [
+        "Maintain a visible lateral gap between the tower and main cylinder.",
+        "The bottom remains well clear of the ground throughout, with no landing or ground contact.",
+        "Support on both sides persists through the last frame, with the subject's bottom not touching the ground; do not substitute a single arm, hidden suspension parts, or main-cylinder penetration."
+      ],
+      "rubric_id": "L1_C0078_RB002"
+    },
+    {
+      "id": "L1_C0078_CP007",
+      "title": "Distinct near and far arm layers",
+      "criterion": "The two arm blocks occupy distinct front and rear positions around the booster, even where their projections overlap. During entry and passage, the near arm partially obscures a local band of the cylinder while the far arm remains separately exposed from the other side. Near-arm occlusion continues into the upper support area during capture and the ending.",
+      "time_scope": "Wide shot; body overlap from entry through ending",
+      "query_quotes": [
+        "The two arms overlap front-to-back in the image; use two independent arm blocks, not a single arm.",
+        "The arm projections span the main cylinder's middle and lower sections; the near arm creates a partial band-like occlusion, while the far arm is visible from the other side.",
+        "The near arm obscures part of the upper outline, and most of the main cylinder hangs below the arms."
+      ],
+      "rubric_id": "L1_C0078_RB003"
+    },
+    {
+      "id": "L1_C0078_CP008",
+      "title": "Persistent opening crop and synchronized tracking",
+      "criterion": "Throughout the opening shot, the view remains an empty-background lower-section close shot with the top unseen and the upper body directed to the right of the engine end. Tracking keeps the bottom face nearly fixed in the image, allowing only slight drift. Pose corrections remain slight and continuous, without abrupt straightening, a full spin or an early pullback to reveal the whole booster.",
+      "time_scope": "Opening tracking shot",
+      "query_quotes": [
+        "Shot 1 tracks the main cylinder's bottom face as its anchor and maintains the lower-section crop.",
+        "Empty background fills the image, with no tower, shore, or ground.",
+        "The main cylinder continues descending in actual space and progressively decelerates; the camera tracks its bottom face in synchronization, allowing only small drift in the image.",
+        "Pose corrections are slight and continuous, without abruptly straightening, making a full revolution, or pulling back early to display the complete rocket."
+      ],
+      "rubric_id": "L1_C0078_RB004"
+    },
+    {
+      "id": "L1_C0078_CP009",
+      "title": "Smooth downward follow and continuous tightening",
+      "criterion": "The continuous wide shot follows downward and tightens smoothly while preserving the same tower-side viewing direction. The booster and upper tower become more prominent, the tower top and arms rise in the frame, and a low horizon gradually appears and rises in the lower image. The complete booster and upper tower remain framed without an orbit, flying move, handheld motion, abrupt perspective change or support close-up.",
+      "time_scope": "Wide-shot approach through final slow descent",
+      "query_quotes": [
+        "The camera slowly tracks downward while continuously tightening the framing, making the subject and upper tower progressively more prominent.",
+        "do not add tower orbiting, flying, handheld movement, or new trajectory constraints.",
+        "The camera maintains the same tower-side viewing angle, continuing slow downward tracking and continuous tightening, without abrupt changes in perspective direction for the subject or tower.",
+        "The camera continues smooth downward tracking, moving the tower top and capture arms upward in the image, while the horizon gradually rises to a distinguishable position in the lower image.",
+        "Frame around the upper tower and the complete suspended main cylinder, maintaining a wide shot without cutting to a close-up of the support point."
+      ],
+      "rubric_id": "L1_C0078_RB005"
+    },
+    {
+      "id": "L1_C0078_CP010",
+      "title": "Reference 1 lower-section moment",
+      "criterion": "At the 1.716-second anchor, implemented at frame 52 with sample start 1.700000 seconds, the plain-cylinder view matches reference 1's lower-section crop, upper-right tilt, continuation beyond the top boundary and bottom-face position slightly right of center. The image does not determine the first frame, complete booster length, cropped-off top, ground or tower. Reference bands, ribs, engine detail and plume are not restored.",
+      "time_scope": "1.716-second anchor only; frame 52",
+      "query_quotes": [
+        "Output time **00:01.716, frame 52**.",
+        "the upper end tilts toward the upper right of the image and extends beyond the top boundary; the engine-end position is represented by the main cylinder's bottom face and lies slightly right of the image center.",
+        "This image does not constrain the full length, the cropped-off top, the ground, or the recovery tower.",
+        "It is not a first frame reference.",
+        "the actual sample start times of frames 52, 325, 502, and 548 are respectively 1.700000, 10.800000, 16.700000, and 18.233333 seconds."
+      ],
+      "rubric_id": "L1_C0078_RB006"
+    },
+    {
+      "id": "L1_C0078_CP011",
+      "title": "Reference 2 pre-support geometry and layout",
+      "criterion": "At the 10.792-second anchor, implemented at frame 325 with sample start 10.800000 seconds, reference 2's viewing angle and relative layout are expressed using the permitted primitives: a complete slender booster, visible transverse upper support span, tower on the right, and two front-to-back arm blocks overlapping the cylinder's middle and lower sections. Preserve the relative top heights, subject spacing and arm span. The top remains clearly above support height and the booster is not yet suspended; tower detail and exhaust are excluded.",
+      "time_scope": "10.792-second anchor only; frame 325",
+      "query_quotes": [
+        "Output time **00:10.792, frame 325**.",
+        "Constrains the complete booster's slender proportions, the visible lateral span of the projecting support block at the top, the tower on the right, and the projected overlap of both arms with the middle and lower sections of the cylinder.",
+        "The top is still clearly above the support height, and the subject is not yet suspended.",
+        "The two arms overlap front-to-back in the image; use two independent arm blocks, not a single arm.",
+        "the actual sample start times of frames 52, 325, 502, and 548 are respectively 1.700000, 10.800000, 16.700000, and 18.233333 seconds."
+      ],
+      "rubric_id": "L1_C0078_RB007"
+    },
+    {
+      "id": "L1_C0078_CP012",
+      "title": "Engine-end-first entry while unsupported",
+      "dimension": "action_order",
+      "criterion": "From 6.4–9.8 seconds, the booster approaches vertical while continuing visibly downward at decreasing speed toward the outer arm ends. Its bottom face first approaches arm height, then the lower cylinder enters between the near and far arm projections. The upper support block remains far above the arm tops, so this is passage rather than a supported stop.",
+      "time_scope": "6.4–9.8 seconds",
+      "query_quotes": [
+        "The booster descends from the tower's upper left toward the outer ends of both arms, progressively losing its tilt and approaching vertical.",
+        "Its descent speed continues to decrease, but there is still clear downward displacement.",
+        "The main cylinder's bottom face first approaches arm height, after which the lower section enters between the arms' front-to-back projections.",
+        "This is not yet a supported stop; the upper support block is still far above the arm tops."
+      ],
+      "rubric_id": "L1_C0078_RB003"
+    }
+  ]
+}

@@ -1,0 +1,934 @@
+[
+  {
+    "id": "CP08",
+    "title": "Opening and low-sweep spear arcs",
+    "criterion": "During 0.434–1.101 s, P01’s pointed end sweeps screen left through upper-left and overhead toward screen right, then descends lower-right. During 3.170–3.503 s, P01 makes a near-horizontal ground-clear arc through the foreground. During 3.503–4.071 s, P01 stays near the ground with its gold pointed end screen left and black blunt end screen right. Across 0.434–1.101 s and 3.170–4.071 s (including both the 3.170–3.503 s sweep and the 3.503–4.071 s recovery), the following requirements apply in each interval: The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "0.434–1.101 s: Opening left-foot semantic orbit; 3.170–4.071 s: Low right-leg semantic sweep and recovery; 3.170–3.503 s: Later low right-leg semantic sweep; 3.503–4.071 s: Low-sweep recovery.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.601,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.67,
+          "end": 4.571,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.17,
+          "end": 3.503,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐低前景弧线与离地净空，含源帧79–80、82–83。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.434,
+        1.101,
+        3.17,
+        4.071
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "Airborne inversion exit and cut",
+    "criterion": "The cut follows the still-airborne inversion-recovery window before a visible landing is established. The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "9.476–9.843 s: Exit from the slowed inversion through airborne recovery to the hard cut.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.976,
+          "end": 10.343,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.718,
+          "end": 9.843,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查腾空恢复末段至9.843秒硬切边界，确认可见落地未在切前确立。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.476,
+        9.843
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "First airborne arc and scissor semantics",
+    "criterion": "H01’s overall position follows the prolonged rising-and-descending airborne arc. The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "4.071–5.172 s: Complete first airborne arc, from lift-off through ascent and descent toward the original landing area.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.571,
+          "end": 5.672,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.071,
+          "end": 4.371,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查H01整体从地面进入飞行弧线的短暂离地边界，不检查右脚支撑身份。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.805,
+          "end": 5.172,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查H01整体下降并返回原落地区域的飞行结束边界，不检查足底触地或缓冲姿态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.071,
+        5.172
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "Mid-routine spear roll and descent",
+    "criterion": "During 5.939–6.406 s, P01 rolls at the designated right-foot semantic region. During 6.406–7.007 s, P01 then descends along the forward-downward path to below nominal knee height, with the gold end screen lower-left. Throughout 5.939–7.007 s, including both 5.939–6.406 s and 6.406–7.007 s, the following requirements apply in each interval: The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "5.939–7.007 s: Mid-routine lower-body insert; 5.939–6.406 s: Roll at the designated right-foot semantic region; 6.406–7.007 s: Subsequent forward-downward descent.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.439,
+          "end": 7.507,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.939,
+        7.007
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Inversion near-hover overall clearance",
+    "criterion": "During 8.809–9.476 s, H01’s overall center changes extremely slowly. Across both 8.275–8.809 s and 8.809–9.476 s, The overall H01 proxy remains visibly separated above the ground. In each of 8.275–8.809 s and 8.809–9.476 s, the following requirements apply: The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "8.275–8.809 s: Already-airborne backward/upward center path; 8.809–9.476 s: Subsequent complete extremely slow near-hover with ground clearance. Ground clearance applies to both intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.775,
+          "end": 9.976,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.275,
+        8.809,
+        9.476
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "Spear diagonal during slowed hold",
+    "criterion": "P01 lies diagonally screen lower-left to upper-right. P01 remains nearly steady during the slowed diagonal hold. The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "8.809–9.476 s: Complete slowed diagonal hold, with P01 nearly steady.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.309,
+          "end": 9.976,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.809,
+        9.476
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "Post-inversion spear axis continuity",
+    "criterion": "During 9.843–10.411 s, P01 has its axis extending backward and upward. During 10.411–10.644 s, P01 changes orientation. Across both listed intervals (9.843–10.411 s and 10.411–10.644 s), Visible P01 orientations change continuously through neighboring states. Across both listed intervals (9.843–10.411 s and 10.411–10.644 s), The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "9.843–10.411 s: backward/upward P01 axis. 10.411–10.644 s: changing P01 orientation. Neighboring P01 orientations progress continuously through both stages.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.343,
+          "end": 11.144,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.411,
+          "end": 10.644,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "P01在同一左脚语义区域由后高位收回的短过程，检查可见轴线经过连续相邻方向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.843,
+        10.411,
+        10.644
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "Overhead spear height and end direction",
+    "criterion": "Around 18.280–18.350 s within the 18.118–18.485 s overhead-circle event, P01’s local shaft reaches the designated above-forehead semantic height; the gold end points screen left and the black end screen right. The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "18.118–18.485 s: Overhead-circle event; 18.280–18.350 s: Near-horizontal above-forehead phase within the overhead-circle event",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.618,
+          "end": 18.985,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.28,
+          "end": 18.35,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "P01局部杆身达到额上语义高度、轴线近水平且金端左黑端右的短相位。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.118,
+        18.485
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Spearhead base color and identity",
+    "criterion": "P01’s coarse pointed-end base retains the specified gold/yellow identification color, with head/tail identity stable. The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "5.939–6.406 s: Right-foot semantic insert; pointed-end identity, color and rigid shape remain consistent within this window.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.439,
+          "end": 6.906,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.939,
+        6.406
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "Two independent spear tosses and reception path",
+    "criterion": "During 12.179–12.312 s (first release around 12.250–12.310 s), P01 leaves the left-foot semantic control region into its first independent above-head end-over-end flight (continuing during 12.312–12.913 s), with waiting camera framing widening to reveal spear/person height. After first flight, during 12.913–13.247 s, P01 descends to the right-foot semantic reception region, during 13.247–13.614 s, lowers and during 13.614–14.081 s, moves with that designated control path (followed by the hook and rising flick during 14.081–14.348 s), then during 14.348–14.648 s (second release around 14.350–14.380 s), separates into its second independent toss, with the second independent flight continuing from 14.381 s through 14.648–15.148 s into the chase/right-hand approach. Across all listed stages, The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "12.179–12.312 s: First release around 12.250–12.310 s from the left-foot semantic control region; 12.312–12.913 s: First independent above-head end-over-end flight with widening waiting frame; 12.913–13.247 s: Right-foot semantic reception after the first flight; 13.247–13.614 s: Lowering in the right-foot semantic control region; 13.614–14.081 s: P01 movement with the designated right-foot semantic control path; 14.081–14.348 s: Hook and rising flick with the designated control path; 14.348–14.648 s: Second release around 14.350–14.380 s, followed by second independent flight from 14.381 s; 14.648–15.148 s: Second independent flight into the chase/right-hand approach; 12.250–12.310 s: First release within 12.179–12.312 s; 14.350–14.380 s: Second release within 14.348–14.648 s. The two flights are separated by the reception and controlled path.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.679,
+          "end": 15.648,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.179,
+          "end": 12.312,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P01从左脚语义控制区释放至首次独立翻转飞行，关键释放约12.250–12.310秒。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.913,
+          "end": 13.247,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查首次下降飞行转入右脚语义承接区的关键边界及承接后路径，不以语义区邻接证明真实脚部接触。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.35,
+          "end": 14.38,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查P01由右脚语义控制区脱离并进入第二次独立抛飞的短释放事件。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.348,
+          "end": 14.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐第二次独立释放的即时后邻帧346–347，不将窗外帧当作14.350–14.380秒内部证据。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.179,
+        12.312,
+        12.913,
+        13.247,
+        13.614,
+        14.081,
+        14.348,
+        14.648,
+        15.148
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "Rightward chase path",
+    "criterion": "During 14.648–15.148 s, H01 travels toward screen right as the camera follows. The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "14.648–15.148 s: Side-medium rightward chase and camera follow. The pre-catch head/chest turn is semantic background only; no head/chest geometry or body tilting is required.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.148,
+          "end": 15.849,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.648,
+        15.148,
+        15.349
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "Post-catch spear carry",
+    "criterion": "During 15.349–15.516 s, P01 is guided near horizontal at the designated face-to-shoulder reference height, then during 15.516–16.116 s, extends toward the front-right target in the following thrust through its actual rigid-body path. The following presentation and exception requirements apply to both 15.349–15.516 s and 15.516–16.116 s. The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "15.349–15.516 s: Post-catch carry. 15.516–16.116 s: Following front-right thrust.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.849,
+          "end": 16.616,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.349,
+          "end": 15.641,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖接后短暂近横携杆及15.516秒硬切前后的携杆到前刺边界，比较P01实际刚体位置和轴向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.349,
+        15.516,
+        16.116
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "Neck-region spear roll, overhead circle and short hold",
+    "criterion": "P01 retracts past the own-left shoulder/ear reference during 16.116–16.550 s into a short visible neck/shoulder-region roll during 16.550–16.884 s, then moves during 16.550–16.884 s, circles overhead and lowers outside the left-chest reference during 16.884–17.418 s into the short hold during 17.418–17.818 s. The following rigid-path, presentation and exception requirements apply to all four listed intervals: 16.116–16.550 s; 16.550–16.884 s; 16.884–17.418 s; 17.418–17.818 s. These rigid paths are real; anatomical contact is SEMANTIC_ONLY. The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "16.116–16.550 s: Withdrawal toward the neck/shoulder reference region. 16.550–16.884 s: Short neck/shoulder-reference roll. 16.884–17.418 s: Overhead circle and lowering. 17.418–17.818 s: Short hold. Anatomical contact is SEMANTIC_ONLY.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.616,
+          "end": 18.318,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.48,
+          "end": 16.55,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查右控制释放至颈肩参考区支持的短事件及刚性轨迹边界；人体接触面仍为SEMANTIC_ONLY。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.72,
+          "end": 16.884,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查左控制接收下降杆身的短事件及控制转移边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.116,
+        16.55,
+        16.884,
+        17.418,
+        17.818
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "Low finishing spear arc and final lift",
+    "criterion": "During 18.485–18.719 s, P01 lowers through nominal chest to waist height; during 18.719–19.019 s, its right-control carry point travels along a low arc from before the nominal abdomen to outside H01’s own-right hip semantic region at screen left and remains there during the low hold during 19.019–19.520 s, with gold end low-left and black end extending behind upper-right; during 19.520–20.000 s, in the final small action the gold end rises to an upper-left diagonal near nominal shoulder height. The following presentation and exception requirements apply to all four listed intervals: 18.485–18.719 s; 18.719–19.019 s; 19.019–19.520 s; 19.520–20.000 s. The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "18.485–18.719 s: Descent after the overhead circle. 18.719–19.019 s: Low finishing arc. 19.019–19.520 s: Low hold. 19.520–20.000 s: Final small lift, continuing the same trend to the 20.020 s content anchor. These stages occur in the listed order.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.985,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.594,
+          "end": 18.844,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps对照18.719秒硬切前腰侧下降末态与切后腹前低扫起态，不检查跨切插值。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.485,
+        18.719,
+        19.019,
+        19.52,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Frontal finishing cut",
+    "criterion": "The hard cut presents H01 in the prescribed frontal view. The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "18.719–19.019 s: Hard cut into the low finishing sweep in the frontal finishing shot.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.219,
+          "end": 19.519,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.719,
+          "end": 18.844,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查收尾镜头硬切后较宽正面中远景及原底边裁切边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.719,
+        19.019
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Spear direction and endpoint continuity",
+    "criterion": "In each of 5.939–7.007 s, 15.148–15.516 s, 15.516–18.719 s and 18.719–20.000 s, P01 turns relative to H01 and camera, with intervening directions and coherent endpoint paths during 5.939–7.007 s, 15.148–15.516 s and 18.719–20.000 s; hard-cut boundaries do not interpolate. Across all four listed intervals, The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "naturalness",
+    "time_scope": "5.939–7.007 s: rolling and descent. 15.148–15.516 s: catch and control turns. 15.516–18.719 s: hand/neck-control turns and circles. 18.719–20.000 s: low arc, hold and final lift. Intervening shaft directions and coherent endpoint paths apply during 5.939–7.007 s, 15.148–15.516 s and 18.719–20.000 s within each continuous shot; hard cuts are direct resets. Independent flights are covered separately by CP28.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.439,
+          "end": 7.507,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.648,
+          "end": 20.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.291,
+          "end": 6.542,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查滚杆转下降连续镜中短方向变化及端点中间状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.148,
+          "end": 15.516,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查接杆旋转至胸前近水平的短方向变化及两端中间路径。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.94,
+          "end": 18.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查第二控制加入至交叉圈杆的快速方向变化及端点缩短投影。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.25,
+          "end": 18.485,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查圈杆经过18.280–18.350秒额上近水平状态并下降至右前肩的连续端点路径。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.125,
+          "end": 19.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐低位持杆转向的源帧460–461。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.939,
+        7.007,
+        15.148,
+        15.516,
+        18.719,
+        20.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB20",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP03",
+    "rubric_id": "RB05",
+    "title": "Opening right-foot approach and upward pole control",
+    "criterion": "During 1.368–1.602 s, P01 remains low until the semantic right-foot control region approaches, then during 1.602–1.969 s, rolls upward in that right-ankle reference region and rises along the specified rigid trajectory; in both listed intervals, no actual foot/contact mesh is required at L1. Across both listed intervals, The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "motion",
+    "time_scope": "1.368–1.602 s: low right-foot approach; 1.602–1.969 s: upward roll and rise in the right-ankle reference region.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.868,
+          "end": 2.469,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.5,
+          "end": 1.65,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查右脚语义参考区域接近至1.602秒切镜后的P01低位→向上控制转换，辨别无因提前升起；不检查实际脚网格、服装或隐藏接触深度。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.368,
+          "end": 1.602,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐语义右足接近前态源帧34–35。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.368,
+        1.602,
+        1.969
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      {
+        "path": "query.md",
+        "line_start": 173,
+        "line_end": 173,
+        "quote": "GEOMETRY: P01 lies low and horizontal near the ground, gold end still to the right; it may be lifted only after the right-boot semantic region approaches, and must not fly up early without cause."
+      },
+      {
+        "path": "query.md",
+        "line_start": 181,
+        "line_end": 181,
+        "quote": "GEOMETRY: 1.602 frontal foot cut; P01 rises in the right-boot region, its black end crossing in front of the left shin's semantic region to screen right; part of the gold end leaves the frame as in the source."
+      }
+    ],
+    "source_l3_checkpoint_ids": [
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "Long-pole performer’s second scissor and landing",
+    "criterion": "H01’s fixed-body center executes the second distinct airborne arc (center rise during 7.007–7.274 s and airborne arc during 7.274–7.741 s) and return/lowering (during 7.741–8.275 s) at the specified time, throughout all three listed intervals, without toppling or scaling; across all three listed intervals, the left-foot support/landing and scissor anatomy remain SEMANTIC_ONLY. Across all three listed intervals, The retained objects/actions required by this criterion must receive sufficiently discernible presentation in their stated stages; an entirely absent or unreadable mandatory object does not satisfy it. Preserve the query's explicit local occlusion, cropping, hidden-detail and unknown-source exceptions, without adding revealing shots or requiring every-frame visibility.",
+    "dimension": "query",
+    "time_scope": "7.007–7.274 s: center rise. 7.274–7.741 s: airborne arc. 7.741–8.275 s: return, lowering and recovery. Together these intervals cover the second flight and recovery.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.507,
+          "end": 8.775,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.007,
+          "end": 7.374,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查H01固定体中心由低位进入第二次独立腾空弧线的短转换；不要求实际左脚离地或剪刀腿解剖。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.741,
+          "end": 8.024,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查修正后的返回阶段边界及中心降低至低位的连续状态；左脚先落地仅为语义时序参考，不检查实际脚接触。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.007,
+        7.274,
+        7.741,
+        8.275
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  }
+]

@@ -1,0 +1,1820 @@
+[
+  {
+    "id": "CP01",
+    "title": "One persistent fixed motorhome cuboid",
+    "criterion": "Across all listed intervals (2.600–5.600 s; 7.600–15.600 s; 18.600–20.208 s), the following requirements apply jointly: The motorhome is one complete light-cream cuboid elongated along its forward axis, with fixed full-envelope dimensions and rigid shape. It remains the same participant, without replacement, whole-block scaling or added wheels, windows or body segmentation. No rescue vehicles, flames or people exiting vehicles are introduced.",
+    "time_scope": "2.600–5.600 s: initial alongside view; 7.600–15.600 s: intervening occlusion, swing and rollover; 18.600–20.208 s: final shoulder view. Compare the same motorhome across the initial alongside view, intervening occlusion, swing and rollover, and final shoulder view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.1,
+          "end": 6.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.1,
+          "end": 16.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.5,
+          "end": 10.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Track cuboid identity and fixed envelope across the rear swing and short pulling-ahead transition.",
+          "scope_role": ""
+        },
+        {
+          "start": 10.8,
+          "end": 11.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Track fixed cuboid dimensions through the short lean-to-topple transition.",
+          "scope_role": ""
+        },
+        {
+          "start": 14.6,
+          "end": 15.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Track continuous cuboid rotation and identity into the upside-down pose.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.6,
+        5.6,
+        7.6,
+        15.6,
+        18.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "representation_profile=driving_l0_blocks. L0 is a local geometric representation, not an SAE driving-automation level. By default each distinct vehicle identity is one cuboid, preserving full dimensions, long axis as forward, position, pose, count, projected frame coverage, and root trajectory; do not build cabs, cargo-box segments, windows, wheels, wheel arches, mirrors and lights, grilles, chassis, or complex post-collision body shells. Colors may be used sparingly to distinguish identities; do not use visible arrows to mark forward direction.",
+      "representation_profile=driving_l0_blocks; creation_mode=query_only. Build from scratch based only on this query; do not read old projects, old trajectories, source videos or queries of other levels. Single-shot view from the front of a large camera car: the motorhome catches up from the right rear, approaches laterally at close range, its rear corner tears, it crosses toward the left curb and rolls over to the right, slides and tumbles onto the right shoulder, and ends upside down; in the final segment a red-pink soft sheet approaches the lower edge of the hood. L0 covers the complete occupancy/trajectory/support and main visibility changes; complex shell destruction is converted into final-film semantics and the non-coverage is disclosed.",
+      "The source does not calibrate vehicle length/width/height, vehicle speed, road width, camera focal length or collision mechanics. First jointly solve compatible implementation values for the road, the complete vehicle envelopes, forward speed, turning and camera position, mark them implementation_assumption, and do not inherit old coordinates. The motorhome is tall and long, the living compartment is higher than the cab, and the front of the vehicle has a forward-upper overhang; in this round, a fixed cuboid covering the whole vehicle records the maximum envelope, and it is not shrunk to make clearance/rollover/collapse easier.",
+      "V1 The only self-propelled motorhome: the white cab and the light-cream tall, long living compartment are joined as the same vehicle; L0 has only one complete fixed cuboid, stably distinguished by light cream color. V2 The only long transport combination ahead: the dark gray-blue tractor unit and the front and rear sections of khaki gray-brown cargo boxes are represented as a whole by one very long fixed cuboid, with no key relative folding; do not split it into three vehicles or add hinges. All ordinary distant same-direction/oncoming vehicles get one block per identity; the exact number of distant white-gray small cars, white box trucks and a few same-direction silhouettes is unknown, so the implementation chooses the minimum number sufficient to preserve the traffic flow and registers it, without falsely claiming the source has counted them. V2 keeps driving away in the right lane, does not stop, does not rescue, and no definite collision with V1 is added.",
+      "The remaining fields and tree clusters, poles, marker posts, roofs/sheds, distant boundary and cloudy sky have zero geometry, and the final film can be rebuilt; do not tile background blocks for appearance. Do not build V1/V2 ordinary wheel sets, windows, lights, ladders, rolls, compartment segmentation, breaches or shell debris piles. The hidden constraints are the whole-vehicle OBB/front and rear overhangs, the real clearance of the EGO mirror struts and front overhang, the turning/sideslip phases, the contact/support pivots, the F1 visibility and trajectory, and the camera projection; no hidden fine assets are saved.",
+      "E12｜00:18.600–00:20.208, frames 447–485: F1 passes near the right front of the hood and, after partial occlusion by H1 and the MR/pole, slides toward the bottom frame edge, always avoiding the EGO body. The EGO almost stops; hood/mirror shake is minimal and the horizon steady; V1 remains upside down at the same right-shoulder position, the semantics of the black chassis facing up and the collapsed shell persist, and the dust thins; V2 is very far away; maintain no rescue, no people exiting vehicles, no flames, with the final state lasting to frame 485."
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP44",
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP02",
+    "title": "The transport combination ahead is one continuous fixed block",
+    "criterion": "Across all listed intervals (0.000–2.600 s; 10.200–14.600 s; 18.600–20.208 s), the following requirements apply jointly: The transport combination ahead is the same complete, single block in the frame, with the tractor unit and both cargo-box sections combined into one fixed envelope rather than separate hinged or gapped segments. Its rigid dimensions remain fixed, without whole-block expansion or contraction unexplained by distance or pose changes.",
+    "time_scope": "0.000–2.600 s: opening view; 10.200–14.600 s: reappearance and recession; 18.600–20.208 s: final distant view. Compare the opening view, reappearance and recession, and final distant view across the intervening occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.7,
+          "end": 15.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.6,
+        10.2,
+        14.6,
+        18.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "representation_profile=driving_l0_blocks. L0 is a local geometric representation, not an SAE driving-automation level. By default each distinct vehicle identity is one cuboid, preserving full dimensions, long axis as forward, position, pose, count, projected frame coverage, and root trajectory; do not build cabs, cargo-box segments, windows, wheels, wheel arches, mirrors and lights, grilles, chassis, or complex post-collision body shells. Colors may be used sparingly to distinguish identities; do not use visible arrows to mark forward direction.",
+      "V1 The only self-propelled motorhome: the white cab and the light-cream tall, long living compartment are joined as the same vehicle; L0 has only one complete fixed cuboid, stably distinguished by light cream color. V2 The only long transport combination ahead: the dark gray-blue tractor unit and the front and rear sections of khaki gray-brown cargo boxes are represented as a whole by one very long fixed cuboid, with no key relative folding; do not split it into three vehicles or add hinges. All ordinary distant same-direction/oncoming vehicles get one block per identity; the exact number of distant white-gray small cars, white box trucks and a few same-direction silhouettes is unknown, so the implementation chooses the minimum number sufficient to preserve the traffic flow and registers it, without falsely claiming the source has counted them. V2 keeps driving away in the right lane, does not stop, does not rescue, and no definite collision with V1 is added."
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "A single continuous shot, with the camera on the front of the EGO facing forward",
+    "criterion": "Across all listed intervals (0.000–2.600 s; 7.600–10.800 s; 12.400–15.600 s; 18.600–20.208 s), the following requirements apply jointly: The film is one continuous shot, with the camera fixed on the front of the EGO looking forward and the hood visible at the bottom of the frame; there are no hard cuts, no jumps to a camera position outside the vehicle or to a view toward the side or the rear, and no sudden enlarging or shrinking of the whole frame.",
+    "time_scope": "0.000–2.600 s: opening; 7.600–10.800 s: close approach and swing; 12.400–15.600 s: slide-roll and stabilization; 18.600–20.208 s: final view. Compare shot continuity across the opening, close approach and swing, slide-roll and stabilization, and final view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.1,
+          "end": 11.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.9,
+          "end": 16.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.5,
+          "end": 10.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Distinguish continuous forward-camera shake from a cut, viewpoint jump or whole-frame scaling during the short swing and pulling-ahead transition.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.6,
+        7.6,
+        10.8,
+        12.4,
+        15.6,
+        18.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Execute literally the shot order, single timeline, cut points, split-screen, aspect ratio, fps, duration, start and end compositions, eyelines, crane rises/descents, roll, trajectories, speed phases, and near-far parallax in Q0. Phase changes do not add new cuts. Existing compound flights are not changed into a generic push-in; originally locked-off shots do not get handheld added; intentional slight handheld must also not be removed by \"stabilize the camera\".",
+      "The sole camera is fixed to the front of the large EGO, facing forward, mounted fairly high with the hood visible below, maintaining wide-angle perspective, a slightly curved horizon, and the usual slight tilt toward the lower right. The hood, left and right mirrors, and poles are fixed relative to the camera and bounce slightly with the vehicle; during the approach and the rollover the shake/lateral tilt increases, then gradually stabilizes. The camera vehicle genuinely moves forward, hugs the left yellow line, and steers/decelerates; the road must not be slid or scaled as a whole V1 to simulate forward motion; no external camera positions, cuts, or digital zoom. Specific intrinsics and shake amplitudes have no source values; implemented values must be registered and the projection verified."
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP39"
+    ]
+  },
+  {
+    "id": "CP04",
+    "title": "The hood, two mirrors and supports persist with the EGO",
+    "criterion": "Across all listed intervals (0.000–2.600 s; 7.600–10.200 s; 18.600–20.208 s), the following requirements apply jointly: The light gray-white coarse hood, both coarse vertical mirror bodies and minimal support struts persist, fixed relative to the EGO/camera. The lower-right oblique part and struts retain minimal continuous bar shapes and connections. Their forms remain consistent across permitted partial occlusion or cropping.",
+    "time_scope": "0.000–2.600 s: opening foreground view; 7.600–10.200 s: close-approach view; 18.600–20.208 s: final view. Compare the opening foreground view with the close-approach and final views, including visible states before and after occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.1,
+          "end": 10.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.5,
+          "end": 10.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Track persistent foreground forms and strut connections across the short rear-swing occlusion transition.",
+          "scope_role": ""
+        },
+        {
+          "start": 18.6,
+          "end": 20.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Track persistent hood, mirror and strut forms across sheet occlusion and its passage toward the bottom edge.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.6,
+        7.6,
+        10.2,
+        18.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "EGO consists only of the camera root, a non-rendered complete camera-car checking envelope, and the visible parts that genuinely serve a near-field occlusion/contact function: H1 one coarse curved thick block represents the light gray-white hood below; ML/MR one coarse vertical rectangular mirror body each and minimal support struts, with the right mirror clearer; the lower-right oblique part and struts keep minimal continuous bar blocks within the same ego-vehicle near-field envelope. The parts are fixed relative to the vehicle and present throughout the film, especially necessary during the V1 approach at 7.600–10.200 seconds and when the soft sheet passes after 18.600 seconds. Removing them would lose the visible clearance of the close approach and the lower-edge occlusion of the soft sheet. The mirror surface is not a passage; do not add a complete vehicle exterior/interior/occupants; synchronized reflections in the mirror serve only as semantic_only, and no separate vehicle is created.",
+      "The sole camera is fixed to the front of the large EGO, facing forward, mounted fairly high with the hood visible below, maintaining wide-angle perspective, a slightly curved horizon, and the usual slight tilt toward the lower right. The hood, left and right mirrors, and poles are fixed relative to the camera and bounce slightly with the vehicle; during the approach and the rollover the shake/lateral tilt increases, then gradually stabilizes. The camera vehicle genuinely moves forward, hugs the left yellow line, and steers/decelerates; the road must not be slid or scaled as a whole V1 to simulate forward motion; no external camera positions, cuts, or digital zoom. Specific intrinsics and shake amplitudes have no source values; implemented values must be registered and the projection verified.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP31",
+      "CP32",
+      "CP50"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "Forward EGO travel creates perspective road flow",
+    "criterion": "Across all listed intervals (0.000–2.600 s; 5.600–7.600 s; 12.400–14.600 s; 14.600–20.208 s), the following requirements apply jointly: The road and markings flow from far to near and downward in perspective, with near/far parallax and growing approaching dashed segments.",
+    "time_scope": "0.000–2.600 s: opening; 5.600–7.600 s: alongside driving; 12.400–14.600 s: deceleration; 14.600–20.208 s: later approach, including the slow-flow ending. Compare road flow during EGO forward travel across the opening, alongside driving, deceleration and later approach, including the slow-flow ending.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.1,
+          "end": 8.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.9,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.6,
+        5.6,
+        7.6,
+        12.4,
+        14.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Execute literally the shot order, single timeline, cut points, split-screen, aspect ratio, fps, duration, start and end compositions, eyelines, crane rises/descents, roll, trajectories, speed phases, and near-far parallax in Q0. Phase changes do not add new cuts. Existing compound flights are not changed into a generic push-in; originally locked-off shots do not get handheld added; intentional slight handheld must also not be removed by \"stabilize the camera\".",
+      "First list the road topology and lanes, each vehicle's initial state, frame entry/exit windows, and collision/near-miss order, then jointly solve vehicle-body and camera trajectories. Keep world routes separate from screen left/right; do not fabricate overtaking/approach by sliding the road sideways, jumping the camera erratically, or scaling vehicle blocks. The ego vehicle usually has only a camera root; if the hood/mirror provides close-range occlusion, keep a coarse block within the specific time window, and do not build the off-screen full vehicle.",
+      "The sole camera is fixed to the front of the large EGO, facing forward, mounted fairly high with the hood visible below, maintaining wide-angle perspective, a slightly curved horizon, and the usual slight tilt toward the lower right. The hood, left and right mirrors, and poles are fixed relative to the camera and bounce slightly with the vehicle; during the approach and the rollover the shake/lateral tilt increases, then gradually stabilizes. The camera vehicle genuinely moves forward, hugs the left yellow line, and steers/decelerates; the road must not be slid or scaled as a whole V1 to simulate forward motion; no external camera positions, cuts, or digital zoom. Specific intrinsics and shake amplitudes have no source values; implemented values must be registered and the projection verified.",
+      "E1｜00:00.000–00:02.600, frames 1–62: The EGO keeps moving forward in the left lane with slight bouncing; V2 keeps moving forward at the right front and slightly closer; oncoming traffic is normal; the yellow line on the left and the white dashed line at the right front flow downward, and the hood and both mirrors remain at the bottom throughout. Only at the end of the window does V1 partially reveal its upper front and cab profile from the right side."
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "The EGO decelerates after the slide-roll and nearly stops at the ending",
+    "criterion": "The EGO decelerates noticeably during 12.400–14.600 s and lane-marking downward flow slows. It continues its slow approach/deceleration afterward during 14.600–20.208 s and is almost stopped at the ending of 14.600–20.208 s, without unexplained stop-and-go (in both 12.400–14.600 s and 14.600–20.208 s).",
+    "time_scope": "12.400–14.600 s: Main deceleration. 14.600–20.208 s: Continued slow approach and deceleration through the almost-stopped ending at 20.208 s (frame 485).",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.9,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.4,
+        14.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "E9｜00:12.400–00:14.600, frames 299–350: V1 slides and rolls simultaneously forward and to the right, crossing the right lane from the left front toward the right white solid line, with the low dark underside and the light cream long side alternately revealed, gradually increasing its distance from the EGO. V2 recedes toward the horizon; the EGO decelerates noticeably, the downward flow of lane markings slows, and the frame gradually steadies. The flying, falling, bouncing, and scattering of shell pieces/brown strips/dark debris and the dust trail are retained in the final video; do not lay out a set of synchronously moving debris pieces.",
+      "E11｜00:15.600–00:18.600, frames 375–446: V1 essentially comes to rest on the right shoulder; slight settling sway is allowed but its world anchor is fixed; the EGO slowly approaches the debris area and decelerates. F1, in the middle front of the left lane, lifts from relatively flat, crumples, and approaches the EGO; its identity/source of force is unknown; do not identify it as a person. Near debris sweeps out through the bottom edge due to the camera's slow travel; the distant V2 and oncoming vehicles are still moving.",
+      "E12｜00:18.600–00:20.208, frames 447–485: F1 passes near the right front of the hood and, after partial occlusion by H1 and the MR/pole, slides toward the bottom frame edge, always avoiding the EGO body. The EGO almost stops; hood/mirror shake is minimal and the horizon steady; V1 remains upside down at the same right-shoulder position, the semantics of the black chassis facing up and the collapsed shell persist, and the dust thins; V2 is very far away; maintain no rescue, no people exiting vehicles, no flames, with the final state lasting to frame 485.",
+      "Position/orientation/non-collision velocity are continuous; the forward direction in normal driving comes from the tangent, and turning curvature is constrained by the full length and the implemented turning radius. Use shared velocity-endpoint curves or velocity integration; prohibit per-segment smoothstep stop-and-go, causeless lateral drift, polyline speed jumps, Bezier overshoot, and Euler flips. The catching up/moving forward/left turn of V1 and the EGO's leftward drift/deceleration are each evaluated continuously in world space; close-range occlusion is not a license for penetration. After collision there may be caused sideslip; contact may change velocity but must not jump position; falling/rolling transfers support using continuous angles and the actual rotation envelope.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "The EGO moves left during the squeeze and the ending view is steady",
+    "criterion": "The EGO moves toward the left yellow line, which shifts farther toward screen center (during 7.600–9.500 s, compared with the 0.000–2.600 s opening reference). Hood/mirror shake is minimal and the horizon steady at the ending of 14.600–20.208 s.",
+    "time_scope": "0.000–2.600 s: Opening reference. 7.600–9.500 s: EGO avoidance compared with the opening reference. Ending of 14.600–20.208 s: Minimal hood/mirror shake and steady horizon.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.6,
+        7.6,
+        9.5,
+        12.4,
+        14.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The sole camera is fixed to the front of the large EGO, facing forward, mounted fairly high with the hood visible below, maintaining wide-angle perspective, a slightly curved horizon, and the usual slight tilt toward the lower right. The hood, left and right mirrors, and poles are fixed relative to the camera and bounce slightly with the vehicle; during the approach and the rollover the shake/lateral tilt increases, then gradually stabilizes. The camera vehicle genuinely moves forward, hugs the left yellow line, and steers/decelerates; the road must not be slid or scaled as a whole V1 to simulate forward motion; no external camera positions, cuts, or digital zoom. Specific intrinsics and shake amplitudes have no source values; implemented values must be registered and the projection verified.",
+      "The EGO starts in the left lane, with V2 far ahead to the right; V1 catches up from the EGO's right rear and slowly pulls ahead. First the front-end profile with the upper front overhang/cab is revealed, then the long side occupies almost the right half of the frame, with the front gradually receding while the rear remains close. From 7.600–9.500 seconds the side of V1 presses in from right toward center, blocking most of the right-front road /V2, and the clearance between the right-front edge of H1 and the MR shrinks; meanwhile the EGO moves toward the left yellow line, and the yellow line shifts further toward the center in projection. The actual contact is hidden by the near vehicle body/hood; the cinematography must not be changed to show the contact.",
+      "E4｜00:07.600–00:09.500, frames 183–228: The large rear side surface of V1 closes in laterally from right toward center, blocking the right-front road /V2, and the clearance at the right-front edge of MR/H1 shrinks markedly. The EGO continuously moves toward the left yellow line, and frame shake increases. First complete a feasible layout for the full length of the motorhome passing, then the swing occurs; the EGO must not be enclosed within the long vehicle block; the visible relation of close-range scraping/squeezing/limited surface contact is preserved, but the specific contact point and cause are not confirmed. At this point the shell is still intact; damage does not occur early.",
+      "E8｜00:11.600–00:12.400, frames 279–298: V1 continues rolling over to the right about its longitudinal axis, transitioning from the shoulder-supported edge to the side wall touching the ground, the roof falling to the right and the underside intermittently facing the lens; the whole vehicle slides and rolls forward rather than rotating 90 degrees in place. At 12.2–12.4 seconds it presents a low, laterally slanted long silhouette in front of the camera, then slides right across the white dashed line; express the low silhouette using the toppled envelope and perspective; shell crushing is listed as separate semantics, and the fixed block is not shrunk. The specific intermediate faces are hidden by dust/fast motion; do not infer extra rollover revolutions. Camera bounce/lateral tilt is pronounced, yet it remains a single shot.",
+      "E9｜00:12.400–00:14.600, frames 299–350: V1 slides and rolls simultaneously forward and to the right, crossing the right lane from the left front toward the right white solid line, with the low dark underside and the light cream long side alternately revealed, gradually increasing its distance from the EGO. V2 recedes toward the horizon; the EGO decelerates noticeably, the downward flow of lane markings slows, and the frame gradually steadies. The flying, falling, bouncing, and scattering of shell pieces/brown strips/dark debris and the dust trail are retained in the final video; do not lay out a set of synchronously moving debris pieces.",
+      "E12｜00:18.600–00:20.208, frames 447–485: F1 passes near the right front of the hood and, after partial occlusion by H1 and the MR/pole, slides toward the bottom frame edge, always avoiding the EGO body. The EGO almost stops; hood/mirror shake is minimal and the horizon steady; V1 remains upside down at the same right-shoulder position, the semantics of the black chassis facing up and the collapsed shell persist, and the dust thins; V2 is very far away; maintain no rescue, no people exiting vehicles, no flames, with the final state lasting to frame 485.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "The motorhome reveals from the right rear and runs close alongside",
+    "criterion": "At the start of 0.000–2.600 s, the motorhome is not visible; its upper-front envelope partially reveals from the right only near the end of 0.000–2.600 s. It then catches up from the right rear, runs upright alongside at close speed and slowly pulls ahead during 2.600–5.600 s. Its long side occupies almost the right half, with the front advancing and rear staying close during 5.600–7.600 s.",
+    "time_scope": "0.000–2.600 s: Opening absence followed by partial reveal only near the end of the interval. 2.600–5.600 s: Catch-up, alongside travel and slow advance. 5.600–7.600 s: Close long-side passage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.1,
+          "end": 3.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查开场末段从不可见到右侧上前部局部显露、接续右后方追近的短时边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.6,
+        5.6,
+        7.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "E1｜00:00.000–00:02.600, frames 1–62: The EGO keeps moving forward in the left lane with slight bouncing; V2 keeps moving forward at the right front and slightly closer; oncoming traffic is normal; the yellow line on the left and the white dashed line at the right front flow downward, and the hood and both mirrors remain at the bottom throughout. Only at the end of the window does V1 partially reveal its upper front and cab profile from the right side.",
+      "E2｜00:02.600–00:05.600, frames 63–134: V1 unfolds forward from the right rear, catches up and runs alongside, upright and slowly pulling ahead, at a speed close to the EGO's. V1 is in the near space beside the MR; V2 is still ahead to its right, with the distant view partially occluded by V1.",
+      "E3｜00:05.600–00:07.600, frames 135–182: The long side of V1 moves forward in close proximity, occupying almost the right half of the frame; the front end gradually advances while the rear section remains close to the lens, and occlusion of V2 increases. The camera shakes slightly and keeps moving, with no pause or cut. Exterior features such as side windows/roll-up awning are reconstructed by the final video in the order the whole vehicle reveals them.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": []
+  },
+  {
+    "id": "CP08",
+    "title": "The motorhome presses in from the right before swinging ahead",
+    "criterion": "The motorhome’s large rear side remains to the right and closes laterally toward screen center, blocking most of the right-front road/transport combination during 7.600–9.500 s. Its rear turns to directly ahead in the subsequent forward/left swing during 9.500–10.200 s rather than prematurely in this press-in phase at 7.600–9.500 s.",
+    "time_scope": "7.600–9.500 s: Press-in phase. 9.500–10.200 s: Subsequent forward/left swing; compare with the 7.600–9.500 s press-in phase to establish when the rear turns directly ahead.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.1,
+          "end": 10.7,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.0,
+          "end": 10.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps核对9.500 s前的右侧挤压与9.500–10.200 s前移左摆、车尾转到前方的短时先后。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.6,
+        9.5,
+        10.2
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "The EGO starts in the left lane, with V2 far ahead to the right; V1 catches up from the EGO's right rear and slowly pulls ahead. First the front-end profile with the upper front overhang/cab is revealed, then the long side occupies almost the right half of the frame, with the front gradually receding while the rear remains close. From 7.600–9.500 seconds the side of V1 presses in from right toward center, blocking most of the right-front road /V2, and the clearance between the right-front edge of H1 and the MR shrinks; meanwhile the EGO moves toward the left yellow line, and the yellow line shifts further toward the center in projection. The actual contact is hidden by the near vehicle body/hood; the cinematography must not be changed to show the contact.",
+      "After 9.500 seconds, V1 moves forward and swings left, its rear rotating from the right side to directly ahead, then with the rear angled left and the front toward the right front, the whole vehicle crosses onto the yellow line/left gravel shoulder. V2 is revealed again and moves forward, away. V1 subsequently rolls over to the right from the left road edge, slides across the white dashed line, and moves toward the right white-solid-line shoulder, while the EGO decelerates and still approaches from the same viewpoint. Once the wreck on the right shoulder comes to rest it is fixed in world space and does not follow camera drift; the on-screen approach of F1 and its exit through the bottom edge are determined jointly by its own motion and the EGO's slow travel.",
+      "E4｜00:07.600–00:09.500, frames 183–228: The large rear side surface of V1 closes in laterally from right toward center, blocking the right-front road /V2, and the clearance at the right-front edge of MR/H1 shrinks markedly. The EGO continuously moves toward the left yellow line, and frame shake increases. First complete a feasible layout for the full length of the motorhome passing, then the swing occurs; the EGO must not be enclosed within the long vehicle block; the visible relation of close-range scraping/squeezing/limited surface contact is preserved, but the specific contact point and cause are not confirmed. At this point the shell is still intact; damage does not occur early.",
+      "E5｜00:09.500–00:10.200, frames 229–245: At about 9.7 seconds, a jagged tear appears on the near-side rear corner of V1 from near the top down to the lower part, the outer shell peels open exposing brown laminated board and a dark cavity, and small pieces begin to fall—all of which are semantic_only, and the damage persists thereafter. The whole vehicle swings forward and to the left, its rear rotating from the right side to the front, the original side surface retreating to the left front, while H1/MR remains in place. The fixed vehicle block does not disappear or scale; the tear must not be faked by deleting the whole block, nor is it claimed that the mirror pole caused the rupture.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "The motorhome advances and swings left",
+    "criterion": "The motorhome advances and swings left during 9.500–10.200 s.",
+    "time_scope": "9.500–10.200 s: Forward/left swing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 11.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.2,
+          "end": 10.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "车尾短暂正对镜头并转入跨向左黄线的斜向姿态",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        10.2,
+        10.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "After 9.500 seconds, V1 moves forward and swings left, its rear rotating from the right side to directly ahead, then with the rear angled left and the front toward the right front, the whole vehicle crosses onto the yellow line/left gravel shoulder.",
+      "First complete a feasible layout for the full length of the motorhome passing, then the swing occurs; the EGO must not be enclosed within the long vehicle block; the visible relation of close-range scraping/squeezing/limited surface contact is preserved, but the specific contact point and cause are not confirmed.",
+      "E5｜00:09.500–00:10.200, frames 229–245:",
+      "The whole vehicle swings forward and to the left, its rear rotating from the right side to the front, the original side surface retreating to the left front, while H1/MR remains in place.",
+      "E6｜00:10.200–00:10.800, frames 246–259: The rear of V1 briefly faces the camera directly and quickly pulls away, with the rear toward screen left and the front toward the right front, the whole vehicle crossing toward the left yellow line and the outer gravel; the other side is revealed through continuous rotation, still the same vehicle with unchanged damage attribution.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP08",
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "Left-edge arrival precedes the rightward lean and rollover",
+    "criterion": "The motorhome, during 10.800–11.600 s, begins leaning toward the right side of the road and, during 11.600–12.400 s, continues rolling right. The roof, during 11.600–12.400 s, falls toward the right road side; a mere sideways translation does not express rollover.",
+    "time_scope": "10.200–10.800 s: left-edge arrival; 10.800–11.600 s: rightward lean; 11.600–12.400 s: continued rightward roll with the roof falling toward the right road side. 10.800–12.400 s: main lean and rollover, preceded by left-edge arrival at 10.200–10.800 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.7,
+          "end": 12.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.6,
+          "end": 12.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速向右翻倒时屋顶下落方向与真实滚转的短阶段",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.2,
+        10.8,
+        11.6,
+        12.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "After 9.500 seconds, V1 moves forward and swings left, its rear rotating from the right side to directly ahead, then with the rear angled left and the front toward the right front, the whole vehicle crosses onto the yellow line/left gravel shoulder. V2 is revealed again and moves forward, away. V1 subsequently rolls over to the right from the left road edge, slides across the white dashed line, and moves toward the right white-solid-line shoulder, while the EGO decelerates and still approaches from the same viewpoint. Once the wreck on the right shoulder comes to rest it is fixed in world space and does not follow camera drift; the on-screen approach of F1 and its exit through the bottom edge are determined jointly by its own motion and the EGO's slow travel.",
+      "E7｜00:10.800–00:11.600, frames 260–278: V1 moves forward at an angle near the left yellow line, rear angled left and front toward the right lane, gradually leaning toward the right side of the road; the support relation between its left side and the grass/dirt road edge is continuous, and the underside begins to show. Dust/falling pieces and curved tire marks behind appear only at contact points. The front of V1 is at one point adjacent to the left rear of V2 and occluded; do not fabricate a definite second impact or mechanical cause.",
+      "E8｜00:11.600–00:12.400, frames 279–298: V1 continues rolling over to the right about its longitudinal axis, transitioning from the shoulder-supported edge to the side wall touching the ground, the roof falling to the right and the underside intermittently facing the lens; the whole vehicle slides and rolls forward rather than rotating 90 degrees in place. At 12.2–12.4 seconds it presents a low, laterally slanted long silhouette in front of the camera, then slides right across the white dashed line; express the low silhouette using the toppled envelope and perspective; shell crushing is listed as separate semantics, and the fixed block is not shrunk. The specific intermediate faces are hidden by dust/fast motion; do not infer extra rollover revolutions. Camera bounce/lateral tilt is pronounced, yet it remains a single shot.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP10",
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "The toppled envelope forms a low slanted silhouette by 12.2–12.4 seconds",
+    "criterion": "12.200–12.400 s: The motorhome presents a low, laterally slanted long silhouette ahead of the camera, produced by the toppled fixed envelope and perspective. It is no longer merely upright or slightly leaning.",
+    "time_scope": "11.600–12.400 s: rollover; 12.200–12.400 s: specified low, laterally slanted long silhouette within the rollover interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.1,
+          "end": 12.9,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.075,
+          "end": 12.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次翻倒低长块姿态建立及指定低斜长轮廓的短时呈现",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.6,
+        12.2,
+        12.4
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "E8｜00:11.600–00:12.400, frames 279–298: V1 continues rolling over to the right about its longitudinal axis, transitioning from the shoulder-supported edge to the side wall touching the ground, the roof falling to the right and the underside intermittently facing the lens; the whole vehicle slides and rolls forward rather than rotating 90 degrees in place. At 12.2–12.4 seconds it presents a low, laterally slanted long silhouette in front of the camera, then slides right across the white dashed line; express the low silhouette using the toppled envelope and perspective; shell crushing is listed as separate semantics, and the fixed block is not shrunk. The specific intermediate faces are hidden by dust/fast motion; do not infer extra rollover revolutions. Camera bounce/lateral tilt is pronounced, yet it remains a single shot.",
+      "The source does not calibrate vehicle length/width/height, vehicle speed, road width, camera focal length or collision mechanics. First jointly solve compatible implementation values for the road, the complete vehicle envelopes, forward speed, turning and camera position, mark them implementation_assumption, and do not inherit old coordinates. The motorhome is tall and long, the living compartment is higher than the cab, and the front of the vehicle has a forward-upper overhang; in this round, a fixed cuboid covering the whole vehicle records the maximum envelope, and it is not shrunk to make clearance/rollover/collapse easier.",
+      "The remaining fields and tree clusters, poles, marker posts, roofs/sheds, distant boundary and cloudy sky have zero geometry, and the final film can be rebuilt; do not tile background blocks for appearance. Do not build V1/V2 ordinary wheel sets, windows, lights, ladders, rolls, compartment segmentation, breaches or shell debris piles. The hidden constraints are the whole-vehicle OBB/front and rear overhangs, the real clearance of the EGO mirror struts and front overhang, the turning/sideslip phases, the contact/support pivots, the F1 visibility and trajectory, and the camera projection; no hidden fine assets are saved.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "The motorhome slides forward and right",
+    "criterion": "12.400–14.600 s: The toppled motorhome slides forward and right, crossing the white dashed line/right lane toward the right white solid line. Across both 12.400–14.600 s and 14.600–15.600 s: Motion continues during 14.600–15.600 s rather than a 90-degree rotation in place followed by a stop.",
+    "time_scope": "12.400–14.600 s: Forward/rightward slide and road-boundary crossing. 14.600–15.600 s: Continued motion rather than an in-place 90-degree rotation followed by a stop. Compare motion across both intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.9,
+          "end": 16.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.4,
+        14.6,
+        15.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "E8｜00:11.600–00:12.400, frames 279–298: V1 continues rolling over to the right about its longitudinal axis, transitioning from the shoulder-supported edge to the side wall touching the ground, the roof falling to the right and the underside intermittently facing the lens; the whole vehicle slides and rolls forward rather than rotating 90 degrees in place. At 12.2–12.4 seconds it presents a low, laterally slanted long silhouette in front of the camera, then slides right across the white dashed line; express the low silhouette using the toppled envelope and perspective; shell crushing is listed as separate semantics, and the fixed block is not shrunk. The specific intermediate faces are hidden by dust/fast motion; do not infer extra rollover revolutions. Camera bounce/lateral tilt is pronounced, yet it remains a single shot.",
+      "E9｜00:12.400–00:14.600, frames 299–350: V1 slides and rolls simultaneously forward and to the right, crossing the right lane from the left front toward the right white solid line, with the low dark underside and the light cream long side alternately revealed, gradually increasing its distance from the EGO. V2 recedes toward the horizon; the EGO decelerates noticeably, the downward flow of lane markings slows, and the frame gradually steadies. The flying, falling, bouncing, and scattering of shell pieces/brown strips/dark debris and the dust trail are retained in the final video; do not lay out a set of synchronously moving debris pieces.",
+      "E10｜00:14.600–00:15.600, frames 351–374: V1 keeps tumbling between the right white line and the grass/dirt, continuously reaching an upside-down pose with the chassis facing up and the roof shell on the ground. The living-quarters shell further bends, collapses, and cracks, and the breaches and strips scatter, as semantic_only; a single block does not prove the collapsed shape. At the end of the window the main wreck lies upside down on the right shoulder outside the white line, with some original broken pieces extending toward the road, not returning upright; no new vehicles.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "The upside-down state is established and preserved",
+    "criterion": "14.600–15.600 s: The same motorhome envelope ends in an upside-down state, original top face down on the shoulder and original bottom face up. It, during 15.600–20.208 s, retains that inversion with slight settling sway allowed. Across both 14.600–15.600 s and 15.600–20.208 s: Original faces are established by preceding continuous rotation rather than the appearance of one symmetric-block frame.",
+    "time_scope": "14.600–15.600 s: Upside-down state, original top down and original bottom up, established by 15.600 s. 15.600–20.208 s: Inversion retained. Original faces are identified through preceding continuous rotation.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.6,
+          "end": 15.35,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "肩部快速翻滚中逐源帧追踪同一固定包络的原始顶底面，连接倒置收束阶段。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.35,
+          "end": 15.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "确认二次翻倒收束时原顶面朝下、原底面朝上的连续倒置建立。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.3,
+          "end": 14.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "提供已知直立前态至后期翻滚的连续原面追踪，连接原有14.1s以后采样。",
+          "scope_role": "prerequisite"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.6,
+        15.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "E10｜00:14.600–00:15.600, frames 351–374: V1 keeps tumbling between the right white line and the grass/dirt, continuously reaching an upside-down pose with the chassis facing up and the roof shell on the ground. The living-quarters shell further bends, collapses, and cracks, and the breaches and strips scatter, as semantic_only; a single block does not prove the collapsed shape. At the end of the window the main wreck lies upside down on the right shoulder outside the white line, with some original broken pieces extending toward the road, not returning upright; no new vehicles.",
+      "E11｜00:15.600–00:18.600, frames 375–446: V1 essentially comes to rest on the right shoulder; slight settling sway is allowed but its world anchor is fixed; the EGO slowly approaches the debris area and decelerates. F1, in the middle front of the left lane, lifts from relatively flat, crumples, and approaches the EGO; its identity/source of force is unknown; do not identify it as a person. Near debris sweeps out through the bottom edge due to the camera's slow travel; the distant V2 and oncoming vehicles are still moving.",
+      "E12｜00:18.600–00:20.208, frames 447–485: F1 passes near the right front of the hood and, after partial occlusion by H1 and the MR/pole, slides toward the bottom frame edge, always avoiding the EGO body. The EGO almost stops; hood/mirror shake is minimal and the horizon steady; V1 remains upside down at the same right-shoulder position, the semantics of the black chassis facing up and the collapsed shell persist, and the dust thins; V2 is very far away; maintain no rescue, no people exiting vehicles, no flames, with the final state lasting to frame 485.",
+      "From 10.800–12.400 seconds, transition from the low side support edge at the left edge to the side wall touching the ground, and from 14.600–15.600 seconds to the upside-down pose with the roof shell on the ground; adjust the center-of-mass height each frame so that all eight corner points/edges/faces are above or in contact with the real bearing surface; do not fix the center and then rotate it into the ground. Check the full OBB and translational/rotational sweep of V1/V2/EGO, the mirror poles/hood/front overhang, and F1 clearance, especially 7.600–10.200 and after 18.600 seconds; normal traffic does not hit the wreck. Add subframes per output frame for fast flips/thin pieces/near the lens, with step size smaller than both the translation and edge sweep distance relative to relevant clearance/thickness; record per pair the first contact, minimum distance, raw maximum penetration, support error, tolerance, and unknowns; do not shrink boxes or hide models.",
+      "geometry: overall identity of V1/V2, full envelope, overtaking/approach/leaning/rollover/sliding-rolling/upside-down position on the right shoulder, the ego vehicle's visible occlusion and full check envelope, the continuous approach and bottom-edge occlusion of the coarse soft sheet F1, the road's two lanes and yellow/white boundaries, post-contact skid marks, original cinematography and deceleration. semantic_only: shell rupture at about 9.7 seconds, release of laminated board/debris, the complex shape of the collapsed and upside-down wreck, the real chassis/upward-facing wheel sets, general debris/dust and occlusion, synchronized reflections in the mirrors, and fine wrinkles of F1. A fixed box cannot express the collapsed shape after overturning; a single frame of a symmetric block is also insufficient to prove the chassis faces up—continuous rotation evidence is required, and the real structure remains uncovered. These items must not be falsely marked as passed.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP16",
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "The resting wreck stays at a fixed shoulder anchor",
+    "criterion": "In each of 15.600–18.600 s and 18.600–20.208 s: Its world anchor remains fixed. Only slight settling sway is allowed; it does not keep sliding or drift with the moving camera. Its projected approach follows the EGO’s slow travel.",
+    "time_scope": "15.600–18.600 s: fixed resting shoulder anchor; 18.600–20.208 s: continued fixed resting shoulder anchor through the ending; 15.600–20.208 s: Compare the resting shoulder anchor from 15.600 s through the ending at 20.208 s (frame 485); the shared anchor, settling-sway, no-sliding-or-camera-drift, and projected-approach requirements apply in both intervals and across their comparison.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.35,
+          "end": 15.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "确认路肩翻倒结束转入基本静止时的世界位置锚点。",
+          "scope_role": "boundary_context"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.6,
+        18.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "After 9.500 seconds, V1 moves forward and swings left, its rear rotating from the right side to directly ahead, then with the rear angled left and the front toward the right front, the whole vehicle crosses onto the yellow line/left gravel shoulder. V2 is revealed again and moves forward, away. V1 subsequently rolls over to the right from the left road edge, slides across the white dashed line, and moves toward the right white-solid-line shoulder, while the EGO decelerates and still approaches from the same viewpoint. Once the wreck on the right shoulder comes to rest it is fixed in world space and does not follow camera drift; the on-screen approach of F1 and its exit through the bottom edge are determined jointly by its own motion and the EGO's slow travel.",
+      "E11｜00:15.600–00:18.600, frames 375–446: V1 essentially comes to rest on the right shoulder; slight settling sway is allowed but its world anchor is fixed; the EGO slowly approaches the debris area and decelerates. F1, in the middle front of the left lane, lifts from relatively flat, crumples, and approaches the EGO; its identity/source of force is unknown; do not identify it as a person. Near debris sweeps out through the bottom edge due to the camera's slow travel; the distant V2 and oncoming vehicles are still moving.",
+      "E12｜00:18.600–00:20.208, frames 447–485: F1 passes near the right front of the hood and, after partial occlusion by H1 and the MR/pole, slides toward the bottom frame edge, always avoiding the EGO body. The EGO almost stops; hood/mirror shake is minimal and the horizon steady; V1 remains upside down at the same right-shoulder position, the semantics of the black chassis facing up and the collapsed shell persist, and the dust thins; V2 is very far away; maintain no rescue, no people exiting vehicles, no flames, with the final state lasting to frame 485.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP20",
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "The main wreck ends outside the right white line on the shoulder",
+    "criterion": "During 14.600–15.600 s, reached by 15.600 s: The main motorhome envelope rests upside down on the right shoulder outside the right white solid line, and during 15.600–20.208 s, remains at that shoulder location.",
+    "time_scope": "14.600–15.600 s: Establishment of the final upside-down shoulder placement, reached by 15.600 s; 15.600–20.208 s: Continued shoulder placement through the ending at 20.208 s (frame 485).",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.35,
+          "end": 15.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "确认二次翻倒末端主车体倒置落定于右白实线外路肩。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.3,
+          "end": 14.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "提供已知直立前态至后期翻滚的连续原面追踪，连接原有14.1s以后采样。",
+          "scope_role": "prerequisite"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        14.6,
+        15.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "E10｜00:14.600–00:15.600, frames 351–374: V1 keeps tumbling between the right white line and the grass/dirt, continuously reaching an upside-down pose with the chassis facing up and the roof shell on the ground. The living-quarters shell further bends, collapses, and cracks, and the breaches and strips scatter, as semantic_only; a single block does not prove the collapsed shape. At the end of the window the main wreck lies upside down on the right shoulder outside the white line, with some original broken pieces extending toward the road, not returning upright; no new vehicles.",
+      "E11｜00:15.600–00:18.600, frames 375–446: V1 essentially comes to rest on the right shoulder; slight settling sway is allowed but its world anchor is fixed; the EGO slowly approaches the debris area and decelerates. F1, in the middle front of the left lane, lifts from relatively flat, crumples, and approaches the EGO; its identity/source of force is unknown; do not identify it as a person. Near debris sweeps out through the bottom edge due to the camera's slow travel; the distant V2 and oncoming vehicles are still moving.",
+      "E12｜00:18.600–00:20.208, frames 447–485: F1 passes near the right front of the hood and, after partial occlusion by H1 and the MR/pole, slides toward the bottom frame edge, always avoiding the EGO body. The EGO almost stops; hood/mirror shake is minimal and the horizon steady; V1 remains upside down at the same right-shoulder position, the semantics of the black chassis facing up and the collapsed shell persist, and the dust thins; V2 is very far away; maintain no rescue, no people exiting vehicles, no flames, with the final state lasting to frame 485.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP16",
+      "CP17",
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "The initial lean does not start with unexplained whole-block hovering",
+    "criterion": "The lean does not start as unexplained whole-block hovering.",
+    "time_scope": "10.800–11.600 s: The beginning rightward lean does not start as unexplained whole-block hovering.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.3,
+          "end": 12.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.8,
+          "end": 11.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "初始右倾时左侧支撑连续性与接触转换边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.8,
+        11.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "E7｜00:10.800–00:11.600, frames 260–278: V1 moves forward at an angle near the left yellow line, rear angled left and front toward the right lane, gradually leaning toward the right side of the road; the support relation between its left side and the grass/dirt road edge is continuous, and the underside begins to show. Dust/falling pieces and curved tire marks behind appear only at contact points. The front of V1 is at one point adjacent to the left rear of V2 and occluded; do not fabricate a definite second impact or mechanical cause.",
+      "Position/orientation/non-collision velocity are continuous; the forward direction in normal driving comes from the tangent, and turning curvature is constrained by the full length and the implemented turning radius. Use shared velocity-endpoint curves or velocity integration; prohibit per-segment smoothstep stop-and-go, causeless lateral drift, polyline speed jumps, Bezier overshoot, and Euler flips. The catching up/moving forward/left turn of V1 and the EGO's leftward drift/deceleration are each evaluated continuously in world space; close-range occlusion is not a license for penetration. After collision there may be caused sideslip; contact may change velocity but must not jump position; falling/rolling transfers support using continuous angles and the actual rotation envelope.",
+      "From 10.800–12.400 seconds, transition from the low side support edge at the left edge to the side wall touching the ground, and from 14.600–15.600 seconds to the upside-down pose with the roof shell on the ground; adjust the center-of-mass height each frame so that all eight corner points/edges/faces are above or in contact with the real bearing surface; do not fix the center and then rotate it into the ground. Check the full OBB and translational/rotational sweep of V1/V2/EGO, the mirror poles/hood/front overhang, and F1 clearance, especially 7.600–10.200 and after 18.600 seconds; normal traffic does not hit the wreck. Add subframes per output frame for fast flips/thin pieces/near the lens, with step size smaller than both the translation and edge sweep distance relative to relevant clearance/thickness; record per pair the first contact, minimum distance, raw maximum penetration, support error, tolerance, and unknowns; do not shrink boxes or hide models.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "The rotating envelope transfers support without ground penetration",
+    "criterion": "During 11.600–12.400 s, 12.400–14.600 s, and 14.600–15.600 s: Contact transfers continuously between the transformed envelope’s corners, edges and faces and the road/shoulder bearing surfaces. Across 11.600–12.400 s, 12.400–14.600 s, 14.600–15.600 s, and 15.600–20.208 s (all listed intervals): All envelope points remain above or on the real surface, without ground penetration or unexplained hovering. During 15.600–20.208 s, the resting upside-down envelope remains ground-supported.",
+    "time_scope": "11.600–12.400 s: First topple; 12.400–14.600 s: Slide-roll; 14.600–15.600 s: Shoulder tumble; 15.600–20.208 s: Resting ground support. Contact transfer, surface clearance and resting support apply in their listed intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.6,
+          "end": 12.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "支撑边缘向侧壁着地的连续接触转换",
+          "scope_role": ""
+        },
+        {
+          "start": 12.4,
+          "end": 14.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "滑滚中角、棱、面交替承重及离地后回接地面",
+          "scope_role": ""
+        },
+        {
+          "start": 14.6,
+          "end": 15.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "肩部翻滚向倒置落地支撑的关键接触转换",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.6,
+        12.4,
+        14.6,
+        15.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "Accidents keep first contact → response → sliding/flipping → final state; rolling is a continuous rotation of the same rigid body; check the contact of the bottom/edges/top with the ground and the airborne windows; forbid ground interpenetration or overall scaling. Support from a box is only coarse occupancy evidence and does not prove tire ground force, suspension, collision energy, or body-shell damage physics. For an independent bouncing tire, check fall → ground contact → lift-off/rest; with no subsequent external collision it must not gain height without cause; if there is a new collision, record its source; do not uniformly force every bounce to decay.",
+      "E8｜00:11.600–00:12.400, frames 279–298: V1 continues rolling over to the right about its longitudinal axis, transitioning from the shoulder-supported edge to the side wall touching the ground, the roof falling to the right and the underside intermittently facing the lens; the whole vehicle slides and rolls forward rather than rotating 90 degrees in place. At 12.2–12.4 seconds it presents a low, laterally slanted long silhouette in front of the camera, then slides right across the white dashed line; express the low silhouette using the toppled envelope and perspective; shell crushing is listed as separate semantics, and the fixed block is not shrunk. The specific intermediate faces are hidden by dust/fast motion; do not infer extra rollover revolutions. Camera bounce/lateral tilt is pronounced, yet it remains a single shot.",
+      "E10｜00:14.600–00:15.600, frames 351–374: V1 keeps tumbling between the right white line and the grass/dirt, continuously reaching an upside-down pose with the chassis facing up and the roof shell on the ground. The living-quarters shell further bends, collapses, and cracks, and the breaches and strips scatter, as semantic_only; a single block does not prove the collapsed shape. At the end of the window the main wreck lies upside down on the right shoulder outside the white line, with some original broken pieces extending toward the road, not returning upright; no new vehicles.",
+      "Position/orientation/non-collision velocity are continuous; the forward direction in normal driving comes from the tangent, and turning curvature is constrained by the full length and the implemented turning radius. Use shared velocity-endpoint curves or velocity integration; prohibit per-segment smoothstep stop-and-go, causeless lateral drift, polyline speed jumps, Bezier overshoot, and Euler flips. The catching up/moving forward/left turn of V1 and the EGO's leftward drift/deceleration are each evaluated continuously in world space; close-range occlusion is not a license for penetration. After collision there may be caused sideslip; contact may change velocity but must not jump position; falling/rolling transfers support using continuous angles and the actual rotation envelope.",
+      "From 10.800–12.400 seconds, transition from the low side support edge at the left edge to the side wall touching the ground, and from 14.600–15.600 seconds to the upside-down pose with the roof shell on the ground; adjust the center-of-mass height each frame so that all eight corner points/edges/faces are above or in contact with the real bearing surface; do not fix the center and then rotate it into the ground. Check the full OBB and translational/rotational sweep of V1/V2/EGO, the mirror poles/hood/front overhang, and F1 clearance, especially 7.600–10.200 and after 18.600 seconds; normal traffic does not hit the wreck. Add subframes per output frame for fast flips/thin pieces/near the lens, with step size smaller than both the translation and edge sweep distance relative to relevant clearance/thickness; record per pair the first contact, minimum distance, raw maximum penetration, support error, tolerance, and unknowns; do not shrink boxes or hide models.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP11",
+      "CP12",
+      "CP14",
+      "CP16",
+      "CP17",
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "The motorhome preserves the hood and mirror solid boundaries",
+    "criterion": "Across 2.600–7.600 s, 7.600–10.200 s, and 10.200–10.800 s (all listed intervals): The motorhome envelope and hood/right mirror/struts preserve solid boundaries without interpenetration or enclosing the EGO. Close spacing, limited surface contact and the specified occlusion are allowed; the hidden exact contact point and cause are not invented.",
+    "time_scope": "2.600–7.600 s: Alongside passage; 7.600–10.200 s: Close swing, especially 7.600–10.200 s; 10.200–10.800 s: Pulling away. Compare visible boundaries across the partly occluded close passage and the transition to pulling away.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.1,
+          "end": 11.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.6,
+          "end": 10.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近距离压入和摆转时车体与引擎盖、右镜及支杆的接触边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.6,
+        7.6,
+        10.2,
+        10.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "EGO consists only of the camera root, a non-rendered complete camera-car checking envelope, and the visible parts that genuinely serve a near-field occlusion/contact function: H1 one coarse curved thick block represents the light gray-white hood below; ML/MR one coarse vertical rectangular mirror body each and minimal support struts, with the right mirror clearer; the lower-right oblique part and struts keep minimal continuous bar blocks within the same ego-vehicle near-field envelope. The parts are fixed relative to the vehicle and present throughout the film, especially necessary during the V1 approach at 7.600–10.200 seconds and when the soft sheet passes after 18.600 seconds. Removing them would lose the visible clearance of the close approach and the lower-edge occlusion of the soft sheet. The mirror surface is not a passage; do not add a complete vehicle exterior/interior/occupants; synchronized reflections in the mirror serve only as semantic_only, and no separate vehicle is created.",
+      "The EGO starts in the left lane, with V2 far ahead to the right; V1 catches up from the EGO's right rear and slowly pulls ahead. First the front-end profile with the upper front overhang/cab is revealed, then the long side occupies almost the right half of the frame, with the front gradually receding while the rear remains close. From 7.600–9.500 seconds the side of V1 presses in from right toward center, blocking most of the right-front road /V2, and the clearance between the right-front edge of H1 and the MR shrinks; meanwhile the EGO moves toward the left yellow line, and the yellow line shifts further toward the center in projection. The actual contact is hidden by the near vehicle body/hood; the cinematography must not be changed to show the contact.",
+      "E4｜00:07.600–00:09.500, frames 183–228: The large rear side surface of V1 closes in laterally from right toward center, blocking the right-front road /V2, and the clearance at the right-front edge of MR/H1 shrinks markedly. The EGO continuously moves toward the left yellow line, and frame shake increases. First complete a feasible layout for the full length of the motorhome passing, then the swing occurs; the EGO must not be enclosed within the long vehicle block; the visible relation of close-range scraping/squeezing/limited surface contact is preserved, but the specific contact point and cause are not confirmed. At this point the shell is still intact; damage does not occur early.",
+      "Position/orientation/non-collision velocity are continuous; the forward direction in normal driving comes from the tangent, and turning curvature is constrained by the full length and the implemented turning radius. Use shared velocity-endpoint curves or velocity integration; prohibit per-segment smoothstep stop-and-go, causeless lateral drift, polyline speed jumps, Bezier overshoot, and Euler flips. The catching up/moving forward/left turn of V1 and the EGO's leftward drift/deceleration are each evaluated continuously in world space; close-range occlusion is not a license for penetration. After collision there may be caused sideslip; contact may change velocity but must not jump position; falling/rolling transfers support using continuous angles and the actual rotation envelope.",
+      "From 10.800–12.400 seconds, transition from the low side support edge at the left edge to the side wall touching the ground, and from 14.600–15.600 seconds to the upside-down pose with the roof shell on the ground; adjust the center-of-mass height each frame so that all eight corner points/edges/faces are above or in contact with the real bearing surface; do not fix the center and then rotate it into the ground. Check the full OBB and translational/rotational sweep of V1/V2/EGO, the mirror poles/hood/front overhang, and F1 clearance, especially 7.600–10.200 and after 18.600 seconds; normal traffic does not hit the wreck. Add subframes per output frame for fast flips/thin pieces/near the lens, with step size smaller than both the translation and edge sweep distance relative to relevant clearance/thickness; record per pair the first contact, minimum distance, raw maximum penetration, support error, tolerance, and unknowns; do not shrink boxes or hide models.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP01",
+      "CP02",
+      "CP08",
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "Vehicle boundaries are preserved without a new motorhome–transport impact",
+    "criterion": "Across 7.600–10.200 s, 10.200–11.600 s, 11.600–15.600 s, and 15.600–20.208 s (all listed intervals): The motorhome and transport combination preserve their solid envelopes without passing through one another. No definite added collision or resulting push/deflection between them is introduced. During 15.600–20.208 s: Normal traffic remains clear of the resting wreck without hitting or passing through it. Across all listed intervals: The described occluded proximity does not supply a new crash cause.",
+    "time_scope": "7.600–10.200 s: Close approach; 10.200–11.600 s: Reappearance and proximity; 11.600–15.600 s: Accident and separation; 15.600–20.208 s: Post-settling traffic through the ending. Compare visible boundaries and trajectories across these phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.8,
+          "end": 11.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "房车前部邻近运输组合左后部时的可见边界与轨迹连续性",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.6,
+        10.2,
+        11.6,
+        15.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "For ordinary driving/deceleration/turning, check continuity of position and velocity, distinguishing heading from direction of motion: in sideslip or post-collision lateral movement they may differ, but normal driving must not drift sideways without cause. The vehicle envelope, road clearance, earliest surface contact, and post-contact response must hold together; do not rely only on centroid/anchor coincidence. Coarser geometry cannot fix velocity jumps in the old position table.",
+      "V1 The only self-propelled motorhome: the white cab and the light-cream tall, long living compartment are joined as the same vehicle; L0 has only one complete fixed cuboid, stably distinguished by light cream color. V2 The only long transport combination ahead: the dark gray-blue tractor unit and the front and rear sections of khaki gray-brown cargo boxes are represented as a whole by one very long fixed cuboid, with no key relative folding; do not split it into three vehicles or add hinges. All ordinary distant same-direction/oncoming vehicles get one block per identity; the exact number of distant white-gray small cars, white box trucks and a few same-direction silhouettes is unknown, so the implementation chooses the minimum number sufficient to preserve the traffic flow and registers it, without falsely claiming the source has counted them. V2 keeps driving away in the right lane, does not stop, does not rescue, and no definite collision with V1 is added.",
+      "E7｜00:10.800–00:11.600, frames 260–278: V1 moves forward at an angle near the left yellow line, rear angled left and front toward the right lane, gradually leaning toward the right side of the road; the support relation between its left side and the grass/dirt road edge is continuous, and the underside begins to show. Dust/falling pieces and curved tire marks behind appear only at contact points. The front of V1 is at one point adjacent to the left rear of V2 and occluded; do not fabricate a definite second impact or mechanical cause.",
+      "From 10.800–12.400 seconds, transition from the low side support edge at the left edge to the side wall touching the ground, and from 14.600–15.600 seconds to the upside-down pose with the roof shell on the ground; adjust the center-of-mass height each frame so that all eight corner points/edges/faces are above or in contact with the real bearing surface; do not fix the center and then rotate it into the ground. Check the full OBB and translational/rotational sweep of V1/V2/EGO, the mirror poles/hood/front overhang, and F1 clearance, especially 7.600–10.200 and after 18.600 seconds; normal traffic does not hit the wreck. Add subframes per output frame for fast flips/thin pieces/near the lens, with step size smaller than both the translation and edge sweep distance relative to relevant clearance/thickness; record per pair the first contact, minimum distance, raw maximum penetration, support error, tolerance, and unknowns; do not shrink boxes or hide models."
+    ],
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP10",
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Continuous individual position, pose, and non-collision velocity",
+    "criterion": "Across 2.600–7.600 s, 7.600–10.200 s, 10.200–11.600 s, 11.600–12.400 s, 12.400–14.600 s, 14.600–15.600 s, 15.600–18.600 s, and 18.600–20.208 s (all listed intervals): The motorhome, transport combination, wreck, and soft sheet change position and pose continuously, with motion connecting across occlusion and intermediate angles retained during tumbling. In the absence of a contact impulse, their speed also joins smoothly, without unexplained stop-and-go or sudden acceleration at action-phase boundaries. Judge using road references and perspective changes, rather than treating normal projected acceleration during an approach to the camera as a speed jump. Contact may change velocity but cannot make position or pose jump instantaneously.",
+    "time_scope": "2.600–7.600 s: Alongside passage; 7.600–10.200 s: Close swing; 10.200–11.600 s: Pulling away and lean; 11.600–12.400 s: First topple; 12.400–14.600 s: Slide-roll; 14.600–15.600 s: Shoulder tumble; 15.600–18.600 s: Post-settling wreck and sheet approach; 18.600–20.208 s: Final sheet passage. Motion continuity within all selected intervals. Compare visible states across occlusion, phase transitions, and before and after contact.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.6,
+          "end": 10.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "近距压入及遮挡接触阶段前后的位姿连续性",
+          "scope_role": ""
+        },
+        {
+          "start": 12.075,
+          "end": 12.325,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次落路接触前后的位姿连续性",
+          "scope_role": ""
+        },
+        {
+          "start": 15.35,
+          "end": 15.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "肩部翻倒收束至倒置末态的连续位姿",
+          "scope_role": ""
+        },
+        {
+          "start": 19.333,
+          "end": 19.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "软片遮挡及底边出框前后的连续位置与姿态",
+          "scope_role": ""
+        },
+        {
+          "start": 10.2,
+          "end": 10.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速拉远并转露另一侧时的位置与连续旋转角度",
+          "scope_role": ""
+        },
+        {
+          "start": 11.6,
+          "end": 15.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首翻、滑滚及肩部翻倒中的中间姿态与接触前后位置连续性",
+          "scope_role": ""
+        },
+        {
+          "start": 15.6,
+          "end": 18.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "软片由平展翻起、折叠并接近时的连续位置与姿态",
+          "scope_role": ""
+        },
+        {
+          "start": 2.6,
+          "end": 7.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐并排行驶阶段及5.6s边界的速度连接源帧。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.8,
+          "end": 11.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐拉开至初倾阶段的非碰撞速度连续连接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.6,
+        7.6,
+        10.2,
+        11.6,
+        12.4,
+        14.6,
+        15.6,
+        18.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "For ordinary driving/deceleration/turning, check continuity of position and velocity, distinguishing heading from direction of motion: in sideslip or post-collision lateral movement they may differ, but normal driving must not drift sideways without cause. The vehicle envelope, road clearance, earliest surface contact, and post-contact response must hold together; do not rely only on centroid/anchor coincidence. Coarser geometry cannot fix velocity jumps in the old position table.",
+      "Record presentation_time (video time), event_time (time of the same event state), and camera_time (camera evaluation time) separately; for an ordinary single pass they may be identical, while slow motion/replay is explicitly mapped. Event time within a shot is monotonic, with no reverse playback back to position; hard cuts may jump back. The slope of the mapping multiplies screen motion speed, so a very short interval must not be used to advance a large amount of state to force a contact moment. Preserve the original footage's explicit variable-speed design; where the source only says slow motion without giving intermediate rates, do not introduce fast-motion spikes on your own.",
+      "In non-impact phases, position and velocity are continuous; Hermite/splines with shared endpoint velocities or explicit velocity integration may be used. Do not by default make every segment's smoothstep stop to zero before starting again; nor use polyline position tables that produce unmotivated velocity jumps. Smooth does not mean physically correct: still check distance/time, overshoot, actual contact, angular velocity, and camera projection. Impacts may cause abrupt velocity changes, but they must occur after established contact and must not involve position teleportation. Fast actions must not all be flattened into slow motion.",
+      "Original cinematography, counts, key windows, and end states are constraints; intermediate coordinates, velocities, and poses invented by generated code are not source ground truth and may be re-solved with a trace kept. If a fixed distance and time are incompatible, report the conflict and the adjustable implementation parameters; do not silently delete events or rearrange cut points. Rotations use continuous short arcs or explicit full turns; Euler wraparound must not be used to create jumps.",
+      "Position/orientation/non-collision velocity are continuous; the forward direction in normal driving comes from the tangent, and turning curvature is constrained by the full length and the implemented turning radius. Use shared velocity-endpoint curves or velocity integration; prohibit per-segment smoothstep stop-and-go, causeless lateral drift, polyline speed jumps, Bezier overshoot, and Euler flips. The catching up/moving forward/left turn of V1 and the EGO's leftward drift/deceleration are each evaluated continuously in world space; close-range occlusion is not a license for penetration. After collision there may be caused sideslip; contact may change velocity but must not jump position; falling/rolling transfers support using continuous angles and the actual rotation envelope."
+    ],
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP02",
+      "CP09",
+      "CP11",
+      "CP14",
+      "CP16",
+      "CP20",
+      "CP36",
+      "CP38",
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "Smooth lateral motion and the prescribed motorhome press-in",
+    "criterion": "Lateral motion connects smoothly rather than drifting sideways without cause. The prescribed motorhome press-in is retained, and caused post-contact sideslip may differ from heading. Proxy facing is assessed under the original viewpoint without added arrows, noses or camera changes.",
+    "time_scope": "0.000–9.500 s: Visible smooth lateral motion, the prescribed motorhome press-in, and proxy facing assessed under the original viewpoint. The assessment ends at 9.500 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0,
+          "end": 9.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐正常行驶和指定挤压避让阶段的横向连续运动源帧。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "representation_profile=driving_l0_blocks. L0 is a local geometric representation, not an SAE driving-automation level. By default each distinct vehicle identity is one cuboid, preserving full dimensions, long axis as forward, position, pose, count, projected frame coverage, and root trajectory; do not build cabs, cargo-box segments, windows, wheels, wheel arches, mirrors and lights, grilles, chassis, or complex post-collision body shells. Colors may be used sparingly to distinguish identities; do not use visible arrows to mark forward direction.",
+      "For ordinary driving/deceleration/turning, check continuity of position and velocity, distinguishing heading from direction of motion: in sideslip or post-collision lateral movement they may differ, but normal driving must not drift sideways without cause. The vehicle envelope, road clearance, earliest surface contact, and post-contact response must hold together; do not rely only on centroid/anchor coincidence. Coarser geometry cannot fix velocity jumps in the old position table.",
+      "Keep the established camera viewpoints. Check proxy facing only under the original cinematography; do not add arrows or noses or change camera positions to make facing discernible. If it is unobservable, record that truthfully.",
+      "The EGO starts in the left lane, with V2 far ahead to the right; V1 catches up from the EGO's right rear and slowly pulls ahead. First the front-end profile with the upper front overhang/cab is revealed, then the long side occupies almost the right half of the frame, with the front gradually receding while the rear remains close. From 7.600–9.500 seconds the side of V1 presses in from right toward center, blocking most of the right-front road /V2, and the clearance between the right-front edge of H1 and the MR shrinks; meanwhile the EGO moves toward the left yellow line, and the yellow line shifts further toward the center in projection. The actual contact is hidden by the near vehicle body/hood; the cinematography must not be changed to show the contact.",
+      "E4｜00:07.600–00:09.500, frames 183–228: The large rear side surface of V1 closes in laterally from right toward center, blocking the right-front road /V2, and the clearance at the right-front edge of MR/H1 shrinks markedly. The EGO continuously moves toward the left yellow line, and frame shake increases. First complete a feasible layout for the full length of the motorhome passing, then the swing occurs; the EGO must not be enclosed within the long vehicle block; the visible relation of close-range scraping/squeezing/limited surface contact is preserved, but the specific contact point and cause are not confirmed. At this point the shell is still intact; damage does not occur early.",
+      "Position/orientation/non-collision velocity are continuous; the forward direction in normal driving comes from the tangent, and turning curvature is constrained by the full length and the implemented turning radius. Use shared velocity-endpoint curves or velocity integration; prohibit per-segment smoothstep stop-and-go, causeless lateral drift, polyline speed jumps, Bezier overshoot, and Euler flips. The catching up/moving forward/left turn of V1 and the EGO's leftward drift/deceleration are each evaluated continuously in world space; close-range occlusion is not a license for penetration. After collision there may be caused sideslip; contact may change velocity but must not jump position; falling/rolling transfers support using continuous angles and the actual rotation envelope.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "Two wide lanes retain their boundary lines and opening lane assignment",
+    "criterion": "During both 0.000–2.600 s and 12.400–14.600 s, The road has two wide same-direction lanes, a solid yellow left boundary, a white dashed divider with relatively long gaps and a solid white right boundary adjoining the narrow shoulder. These are ground-hugging route/boundary strips extending in perspective. During the opening at 0.000–2.600 s only, The EGO is in the left lane, yellow line to its left and dashed line at the right front, with the transport combination far ahead to the right.",
+    "time_scope": "0.000–2.600 s: clear opening road layout and the specified EGO/transport lane assignment and relative placement; 12.400–14.600 s: clear road layout during the cross-lane slide. The road layout requirements apply across clear views in both intervals; the specified EGO/transport lane assignment and relative placement apply only to the opening, not the later slide view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.9,
+          "end": 15.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.6,
+        12.4,
+        14.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "ROAD is a minimal continuous road load-bearing surface that gently slopes uphill and extends straight toward a low, flat horizon, with two wide lanes in this direction; LEFT_SHOULDER and RIGHT_SHOULDER are represented by minimal continuously connected load-bearing strips for the necessary slope/curb support. On the left there is a solid yellow line, beyond it a narrow gravel shoulder and then a wide grass median; on the right there is a solid white line, a narrow gray shoulder and grassy soil; between the two lanes is a white dashed line with relatively long gaps. Keep only these necessary ground-hugging line strips and the left curb support edge; the fine grooves of the rumble strip belong to semantic_only. Keep the oncoming road on the other side of the median, and do not let same-direction and oncoming traffic mix. The curved accident friction marks use a small number of continuous ground-hugging dark strips that grow after the corresponding contacts, not laid out completely in advance.",
+      "The EGO starts in the left lane, with V2 far ahead to the right; V1 catches up from the EGO's right rear and slowly pulls ahead. First the front-end profile with the upper front overhang/cab is revealed, then the long side occupies almost the right half of the frame, with the front gradually receding while the rear remains close. From 7.600–9.500 seconds the side of V1 presses in from right toward center, blocking most of the right-front road /V2, and the clearance between the right-front edge of H1 and the MR shrinks; meanwhile the EGO moves toward the left yellow line, and the yellow line shifts further toward the center in projection. The actual contact is hidden by the near vehicle body/hood; the cinematography must not be changed to show the contact.",
+      "E1｜00:00.000–00:02.600, frames 1–62: The EGO keeps moving forward in the left lane with slight bouncing; V2 keeps moving forward at the right front and slightly closer; oncoming traffic is normal; the yellow line on the left and the white dashed line at the right front flow downward, and the hood and both mirrors remain at the bottom throughout. Only at the end of the window does V1 partially reveal its upper front and cab profile from the right side.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "The transport combination continues in the right lane and recedes after reveal",
+    "criterion": "Across both 0.000–2.600 s and 10.200–20.208 s: The single transport combination keeps driving forward in the right lane without stopping, reversing or switching into the EGO’s left lane. During 10.200–20.208 s: It is revealed again and continues away toward the horizon, at the ending of 10.200–20.208 s, very far ahead.",
+    "time_scope": "0.000–2.600 s: opening right-lane travel; 10.200–20.208 s: reveal and recession through the ending. Compare clear views before occlusion and after reappearance; the very-far-ahead state applies at the ending, not at reveal.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.7,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.6,
+        10.2,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "V1 The only self-propelled motorhome: the white cab and the light-cream tall, long living compartment are joined as the same vehicle; L0 has only one complete fixed cuboid, stably distinguished by light cream color. V2 The only long transport combination ahead: the dark gray-blue tractor unit and the front and rear sections of khaki gray-brown cargo boxes are represented as a whole by one very long fixed cuboid, with no key relative folding; do not split it into three vehicles or add hinges. All ordinary distant same-direction/oncoming vehicles get one block per identity; the exact number of distant white-gray small cars, white box trucks and a few same-direction silhouettes is unknown, so the implementation chooses the minimum number sufficient to preserve the traffic flow and registers it, without falsely claiming the source has counted them. V2 keeps driving away in the right lane, does not stop, does not rescue, and no definite collision with V1 is added.",
+      "After 9.500 seconds, V1 moves forward and swings left, its rear rotating from the right side to directly ahead, then with the rear angled left and the front toward the right front, the whole vehicle crosses onto the yellow line/left gravel shoulder. V2 is revealed again and moves forward, away. V1 subsequently rolls over to the right from the left road edge, slides across the white dashed line, and moves toward the right white-solid-line shoulder, while the EGO decelerates and still approaches from the same viewpoint. Once the wreck on the right shoulder comes to rest it is fixed in world space and does not follow camera drift; the on-screen approach of F1 and its exit through the bottom edge are determined jointly by its own motion and the EGO's slow travel.",
+      "E6｜00:10.200–00:10.800, frames 246–259: The rear of V1 briefly faces the camera directly and quickly pulls away, with the rear toward screen left and the front toward the right front, the whole vehicle crossing toward the left yellow line and the outer gravel; the other side is revealed through continuous rotation, still the same vehicle with unchanged damage attribution. The EGO also moves forward hugging the yellow line; V2 reappears in the right lane and drives away.",
+      "E9｜00:12.400–00:14.600, frames 299–350: V1 slides and rolls simultaneously forward and to the right, crossing the right lane from the left front toward the right white solid line, with the low dark underside and the light cream long side alternately revealed, gradually increasing its distance from the EGO. V2 recedes toward the horizon; the EGO decelerates noticeably, the downward flow of lane markings slows, and the frame gradually steadies. The flying, falling, bouncing, and scattering of shell pieces/brown strips/dark debris and the dust trail are retained in the final video; do not lay out a set of synchronously moving debris pieces.",
+      "E11｜00:15.600–00:18.600, frames 375–446: V1 essentially comes to rest on the right shoulder; slight settling sway is allowed but its world anchor is fixed; the EGO slowly approaches the debris area and decelerates. F1, in the middle front of the left lane, lifts from relatively flat, crumples, and approaches the EGO; its identity/source of force is unknown; do not identify it as a person. Near debris sweeps out through the bottom edge due to the camera's slow travel; the distant V2 and oncoming vehicles are still moving.",
+      "E12｜00:18.600–00:20.208, frames 447–485: F1 passes near the right front of the hood and, after partial occlusion by H1 and the MR/pole, slides toward the bottom frame edge, always avoiding the EGO body. The EGO almost stops; hood/mirror shake is minimal and the horizon steady; V1 remains upside down at the same right-shoulder position, the semantics of the black chassis facing up and the collapsed shell persist, and the dust thins; V2 is very far away; maintain no rescue, no people exiting vehicles, no flames, with the final state lasting to frame 485.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "Oncoming traffic stays across the median",
+    "criterion": "Across both 0.000–2.600 s and 12.400–14.600 s: Oncoming traffic remains on the road across the median to the left, traveling opposite to the two same-direction lanes; the two traffic streams do not mix. The motorhome’s required excursion to the left yellow-line/gravel edge during the accident is not an added transfer to the oncoming road.",
+    "time_scope": "0.000–2.600 s: traffic separation in the opening; 12.400–14.600 s: traffic separation in the later cross-lane slide view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.9,
+          "end": 15.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.6,
+        12.4,
+        14.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "V1 The only self-propelled motorhome: the white cab and the light-cream tall, long living compartment are joined as the same vehicle; L0 has only one complete fixed cuboid, stably distinguished by light cream color. V2 The only long transport combination ahead: the dark gray-blue tractor unit and the front and rear sections of khaki gray-brown cargo boxes are represented as a whole by one very long fixed cuboid, with no key relative folding; do not split it into three vehicles or add hinges. All ordinary distant same-direction/oncoming vehicles get one block per identity; the exact number of distant white-gray small cars, white box trucks and a few same-direction silhouettes is unknown, so the implementation chooses the minimum number sufficient to preserve the traffic flow and registers it, without falsely claiming the source has counted them. V2 keeps driving away in the right lane, does not stop, does not rescue, and no definite collision with V1 is added.",
+      "ROAD is a minimal continuous road load-bearing surface that gently slopes uphill and extends straight toward a low, flat horizon, with two wide lanes in this direction; LEFT_SHOULDER and RIGHT_SHOULDER are represented by minimal continuously connected load-bearing strips for the necessary slope/curb support. On the left there is a solid yellow line, beyond it a narrow gravel shoulder and then a wide grass median; on the right there is a solid white line, a narrow gray shoulder and grassy soil; between the two lanes is a white dashed line with relatively long gaps. Keep only these necessary ground-hugging line strips and the left curb support edge; the fine grooves of the rumble strip belong to semantic_only. Keep the oncoming road on the other side of the median, and do not let same-direction and oncoming traffic mix. The curved accident friction marks use a small number of continuous ground-hugging dark strips that grow after the corresponding contacts, not laid out completely in advance.",
+      "After 9.500 seconds, V1 moves forward and swings left, its rear rotating from the right side to directly ahead, then with the rear angled left and the front toward the right front, the whole vehicle crosses onto the yellow line/left gravel shoulder. V2 is revealed again and moves forward, away. V1 subsequently rolls over to the right from the left road edge, slides across the white dashed line, and moves toward the right white-solid-line shoulder, while the EGO decelerates and still approaches from the same viewpoint. Once the wreck on the right shoulder comes to rest it is fixed in world space and does not follow camera drift; the on-screen approach of F1 and its exit through the bottom edge are determined jointly by its own motion and the EGO's slow travel."
+    ],
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "Friction marks grow after the corresponding accident contacts",
+    "criterion": "During 10.800–15.600 s: A small number of continuous ground-hugging dark friction strips grow only after the corresponding accident contacts. Across both 0.000–2.600 s and 10.800–15.600 s: The complete marks are not prelaid.",
+    "time_scope": "0.000–2.600 s: Opening absence baseline; 10.800–15.600 s: Contact-linked growth of dark friction strips, compared with the opening.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.3,
+          "end": 16.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.6,
+          "end": 12.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首翻时车壳实际接地与对应新摩擦痕首次形成的接触边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        2.6,
+        10.8,
+        15.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "ROAD is a minimal continuous road load-bearing surface that gently slopes uphill and extends straight toward a low, flat horizon, with two wide lanes in this direction; LEFT_SHOULDER and RIGHT_SHOULDER are represented by minimal continuously connected load-bearing strips for the necessary slope/curb support. On the left there is a solid yellow line, beyond it a narrow gravel shoulder and then a wide grass median; on the right there is a solid white line, a narrow gray shoulder and grassy soil; between the two lanes is a white dashed line with relatively long gaps. Keep only these necessary ground-hugging line strips and the left curb support edge; the fine grooves of the rumble strip belong to semantic_only. Keep the oncoming road on the other side of the median, and do not let same-direction and oncoming traffic mix. The curved accident friction marks use a small number of continuous ground-hugging dark strips that grow after the corresponding contacts, not laid out completely in advance.",
+      "E7｜00:10.800–00:11.600, frames 260–278: V1 moves forward at an angle near the left yellow line, rear angled left and front toward the right lane, gradually leaning toward the right side of the road; the support relation between its left side and the grass/dirt road edge is continuous, and the underside begins to show. Dust/falling pieces and curved tire marks behind appear only at contact points. The front of V1 is at one point adjacent to the left rear of V2 and occluded; do not fabricate a definite second impact or mechanical cause.",
+      "E9｜00:12.400–00:14.600, frames 299–350: V1 slides and rolls simultaneously forward and to the right, crossing the right lane from the left front toward the right white solid line, with the low dark underside and the light cream long side alternately revealed, gradually increasing its distance from the EGO. V2 recedes toward the horizon; the EGO decelerates noticeably, the downward flow of lane markings slows, and the frame gradually steadies. The flying, falling, bouncing, and scattering of shell pieces/brown strips/dark debris and the dust trail are retained in the final video; do not lay out a set of synchronously moving debris pieces.",
+      "E10｜00:14.600–00:15.600, frames 351–374: V1 keeps tumbling between the right white line and the grass/dirt, continuously reaching an upside-down pose with the chassis facing up and the roof shell on the ground. The living-quarters shell further bends, collapses, and cracks, and the breaches and strips scatter, as semantic_only; a single block does not prove the collapsed shape. At the end of the window the main wreck lies upside down on the right shoulder outside the white line, with some original broken pieces extending toward the road, not returning upright; no new vehicles.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP21",
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Completed friction marks remain attached to their road locations",
+    "criterion": "The generated ground-hugging friction strips retain their road/contact-path locations. They do not drift with the camera or lengthen onto a new untravelled route while the wreck anchor remains fixed.",
+    "time_scope": "15.600–20.208 s: Post-settling phase through the ending. Compare visible marks against their road locations with the wreck anchor fixed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "ROAD is a minimal continuous road load-bearing surface that gently slopes uphill and extends straight toward a low, flat horizon, with two wide lanes in this direction; LEFT_SHOULDER and RIGHT_SHOULDER are represented by minimal continuously connected load-bearing strips for the necessary slope/curb support. On the left there is a solid yellow line, beyond it a narrow gravel shoulder and then a wide grass median; on the right there is a solid white line, a narrow gray shoulder and grassy soil; between the two lanes is a white dashed line with relatively long gaps. Keep only these necessary ground-hugging line strips and the left curb support edge; the fine grooves of the rumble strip belong to semantic_only. Keep the oncoming road on the other side of the median, and do not let same-direction and oncoming traffic mix. The curved accident friction marks use a small number of continuous ground-hugging dark strips that grow after the corresponding contacts, not laid out completely in advance.",
+      "The sole camera is fixed to the front of the large EGO, facing forward, mounted fairly high with the hood visible below, maintaining wide-angle perspective, a slightly curved horizon, and the usual slight tilt toward the lower right. The hood, left and right mirrors, and poles are fixed relative to the camera and bounce slightly with the vehicle; during the approach and the rollover the shake/lateral tilt increases, then gradually stabilizes. The camera vehicle genuinely moves forward, hugs the left yellow line, and steers/decelerates; the road must not be slid or scaled as a whole V1 to simulate forward motion; no external camera positions, cuts, or digital zoom. Specific intrinsics and shake amplitudes have no source values; implemented values must be registered and the projection verified.",
+      "E11｜00:15.600–00:18.600, frames 375–446: V1 essentially comes to rest on the right shoulder; slight settling sway is allowed but its world anchor is fixed; the EGO slowly approaches the debris area and decelerates. F1, in the middle front of the left lane, lifts from relatively flat, crumples, and approaches the EGO; its identity/source of force is unknown; do not identify it as a person. Near debris sweeps out through the bottom edge due to the camera's slow travel; the distant V2 and oncoming vehicles are still moving.",
+      "E12｜00:18.600–00:20.208, frames 447–485: F1 passes near the right front of the hood and, after partial occlusion by H1 and the MR/pole, slides toward the bottom frame edge, always avoiding the EGO body. The EGO almost stops; hood/mirror shake is minimal and the horizon steady; V1 remains upside down at the same right-shoulder position, the semantics of the black chassis facing up and the collapsed shell persist, and the dust thins; V2 is very far away; maintain no rescue, no people exiting vehicles, no flames, with the final state lasting to frame 485.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "One unidentified red-pink flexible sheet retains its identity",
+    "criterion": "During 15.600–18.600 s, one pink-to-red sheet with a light-colored face is present ahead in the left lane. Across 15.600–20.208 s, it remains the same single item from first visibility to exit. It is not a person, clothing, known vehicle part or a multi-limbed human body; no replacement or duplicate is introduced. Its earlier source/release moment is left unspecified.",
+    "time_scope": "15.600–20.208 s: Identity continuity from first visibility to exit.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.333,
+          "end": 19.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "薄片从可见到出框的短边界用于确认同一单件身份延续",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "F1 There is only one pink-to-red unidentified flexible sheet with a light-colored face, using one coarse thin sheet with thickness and minimal fold-line/bending degrees of freedom, preserving flipping, main bends, frame occupancy and approach route, without modeling fine clothing wrinkles. It is not identified as a person, clothing or any known part, and no human body is added. At 15.600–18.600 seconds it is ahead in the left lane, first relatively flat and then flipping up into wrinkled folds; at 18.600–20.208 seconds it passes to the right front of H1, is partially covered by the hood/mirror strut, and then slides to the bottom edge of the frame. It is the same item from its first visibility; its earlier source/release moment is unknown, and no person flying out of the vehicle or specified applied force is fabricated. Removing it would delete the independently tracked approach event of the final segment. Ordinary black and white hard debris, brown panels, thin white strips and the small black object beside F1 are all semantic_only; no extra cubes are generated for general scattered debris.",
+      "E11｜00:15.600–00:18.600, frames 375–446: V1 essentially comes to rest on the right shoulder; slight settling sway is allowed but its world anchor is fixed; the EGO slowly approaches the debris area and decelerates. F1, in the middle front of the left lane, lifts from relatively flat, crumples, and approaches the EGO; its identity/source of force is unknown; do not identify it as a person. Near debris sweeps out through the bottom edge due to the camera's slow travel; the distant V2 and oncoming vehicles are still moving.",
+      "E12｜00:18.600–00:20.208, frames 447–485: F1 passes near the right front of the hood and, after partial occlusion by H1 and the MR/pole, slides toward the bottom frame edge, always avoiding the EGO body. The EGO almost stops; hood/mirror shake is minimal and the horizon steady; V1 remains upside down at the same right-shoulder position, the semantics of the black chassis facing up and the collapsed shell persist, and the dust thins; V2 is very far away; maintain no rescue, no people exiting vehicles, no flames, with the final state lasting to frame 485.",
+      "V2 in the final video remains a single combination of one tractor plus two long cargo boxes front and rear, with khaki-gray-brown boxes and original proportions, driving away in the right lane with no definite new impact. The camera vehicle's hood, two mirrors/poles, and the synchronized road/body reflections in the mirrors are the same entity; mirror reflections add no vehicles; F1 is an unidentified soft sheet of red-pink with light surfaces; do not add a person. The uphill highway, rumble strip/gravel/withered yellow wide median beyond the yellow line, grass/dirt on the right, oncoming traffic, sparse trees/poles/rooftops, and overcast sky are all retained semantically. After contact, dust rises from under the vehicle/the shoulder, trails as a low cloud along the slide-roll, then thins, without fully hiding key actions; no flames or switch to sunny weather.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "Coarse thin-sheet presence and later main bends",
+    "criterion": "During 15.600–18.600 s: Ahead in the left lane, the same thin sheet with thickness is present. During 18.600–20.208 s: The same coarse thin sheet with thickness and minimal fold/bending degrees of freedom preserves its main bends.",
+    "time_scope": "15.600–18.600 s: Thin-sheet presence ahead in the left lane. 18.600–20.208 s: The same coarse thin-sheet representation, thickness and main bends during subsequent passage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.6,
+        18.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "F1 There is only one pink-to-red unidentified flexible sheet with a light-colored face, using one coarse thin sheet with thickness and minimal fold-line/bending degrees of freedom, preserving flipping, main bends, frame occupancy and approach route, without modeling fine clothing wrinkles. It is not identified as a person, clothing or any known part, and no human body is added. At 15.600–18.600 seconds it is ahead in the left lane, first relatively flat and then flipping up into wrinkled folds; at 18.600–20.208 seconds it passes to the right front of H1, is partially covered by the hood/mirror strut, and then slides to the bottom edge of the frame. It is the same item from its first visibility; its earlier source/release moment is unknown, and no person flying out of the vehicle or specified applied force is fabricated. Removing it would delete the independently tracked approach event of the final segment. Ordinary black and white hard debris, brown panels, thin white strips and the small black object beside F1 are all semantic_only; no extra cubes are generated for general scattered debris.",
+      "E11｜00:15.600–00:18.600, frames 375–446: V1 essentially comes to rest on the right shoulder; slight settling sway is allowed but its world anchor is fixed; the EGO slowly approaches the debris area and decelerates. F1, in the middle front of the left lane, lifts from relatively flat, crumples, and approaches the EGO; its identity/source of force is unknown; do not identify it as a person. Near debris sweeps out through the bottom edge due to the camera's slow travel; the distant V2 and oncoming vehicles are still moving.",
+      "geometry: overall identity of V1/V2, full envelope, overtaking/approach/leaning/rollover/sliding-rolling/upside-down position on the right shoulder, the ego vehicle's visible occlusion and full check envelope, the continuous approach and bottom-edge occlusion of the coarse soft sheet F1, the road's two lanes and yellow/white boundaries, post-contact skid marks, original cinematography and deceleration. semantic_only: shell rupture at about 9.7 seconds, release of laminated board/debris, the complex shape of the collapsed and upside-down wreck, the real chassis/upward-facing wheel sets, general debris/dust and occlusion, synchronized reflections in the mirrors, and fine wrinkles of F1. A fixed box cannot express the collapsed shape after overturning; a single frame of a symmetric block is also insufficient to prove the chassis faces up—continuous rotation evidence is required, and the real structure remains uncovered. These items must not be falsely marked as passed.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "The sheet approaches, passes the right hood front and slides through the bottom edge",
+    "criterion": "During 15.600–18.600 s, The sheet approaches from far to near with increasing frame occupancy. During 18.600–20.208 s, It passes near the right front of the hood, is partially occluded by the hood and/or right mirror/pole, then slides through the bottom frame edge. During 18.600–20.208 s, Its consistent depth order preserves EGO clearance without hood/strut penetration.",
+    "time_scope": "15.600–18.600 s: Far-to-near approach. 18.600–20.208 s: Near-hood passage, partial occlusion, then sliding through the bottom frame edge. Compare consistent depth order and EGO clearance during the passage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.1,
+          "end": 20.208333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.333,
+          "end": 19.9,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查薄片近机盖滑出底框时的连续深度顺序、遮挡及可见至出框边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.6,
+        18.6,
+        20.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "F1 There is only one pink-to-red unidentified flexible sheet with a light-colored face, using one coarse thin sheet with thickness and minimal fold-line/bending degrees of freedom, preserving flipping, main bends, frame occupancy and approach route, without modeling fine clothing wrinkles. It is not identified as a person, clothing or any known part, and no human body is added. At 15.600–18.600 seconds it is ahead in the left lane, first relatively flat and then flipping up into wrinkled folds; at 18.600–20.208 seconds it passes to the right front of H1, is partially covered by the hood/mirror strut, and then slides to the bottom edge of the frame. It is the same item from its first visibility; its earlier source/release moment is unknown, and no person flying out of the vehicle or specified applied force is fabricated. Removing it would delete the independently tracked approach event of the final segment. Ordinary black and white hard debris, brown panels, thin white strips and the small black object beside F1 are all semantic_only; no extra cubes are generated for general scattered debris.",
+      "After 9.500 seconds, V1 moves forward and swings left, its rear rotating from the right side to directly ahead, then with the rear angled left and the front toward the right front, the whole vehicle crosses onto the yellow line/left gravel shoulder. V2 is revealed again and moves forward, away. V1 subsequently rolls over to the right from the left road edge, slides across the white dashed line, and moves toward the right white-solid-line shoulder, while the EGO decelerates and still approaches from the same viewpoint. Once the wreck on the right shoulder comes to rest it is fixed in world space and does not follow camera drift; the on-screen approach of F1 and its exit through the bottom edge are determined jointly by its own motion and the EGO's slow travel.",
+      "E11｜00:15.600–00:18.600, frames 375–446: V1 essentially comes to rest on the right shoulder; slight settling sway is allowed but its world anchor is fixed; the EGO slowly approaches the debris area and decelerates. F1, in the middle front of the left lane, lifts from relatively flat, crumples, and approaches the EGO; its identity/source of force is unknown; do not identify it as a person. Near debris sweeps out through the bottom edge due to the camera's slow travel; the distant V2 and oncoming vehicles are still moving.",
+      "E12｜00:18.600–00:20.208, frames 447–485: F1 passes near the right front of the hood and, after partial occlusion by H1 and the MR/pole, slides toward the bottom frame edge, always avoiding the EGO body. The EGO almost stops; hood/mirror shake is minimal and the horizon steady; V1 remains upside down at the same right-shoulder position, the semantics of the black chassis facing up and the collapsed shell persist, and the dust thins; V2 is very far away; maintain no rescue, no people exiting vehicles, no flames, with the final state lasting to frame 485.",
+      "From 10.800–12.400 seconds, transition from the low side support edge at the left edge to the side wall touching the ground, and from 14.600–15.600 seconds to the upside-down pose with the roof shell on the ground; adjust the center-of-mass height each frame so that all eight corner points/edges/faces are above or in contact with the real bearing surface; do not fix the center and then rotate it into the ground. Check the full OBB and translational/rotational sweep of V1/V2/EGO, the mirror poles/hood/front overhang, and F1 clearance, especially 7.600–10.200 and after 18.600 seconds; normal traffic does not hit the wreck. Add subframes per output frame for fast flips/thin pieces/near the lens, with step size smaller than both the translation and edge sweep distance relative to relevant clearance/thickness; record per pair the first contact, minimum distance, raw maximum penetration, support error, tolerance, and unknowns; do not shrink boxes or hide models.",
+      "t=0 corresponds to frame 1, final-state frame 485; events take the nearest 24 fps sample and are clamped to the valid range;"
+    ],
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP36",
+      "CP37"
+    ]
+  }
+]

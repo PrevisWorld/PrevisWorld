@@ -1,0 +1,1203 @@
+[
+  {
+    "id": "CP01",
+    "title": "Camera’s slight entrance tilt and leveling",
+    "criterion": "The advancing view of the bakery entrance tilts slightly and then gently levels, with coherent and continuous changes of orientation.",
+    "time_scope": "0.500–1.750 s: Entrance advance, from the initial slight tilt through leveling.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.5,
+        1.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "entrance",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP02",
+    "title": "Camera’s wide-angle edge curvature at the entrance",
+    "criterion": "During both 0.500–1.750 s and 1.750–2.750 s: The ultra-wide view slightly curves projected straight scene edges as they approach the image boundary.",
+    "time_scope": "0.500–1.750 s: Approach to the open entrance; 1.750–2.750 s: Doorway passage and short vestibule. Edge curvature applies in both intervals, including the transition between them.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.5,
+        1.75,
+        2.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "entrance",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "Left window table revealed at vestibule exit",
+    "criterion": "The vestibule recedes and reveals the long table beside the left window.",
+    "time_scope": "1.750–2.750 s: Doorway passage and short vestibule, including the exit subphase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.25,
+          "end": 3.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.75,
+        2.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "entrance",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "Entrance on the right in the return look",
+    "criterion": "The deep vestibule and open entrance door appear close on the right.",
+    "time_scope": "6.500–8.250 s: Covers the pass along the inside of the entrance and the return look toward the long-table aisle.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.0,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.5,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "island",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "Wine-rack foreground occlusion",
+    "criterion": "During the high-table-aisle return look, the foreground wine-rack or corresponding coarse island/rack boundary occupies the lower view and occludes part of the store background. The interval does not require every feature to be unobstructed in every frame or every shot to repeat all requirements. Preserve the prescribed occlusion and cropping, but the required boundary and occlusion must not be indiscernible throughout the return-look phase.",
+    "time_scope": "6.500–8.250 s: Covers the pass along the inside of the entrance and the return look toward the long-high-table aisle.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.0,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.5,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "island",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "Camera turns into the bread-case and high-table aisle",
+    "criterion": "During 6.500–8.250 s, the camera turns back toward the bread display case and long high table. By the end of the turn, the case is left, the table central.",
+    "time_scope": "6.500–8.250 s: Pass along the inside of the entrance and turn back toward the long-high-table aisle. Query-prescribed occlusion and cropping are allowed; features need not all be unobstructed in every frame, but must be discernible within their required phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.0,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.5,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "table",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "High-table aisle and coarse props",
+    "criterion": "the long table extends from the lower frame toward the center, coarse seat bodies pass backward successively on both sides, and the left display-case/wall boundary flanks the aisle.",
+    "time_scope": "8.250–9.500 s: Forward travel along the high-table aisle.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.75,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.25,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "table",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "Supported open computer base",
+    "criterion": "the fixed open computer between the left and right high-table customers enlarges from medium to close view; its separate horizontal keyboard/base surface remains supported on the tabletop.",
+    "time_scope": "9.500–11.750 s: Covers the close pass by the two high-table customers, progressing from a medium to a close view of the computer.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 12.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        11.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "table",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP15",
+    "title": "Camera passes above the high-table edge and reveals rear shelves",
+    "criterion": "The camera has passed above the high-table edge revealing the rear shelf area ahead.",
+    "time_scope": "9.500–11.750 s: Above-table close passage; the camera has passed above the high-table edge and revealed the rear shelf area ahead by 11.750 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.0,
+          "end": 12.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.5,
+        11.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "table",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP15"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "Rear-aisle boundary and low ceiling",
+    "criterion": "The baking-area boundary stays on the left while the rear low ceiling takes over the upper view.",
+    "time_scope": "11.750–13.750 s: Advance into the merchandise-shelf area while the baking-area boundary stays on the left and the rear low ceiling takes over the upper view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.25,
+          "end": 14.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.75,
+        13.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "rear",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "Camera’s tight rear-display turn and return to the hall",
+    "criterion": "During 13.750–15.500 s: The camera makes a tight left turn at the rear display boundary and advances toward the main hall. At the start of 15.500–16.750 s: It begins the return through the narrow aisle beside the baking partition.",
+    "time_scope": "13.750–15.500 s: Rear turn and advance toward the main hall; 15.500–16.750 s: Return-aisle phase begins at the start of this interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.25,
+          "end": 17.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.75,
+        15.5,
+        16.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "rear",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "Left bottle-island reverse view",
+    "criterion": "the left bottle-island counter appears from the reverse direction.",
+    "time_scope": "15.500–16.750 s: Left bottle-island counter appears from the reverse direction during the return aisle phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.0,
+          "end": 17.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.5,
+        16.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "rear",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "Baking equipment reveal on return",
+    "criterion": "The return beside the low baking boundary reveals equipment and the blue cabinet as coarse functional volumes.",
+    "time_scope": "15.500–16.750 s: Other-side return-aisle passage and its baking-equipment reveal phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.0,
+          "end": 17.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.5,
+        16.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "bakery",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Red appliance at the baking-pass end",
+    "criterion": "By the end of 16.750–18.750 s, the baking area recedes on the right and the coarse red appliance corner enters the near foreground.",
+    "time_scope": "16.750–18.750 s: Close baking-table pass from outside the partition; the baking-area recession and red-appliance foreground entry occur in the final portion of this interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.25,
+          "end": 19.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.75,
+        18.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "bakery",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "Coffee cup-and-pitcher attribution",
+    "criterion": "the left coffee worker remains associated with a separate small cup/container and pitcher.",
+    "time_scope": "22.750–24.500 s: Passage by the two coffee workers; the separate cup/container and pitcher retain their association with the left coffee worker.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 22.25,
+          "end": 25.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.208333,
+          "end": 23.541667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "杯/容器短暂再次显露及侧后方物体关系可见，区分独立粗物体的短距离操作与相机绕行造成的相对变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        22.75,
+        24.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "coffee",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "Upper-to-lower coarse fixed cup view",
+    "criterion": "the view first shows the fixed upper coarse straight-glass bodies, then closely views the fixed inverted lower coarse glass bodies from below.",
+    "time_scope": "24.500–25.750 s: Crossing beneath the glass rack toward the dining area; the upper-view phase precedes the close underside-view phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.0,
+          "end": 26.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.5,
+        25.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "rack",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Sink and drainboard during the crossing",
+    "criterion": "The recessed sink and its coarse drainboard surface skim close beneath the camera as it crosses under the fixed cup rack.",
+    "time_scope": "24.500–25.750 s: Crossing from beneath the cup rack toward the dining area.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.0,
+          "end": 26.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.5,
+        25.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "rack",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "Nearby lampshade enlargement toward the window-table customers",
+    "criterion": "The nearby coarse lampshade enlarges.",
+    "time_scope": "25.750–27.500 s: Approach to the two window-table customers.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.25,
+          "end": 28.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.75,
+          "end": 26.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps逐帧检查近灯罩快速放大、移至画面下缘及相机从其上方越过的短过程。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.75,
+        27.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "dining",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "Final skylight enlargement",
+    "criterion": "More of the overhead skylight’s coarse framed panels or overall skylight boundary become visible as the camera continues beside the window tables and slightly raises its view.",
+    "time_scope": "29.250–30.000 s: Final passage beside the window tables, ending in motion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 28.75,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        29.25,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "dining",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Fixed entrance glazing and open bakery doorway",
+    "criterion": "During both 0.500–2.750 s and 6.500–8.250 s: The right door leaf remains outward-open, with the left leaf and side-glazing boundaries fixed. During 1.750–2.750 s: The camera crosses the actual open doorway while the closed transparent partition remains bounded and blocking.",
+    "time_scope": "0.500–2.750 s: Entrance approach and passage; 6.500–8.250 s: Return entrance view; 1.750–2.750 s: Doorway crossing and closed partition-boundary phase. The same entrance state applies in both entrance views; foreground passage occlusion is allowed.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 3.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.0,
+          "end": 8.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.75,
+          "end": 2.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查实际开放门洞穿越及封闭透明隔断边界。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.125,
+          "end": 7.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补172–173、175–176、178–179源帧，核验返看阶段门扇角度与固定左门叶的短暂显露。",
+          "scope_role": "unresolved_event_verification"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.5,
+        1.75,
+        2.75,
+        6.5,
+        8.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "pass",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "Camera views baking staff from outside the partition",
+    "criterion": "The coarse black-framed partition and low white wall separate the customer aisle from the baking workspace; the camera observes the workers from the aisle side of that boundary.",
+    "time_scope": "16.750–18.750 s: Close baking-counter viewing phase from outside the partition on the customer-aisle side.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.25,
+          "end": 19.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.75,
+        18.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "pass",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Baking worker A work position",
+    "criterion": "baking worker A retains its respective counter/bowl work position; head lowering and body bending are semantic only.",
+    "time_scope": "16.750–18.750 s: Close baking-counter viewing phase from outside the partition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.25,
+          "end": 19.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.75,
+        18.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "pass",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Camera’s continuous clear passage above the coffee-bar ledge",
+    "criterion": "the camera crosses continuously through the actual clear gap above the thick bar ledge and below the fixed cup rack, avoiding the coarse solid rack/bar boundaries and fixed glass boundaries.",
+    "time_scope": "24.500–25.750 s: Continuous crossing from beneath the cup rack toward the dining area.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.0,
+          "end": 26.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.5,
+          "end": 25.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "连续短时跨越真实空隙，检查镜头与固定杯架、吧台及玻璃边界的避让。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.5,
+        25.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "pass",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Window customers’ individual seat support",
+    "criterion": "During 25.750–30.000 s, the light-clothed window-table customer remains a fixed seated coarse body supported by its own seat; anatomical elbow/chin pose is semantic only, with no vessel lifting or additional hand contact required.",
+    "time_scope": "25.750–30.000 s: Window-table customer seated-support phase. Inspect the full prescribed phase and transitions; the interval does not require every feature to be unobstructed in every frame or every shot to repeat all requirements. Preserve the query-prescribed occlusion and cropping, but the necessary feature or action must not be indiscernible throughout its required phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.25,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.75,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "pass",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP47",
+    "title": "Camera’s gentle rear-to-side orbit of the window-table women",
+    "criterion": "During 27.500–29.250 s, the camera follows a gentle rear-to-side arc around the long window table with two independent opposite seated customers.",
+    "time_scope": "27.500–29.250 s: Window-table orbit phase, from rear view toward side view. Inspect the full prescribed phase and transitions; the interval does not require every feature to be unobstructed in every frame or every shot to repeat all requirements. Preserve the query-prescribed occlusion and cropping, but the necessary feature or action must not be indiscernible throughout its required phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 27.0,
+          "end": 29.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        27.5,
+        29.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "dining",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP47"
+    ]
+  },
+  {
+    "id": "CP53",
+    "title": "Independent customer enlargement at the high table",
+    "criterion": "During 8.250–9.500 s, the two independent seated customers enlarge in place.",
+    "time_scope": "8.250–9.500 s: Long-table passage phase; the two independent seated customers enlarge in place.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.75,
+          "end": 10.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.25,
+          "end": 9.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时近掠中检查原有独立粗桌面道具的先后顺序及顾客同时原位增大。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.25,
+        9.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "table",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP53"
+    ]
+  },
+  {
+    "id": "CP61",
+    "title": "Independent baking worker B position/direction",
+    "criterion": "the independent baking worker B retains its respective counter/bowl work position; anatomical head lowering is semantic only. Preserve the query-prescribed occlusion and cropping: the work position need not be unobstructed in every frame or repeated in every shot, but must not be indiscernible throughout this phase.",
+    "time_scope": "16.750–18.750 s: Baking-counter view phase for worker B’s work position.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 16.25,
+          "end": 19.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.75,
+        18.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "pass",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP61"
+    ]
+  },
+  {
+    "id": "CP57",
+    "title": "Coarse cup-rack frame and supported lower bodies",
+    "criterion": "During 24.500–25.750 s, the cup rack’s coarse frame and base boundary support separate fixed inverted coarse cup bodies.",
+    "time_scope": "24.500–25.750 s: Cup-rack underside-view phase. Inspect the full prescribed phase and transitions; the interval does not require every feature to be unobstructed in every frame or every shot to repeat all requirements. Preserve the query-prescribed occlusion and cropping, but the necessary feature or action must not be indiscernible throughout its required phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.0,
+          "end": 26.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.5,
+        25.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "pass",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP57"
+    ]
+  },
+  {
+    "id": "CP58",
+    "title": "Lower glass bodies and readable background",
+    "criterion": "the background remains readable through functional transparency or intervening gaps between the independent coarse inverted cup bodies; stem and base subdivisions are excluded. Preserve the query-prescribed occlusion and cropping: background readability need not be unobstructed in every frame or repeated in every shot, but the background must not be indiscernible throughout this phase.",
+    "time_scope": "24.500–25.750 s: Cup-rack underside-view phase for background readability.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.0,
+          "end": 26.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.5,
+        25.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "pass",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP58"
+    ]
+  },
+  {
+    "id": "CP62",
+    "title": "Independent opposite window customer",
+    "criterion": "The opposite black-clothed window-table customer remains an independent fixed seated coarse body; anatomical hand raise/return is semantic only, with no vessel lifting or additional hand contact required. Preserve the query-prescribed occlusion and cropping: the seated body need not be unobstructed in every frame or repeated in every shot, but must not be indiscernible throughout this phase.",
+    "time_scope": "25.750–30.000 s: The opposite window-table customer remains an independent fixed seated coarse body; anatomical hand raise/return is semantic only.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.25,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.75,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "pass",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP62"
+    ]
+  }
+]

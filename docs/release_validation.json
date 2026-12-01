@@ -1,0 +1,154 @@
+{
+  "project": "PrevisWorld",
+  "date": "2026-11-25",
+  "clay_package_version": "0.1.1",
+  "layout": [
+    "data",
+    "tools",
+    "clay",
+    "video/agentic",
+    "video/end_to_end"
+  ],
+  "installation": {
+    "isolated_environment": true,
+    "root_requirements_installed": true,
+    "optional_rewardkit_installed": true,
+    "pip_check_passed": true,
+    "python": "3.11.14",
+    "packages": {
+      "Pillow": "12.3.0",
+      "httpx": "0.28.1",
+      "av": "18.1.1",
+      "numpy": "2.4.6",
+      "reward-kit": "0.4.1",
+      "mcp": "1.30.0"
+    },
+    "ffmpeg": "4.4.2"
+  },
+  "clay_source_tests": {
+    "run": 12,
+    "passed": 12,
+    "skipped": 0
+  },
+  "harbor_0_23_0_tests": {
+    "python": "3.12.16",
+    "run": 12,
+    "passed": 11,
+    "skipped": 1,
+    "skip_reason": "Optional RewardKit extra absent from the separate Harbor environment",
+    "real_harbor_reward_parser_exercised": true
+  },
+  "end_to_end_tests": {
+    "run": 6,
+    "passed": 6,
+    "skipped": 0,
+    "variable_frame_timestamps_and_duration_preserved": true
+  },
+  "agentic_v2v": {
+    "doctor_passed": true,
+    "local_prepare_with_frozen_source_contract_passed": true,
+    "media_paths_and_contract_retained": true,
+    "judge_requests_during_prepare": 0
+  },
+  "preservation": {
+    "native_clay_sources_and_hashes_unchanged": true,
+    "agentic_v2v_runtime_and_rubric_unchanged": true,
+    "end_to_end_scoring_protocols_unchanged": true,
+    "end_to_end_runtime_changes": [
+      "Use equivalent FFmpeg 4.4-compatible video sync flags",
+      "Read recorded video stream duration when fragmented MP4 frame duration is omitted"
+    ],
+    "wrapper_changes": [
+      "Resolve V2C reference_video from portable case metadata in Harbor verifier"
+    ]
+  },
+  "distribution": {
+    "clay_wheel_and_source_archive_rebuilt": true,
+    "packaged_native_hashes_verified": true,
+    "old_0_1_0_artifacts_removed_from_release": true,
+    "installed_wheel_preview_outside_checkout": {
+      "prepared_modalities": 3,
+      "passed": true
+    },
+    "installed_wheel_rewardkit_function_imported": true,
+    "independent_copied_checkout": {
+      "v2v_doctor_passed": true,
+      "v2v_frozen_contract_prepare_passed": true,
+      "end_to_end_frozen_contract_prepare_passed": true,
+      "original_dataset_used": false,
+      "judge_requests": 0
+    }
+  },
+  "documentation": {
+    "local_links_resolve": true,
+    "overview_svg_rendered_and_visually_inspected": true,
+    "paper_figures_rendered_and_visually_inspected": [
+      1,
+      2
+    ],
+    "paper_path": "docs/PrevisWorld.pdf",
+    "paper_copy_byte_identical_to_supplied_original": true,
+    "internal_links_use_repository_relative_paths": true,
+    "website_and_dataset_links": "planned release locations"
+  },
+  "external_paid_inference_performed": false,
+  "docker_images_built": false,
+  "gpu_generation_tested": false,
+  "dataset_and_media_preparation": {
+    "project": "PrevisWorld",
+    "date": "2026-11-25",
+    "task_versions": 615,
+    "independent_tasks": 205,
+    "checkpoint_count": 22252,
+    "rubric_count": 9352,
+    "data_directory_contains_binary_images_or_videos": false,
+    "anonymous_identifiers": true,
+    "personal_names_and_machine_paths_in_released_text": false,
+    "preservation": {
+      "all_615_queries_byte_identical": true,
+      "all_615_rubric_files_byte_identical": true,
+      "all_checkpoint_scoring_fields_unchanged": true,
+      "all_t2c_sampling_groups_unchanged": true,
+      "checkpoint_provenance_paths_localized_in_files": 9
+    },
+    "tests": {
+      "offline_input_tests": {
+        "passed": 10,
+        "failed": 0
+      },
+      "clay_rewardkit_tests": {
+        "passed": 12,
+        "failed": 0
+      },
+      "harbor_0_23_0_task_and_profile_schema": {
+        "real_t2c_task": true,
+        "real_i2c_task": true
+      }
+    },
+    "real_input_reconstruction": {
+      "media_id": "previsworld_i2c_046",
+      "reference_images": 4,
+      "all_4_decoded_RGB_pixel_hashes_match_originals": true,
+      "out_of_clip_reference_role_preserved": true,
+      "processed_case_passes_media_verification": true
+    },
+    "source_availability": {
+      "provided_external_video_links": 97,
+      "official_archive_index_links": 1,
+      "unverified_candidate_video_pages": 2,
+      "candidate_source_ids": [
+        "previsworld_v2c_049",
+        "previsworld_v2c_050"
+      ]
+    },
+    "remaining_pixel_verification": [
+      "previsworld_i2c_047",
+      "previsworld_i2c_050"
+    ],
+    "tools_make_network_requests": false,
+    "paper_preserved_byte_for_byte": true,
+    "docker_images_built": false,
+    "GPU_generation_run": false,
+    "external_paid_judge_requests": 0
+  }
+}

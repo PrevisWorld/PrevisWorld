@@ -1,0 +1,349 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_002",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP18"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 6.25,
+            "end": 8.583,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          6.75,
+          8.083
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_002_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP22"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 7.583,
+            "end": 8.958,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.083,
+            "end": 8.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查短时快速上送轨迹及释放边界的前后连续性，区分释放前上送与释放后独立运动。",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          8.083,
+          8.417,
+          8.458,
+          8.5,
+          8.625,
+          8.708,
+          8.917
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_002_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP23",
+        "CP25",
+        "CP26",
+        "CP35",
+        "CP47"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 7.958,
+            "end": 9.417,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.417,
+            "end": 8.917,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps覆盖短时整体腾空弧线的上升、顶点与下降，并比较离垫前后相邻状态。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 7.958,
+            "end": 11.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.417,
+            "end": 8.542,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps比较释放前棒随右侧操作轨迹、释放边界与释放后独立分离的相邻状态。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 9.917,
+            "end": 10.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps比较返回前棒与右侧操作位置的可见分离、返回边界及随后恢复右侧控制的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.0,
+            "end": 10.458,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.875,
+            "end": 9.958,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps检查棒下降至9.958秒仍与右侧操作位置留有间隙的短边界，不要求掌指或丝带形态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.25,
+            "end": 12.917,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.5,
+            "end": 4.792,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.167,
+            "end": 7.417,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.583,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.333,
+            "end": 8.917,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps比较发送前受控杆、8.458–8.500秒连续释放及H01整体腾空至短弧顶点和下降的相邻位置；只检查实际主体与刚性杆路径。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.833,
+            "end": 9.083,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps检查约8.917秒H01整体回到垫面的接触前后路径与落地后连续调整，不检查左右足或关节缓冲细节。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.833,
+            "end": 10.167,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps检查杆下降时保留间隙、10.000–10.042秒连续返回右侧控制、接后杆下引与10.083–10.125秒H01小幅前移的相邻状态及相位偏移，不检查掌指接触。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.875,
+            "end": 11.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps检查低转出口至10.958–11.083秒左前新局部位置和退出行进的连续中间位置，及杆由后侧向外上引的衔接；不检查真实脚底接触。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.25,
+            "end": 12.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps检查12.333–12.417秒H01左前行进到新局部位置、约12.500秒进入固定区域及杆从后侧高位转低位的邻态，不检查足跟或脚趾承重。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.0,
+          4.292,
+          6.667,
+          6.75,
+          6.917,
+          8.083,
+          8.417,
+          8.458,
+          8.5,
+          8.625,
+          8.708,
+          8.917,
+          9.5,
+          9.958,
+          10.0,
+          10.042,
+          10.25,
+          10.5,
+          10.958,
+          11.125,
+          11.5,
+          12.417,
+          12.5,
+          13.5,
+          14.667
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_002_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP30",
+        "CP31"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 10.458,
+            "end": 12.917,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.958,
+          12.417
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_002_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP41"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 13.75,
+            "end": 15.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.667,
+            "end": 15.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps检查末段杆连续运动的相邻位置与方向，区分持续控制和静止高举，并确认15.000秒截断前未停杆。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          14.25,
+          15.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_002_TG005"
+    }
+  ]
+}

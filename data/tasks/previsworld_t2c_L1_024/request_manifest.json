@@ -1,0 +1,495 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L1/previsworld_t2c_L1_024",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP08",
+        "CP39",
+        "CP50"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.4,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.9,
+            "end": 1.433,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐开场0.900–1.433秒两刀面/边快速切换的中间源帧。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 5.967,
+            "end": 8.967,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.125,
+            "end": 7.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补齐7.125–7.875秒转刀的24fps邻帧，区分窄边显露与透视缩短。",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.9,
+          6.467,
+          8.467
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_024_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP10",
+        "CP30",
+        "CP31",
+        "CP32",
+        "CP33"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.4,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.333,
+            "end": 14.233,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.833,
+            "end": 12.667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps比较本阶段的保留要求及前后邻态：P03’s head end follows a continuous pitch path returning high. P01 meets P03’s lead, follows down and rises again while P02 remains high.",
+            "scope_role": ""
+          },
+          {
+            "start": 13.042,
+            "end": 13.525,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps比较本阶段的保留要求及前后邻态：During 12.667–13.133 s, H01 lowers both sabers and turns the whole body through a yaw change. H01 makes the fourth brief whole-body airborne rise and fall and returns to support height.",
+            "scope_role": "boundary_context"
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.9,
+          11.833,
+          12.667,
+          13.133,
+          13.2,
+          13.3,
+          13.367,
+          13.4,
+          13.733
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_024_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP11",
+        "CP12",
+        "CP20",
+        "CP52"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 3.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.9,
+            "end": 2.025,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps比较本阶段的保留要求及前后邻态：During 0.333–0.900 s, P02 rises first while P01 stays low outside or behind; during 0.900–1.433 s, P01 then rises and descends into the front chest-height band as P02 returns low. During 1.433–1.900 s, P02 and P01 rise to the prescribed upper head-side height.；24fps比较本阶段的保留要求及前后邻态：P03 is in front.；24fps检查0.900–1.433秒肩／胸高度至左低位的短扫动、1.433–1.900秒再次高位引领，以及两段之间的方向转换边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.9,
+          1.433,
+          1.9,
+          2.5
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_024_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP14",
+        "CP15"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 2.0,
+            "end": 4.933,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.267,
+            "end": 3.7,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps核验整身起跳、3.333–3.567秒短时腾空弧及其低平胸前刀路，并检查3.600秒左右回到支撑高度及随后支撑恢复的边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.4,
+            "end": 4.933,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.333,
+            "end": 3.567,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps核验P03首次低扫的低位左前方路径与H01短时腾空的同步关系。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          2.5,
+          2.9,
+          3.333,
+          3.567,
+          3.6,
+          3.67,
+          3.8,
+          4.433
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_024_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP16",
+        "CP21",
+        "CP40"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 3.933,
+            "end": 6.2,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.875,
+            "end": 5.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "以24fps核验约5.000秒第二次释放事件边界附近P03头顶绕转及翻转的短时枪路。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.333,
+            "end": 8.967,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.833,
+            "end": 8.467,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查7.833–8.100秒短暂近地面近水平低点及8.100–8.467秒斜升，覆盖低点转上升边界以确认动作顺序。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.933,
+            "end": 6.967,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          4.433,
+          5.7,
+          6.467,
+          7.833,
+          8.1,
+          8.467
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_024_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP17",
+        "CP18",
+        "CP23",
+        "CP24",
+        "CP35"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 5.4,
+            "end": 14.958333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.9,
+            "end": 7.833,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps比较本阶段的保留要求及前后邻态：During 5.900–6.467 s, The independent sabers hold near parallel in front of H01. During 5.900–6.467 s, The saber blade bodies retract before their next upward raise during 6.467–7.167 s.；24fps比较本阶段的保留要求及前后邻态：During 6.467–7.167 s, H01 advances along a near-camera arc in front of H02 while the two independent sabers rise into a high V. During 7.167–7.833 s, H01’s whole-body yaw continues through changing directions as the sabers descend in front. During 7.833–8.467 s, The exchange leaves H02 on screen left and H01 on screen right, and that side arrangement remains afterward throughout 8.467–14.958 s.",
+            "scope_role": ""
+          },
+          {
+            "start": 9.642,
+            "end": 9.933,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps比较本阶段的保留要求及前后邻态：During 9.267–9.767 s, H01 lowers the sabers toward the waist-height band and turns the whole body through a yaw change before the second short jump. During 9.767–10.433 s, H01 makes one brief complete whole-body airborne rise and fall at the second jump, becoming airborne during 9.800–9.866 s and returning to support height during 9.900–9.933 s. Separate foot landings remain semantic only.",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          5.9,
+          6.467,
+          7.167,
+          7.833,
+          8.467,
+          9.267,
+          9.767,
+          10.433,
+          13.733,
+          14.633,
+          14.958
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_024_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP19",
+        "CP28",
+        "CP29"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 10.533,
+            "end": 12.333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.133,
+            "end": 11.267,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps比较本阶段的保留要求及前后邻态：H02 makes one brief whole-body airborne rise and fall and first returns to ground-support height before H01’s third flight. Across 11.033–11.833 s, the following comparison applies: The two flight peaks are not synchronized.",
+            "scope_role": ""
+          },
+          {
+            "start": 11.267,
+            "end": 11.35,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补入源帧271（11.291667秒）及相邻首次支撑恢复帧。",
+            "scope_role": "boundary_context"
+          },
+          {
+            "start": 11.367,
+            "end": 11.733,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps比较本阶段的保留要求及前后邻态：H02 makes one brief whole-body airborne rise and fall and first returns to ground-support height before H01’s third flight. Across 11.033–11.833 s, the following comparison applies: The two flight peaks are not synchronized.；24fps覆盖第三次短腾空，核验P02头旁高位与P01身前低位在飞行内持续保持。；24fps核验第三次整身起跳、11.433–11.533秒短腾空及约11.633秒回到支撑高度，覆盖完整单次升降与返回边界。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          11.033,
+          11.367,
+          11.433,
+          11.533,
+          11.833
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_024_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP38"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 13.733,
+            "end": 14.958333,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.633,
+            "end": 14.958,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核验14.633–14.958秒短时末段中P03由斜向上连续转为近水平向前、双刀保持高位回应，及片尾仍未形成回收或收式的武器状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          14.233,
+          14.958
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L1_024_TG008"
+    }
+  ]
+}

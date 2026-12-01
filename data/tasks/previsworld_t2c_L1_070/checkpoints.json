@@ -1,0 +1,1243 @@
+[
+  {
+    "id": "CP06",
+    "title": "Canopy coarse branch thickness",
+    "criterion": "Across all intervals listed in time_scope, while the two main branches are visible: The framing canopy’s two coarse low main branches retain thickness; detailed curvature is excluded.",
+    "time_scope": "0.000–1.250 s: under-tree viewing; visible coarse main branches; 1.250–3.250 s: under-tree viewing; visible coarse main branches; 3.250–5.167 s: under-tree viewing; visible coarse main branches; 5.167–6.250 s: under-tree viewing; visible coarse main branches; 6.250–8.000 s: under-tree viewing; visible coarse main branches; 8.000–8.417 s: under-tree viewing; visible coarse main branches. Across all listed intervals, checks apply only while the two main branches are visible.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.25,
+        3.25,
+        5.167,
+        6.25,
+        8.0,
+        8.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "tree",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "Passing wildebeest occlude the hyena",
+    "criterion": "During 1.250–3.250 s, passing wildebeest occlude the same hyena. During 3.250–5.167 s, passing wildebeest occlude the same hyena. During 5.167–6.250 s, large right-to-left wildebeest occlude it.",
+    "time_scope": "1.250–3.250 s: Passing-animal occlusion; 3.250–5.167 s: Passing-animal occlusion; 5.167–6.250 s: Large right-to-left crossing occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 6.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.625,
+          "end": 1.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查近处角马短暂遮挡鬣狗下半粗体或躯干及遮挡状态变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.25,
+          "end": 3.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查经过角马反复遮挡同一鬣狗的短暂遮挡窗口与先后变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.167,
+          "end": 6.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查大型角马由右向左依次遮挡鬣狗的交替窗口。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.25,
+        3.25,
+        5.167,
+        6.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "early",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "Right-to-left wildebeest flow",
+    "criterion": "Wildebeest pass from right to left.",
+    "time_scope": "3.250–5.167 s: Covers the right-to-left herd-flow phase within this interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.75,
+          "end": 5.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.25,
+        5.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "early",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "Near wildebeest pass along the lower frame edge",
+    "criterion": "Near wildebeest pass right-to-left close to the lower frame edge.",
+    "time_scope": "3.250–5.167 s: Covers the near-wildebeest passing phase within this interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.75,
+          "end": 5.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.25,
+        5.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "early",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "Hyena short uphill move away",
+    "criterion": "the hyena makes a short uphill move away from the camera and gradually presents its back toward it; individual short steps are semantic only.",
+    "time_scope": "1.250–3.250 s: Short uphill move away from the camera and gradual back-facing phase. Mesh and scale stay fixed; necessary rigid-body tilt and height changes are allowed without anatomical gait.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.75,
+          "end": 3.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.25,
+          "end": 1.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次由低位到较高整体位置的短起身过渡，24fps。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.25,
+        3.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "rise",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Hyena sharp left turn and coarse branch overlap",
+    "criterion": "The projection of the sharply left-turning chasing hyena overlaps the reddish-brown broken-branch rod.",
+    "time_scope": "8.000–8.417 s: Applies to the sharp left-turn and chase phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.5,
+          "end": 8.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.0,
+          "end": 8.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "急转期间的侧面可见与断枝杆投影重叠。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.0,
+        8.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "chase",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "Pursuit camera lateral pan and pair recovery",
+    "criterion": "The continuous pursuit camera pans rapidly laterally and recovers the same pursuing pair.",
+    "time_scope": "8.417–10.208 s: Covers the continuous rapid lateral pursuit pan and recovery of the same pair.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.917,
+          "end": 10.708,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.417,
+          "end": 10.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速横向追拍、下移转上仰的镜头转折及同一追逐对重获构图，逐源帧核对短时运动与先后关系，24fps。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.417,
+        10.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "camera",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "Hyena and chased wildebeest are cropped at the right edge",
+    "criterion": "The hyena and its close side-rear chased wildebeest are cropped at the right frame edge.",
+    "time_scope": "8.417–16.958 s: Later continuous handheld pursuit: brief right-edge cropping of both pursuing animals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.917,
+          "end": 16.958333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.417,
+          "end": 16.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两只追逐动物各自的短暂右缘裁切及恢复未指定固定时点，需覆盖完整后段。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.417,
+        16.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "camera",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "Reacquired chased wildebeest moves upper-right",
+    "criterion": "the chased wildebeest moves toward the upper frame and slightly screen-right.",
+    "time_scope": "8.417–10.208 s: Reacquired chased wildebeest moves upper-right",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.917,
+          "end": 10.708,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.417,
+        10.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "recovery",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "Same-pair coarse rear-side adjacency",
+    "criterion": "The hyena’s coarse-body front side stays adjacent to the same wildebeest’s side-rear boundary corresponding to its rump/upper hind-leg region. This proves relative position only; actual mouth contact and biting are semantic only.",
+    "time_scope": "9.313–10.208 s: Same-pair adjacency phase during continuous pursuit.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.813,
+          "end": 10.708,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.708,
+          "end": 10.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查粗体前侧接近并贴邻同一角马后侧边界的短过渡。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.313,
+        10.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "recovery",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "Chased wildebeest back-turn and uphill movement",
+    "criterion": "The chased wildebeest turns its whole back toward the camera and moves uphill; articulated strides are semantic only.",
+    "time_scope": "10.208–11.750 s: Covers the chased wildebeest’s whole-body back-turn toward the camera and uphill movement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.708,
+          "end": 12.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.208,
+        11.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "recovery",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "Hyena and chased wildebeest recede toward frame left",
+    "criterion": "During 11.750–13.750 s: The pursuing pair becomes smaller as it recedes. During 13.750–15.375 s: It continues screen-left and away. During 15.375–16.958 s: It remains farther away left of frame center.",
+    "time_scope": "11.750–13.750 s: recession and shrinking; 13.750–15.375 s: continued leftward recession; 15.375–16.958 s: final farther-away position left of center. Grass or animal occlusion may occur across all listed intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.25,
+          "end": 16.958333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.75,
+        13.75,
+        15.375,
+        16.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "following",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "Coarse grass occlusion of lower animal bodies",
+    "criterion": "During both 11.750–13.750 s and 15.375–16.958 s: Coarse grass clusters occlude the lower region of the pursuing pair; actual foot/hoof occlusion is semantic only because feet and hooves have zero geometry.",
+    "time_scope": "11.750–13.750 s: coarse-grass occlusion during receding pursuit; 15.375–16.958 s: coarse-grass occlusion during final pursuit.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.25,
+          "end": 14.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.875,
+          "end": 16.958333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.75,
+        13.75,
+        15.375,
+        16.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "following",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "Neighbors varied whole-body movement and stopping",
+    "criterion": "During 10.208–11.750 s: neighboring wildebeest show varied whole-body movement or stopping. During 13.750–15.375 s: some neighbors stop; across both listed intervals, looking, head turns and natural running gait are semantic only.",
+    "time_scope": "10.208–11.750 s: varied whole-body movement or stopping; 13.750–15.375 s: neighbor stopping. Looking, head turns and natural running gait are semantic only across both listed intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.708,
+          "end": 12.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.25,
+          "end": 15.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.208,
+        11.75,
+        13.75,
+        15.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "neighbors",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "Small gap around the pursuing pair",
+    "criterion": "A small gap is visible around the pursuing pair.",
+    "time_scope": "11.750–13.750 s: Small gap around the pair during the receding pursuit.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.25,
+          "end": 14.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.75,
+        13.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "neighbors",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "Separate foreground animal leftward motion",
+    "criterion": "a distinct nearer wildebeest enters screen-right and moves screen-left; its whole body is still moving. Natural stepping is semantic only.",
+    "time_scope": "15.375–16.958 s: The ending foreground crossing.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.875,
+          "end": 16.958333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.375,
+        16.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "late",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "Left-edge vertical surface retreats and reappears",
+    "criterion": "the gray-brown left-edge vertical surface with a dark side edge narrows, retreats fully beyond the edge and reappears. Only the partial surface and edge are required, with identity unspecified.",
+    "time_scope": "15.375–16.958 s: The ending retreat-and-reappearance sequence.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 14.875,
+          "end": 16.958333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.375,
+          "end": 15.75,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖缩窄、完全退尽及重现的短序列，保留不足0.125秒的完全退尽状态与邻帧。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.791667,
+          "end": 16.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖缩窄至完全退出的边界及前后状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.208333,
+          "end": 16.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps覆盖完全退尽后的重现边界及前后状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        15.375,
+        16.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "late",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP37",
+    "title": "Volumetric wildebeest herd staggered in depth",
+    "criterion": "In both 0.000–1.250 s and 8.417–16.958 s, The wildebeest herd consists of true volumetric animals staggered in depth. During 8.417–16.958 s, Dozens at near-medium distance and a dense far herd convey about a hundred or more, with varied spacing.",
+    "time_scope": "0.000–1.250 s: The opening crossing; 8.417–16.958 s: Later open-slope pursuit, herd scale and varied spacing. Volume and depth staggering apply within both selected windows, allowing natural animal/tree occlusion and no fixed exact count.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.917,
+          "end": 16.958333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.25,
+        8.417,
+        16.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "complex",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP37"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "Fixed low-branch coarse-body occlusion",
+    "criterion": "In each of 0.000–1.250 s, 1.250–3.250 s, 3.250–5.167 s, 5.167–6.250 s, 6.250–8.000 s and 8.000–8.417 s, the following requirements apply: Fixed coarse low branches occlude the animals’ upper front/back regions while the hyena’s whole-body path continues behind them. Head anatomy and gait are semantic only.",
+    "time_scope": "0.000–1.250 s: Under-tree coarse-body occlusion; 1.250–3.250 s: Under-tree coarse-body occlusion; 3.250–5.167 s: Under-tree coarse-body occlusion; 5.167–6.250 s: Under-tree coarse-body occlusion; 6.250–8.000 s: Under-tree coarse-body occlusion; 8.000–8.417 s: Under-tree coarse-body occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.917,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.0,
+          "end": 8.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps: brief final under-tree subsegment for visible coarse-body occlusion and continued path behind fixed branches.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.25,
+        3.25,
+        5.167,
+        6.25,
+        8.0,
+        8.417
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "complex",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP41",
+    "title": "Same-pair coarse front-side follow relation",
+    "criterion": "The hyena stays at the same wildebeest’s close side-rear, its coarse-body front side following that rear boundary’s yaw turns. Both remain upright in overall motion; neck deformation and individual stepping are semantic only.",
+    "time_scope": "9.313–16.958 s: Continuous same-pair following from the latter pursuit-pan reacquisition through the final frame, allowing normal mutual occlusion and crops.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.813,
+          "end": 16.958333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.313,
+          "end": 10.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps: establishment of the continuous same-pair coarse-body close side-rear relation during latter reacquisition.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.313,
+        16.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "complex",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP41"
+    ]
+  },
+  {
+    "id": "CP42",
+    "title": "Low coarse dust outward dispersion",
+    "criterion": "Low thin rice-gray coarse dust arises near the two bodies’ ground regions and disperses outward, leaving the background readable; foot anatomy is not visually verified.",
+    "time_scope": "8.417–16.958 s: Later pursuit and turning, with dust not required to persist throughout the interval.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.917,
+          "end": 16.958333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.417,
+        16.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "complex",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Pursuing pair temporary cropping and continuous reacquisition",
+    "criterion": "During 8.417–10.208 s, the pursuing pair is temporarily cropped and then reacquired in the continuous view. During 13.750–15.375 s, the pair is temporarily cropped at lower-left and then reacquired in the continuous view.",
+    "time_scope": "8.417–10.208 s: Same-pair temporary crop and continuous reacquisition; 13.750–15.375 s: Same-pair lower-left crop and continuous reacquisition.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.917,
+          "end": 10.708,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.25,
+          "end": 15.875,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.417,
+          "end": 8.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查首段追逐对在真实左下画缘的短时裁切。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.292,
+          "end": 9.542,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查首段裁切后原追逐对的连续重获。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.125,
+          "end": 15.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查第二段追逐对的左下裁切及连续重获边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.417,
+        10.208,
+        13.75,
+        15.375
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "complex",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "Chased wildebeest retains identity beside the separate foreground wildebeest",
+    "criterion": "Across all listed intervals (9.313–10.208 s; 10.208–11.750 s; 11.750–13.750 s; 13.750–15.375 s; 15.375–16.958 s), The chased wildebeest retains individual identity. During 15.375–16.958 s, The nearer foreground wildebeest is distinct from that farther chased animal.",
+    "time_scope": "9.313–10.208 s: Identity continuity after latter pursuit-pan reacquisition; 10.208–11.750 s: Identity continuity; 11.750–13.750 s: Identity continuity; 13.750–15.375 s: Identity continuity; 15.375–16.958 s: Foreground-versus-chased-animal comparison. Identity continuity applies across all five consecutive stages from latter pursuit-pan reacquisition through the ending.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.813,
+          "end": 16.958333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.313,
+        10.208,
+        11.75,
+        13.75,
+        15.375,
+        16.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "complex",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Second coarse low state facing right through crossing gaps",
+    "criterion": "The hyena is again low facing right through crossing-animal gaps.",
+    "time_scope": "5.167–6.250 s: Second low state facing right through crossing-animal gaps.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.667,
+          "end": 6.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.917,
+          "end": 6.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "检查重启前低位、整体前移、升高及朝相机侧启动的连续边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.167,
+        6.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  },
+  {
+    "id": "CP56",
+    "title": "Hyena fixed coarse silhouette in approach and later motion",
+    "criterion": "During 6.250–8.000 s, the hyena has a discernible fixed coarse silhouette. Across all listed intervals (6.250–8.000 s; 10.208–11.750 s; 15.375–16.958 s), the same silhouette stays coherent across whole-body motion.",
+    "time_scope": "6.250–8.000 s: Approach: primary silhouette stage; 10.208–11.750 s: Turning-away silhouette comparison; 15.375–16.958 s: Final farther-pursuit silhouette comparison. Fixed-silhouette correspondence applies across these stages, allowing occlusion and cropping.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.75,
+          "end": 8.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.708,
+          "end": 12.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 14.875,
+          "end": 16.958333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.25,
+        8.0,
+        10.208,
+        11.75,
+        15.375,
+        16.958
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "complex",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP56"
+    ]
+  },
+  {
+    "id": "CP57",
+    "title": "Tightening-view coarse broken-branch segment",
+    "criterion": "The reddish-brown broken branch has a discernible elongated coarse rod segment.",
+    "time_scope": "5.167–6.250 s: The full continuous under-tree tightening stage, allowing animal/branch occlusion and ground cropping.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.667,
+          "end": 6.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.167,
+        6.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "tree",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP57"
+    ]
+  },
+  {
+    "id": "CP58",
+    "title": "Receding-view fixed coarse lower-right remnant",
+    "criterion": "The fixed low gray-white irregular coarse remnant remains discernible at the lower right.",
+    "time_scope": "11.750–13.750 s: The full receding open-slope pursuit stage, allowing grass or animal occlusion. Unknown nature and unseen underside are not inferred.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.25,
+          "end": 14.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.75,
+        13.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "following",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP58"
+    ]
+  }
+]

@@ -1,0 +1,2099 @@
+{
+  "schema_version": 2,
+  "manifest_kind": "case_level",
+  "case_key": "t2c/L3/previsworld_t2c_L3_090",
+  "checkpoints_path": "checkpoints.json",
+  "rubrics_path": "rubrics.json",
+  "grouping_policy": "bounded_uncapped",
+  "groups": [
+    {
+      "group_id": "TG001",
+      "checkpoint_ids": [
+        "CP01",
+        "CP03",
+        "CP04",
+        "CP22",
+        "CP23"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.513,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.257,
+            "end": 29.625,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.463,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "长白板约0.092秒落地、短薄白板约0.215秒竖入及约0.338秒落合的相连邻域，逐源帧核验三件组接的前段顺序。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.55,
+            "end": 0.8,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "约0.675秒双手将窄长条按在竖板上缘，逐源帧核验压接及横向槽状组件成形。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.042,
+            "end": 1.013,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首段窄长条约0.460秒起拿、约0.675秒双手按合及落合后手支撑解除，逐源帧核验抓持、搬移、组件承托与松手的先后关系。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.5,
+          1.013,
+          1.197,
+          28.757,
+          29.125
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG001"
+    },
+    {
+      "group_id": "TG002",
+      "checkpoint_ids": [
+        "CP02",
+        "CP52",
+        "CP58"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.014,
+            "end": 11.395,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.257,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.617,
+            "end": 10.895,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "10.742秒整架翻转建立至10.895秒正立落地的快速同步变化，保留起动前0.125秒并裁到本段终点，24fps逐帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.757,
+            "end": 29.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短时站起绕桌、移桌及俯身视图同步，24fps保留完整短阶段及各相位。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.77,
+            "end": 30.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末段起身绕行、映像换位与近遮在0.230秒内完成，24fps保留完整末段，不补造停留尾段。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.175,
+            "end": 25.421,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.675,
+            "end": 24.921,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "试关检查暗缝至再次开门的0.246秒短闭门状态，逐帧保留暗缝和开口边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.645,
+            "end": 29.895,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "29.770秒门回齐边界±0.125秒，保留回齐前后和近镜遮挡前的门顶开口对照。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 3.354,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.073,
+            "end": 19.497,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 21.199,
+            "end": 25.083,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.257,
+            "end": 29.625,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 0.217,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "0.092秒快速退跪，保留起始双膝承重与起动边界±0.125秒，24fps逐帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.013,
+            "end": 1.197,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次取短板至平放的明确短动作，24fps核对肩肘腕及可见掌腕连接，保持完整短阶段。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.023,
+            "end": 2.273,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "2.148秒第二侧板落地及取放肢段前后状态，事件点±0.125秒，24fps逐帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.302,
+            "end": 2.516,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "单膝支地与另一袜脚压住落地板边的短支撑阶段，24fps保留完整支撑状态及肢段对应。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.617,
+            "end": 10.895,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "10.742秒站起弯腰翻架至10.895秒落地的快速关节和承重转换，起动前0.125秒至本段终点24fps。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.573,
+            "end": 16.912,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "16.787秒蹲入桌底开放区的起动邻域，24fps保留可见前臂、掌腕连接及动作前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.757,
+            "end": 29.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短时站起绕桌换位至桌后抬眼的完整0.368秒姿态链，24fps核对关节与承重点转换。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.514,
+            "end": 9.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核对取框前抓持、离原支撑、提移对齐的必要相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.668,
+            "end": 9.974,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "框板从提移对齐进入接合承托、转入握框紧固的接触前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.625,
+            "end": 10.895,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核对双手控制、快速翻架扫过前景及柜端框底落地的次序。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.013,
+          2.854,
+          9.514,
+          10.374,
+          10.895,
+          16.573,
+          18.997,
+          21.514,
+          21.699,
+          24.583,
+          24.675,
+          24.921,
+          28.757,
+          29.125,
+          29.167,
+          29.401,
+          29.625,
+          29.77,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG002"
+    },
+    {
+      "group_id": "TG003",
+      "checkpoint_ids": [
+        "CP05",
+        "CP12",
+        "CP14",
+        "CP51",
+        "CP57"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 3.489,
+            "end": 6.853,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.4,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.9,
+            "end": 30.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "0.100秒末段迅速近遮的袖口层次与密实腕端，按24fps保留F718、F719及自动边界邻帧，不要求整段操作加密。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.25,
+            "end": 3.387,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.75,
+            "end": 5.875,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.75,
+            "end": 16.042,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.167,
+            "end": 17.25,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.16,
+            "end": 19.497,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 20.042,
+            "end": 21.125,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.188,
+            "end": 26.372,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.75,
+            "end": 1.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "快速取放的握持建立、手钻同动及落地边界",
+            "scope_role": ""
+          },
+          {
+            "start": 2.637,
+            "end": 2.887,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "2.762秒放下的下降、接地与解除握持短边界",
+            "scope_role": ""
+          },
+          {
+            "start": 4.25,
+            "end": 4.333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "快速取放的握持建立、手钻同动及落地边界",
+            "scope_role": ""
+          },
+          {
+            "start": 5.167,
+            "end": 5.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "快速取放的握持建立、手钻同动及落地边界",
+            "scope_role": ""
+          },
+          {
+            "start": 15.25,
+            "end": 15.542,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "快速取放的握持建立、手钻同动、接地及落地后状态",
+            "scope_role": ""
+          },
+          {
+            "start": 16.667,
+            "end": 16.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "快速取放的握持建立、手钻同动及落地边界",
+            "scope_role": ""
+          },
+          {
+            "start": 18.66,
+            "end": 18.997,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "18.660秒撤出至18.875秒放稳的短控制与落地过程",
+            "scope_role": ""
+          },
+          {
+            "start": 20.542,
+            "end": 20.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "快速取放的握持建立、手钻同动及落地边界",
+            "scope_role": ""
+          },
+          {
+            "start": 25.688,
+            "end": 25.872,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末次电池脚竖放的落地及释放边界",
+            "scope_role": ""
+          },
+          {
+            "start": 3.489,
+            "end": 5.7,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.989,
+            "end": 4.333,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "低处内角探手、摸接缝与按接点的短前置接触，观察先触摸阶段及其结束边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.25,
+            "end": 4.583,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "触摸后电钻进入同一狭窄接点的短转换，观察先后顺序、定位与批头接触建立。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.958,
+            "end": 4.417,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.458,
+            "end": 3.917,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短侧板再次离地上举与上方落合是快速动作，连续保留离地前及接合获得支撑后松手的邻帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.354,
+            "end": 6.853,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.854,
+            "end": 3.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "槽件离地、横转竖及初次对销接合的关键接触与相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.625,
+            "end": 3.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第二端快速接近落合及白封边对位；不将稳定C架观察整段加密。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.417,
+            "end": 5.792,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "双手快速带架转向至窄背朝镜头，比较转前控制与转后板后手臂。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.25,
+            "end": 6.353,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "段末整架抬起开始翻转，检查已接件同步移动及边界邻帧的衔接。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          1.75,
+          1.875,
+          2.302,
+          2.516,
+          2.637,
+          2.854,
+          2.887,
+          3.458,
+          3.917,
+          3.989,
+          4.25,
+          4.333,
+          5.167,
+          5.2,
+          5.375,
+          6.353,
+          15.25,
+          15.542,
+          16.667,
+          16.75,
+          18.66,
+          18.997,
+          20.542,
+          20.625,
+          25.688,
+          25.872,
+          29.9,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG003"
+    },
+    {
+      "group_id": "TG004",
+      "checkpoint_ids": [
+        "CP06",
+        "CP18",
+        "CP32",
+        "CP37",
+        "CP38"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 9.014,
+            "end": 11.395,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.497,
+            "end": 20.203,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.395,
+            "end": 13.85,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 14.998,
+            "end": 16.336,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.625,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.089,
+            "end": 19.335,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "宽盒短翻面与入轨保留灰棕外底、白内底/侧壁、高厚前板和外侧下缘灰轨的视角转换。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.397,
+            "end": 19.581,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "窄盒短倾斜对轨及推入时保留盒体内外分区和自身侧轨。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.125,
+            "end": 29.401,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "宽抽短拉出回推时外底、侧壁和侧轨的短暂展示。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.401,
+            "end": 29.77,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "窄抽短拉出至回位保留白壁、外底、侧轨及齐平前板的前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.395,
+            "end": 20.203,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.458,
+            "end": 12.792,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短白前板取起、贴端及两手按齐只有短促位移，需24fps区别独立前板接入与完整盒后态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.0,
+            "end": 13.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确短上探压接需相邻状态核对临时组接过程，不能只看盒已形成的后态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.958,
+            "end": 19.703,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "宽窄原盒依次快速抬转、倾斜对轨和推入，需24fps保留同物身份与装回顺序的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.089,
+            "end": 19.335,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps分辨宽盒灰棕外底朝前、翻白内底向上、略倾找轨、转平沿轨推合的快速连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.397,
+            "end": 19.581,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps分辨窄盒取来、轻倾对轨、转平推到底，保留宽先窄后的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.583,
+            "end": 19.708,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.208,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.083,
+            "end": 19.208,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确短动作、接触或转场阶段",
+            "scope_role": ""
+          },
+          {
+            "start": 29.708,
+            "end": 29.792,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确短动作、接触或转场阶段",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          9.514,
+          10.895,
+          11.875,
+          11.908,
+          12.25,
+          13.0,
+          13.25,
+          13.35,
+          15.498,
+          15.836,
+          18.997,
+          19.083,
+          19.208,
+          19.703,
+          28.757,
+          29.125,
+          29.167,
+          29.401,
+          29.625,
+          29.708,
+          29.77,
+          29.792,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG004"
+    },
+    {
+      "group_id": "TG005",
+      "checkpoint_ids": [
+        "CP09",
+        "CP13",
+        "CP24",
+        "CP48"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 3.354,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.771,
+            "end": 15.692,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.27,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.77,
+            "end": 30.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "0.230秒伸手近遮阶段保留末帧掌指姿态及快速曲伸变化，按源24fps全帧；保持第720帧而不虚构30秒新增帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.881,
+            "end": 3.016,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.381,
+            "end": 1.719,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "0.338秒首侧板备销短动作，逐帧呈现批头作用与自身右钻左扶的同时关系",
+            "scope_role": ""
+          },
+          {
+            "start": 2.302,
+            "end": 2.516,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "0.214秒第二次备销短动作，逐帧呈现袜脚压板及自身右钻左稳接点的同时关系",
+            "scope_role": ""
+          },
+          {
+            "start": 14.271,
+            "end": 15.192,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "桌面底面连续快速更换连接位置时，观察右手持钻作用点与左手稳定板件的对应关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.513,
+            "end": 1.697,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 1.013,
+            "end": 1.197,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确短动作、接触或转场阶段",
+            "scope_role": ""
+          },
+          {
+            "start": 29.77,
+            "end": 30.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确短动作、接触或转场阶段",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          0.5,
+          1.013,
+          1.197,
+          1.381,
+          1.719,
+          2.302,
+          2.516,
+          2.854,
+          14.271,
+          15.192,
+          29.77,
+          29.923,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG005"
+    },
+    {
+      "group_id": "TG006",
+      "checkpoint_ids": [
+        "CP11"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 13.771,
+            "end": 15.692,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.28,
+            "end": 27.125,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          14.271,
+          15.192,
+          25.78,
+          26.625
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG006"
+    },
+    {
+      "group_id": "TG007",
+      "checkpoint_ids": [
+        "CP15",
+        "CP33",
+        "CP34",
+        "CP59"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 12.85,
+            "end": 17.073,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.257,
+            "end": 29.625,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.959,
+            "end": 16.327,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短翻面及落座保留灰棕底转白上面、圆通孔孔壁和板厚的连续可读视角。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.004,
+            "end": 14.465,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.504,
+            "end": 13.965,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确短动作、接触或转场阶段",
+            "scope_role": ""
+          },
+          {
+            "start": 13.34,
+            "end": 14.59,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.336,
+            "end": 17.073,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.84,
+            "end": 14.09,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "桌面起落及承托建立",
+            "scope_role": ""
+          },
+          {
+            "start": 15.836,
+            "end": 16.452,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "桌面起提、翻成白面朝上、对准销孔、向两端落座及两掌压稳的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.542,
+            "end": 16.667,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.042,
+            "end": 16.167,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确短动作、接触或转场阶段",
+            "scope_role": ""
+          },
+          {
+            "start": 15.836,
+            "end": 16.452,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "起提、翻平落座及压顶时掌指、袖腕、前臂与躯干相对桌面实面边界和支撑接触的相邻状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          13.35,
+          13.504,
+          13.84,
+          13.965,
+          14.09,
+          15.836,
+          16.042,
+          16.167,
+          16.573,
+          28.757,
+          29.125
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG007"
+    },
+    {
+      "group_id": "TG008",
+      "checkpoint_ids": [
+        "CP16",
+        "CP46",
+        "CP47",
+        "CP53"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 15.827,
+            "end": 17.073,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.458,
+            "end": 16.542,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短观察窗口内按24fps保留可见掌指、肢段边界及连接，结合边界邻帧核对实体关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.257,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.041667,
+            "end": 30.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "柜门快速打开后低柜底短暂露出，再恢复闭合；逐帧保留实际展示与前后遮挡边界。；明确短动作、接触或转场阶段；24fps核对宽抽前后水平拉出、白壁灰棕底显露、推回齐平及手转向窄抽的连续短状态。；24fps区分窄抽开且门开、窄抽先回且门仍开、门后关闭三种必要相邻状态，保留完整展示与恢复平齐顺序。；补拉抽边界前源帧697、698和首帧699，核验宽抽屉水平拉出的过程。；起身向前、近镜伸手和快速自遮挡变化按24fps保留可见躯干、肢段及掌指边界和连接，覆盖第720帧近遮末态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          16.327,
+          16.458,
+          16.542,
+          16.573,
+          28.757,
+          29.125,
+          29.401,
+          29.77,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG008"
+    },
+    {
+      "group_id": "TG009",
+      "checkpoint_ids": [
+        "CP17",
+        "CP19",
+        "CP49",
+        "CP54",
+        "CP56"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.513,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.354,
+            "end": 4.489,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 4.963,
+            "end": 7.191,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.707,
+            "end": 11.395,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.674,
+            "end": 17.073,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.257,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.207,
+            "end": 9.361,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短时整架翻落中槽件与已固定板必须共同转动。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.742,
+            "end": 10.895,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "快速翻正与落地边界保留槽撑、腿框随整体的前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.125,
+            "end": 29.401,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "宽抽屉短拉出回推时灰棕外底与后上槽撑形成层次，保留短暂外底展示。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.513,
+            "end": 4.489,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.853,
+            "end": 10.014,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.468,
+            "end": 8.718,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "指定裸边迎镜的短时边界与孔位呈现，保留最近24fps帧及相邻视角。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.489,
+            "end": 11.395,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.85,
+            "end": 17.073,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.28,
+            "end": 26.372,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.207,
+            "end": 9.361,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps保留骨架再次翻落的极短中间朝向，借固定背景区分实物翻转与相机变动。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.742,
+            "end": 10.895,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps保留细框扫过前景、整组翻正及落地的必要相邻透视状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.831,
+            "end": 30.0,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核对末段走近时近手袖身快速放大与固定背景的遮挡变化，并含第720帧末态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 11.395,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 20.167,
+            "end": 22.014,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.042,
+            "end": 0.708,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "快速退跪及三件落合的接触、支撑解除需相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 2.854,
+            "end": 3.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "槽件提起并由横置转竖起时，两腕、板缘、开口与槽前实板的相邻可见边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.625,
+            "end": 3.917,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短侧板快速举起落合时核对袖膝与板面边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.083,
+            "end": 7.208,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "柜底端对销接入时，双膝、手袖与柜底实面的相邻可见边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.542,
+            "end": 8.667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第三块大侧板竖接柜底另一端时，前臂、肘腕与连续板面的相邻可见边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.167,
+            "end": 9.417,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "翻落过程中保留板件扫过人体及地面接触改变的相邻边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.514,
+            "end": 9.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "取腿框并提到短外侧板上方时，袖端、膝与短侧板实面的相邻可见边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.667,
+            "end": 10.895,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "细框快速扫过前景及落地需相邻边界。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.0,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 0.042,
+            "end": 0.708,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首段三板快速取放落合，保留组合身份与状态转换的相邻帧。",
+            "scope_role": ""
+          },
+          {
+            "start": 3.625,
+            "end": 3.917,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短侧板快速举落，核对接入前后原板与槽组件的归属。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.417,
+            "end": 5.792,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "整组快速转向并进入遮挡，保留同组运动前后对应。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.167,
+            "end": 9.417,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "已接各板快速翻落，核对同组转动与接后归属。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.667,
+            "end": 10.895,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "细框扫过前景并落地翻正，保留快速运动身份对应。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.75,
+            "end": 14.042,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "同一大桌面迅速提起并翻放前景，保留正反面状态对应。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.917,
+            "end": 16.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "大桌面迅速提升、翻面、对孔和落稳，保留前后归属。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.792,
+            "end": 29.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "整桌短时后移和平转，保留同桌组件的运动前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.458,
+            "end": 12.792,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "短前板贴端按齐须区别同物接入与已有完整盒的后态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.958,
+            "end": 19.703,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "两原盒快速抬转、对轨并装回，保留宽窄身份和先后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.125,
+            "end": 29.77,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "宽窄抽屉短时依次拉出推回，保留同件展示前后对应。",
+            "scope_role": ""
+          },
+          {
+            "start": 20.417,
+            "end": 20.542,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "同门由斜靠迅速抬离放平，保留门板状态转换。",
+            "scope_role": ""
+          },
+          {
+            "start": 21.625,
+            "end": 21.958,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "同门从地面重新提起并挂接，保留前后身份与接后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.583,
+            "end": 27.928,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第一层板短时入柜伴随门试合重开，保留原板和门状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.5,
+            "end": 28.757,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第二层板快速落入并合门，保留一层到两层三格的状态转换。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.417,
+            "end": 29.77,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末段快速开关同门显露两层三格，再恢复闭合。",
+            "scope_role": ""
+          },
+          {
+            "start": 5.023,
+            "end": 5.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "同一电钻工作灯的明确短状态变化需相邻帧，不改变工具身份。",
+            "scope_role": ""
+          },
+          {
+            "start": 25.708,
+            "end": 25.872,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "同钻短时从处理小件到电池脚竖立，保留前后状态；竖立后不整段加密。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          0.0,
+          1.013,
+          2.854,
+          3.989,
+          5.463,
+          6.353,
+          6.691,
+          9.207,
+          9.361,
+          9.514,
+          10.374,
+          10.895,
+          11.875,
+          11.908,
+          12.25,
+          13.0,
+          13.25,
+          13.35,
+          16.174,
+          16.573,
+          19.703,
+          20.667,
+          21.514,
+          25.78,
+          25.872,
+          28.757,
+          29.125,
+          29.77,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG009"
+    },
+    {
+      "group_id": "TG010",
+      "checkpoint_ids": [
+        "CP20",
+        "CP39",
+        "CP40",
+        "CP42"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 19.203,
+            "end": 27.375,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 19.833333,
+            "end": 20.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确短动作、接触或转场阶段；核对门从抬离到放平接地的短促过渡及随后留地前态。；补放门前调批头阶段缺失基础间隔的全部源帧，核验手与批头动作及先后。",
+            "scope_role": ""
+          },
+          {
+            "start": 21.583,
+            "end": 22.097,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核对门挂到左侧时扶门缘接触建立，衔接到另一手连接铰链的初始状态。；核对留地后的双手重新提起、挂到左侧及保持打开的必要相邻状态。；核对抬门挂接、沿门缘扶持和人体避开门实面的必要相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 23.294,
+            "end": 23.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核对局部试合、重新展开和返回上下调整的必要相邻状态，不用之前或之后抓边替代试动中的接触。；分辨局部试合与重新展开，不将短暂试动误作提前完整关门。；核对局部试合与重新展开时肩肘及门实面边界的短促变化。",
+            "scope_role": ""
+          },
+          {
+            "start": 24.55,
+            "end": 25.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24.675秒试关与24.921秒重开，两边界各±0.125秒邻域合并，仅加密该短往返。；24fps核对推近闭合、再次打开及恢复柜内调整时扶掌是否随自由边移动；加密限于这次快速试动及邻态。；分辨首次近闭检查暗缝与随后重开继续调整的快速先后关系。；核对试关再打开时门缘、扶门手及持钻手的快速通路变化。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.625,
+            "end": 26.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核对有限孔列操作窗口内手指从门边或柜口进入而非贯穿门实面的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.901,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.401,
+            "end": 29.77,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "末段展示为0.369秒短事件段，逐帧保留左轴前开、开态及回关。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          19.703,
+          20.333,
+          20.5,
+          21.699,
+          24.583,
+          25.872,
+          26.625,
+          26.875,
+          29.401,
+          29.77
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG010"
+    },
+    {
+      "group_id": "TG011",
+      "checkpoint_ids": [
+        "CP25",
+        "CP27"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 5.853,
+            "end": 10.014,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 6.353,
+            "end": 6.75,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "翻立大板、灰轨同转和槽件落地的快速运动与接地转换。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.083,
+            "end": 7.208,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "柜底端对销接入的关键接触及前后相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 7.5,
+            "end": 7.625,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "补约7.550秒双掌压柜底接缝事件的源帧181、182及邻态，核验同时接触。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.0,
+            "end": 8.167,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第三大侧板快速起拖的前置抓持、前移及到位后必要相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 8.542,
+            "end": 8.667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "第三侧板竖接柜底另一端的短事件，比较敞侧与封框。",
+            "scope_role": ""
+          },
+          {
+            "start": 9.167,
+            "end": 9.417,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "再次翻落仅约0.154秒，保留翻倒前后、固定板同步及新接地的相邻状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          6.353,
+          8.0,
+          8.167,
+          9.514
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG011"
+    },
+    {
+      "group_id": "TG012",
+      "checkpoint_ids": [
+        "CP30",
+        "CP31",
+        "CP50"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 10.395,
+            "end": 13.85,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.125,
+            "end": 11.5,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "首次地面取件核对前置抓持、离地和升至身前期间手部控制的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.708,
+            "end": 12.042,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "直身后另取浅盒，核对抓持前、抬起及举至身前后保持手部控制的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.375,
+            "end": 13.75,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 11.875,
+            "end": 12.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "浅盒放到桌架上口并探入操作的短接触窗，核对放置前后及掌指与板面、底板边界的关系。",
+            "scope_role": ""
+          },
+          {
+            "start": 13.0,
+            "end": 13.25,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "query明确的第二次上探压接仅0.153秒，需24fps保留压接前后相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 10.1,
+            "end": 12.375,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 12.833,
+            "end": 14.375,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 15.0,
+            "end": 16.833,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          10.6,
+          10.895,
+          11.875,
+          11.908,
+          12.25,
+          13.0,
+          13.25,
+          13.333,
+          13.35,
+          13.875,
+          15.5,
+          16.333
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG012"
+    },
+    {
+      "group_id": "TG013",
+      "checkpoint_ids": [
+        "CP36",
+        "CP60"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 16.073,
+            "end": 19.497,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.083,
+            "end": 17.667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "从右侧开口转跪左柜口时膝、袜脚和支地掌交替承重及接触转换的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 18.625,
+            "end": 18.958,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "约18.660秒撤出电钻至18.875秒放到身旁的撤出、下放及放置前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.573,
+            "end": 16.787,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps检查进入右侧敞口操作前袖腕、桌底实面与开放区的短暂边界变化及其相邻状态；稳定紧固维持8fps。",
+            "scope_role": ""
+          },
+          {
+            "start": 16.787,
+            "end": 17.083,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "进入右侧敞口至约17.033秒压顶紧固时，袖腕、掌指、电钻与桌底实面边界及压顶接触建立的相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 17.083,
+            "end": 17.667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "从右腿空间转至左柜口时，头、前臂、袖腕、掌指与电钻经敞口进入内角及相对侧板、柜底实面边界的相邻状态。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          16.573,
+          18.997
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG013"
+    },
+    {
+      "group_id": "TG014",
+      "checkpoint_ids": [
+        "CP43",
+        "CP45"
+      ],
+      "shared_sampling": {
+        "time_unit": "seconds",
+        "segments": [
+          {
+            "start": 25.372,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.125,
+            "end": 26.375,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核对膝前指端相对捏件和随后低头前俯的短促前后状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 26.625,
+            "end": 26.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "核对手指从柜口进入孔列区域的关键接触相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.496,
+            "end": 28.083,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "完整覆盖第一板取送、门短暂试合重开及松手后板底承托接触。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.417,
+            "end": 28.757,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "覆盖第二板到支点前、下降落定和退出双手后的承托交接相邻状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 29.46,
+            "end": 29.71,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "保留短暂开柜展示中两层板、底板三格及敞背同步映像的24fps。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.208,
+            "end": 29.167,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 27.708,
+            "end": 27.875,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确短动作、接触或转场阶段",
+            "scope_role": ""
+          },
+          {
+            "start": 28.333,
+            "end": 28.667,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "明确短动作、接触或转场阶段",
+            "scope_role": ""
+          },
+          {
+            "start": 25.28,
+            "end": 30.0,
+            "fps": 8.0,
+            "kind": "base",
+            "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+            "scope_role": ""
+          },
+          {
+            "start": 28.757,
+            "end": 29.125,
+            "fps": 24.0,
+            "kind": "dense",
+            "reason": "24fps核对右端沿抓握建立、站起绕后、整桌后移平转的必要相邻状态，区分先抓沿带桌与桌先动后补手位；同时保留固定近钻及镜框参照。",
+            "scope_role": ""
+          }
+        ],
+        "grid_origin_seconds": 0,
+        "interval_padding_applied": true,
+        "padding_seconds": 0.5,
+        "boundary_times": [
+          25.78,
+          25.872,
+          27.708,
+          27.875,
+          28.333,
+          28.667,
+          28.757,
+          29.46,
+          29.71,
+          30.0
+        ],
+        "frame_selection": {
+          "base": "nearest_source_frame_half_up",
+          "dense": "all_source_frames_in_interval",
+          "boundary": "floor_and_ceil_source_frames"
+        },
+        "clip_to_video": true,
+        "deduplicate_source_frames": true
+      },
+      "request_group_id": "previsworld_t2c_L3_090_TG014"
+    }
+  ]
+}

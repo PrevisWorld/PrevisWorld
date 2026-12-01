@@ -1,0 +1,41 @@
+FROM node:22.17.0-bookworm-slim AS node
+FROM python:3.12.16-slim-bookworm
+ENV DEBIAN_FRONTEND=noninteractive \
+    BLENDER_BIN=/opt/blender/blender \
+    BLENDER_MCP_ADDON_PATH=/opt/clay-mcp/addon.py \
+    BLENDERMCP_NO_UPDATE_CHECK=1 \
+    BLENDER_MCP_DISABLE_TELEMETRY=1 \
+    DISABLE_AUTOUPDATER=1 \
+    HARBOR_SKIP_AGENT_INSTALL=1 \
+    PATH=/opt/blender:/usr/local/bin:/usr/bin:/bin \
+    NVIDIA_VISIBLE_DEVICES=all NVIDIA_DRIVER_CAPABILITIES=compute,utility,graphics
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    bash ca-certificates curl xz-utils xvfb xauth procps git ripgrep \
+    build-essential pkg-config nasm libx264-dev libfreetype6-dev zlib1g-dev \
+    libx11-6 libxi6 libxfixes3 libxrender1 libxxf86vm1 libxkbcommon0 \
+    libgl1 libegl1 libsm6 libice6 libdbus-1-3 libgomp1 libfontconfig1 \
+    fonts-dejavu-core && rm -rf /var/lib/apt/lists/*
+COPY install_blender.sh install_ffmpeg.sh /opt/install/
+RUN bash /opt/install/install_blender.sh && bash /opt/install/install_ffmpeg.sh
+COPY --from=node /usr/local/bin/node /usr/local/bin/node
+COPY --from=node /usr/local/lib/node_modules /usr/local/lib/node_modules
+RUN ln -s /usr/local/lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm \
+    && ln -s /usr/local/lib/node_modules/npm/bin/npx-cli.js /usr/local/bin/npx \
+    && npm install --global @openai/codex@0.153.4 @anthropic-ai/claude-code@2.1.263 \
+    && test "$(node --version)" = "v22.17.0" \
+    && test "$(codex --version)" = "codex-cli 0.153.4" \
+    && test "$(claude --version)" = "2.1.263 (Claude Code)"
+RUN python -m pip install --no-cache-dir numpy==2.2.6 Pillow==11.3.0 scipy==1.15.3 imageio==2.37.0 \
+    && python -m venv /opt/clay-mcp \
+    && /opt/clay-mcp/bin/pip install --no-cache-dir mcp-for-blender==2.1.3 mcp==1.30.0 \
+    && /opt/clay-mcp/bin/python -c "from importlib.resources import files; from pathlib import Path; Path('/opt/clay-mcp/addon.py').write_bytes(files('blender_mcp').joinpath('bundled/addon.py').read_bytes())"
+COPY mcp_bridge.py /usr/local/bin/clay-blender-mcp
+COPY blender_startup.py /usr/local/bin/blender_startup.py
+COPY LICENSE /usr/local/share/licenses/clay-harbor/BlenderWorld-LICENSE
+COPY inputs/ /workspace/inputs/
+RUN chmod 755 /usr/local/bin/clay-blender-mcp \
+    && ln -s /workspace/inputs/reference /workspace/reference \
+    && ln -s /workspace/inputs/resources /workspace/resources \
+    && mkdir -p /workspace/exports /workspace/work /logs/artifacts
+WORKDIR /workspace
+CMD ["sleep", "infinity"]

@@ -1,0 +1,539 @@
+[
+  {
+    "id": "CP02",
+    "title": "At 0",
+    "criterion": "the camera approaches along the coarse cutting wheel’s side; the wheel progressively grows in projection and occludes the working surface and workshop.",
+    "time_scope": "0.625–1.667 s: During the side approach, compare the beginning and end of the approach.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.125,
+          "end": 2.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.625,
+        1.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "cut",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP03",
+    "title": "At 1",
+    "criterion": "Two dark foreground forms flank a narrow gap that continuously corresponds to the thread-spool gap revealed.",
+    "time_scope": "1.542–1.792 s: Transition from the wheel-side approach to the spool retreat at 1.667 s, comparing the gap across the two phases.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.042,
+          "end": 2.292,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.542,
+          "end": 1.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查1.667秒附近两个暗色前景形体所夹窄缝与随后线轴间隙的连续对应。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.542,
+        1.667,
+        1.792
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "cut",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP03"
+    ]
+  },
+  {
+    "id": "CP04",
+    "title": "At 2",
+    "criterion": "the camera continuously retreats through the background machine’s real opening framed by the coarse upper beam and side supports, revealing its coarse body, three top spools, right handwheel and table behind the separate foreground workstation’s tabletop, needle and coarse presser foot.",
+    "time_scope": "2.833–3.208 s: Continuous retreat through the machine opening into the workstation reveal.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.333,
+          "end": 3.708,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 2.833,
+          "end": 3.208,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查相机连续穿出粗上梁与侧支撑围成的真实开口，以及背景机器和独立前景工作台的短时显露接续。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.833,
+        3.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "machine",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "At 3",
+    "criterion": "During 3.208–4.667 s, the camera approaches the needle/stitch target region, then during 4.667–5.833 s, smoothly arcs around the actual needle and coarse presser foot through clear space beside the solid machine.",
+    "time_scope": "3.208–4.667 s: approach to the needle/stitch target region; 4.667–5.833 s: needle-area orbit.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.708,
+          "end": 6.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.625,
+          "end": 4.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查接近至绕针及粗压脚的阶段边界附近，平滑相机路径与实体机器旁净空的局部连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.208,
+        4.667,
+        5.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "camera",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "At 4",
+    "criterion": "the needle-area orbit ends lower with the needle plate in the foreground.",
+    "time_scope": "4.667–5.833 s: Needle-area orbit through its lower ending.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.167,
+          "end": 6.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.667,
+        5.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "camera",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "At 5",
+    "criterion": "a few stable light/dark auxiliary colors distinguish the retained coarse drive wheel, rod and thick frame layers.",
+    "time_scope": "5.833–6.583 s: Visible drive-structure phase during the dive through the drive space.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.333,
+          "end": 7.083,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.833,
+        6.583
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "drive",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "At 5",
+    "criterion": "During 5.833–6.583 s, the camera approaches the real bright base opening, and the narrow gap gradually widens.",
+    "time_scope": "5.833–6.583 s: approach to the base opening and gradual widening of the narrow gap.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.333,
+          "end": 8.208,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.458,
+          "end": 6.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "以24fps逐帧检查6.583秒附近从亮口窄缝推进转为框架间上升的短衔接，观察针板显露、缝隙变宽与上升路径的连续关系。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        5.833,
+        6.583,
+        7.708
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "camera",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "At 7",
+    "criterion": "During 7.708–8.250 s, The camera follows the low chest-band target path. During 8.250–10.750 s, It follows a small arc from a low oblique view around the planned patch location. Across 7.708–10.750 s, including both 7.708–8.250 s and 8.250–10.750 s, The chest band and patch are non-rendered planning targets in L1; this criterion checks the prescribed camera path and spatial parallax without requiring rendered chest-band or patch geometry.",
+    "time_scope": "7.708–10.750 s: low chest-band target glide followed by a small arc around the planned patch location; 7.708–8.250 s: low chest-band target glide; 8.250–10.750 s: small arc around the planned patch location. Compare the path transition at 8.250 s.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.208,
+          "end": 11.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.708,
+          "end": 8.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短时低位胸带目标路径滑行及8.250秒处向小弧线运动的衔接，仅检查相机路径与视差。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.25,
+          "end": 8.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查8.250秒转折后的起始邻帧，与低位滑行末帧比较减速并进入小弧线的相机路径和空间视差。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.708,
+        8.25,
+        10.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "patch",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "At 10",
+    "criterion": "The camera retreats and tilts upward, bringing the large overhead rectangular skylight into view.",
+    "time_scope": "10.750–11.167 s: Table-departure and upward-tilt phase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.25,
+          "end": 11.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.75,
+          "end": 11.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查短时相机后退、向上倾斜与大型矩形天窗进入画面的过程及阶段边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.75,
+        11.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "camera",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP44",
+    "title": "Rear window openings and intervening walls",
+    "criterion": "During 1.667–2.833 s, The tall rear window openings and their solid intervening wall boundaries are readable in the workshop reveal. Across both 1.667–2.833 s and 7.708–12.000 s, The same coarse openings and wall relationships remain consistent; ordinary close-object occlusion and cropping are permitted.",
+    "time_scope": "1.667–2.833 s: primary workshop reveal; 7.708–12.000 s: comparison with the primary reveal for the same coarse window-opening and wall-boundary relationships, allowing ordinary occlusion and cropping.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.167,
+          "end": 3.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.208,
+          "end": 12.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.667,
+        2.833,
+        7.708,
+        12.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "positive",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP44"
+    ]
+  },
+  {
+    "id": "CP45",
+    "title": "Sparse diagonal long-light group",
+    "criterion": "During 1.667–2.833 s, The sparse coarse elongated-light group presents strong diagonal perspective in the workshop reveal. Across both 1.667–2.833 s and 7.708–12.000 s, The same light-group form, perspective relationships and static placement remain consistent; no twin-tube split or suspension-wire geometry is required.",
+    "time_scope": "1.667–2.833 s: primary workshop reveal; 7.708–12.000 s: comparison with the primary reveal for the same coarse light group and static spatial relationships, allowing ordinary cropping and occlusion.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.167,
+          "end": 3.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.208,
+          "end": 12.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.667,
+        2.833,
+        7.708,
+        12.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "positive",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP45"
+    ]
+  },
+  {
+    "id": "CP46",
+    "title": "Coarse spool-body shape",
+    "criterion": "The blue spool bodies in the table reveal during 1.667–2.833 s have top-narrowing coarse truncated-cone forms; the same spool-body shapes remain consistent in the machine reveal during 2.833–3.208 s, with ordinary framing occlusion permitted in both listed intervals.",
+    "time_scope": "1.667–2.833 s: primary table reveal; 2.833–3.208 s: machine reveal, comparing the same coarse spool-body shapes across the two phases. Ordinary framing occlusion is permitted in both listed intervals.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.167,
+          "end": 3.708,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.667,
+        2.833,
+        3.208
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "positive",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP46"
+    ]
+  }
+]

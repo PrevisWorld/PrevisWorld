@@ -1,0 +1,2269 @@
+[
+  {
+    "id": "CP01",
+    "title": "连续近景与左下构图留位",
+    "dimension": "相机",
+    "criterion": "以下要求在0.000–1.286秒和16.029–18.000秒均适用：同一近距离正看且略俯视锁体的连续近景，没有切镜；多数时间锁盒占中部和右部大面积，画面左下区域保持原有留位，不推近机位填空。背景总体稳定，构图变化主要由锁体平移翻倾产生。",
+    "time_scope": "0.000–1.286秒: 开场连续近景；16.029–18.000秒: 末段连续近景。比较两段背景与构图。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.529,
+          "end": 18.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.8,
+          "end": 17.229,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时锁体倾角与左右取景调整",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.286,
+        16.029,
+        18.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "全片为同一连续近景，近距离正看并略俯视锁体，保持轻微手持晃动。",
+      "多数时间锁盒占画面中部和右部的大面积",
+      "不能推近机位以填补无手区域。",
+      "背景总体稳定，构图变化主要由持物翻转、抬低与倾斜产生；"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP04",
+    "title": "粗浅盒比例与必要通道",
+    "dimension": "锁壳几何",
+    "criterion": "以下要求在0.000–4.286秒和16.029–18.000秒均适用：锁壳为横向浅盒粗包络，长边约为短边 1.5–2 倍，保留粗底板、主要边墙及始终敞开的内腔；保留左壁短锁舌开口及上下双栓各自运动孔道。墙与主内腔有真实厚度和空间，不以暗线或透明材质替代；上下安装孔、装饰折边与细圆角不要求。",
+    "time_scope": "0.000–4.286秒: 可见锁壳；16.029–18.000秒: 可见锁壳。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.529,
+          "end": 18.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.8,
+          "end": 17.229,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时倾角变化显露边墙厚度及必要孔道内缘",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        4.286,
+        16.029,
+        18.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "| LOCK_CASE | 1 个横向浅盒粗包络，长边约为短边的1.5–2倍；保留粗底板、主要边墙和始终敞开的内腔 | camera_anchor/occlusion；0.000–1.286 由外侧连续翻向已敞开的内侧，没有拆盖；16.800–17.229 左移倾斜显露右框，内腔终态仍朝镜头 |",
+      "必要开口只有：LOCK_CASE 真实敞开的主内腔；同一把 KEY 穿入中央锁孔座的最小通道（全片）；左壁容纳 TOP_LATCH 的开口与上下 BOLT 各自运动孔道（全片及四次档位转换）；SLIDER 中 FIXED_POST 实际穿过并横向相对移动的长槽；GUIDE 中 LEVER 顶端通过的导向开口。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP05",
+    "title": "单一粗钥匙的可见形体与插入位置",
+    "dimension": "外侧几何",
+    "criterion": "以下要求在0.000–1.286秒、16.029–18.000秒及28.500–30.000秒均适用：KEY 的可见部分为灰黄粗扁杆，头端和杆属于同一连续粗包络；保持同一钥匙外形和中央通道插入位置，不拆头孔、齿槽或环形分件。",
+    "time_scope": "0.000–1.286秒: 开场外侧钥匙可见窗口；16.029–18.000秒: 后续钥匙可见窗口；28.500–30.000秒: 后续钥匙可见窗口。作跨窗口比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.529,
+          "end": 18.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.0,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.286,
+        16.029,
+        18.0,
+        28.5,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "| KEY | 1 个粗扁杆，头端用同一连续粗包络表示；已插在中央通道中 | identity/state_event；0.000–30.000 保持插入随整锁翻动，4.286 秒起按各窗拧动并驱动中央凸舌；不建头孔、齿槽或环形分件 |"
+    ],
+    "observation_limits": "本项只评可见粗体与宏观动作；不评手部施力或精密咬合。",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP05"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "双栓同步进出与三档粗长度",
+    "dimension": "直线机构",
+    "criterion": "以下圆杆身份、联动、孔道及尺寸要求在1.286–4.286秒、6.429–9.429秒、12.600–14.314秒、22.500–24.429秒及25.800–28.500秒均适用：上下两根深灰粗圆杆彼此独立、同径同长，沿左壁各自真实孔道同步进出，杆长和直径不变。在1.286–4.286秒及25.800–28.500秒的长档状态下，长档外露约各自直径的一倍多，在6.429–9.429秒及22.500–24.429秒的中档状态下，中档约初始一半，在12.600–14.314秒的收回状态下，收回端靠近左壁；在6.429–9.429秒及12.600–14.314秒的收回过程中，随滑板右移，盒内圆杆后段显露增多。",
+    "time_scope": "1.286–4.286秒: 初次长档；6.429–9.429秒: 收至中档及保持；12.600–14.314秒: 收回及保持；22.500–24.429秒: 回伸至中档及保持；25.800–28.500秒: 恢复长档及保持。涵盖四次换档及各档位之间的比较。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.786,
+          "end": 4.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.929,
+          "end": 9.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.1,
+          "end": 14.814,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.0,
+          "end": 24.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.3,
+          "end": 29.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.429,
+          "end": 6.857,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双栓同步缩入中档及换档起止边界",
+          "scope_role": ""
+        },
+        {
+          "start": 12.6,
+          "end": 13.114,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双栓同步缩至侧壁及换档起止边界",
+          "scope_role": ""
+        },
+        {
+          "start": 22.5,
+          "end": 22.714,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双栓同步伸出中档及换档起止边界",
+          "scope_role": ""
+        },
+        {
+          "start": 25.8,
+          "end": 26.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双栓同步恢复长伸及换档起止边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.286,
+        4.286,
+        6.429,
+        9.429,
+        12.6,
+        14.314,
+        22.5,
+        24.429,
+        25.8,
+        28.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "| BOLT_UP、BOLT_DOWN | 2 个彼此独立、同径同长的粗圆杆 | identity/route/state_event；四次档位转换6.429–6.857、12.600–13.114、22.500–22.714、25.800–26.100同步进出左侧实际孔道，杆体不缩放、不熔成滑板 |",
+      "LOCK_CASE开口朝镜头，BOLT_UP与BOLT_DOWN保持较长伸出，外露约各自直径的一倍多；SLIDER靠左，FIXED_POST在横槽右端附近，LEVER向上偏右。CAM凸端在左上附近，TOP_LATCH伸出，局部机构不换档。整锁小幅摆动、倾斜，占画面大部，并连续改变对桌面两盒的遮挡。",
+      "CAM继续逆时针扫过下方，在偏右表面作用坐标推动SLIDER向盒内右方平移，双栓同步沿各自真实穿孔缩入；约6.857秒达到中间伸出，约为开头的一半，杆体长度与直径不变。LEVER下端随板移而变得较直立，顶端仍在GUIDE开口中，FIXED_POST相对槽移至中间。顺序为凸端接近压板、压下、接触推板、板移、双栓随动；不能跳档或瞬移。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "驱动目标表面位置与固定轴座",
+    "dimension": "滑板几何",
+    "criterion": "以下驱动目标与轴座固定关系要求在1.286–4.286秒、6.429–9.429秒、12.600–16.029秒、22.500–24.429秒及25.800–26.625秒均适用：两处驱动目标仅用稳定表面位置，无渲染标记。固定短柱轴座始终固定盒底，不随板横移或随 CAM 自转。",
+    "time_scope": "1.286–4.286秒: 内侧初始长档；6.429–9.429秒: 收至中档及保持；12.600–16.029秒: 收回及保持；22.500–24.429秒: 回伸至中档及保持；25.800–26.625秒: 恢复长档及延伸保持。各阶段检查驱动目标表面位置、无渲染标记及轴座相对盒底的固定关系，包括恢复长档后的延伸段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.786,
+          "end": 4.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.929,
+          "end": 9.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.1,
+          "end": 16.529,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.0,
+          "end": 24.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.3,
+          "end": 27.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.429,
+          "end": 6.857,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次收回时轴座相对槽由右端到中间",
+          "scope_role": ""
+        },
+        {
+          "start": 12.6,
+          "end": 13.114,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次收回时轴座相对槽由中间到左端",
+          "scope_role": ""
+        },
+        {
+          "start": 22.5,
+          "end": 22.714,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次回伸时轴座相对槽由左端到中间",
+          "scope_role": ""
+        },
+        {
+          "start": 25.8,
+          "end": 26.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次回伸时轴座相对槽由中间回到右端",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.286,
+        4.286,
+        6.429,
+        9.429,
+        12.6,
+        16.029,
+        22.5,
+        24.429,
+        25.8,
+        26.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "| SLIDER | 1 块粗板，含轴座实际穿过的1个横向粗长槽 | state_event；与双栓刚性联动，长伸出时靠左、中间档居中、收回时靠右，四次横移后保持；两处驱动目标用板表面稳定坐标，不还原小凹口 |",
+      "| FIXED_POST | 1 个固定短柱轴座，不建内部小孔 | route/occlusion；始终固定于盒底，穿过SLIDER真实横槽；滑板四次移动时该轴座在槽内相对位置依次右端→中间→左端→中间→右端 |"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "粗机械压板下降与回高",
+    "dimension": "层叠活动结构",
+    "criterion": "在4.286–9.429秒、11.571–16.029秒及22.029–26.625秒各列出区间内，以下要求共同适用：PRESS_PLATE 是有厚度的刚性活动粗板，与 SLIDER 保持前后层次；受 CAM 压迫先下降，真实扩大横槽可见空间并在滑板下方露出粗边，解除压迫后回高、槽内可见空间缩小。不得用暗线、细凹凸或柔性形变替代。",
+    "time_scope": "4.286–9.429秒: 第一次下降、受压保持及释放回高；11.571–16.029秒: 第二次下降、受压保持及释放回高；22.029–26.625秒: 第三、第四次下降、受压保持及释放回高，包括第四次回高的延伸段。比较四次下降、受压保持及释放回高的高低态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.786,
+          "end": 9.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.071,
+          "end": 16.529,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.529,
+          "end": 27.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.018,
+          "end": 5.268,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次CAM接触压板并使其下降",
+          "scope_role": ""
+        },
+        {
+          "start": 6.75,
+          "end": 7.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次换档后压板释放与回高边界",
+          "scope_role": ""
+        },
+        {
+          "start": 7.589,
+          "end": 7.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次CAM转向正右的脱压与压板回高邻域",
+          "scope_role": ""
+        },
+        {
+          "start": 12.343,
+          "end": 12.514,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次CAM接触压板并使其下降",
+          "scope_role": ""
+        },
+        {
+          "start": 13.0,
+          "end": 13.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次换档后压板受压状态至回高的边界",
+          "scope_role": ""
+        },
+        {
+          "start": 14.314,
+          "end": 14.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次绕顶脱压起始与压板高态邻域",
+          "scope_role": ""
+        },
+        {
+          "start": 22.029,
+          "end": 22.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第三次短压板过程的接近、接触、低位短停与横移前边界",
+          "scope_role": ""
+        },
+        {
+          "start": 22.714,
+          "end": 23.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第三次换档后压板脱压回高边界",
+          "scope_role": ""
+        },
+        {
+          "start": 25.458,
+          "end": 25.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第四次渐压建立至横移前的短暂边界",
+          "scope_role": ""
+        },
+        {
+          "start": 26.1,
+          "end": 26.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第四次换档后压板脱压回高与高态确认",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.286,
+        9.429,
+        11.571,
+        16.029,
+        22.029,
+        26.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "| PRESS_PLATE | 1 块有厚度的机械活动粗板，与SLIDER保持前后关系 | state_event/occlusion；4.286–6.857、11.571–13.114、22.029–22.714、24.429–26.100先下降再推动换档，脱开后回高；这是刚性机械板，不作柔性变形 |",
+      "压片下降会真实改变横槽内可见空间，禁止用暗线代替。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB04",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP09",
+    "title": "粗杠杆三档姿态与顶端导向",
+    "dimension": "杠杆联动",
+    "criterion": "在1.286–4.286秒、6.429–9.429秒、12.600–14.314秒、22.500–24.429秒及25.800–26.625秒各列出区间内，杆体及顶端导向要求共同适用：LEVER 是一根粗扁杆，可用最简弯折轮廓；在1.286–4.286秒及25.800–26.625秒内，全伸时向上偏右、在6.429–9.429秒及22.500–24.429秒内，中间档较直立、在12.600–14.314秒内，收回时上端偏左下端偏右；顶端在一个固定 GUIDE 粗体的必要开口内运动，保持净空，不补铰钉、套环分层或精密结构。",
+    "time_scope": "1.286–4.286秒: 初始全伸姿态保持；6.429–9.429秒: 第一次收回至中间档及保持；12.600–14.314秒: 第二次收回至收回档及保持；22.500–24.429秒: 第一次回伸至中间档及保持；25.800–26.625秒: 第二次回伸恢复全伸及延伸保持。比较初始和恢复后的全伸姿态、两次中档及收回姿态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.786,
+          "end": 4.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.929,
+          "end": 9.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.1,
+          "end": 14.814,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.0,
+          "end": 24.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.3,
+          "end": 27.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.429,
+          "end": 6.857,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次收回中杠杆随下支点移动转向中档并通过导向开口",
+          "scope_role": ""
+        },
+        {
+          "start": 12.6,
+          "end": 13.114,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次收回中杠杆转向收回姿态并保持顶端净空",
+          "scope_role": ""
+        },
+        {
+          "start": 22.5,
+          "end": 22.714,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次回伸中杠杆转回中档并通过导向开口",
+          "scope_role": ""
+        },
+        {
+          "start": 25.8,
+          "end": 26.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次回伸中杠杆恢复全伸姿态并保持顶端净空",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.286,
+        4.286,
+        6.429,
+        9.429,
+        12.6,
+        14.314,
+        22.5,
+        24.429,
+        25.8,
+        26.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "| LEVER | 1 根粗扁杆，可取一个最简弯折轮廓，下端支点随SLIDER移动 | state_event/route；全伸出时向上偏右、中间较直立、收回时上端偏左下端偏右；下端与板上稳定坐标保持，顶端在真实导向开口内运动 |",
+      "| GUIDE | 1 个粗固定导向体，仅含LEVER必需的1个粗开口 | route；四次档位转换时杠杆顶端在其内通过，封死将造成穿模；不加螺钉、套环分层 |"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP09"
+    ]
+  },
+  {
+    "id": "CP33",
+    "title": "独立短锁舌及固定杆保持伸出",
+    "dimension": "上部独立性",
+    "criterion": "最上端短锁舌与其固定杆组成一个连续粗短块，保持独立于双圆栓；始终伸出，双栓四次进出和CAM试转时不随之回缩，不压缩固定粗杆。",
+    "time_scope": "0.000–4.286秒: 开场翻面及内侧初始长伸档保持；6.429–9.429秒: 双栓第一次收回至中间档及保持；12.600–14.314秒: 双栓第二次收回至收回档及保持；18.000–19.457秒: 两次CAM短促试转，双栓保持收回；22.500–24.429秒: 双栓第一次回伸至中间档及保持；25.800–26.625秒: 双栓第二次回伸恢复长档及延伸保持；28.500–30.000秒: 末段反向回转及末态长伸保持。比较动作前后及各保持阶段短锁舌与固定杆的伸出状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 4.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.929,
+          "end": 9.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.1,
+          "end": 14.814,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.5,
+          "end": 19.957,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.0,
+          "end": 24.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.3,
+          "end": 27.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.0,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.429,
+          "end": 6.857,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次双栓收回时短锁舌不回缩且固定杆不压缩",
+          "scope_role": ""
+        },
+        {
+          "start": 12.6,
+          "end": 13.114,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次双栓收回时短锁舌与固定杆保持独立",
+          "scope_role": ""
+        },
+        {
+          "start": 18.0,
+          "end": 19.457,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两次短促CAM试转时短锁舌不回缩且固定杆不压缩",
+          "scope_role": ""
+        },
+        {
+          "start": 22.5,
+          "end": 22.714,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次双栓回伸时短锁舌与固定杆保持独立",
+          "scope_role": ""
+        },
+        {
+          "start": 25.8,
+          "end": 26.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次双栓回伸时短锁舌与固定杆保持独立",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        4.286,
+        6.429,
+        9.429,
+        12.6,
+        14.314,
+        18.0,
+        19.457,
+        22.5,
+        24.429,
+        25.8,
+        26.625,
+        28.5,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "左侧最上端1个短锁舌全片伸出，不随下方两栓缩回",
+      "TOP_LATCH伸出、其固定上杆不压缩。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP33"
+    ]
+  },
+  {
+    "id": "CP11",
+    "title": "单粗凸舌与固定结构分离",
+    "dimension": "旋转结构",
+    "criterion": "在1.286–4.286秒、4.286–10.714秒、11.571–13.114秒、14.314–16.029秒、18.000–21.000秒、22.029–28.500秒及28.500–30.000秒各列出区间内，以下要求共同适用：CAM为一个不对称低边粗凸体，将中心盘及外伸凸舌合为单一连续包络，方向可由其轮廓判断；按时间轴独立旋转。固定轴座与锁壳主包络只随整锁翻倾，不随CAM局部旋转。",
+    "time_scope": "1.286–4.286秒: 内侧初次长伸档，CAM左上保持；4.286–10.714秒: CAM逆时针转动、受压停顿及中间档保持；11.571–13.114秒: CAM逆时针再压低压板并推动收回；14.314–16.029秒: CAM逆时针绕过上方、释放压板并回至左下；18.000–21.000秒: CAM两次短促试转后改为顺时针绕顶部至右侧；22.029–28.500秒: CAM顺时针两次回伸及长伸保持时回转至右下；28.500–30.000秒: CAM末段反向回转及末态保持。比较各段旋转与停留时CAM和固定结构的相对姿态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.786,
+          "end": 13.614,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.814,
+          "end": 16.529,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 17.5,
+          "end": 21.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.529,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.429,
+          "end": 6.857,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速换档中的CAM局部转动与固定结构不跟转。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.6,
+          "end": 13.114,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "再次快速收回时CAM与固定结构的相对运动。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.0,
+          "end": 19.457,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两次短促来回试转中的CAM独立旋转。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.5,
+          "end": 22.714,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "快速回伸中CAM转动与整锁轻晃的区分。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.8,
+          "end": 26.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "再次快速回伸中CAM转动与固定结构姿态的区分。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.286,
+        4.286,
+        10.714,
+        11.571,
+        13.114,
+        14.314,
+        16.029,
+        18.0,
+        21.0,
+        22.029,
+        28.5,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "| CAM | 1 个不对称低边粗凸体，整体中心盘与外伸凸舌合成同一包络 | state_event；按时间轴顺逆旋转，粗凸端先压PRESS_PLATE、再在SLIDER稳定表面位置推移；方向由单体轮廓判读，不恢复中孔、环圈或短装饰舌 |",
+      "全片只有两个圆栓进出，TOP_LATCH始终伸出，固定轴座不随CAM转、固定底片和壳体不随局部机构乱动。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP11"
+    ]
+  },
+  {
+    "id": "CP13",
+    "title": "两盒背景粗体与相对位置",
+    "dimension": "桌面背景",
+    "criterion": "在0.000–1.286秒、16.029–18.000秒及21.000–22.029秒各列出区间内，以下要求共同适用：浅绿灰桌面为一块承托面，偏左绿色盒和右侧较扁橙盒各为一个独立粗体，保持相对位置。两盒不得合并，盖缝、标签、卷边、多色区与纹饰不建。",
+    "time_scope": "0.000–1.286秒: 开场连续翻面；16.029–18.000秒: 锁体连续倾角调整；21.000–22.029秒: 右侧停留及轻微前后倾。比较各阶段桌面与两盒的相对位置及独立粗体。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.529,
+          "end": 18.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 20.5,
+          "end": 22.529,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 1.286,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "开场短翻面中锁体对两盒的连续遮挡变化。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.8,
+          "end": 17.229,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "锁体短促左移和倾角调整时两盒遮挡连续变化。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.286,
+        16.029,
+        18.0,
+        21.0,
+        22.029
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "| TABLE、BOX_LEFT、BOX_RIGHT | 1块承托面及2个独立盒形背景粗体 | support/camera_anchor/occlusion；全片浅绿灰桌面，偏左绿色盒、右侧较扁橙色盒保持相对位置；锁体翻倾与轻摆连续改变遮挡，不能把两只盒合成一只 |",
+      "两只作为连续遮挡参照的盒形空间体保留，但盖缝、标签、色区与纹饰取消。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB07",
+    "source_l3_checkpoint_ids": [
+      "CP13"
+    ]
+  },
+  {
+    "id": "CP17",
+    "title": "外侧连续翻到敞开内侧",
+    "dimension": "翻面事件",
+    "criterion": "锁壳外侧朝镜头，左侧独立短锁舌及双栓共三件突出；锁体连续翻倾，长侧墙厚度显露，再转至内侧完全朝镜头。钥匙可见部分随整锁运动而不穿实心壁；没有拆盖或切镜。",
+    "time_scope": "0.000–1.286秒：开场由外侧转至内侧的连续翻面阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 1.286,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短翻面过程中的连续显露、钥匙通道关系及内侧展开边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.286
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "起始LOCK_CASE外侧朝镜头，左侧TOP_LATCH及两根BOLT共3个部件突出，KEY已插入中央实际通道。锁体连续翻倾：外侧斜向下，长条侧墙厚度先显露，再把开口朝镜头，到1.286秒左右内侧全展开；无拆盖过程或切镜。KEY跟随整锁保持插入，不穿越实心壁。"
+    ],
+    "observation_limits": "本项只评可见粗体与宏观动作；不评手部施力或精密咬合。",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP17"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "初次长伸档的机构状态",
+    "dimension": "档位展示",
+    "criterion": "开口朝镜头，两栓长伸、杠杆向上偏右、CAM凸端在左上，短锁舌保持伸出。局部机构保持该档。",
+    "time_scope": "1.286–4.286秒：初次开口朝镜头的长伸档展示阶段，双栓、杠杆、CAM及短锁舌保持所列状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.786,
+          "end": 4.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.286,
+        4.286
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "LOCK_CASE开口朝镜头，BOLT_UP与BOLT_DOWN保持较长伸出，外露约各自直径的一倍多；SLIDER靠左，FIXED_POST在横槽右端附近，LEVER向上偏右。CAM凸端在左上附近，TOP_LATCH伸出，局部机构不换档。整锁小幅摆动、倾斜，占画面大部，并连续改变对桌面两盒的遮挡。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "首次预压及下方停顿",
+    "dimension": "压板时序",
+    "criterion": "面对内侧看CAM逆时针经左侧、左下至下方；凸端先到压板偏右作用位置并使其刚性下降，扩大横槽可见空间、露出下沿粗边，滑板和双栓仍长伸。凸端在下方抵住压板短停，压板保持低位；整壳及固定上杆不能代替局部压板运动。",
+    "time_scope": "4.286–6.429秒：首次预压及随后下方短停阶段，比较预压后与停顿时的低位和长伸档状态。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.786,
+          "end": 6.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.018,
+          "end": 5.268,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次凸端接触并压低机械压板",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.286,
+        6.429
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "KEY在背侧缓慢转动，面对开口看CAM逆时针经左侧、左下到下方。约5.143秒多，粗凸端先到PRESS_PLATE靠偏右作用坐标，压板刚体下降；横槽实际可见空间扩大，下沿粗板边露出。SLIDER与双栓仍大致保持原长伸出位置，TOP_LATCH及固定上杆不跟转。",
+      "CAM凸端在下方抵住PRESS_PLATE并短暂停顿，压板保持低位，横槽可见空间与前后层次保持。双栓尚未完成换档，整锁仅自然微摆；不能移动整壳或固定上杆替代压板局部运动。"
+    ],
+    "observation_limits": "本项只评可见粗体与宏观动作；不评手部施力或精密咬合。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP20",
+    "title": "首轮收栓到中档",
+    "dimension": "收栓时序",
+    "criterion": "承接前窗已压低并保持的压板状态，CAM 继续逆时针扫下方，SLIDER 向盒内右方平移，双栓同步沿各自孔道缩至约初始一半的中档；杠杆随下端移动变较直立，顶端仍在导向开口中。板移与双栓随动连续发生，不跳档或瞬移。",
+    "time_scope": "6.429–6.857秒：承接前窗预压及低位保持后的首次收栓至中档阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 5.929,
+          "end": 7.357,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.429,
+          "end": 6.857,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "凸端接触推板、滑板平移及双栓同步缩至中档的短换档过程",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.429,
+        6.857
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "CAM继续逆时针扫过下方，在偏右表面作用坐标推动SLIDER向盒内右方平移，双栓同步沿各自真实穿孔缩入；约6.857秒达到中间伸出，约为开头的一半，杆体长度与直径不变。LEVER下端随板移而变得较直立，顶端仍在GUIDE开口中，FIXED_POST相对槽移至中间。顺序为凸端接近压板、压下、接触推板、板移、双栓随动；不能跳档或瞬移。"
+    ],
+    "observation_limits": "前窗的凸端到达、压板下降及低位停顿由CP19核验，本项只承接低位前态并检查6.429–6.857秒的推板与收栓，不要求再次下降。只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP20"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "中档保持、压板回高与左上暂停",
+    "dimension": "档位过渡",
+    "criterion": "双栓保持中档，盒内杆后段显露更多；CAM 先在右下稍停，轻转至正右停住，压板回高。CAM 逆时针经顶部到左上，再停留，双栓和杠杆维持中档关系。",
+    "time_scope": "6.857–11.571秒：双栓中档保持期间的右下稍停、转至正右停住及压板回高，随后CAM经顶部转至左上并停留；比较转动与停留期间的双栓和杠杆中档关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.357,
+          "end": 12.071,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.857,
+          "end": 7.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "中档开端压板回高边界，区分已高状态与稍后脱压变化",
+          "scope_role": ""
+        },
+        {
+          "start": 7.589,
+          "end": 7.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "CAM转至正右与压板脱压回高的短变化",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.857,
+        11.571
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "SLIDER与双栓保持中间档，盒内圆杆后段露出更多。CAM先在右下稍停，7.714秒多再轻转到正右并停住；PRESS_PLATE随解除压迫回高。开口继续向前、整锁缓慢轻摆，TOP_LATCH始终伸出。",
+      "KEY再次转动，CAM沿逆时针由右侧经过顶部到左上。SLIDER不平移、双栓保持中间档、FIXED_POST固定。同一近景里整锁略上下起伏，CAM相对于壳体固定部分旋转，不带着背景或所有机构转。",
+      "CAM在左上短暂停住，双栓、SLIDER、LEVER和FIXED_POST均保持中间档关系。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP22",
+    "title": "第二次偏左作用位预压",
+    "dimension": "压板时序",
+    "criterion": "CAM 逆时针经过左侧及左下，到偏左表面作用位置，先压低机械压板，使其底边在滑板下显露、横槽可见空间扩大；在下一次板移前双栓仍保持中档。",
+    "time_scope": "11.571–12.600秒：第二次收栓前的偏左作用位预压阶段，预压先于下一次板移，板移前保持中档。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 11.071,
+          "end": 13.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.343,
+          "end": 12.514,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次凸端到达偏左作用位置并接触压低机械压板",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        11.571,
+        12.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "CAM继续逆时针过左侧和左下，约12.343至12.514秒到达这次位于下方的偏左表面作用坐标，先将PRESS_PLATE压低，使板底边在SLIDER下方显露、槽中可见空间扩大。双栓在下一次板移之前保持中间伸出。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP22"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "双栓第二次收至侧壁",
+    "dimension": "收栓时序",
+    "criterion": "滑板再向右平移，双栓同步收至左端边框附近，盒内杆后部及下方底板显露更多；杠杆上端偏左、下端偏右，固定轴座相对槽到左端。局部横移和遮挡变化连续，短锁舌不随双栓回缩。",
+    "time_scope": "12.600–13.114秒：第二次收至侧壁阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.1,
+          "end": 13.614,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 12.6,
+          "end": 13.114,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "CAM推动滑板与双栓同步收至侧壁的短动作及接触边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        12.6,
+        13.114
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "CAM在偏左作用坐标推动SLIDER向右再移一段，双栓同步收回至左端边框附近，不再有先前明显外露长度。盒内杆后部和其下底板露出更长区域，LEVER变为上端偏左下端偏右，FIXED_POST相对横槽到左端附近。短促动作连续完成，保持局部接触与遮挡变化，TOP_LATCH不随双栓收回。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP24",
+    "title": "收回保持、CAM绕顶与压板回高",
+    "dimension": "档位过渡",
+    "criterion": "滑板靠右、双栓靠侧壁收回，CAM 在右下稍停，压板保持受压后状态；随后 CAM 逆时针经右上、顶部、左上短停再至左下，压板回高。双栓仍收回、板不再右移，固定结构只随整锁轻摆。",
+    "time_scope": "13.114–16.029秒：收回保持及随后CAM绕顶，比较压板低位保持和回高；双栓保持收回，固定结构随整锁运动。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 12.614,
+          "end": 16.529,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.114,
+          "end": 13.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "收回保持段首的短释放回高边界",
+          "scope_role": ""
+        },
+        {
+          "start": 14.314,
+          "end": 14.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "绕顶段的脱压接触边界与压板回高",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.114,
+        16.029
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "SLIDER保持较右，双栓收在侧壁附近；CAM在右下稍停，PRESS_PLATE保持动作后的状态直到解除压迫。整锁轻摆，杆后段、FIXED_POST与壳体右边保持相对位置。",
+      "CAM继续逆时针经右上、顶部到左上，短暂停顿后再转到左下；脱开PRESS_PLATE时该粗板回高并缩小横槽可见空间。双栓保持收回，SLIDER不再右移。壳体、并入壳体的固定底片以及FIXED_POST只随整锁轻摆，不能随CAM局部转动。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP24"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "连续左移倾斜并显露右框",
+    "dimension": "锁体整体运动",
+    "criterion": "CAM 停在左下、双栓保持收回；整锁连续向画面左移并调整倾角，使右框更完整入画，显露主墙厚度及必要孔道内缘。保持同一背景，不切镜、不拆壳，不恢复非功能安装孔。",
+    "time_scope": "16.029–18.000秒：收回保持与连续左移、倾角展示阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 15.529,
+          "end": 18.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 16.8,
+          "end": 17.229,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时左移倾斜及右框、主墙厚度和必要孔道内缘的显露变化",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        16.029,
+        18.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "CAM停在左下，双栓继续收回。约16.800至17.229秒整锁连续往画面左边挪并改变倾角，使右边框更完整进画、左端边墙更侧向，主墙厚度和必要孔道内缘在真实透视下显露。背景不换景，无切镜、无拆壳；"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP26",
+    "title": "两次小幅试转但不换档",
+    "dimension": "试转",
+    "criterion": "CAM做两次小幅来回试转，凸端由左下到正左再退回，重复一次；双栓与滑板持续收回、短锁舌保持伸出，整锁只轻微连带晃动，不触发新档位或开盖。",
+    "time_scope": "18.000–19.457秒：两次小幅试转及原档位保持阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 17.5,
+          "end": 19.957,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 18.0,
+          "end": 19.457,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两次短促试转的去程、转向和退回及板栓不换档",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.0,
+        19.457
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "KEY驱动CAM做两次小幅来回试转：凸端由左下至正左又退回，重复一次。双栓和SLIDER始终收回，TOP_LATCH伸出、其固定上杆不压缩。整锁可有轻微连带晃动，试转不能引起另一档位或隐含开盖。"
+    ],
+    "observation_limits": "本项只评可见粗体与宏观动作；不评手部施力或精密咬合。",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP26"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "顺时针绕顶至右侧暂停",
+    "dimension": "回程过渡",
+    "criterion": "CAM改为顺时针，凸端经左上、顶部、右上到右侧偏下；滑板靠右、双栓收回、杆后段仍显露，固定结构不跟CAM旋转。CAM右侧暂停，双栓仍收回，边墙和固定顶部粗体层次可辨。",
+    "time_scope": "19.457–22.029秒：改向后的顺时针绕顶及右侧暂停，双栓保持收回，滑板、后杆与固定结构保持所属关系。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.957,
+          "end": 22.529,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        19.457,
+        22.029
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "面对内侧看，KEY和CAM改为顺时针，凸端经左上、顶部、右上逐渐到右侧偏下。SLIDER仍在右边、双栓保持收回、盒内杆后段保持露出；固定结构只随整锁轻摆，不跟CAM旋转。摄影保持同一近景。",
+      "CAM在右侧附近短暂停留，双栓保持收回，锁体略前后倾；边墙、固定顶部粗体的前后层次随倾角变化，桌面与两只盒仍从边缘显露。"
+    ],
+    "observation_limits": "本项只评可见粗体与宏观动作；不评手部施力或精密咬合。",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP28",
+    "title": "顺时针预压并暂停",
+    "dimension": "压板时序",
+    "criterion": "CAM 顺时针转动，先压低粗板，使长槽可见空间增大、下沿粗边露出；短停。双栓仍在侧壁附近、滑板尚未左移，压板动作与随后横移分开。",
+    "time_scope": "22.029–22.500秒：首次回伸前的预压及短停阶段，先于随后横移。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.529,
+          "end": 23.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.029,
+          "end": 22.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "CAM接近并压低粗板、长槽空间增大、下沿露出、短停及随后横移前的接触边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        22.029,
+        22.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "CAM向右下顺时针转至偏左作用坐标，先压低PRESS_PLATE，长槽可见空间增大、下沿粗边显露；约22.200至22.457秒短暂停住。双栓仍接近侧壁、SLIDER尚未左移，必须区分局部压板与随后横移两个阶段。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP28"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "首次回伸中档及保持",
+    "dimension": "伸栓与保持",
+    "criterion": "CAM 顺时针扫过下方，在偏左作用位置推滑板向左，两栓同步穿出左壁至中档；杠杆回较直立、顶端在导向开口中，固定轴座相对槽居中。随后CAM 继续顺时针经左侧、顶部至右上稍停，压板脱压回高，滑板和双栓保持中档。",
+    "time_scope": "22.500–24.429秒：首次回伸至中档、随后脱压绕顶及中档保持阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 22.0,
+          "end": 24.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 22.5,
+          "end": 22.714,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "CAM推动滑板左移、双栓同步回伸中档及杠杆和固定轴座联动",
+          "scope_role": ""
+        },
+        {
+          "start": 22.714,
+          "end": 23.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次回伸后压板脱压回高及释放前后低高状态边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        22.5,
+        24.429
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "CAM顺时针经过下方，贴偏左作用坐标把SLIDER向左推；两根圆栓同步穿出左壁，到22.714秒左右达到中间长度。LEVER回到较直立，FIXED_POST相对横槽居中，整锁受驱动轻晃。顶端LEVER仍在GUIDE开口内，KEY持续插入",
+      "CAM继续顺时针经左侧、顶部到右上并稍停，PRESS_PLATE解除压迫后回高。SLIDER与双栓停在中间档，TOP_LATCH始终突出。拍摄继续看同一开口，短停之间保持轻微手持起伏，不为转动新设切镜。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP30",
+    "title": "再次回伸前渐进预压",
+    "dimension": "压板时序",
+    "criterion": "CAM顺时针到右侧及右下，稍停再接近下方并逐渐压低PRESS_PLATE；双栓仍处于中间档，滑板、固定轴座和压板保持可读前后层次。",
+    "time_scope": "24.429–25.800秒：再次回伸前的转动、短停与渐进预压阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.929,
+          "end": 26.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.458,
+          "end": 25.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "渐压建立低态至再次横移前的接触边界及25.714秒附近整锁小幅倾斜",
+          "scope_role": ""
+        },
+        {
+          "start": 24.429,
+          "end": 25.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补齐24.429–25.458333秒稍停及后续转动的连续源帧，衔接已供后段dense。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.429,
+        25.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "CAM顺时针到右侧及右下，先稍停再靠向下方，逐渐压低PRESS_PLATE。双栓仍中间伸出，SLIDER、FIXED_POST和压板保持可读的前后关系。接近25.714秒KEY继续拧动，锁体小幅倾斜；不恢复板上微小折片或制造凹槽。"
+    ],
+    "observation_limits": "本项只评可见粗体与宏观动作；不评手部施力或精密咬合。",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP30"
+    ]
+  },
+  {
+    "id": "CP31",
+    "title": "恢复长伸档且内外运动独立",
+    "dimension": "伸栓时序",
+    "criterion": "25.800–26.100秒，CAM顺时针扫过下侧，在偏右作用位置带滑板向左再移，两栓同步恢复1.286–4.286秒开头展示的长伸状态；杠杆向上偏右、固定轴座相对槽回到右端，压板先受压、脱开后回高，回高状态可在26.100–26.625秒有限延伸段观察。25.800–26.100秒，整体短促倾摆和内部横移同时发生并可区分，不以全锁平移代替双栓联动。",
+    "time_scope": "25.800–26.100秒：恢复长伸、压板先受压后脱开回高及内外运动同时发生的主换档阶段；26.100–26.625秒：压板回高状态的有限观察延伸，不要求脱开或回高必须在26.100秒之后发生；1.286–4.286秒：仅作为开头长伸长度的对照基准。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.786,
+          "end": 4.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.3,
+          "end": 27.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.8,
+          "end": 26.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "滑板左移、双栓同步恢复长伸及内外运动区分",
+          "scope_role": ""
+        },
+        {
+          "start": 26.1,
+          "end": 26.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "CAM脱开、压板释放回高及高态边界",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.286,
+        4.286,
+        25.8,
+        26.1,
+        26.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "CAM顺时针扫过下侧，在偏右作用坐标带动SLIDER向左再移一段，两根圆栓同步恢复开头长伸出。LEVER回到向上偏右，FIXED_POST相对横槽又在右端附近；PRESS_PLATE先受压，脱开后回高。保持整体短促倾摆与内部平移同时发生但分别求值，不能以全锁平移替代双栓联动。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP31"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "长档保持、反转与悬置末态",
+    "dimension": "终段",
+    "criterion": "滑板双栓保持长伸，CAM继续顺时针经左侧和顶部，到右下停住；CAM逆时针经上方、左上和左侧，到左下，不再换档。内腔仍朝镜头、滑板靠左、杠杆保持长档姿态、短锁舌伸出，锁体仍悬置于同一桌面上方。",
+    "time_scope": "26.100–30.000秒：长档保持、顺时针续转并停住、反向回转及悬置末态阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 25.6,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.0,
+          "end": 29.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "CAM在顺时针停住后转为逆时针，逐源帧辨认28.500秒边界附近的转向。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        26.1,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "双栓持续较长伸出，SLIDER不再换档。CAM继续顺时针经左侧和顶部，约27.686秒到右下并停住；TOP_LATCH仍突出。锁体在同一位置附近轻摆，",
+      "KEY反向回拧，CAM逆时针经过上方、左上和左侧，片尾到左下附近。双栓始终长伸出，SLIDER靠左且不再换档，LEVER保持长伸出姿态，FIXED_POST在横槽相对右端，TOP_LATCH仍伸出。第720帧到达末态，内腔仍朝镜头、KEY仍插入，整锁继续悬托在同一桌面上方"
+    ],
+    "observation_limits": "本项只评可见粗体与宏观动作；不评手部施力或精密咬合。",
+    "rubric_id": "RB13",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP35",
+    "title": "粗机构身份与动作因果连续",
+    "dimension": "全过程",
+    "criterion": "4.286–9.429秒、11.571–18.000秒、22.029–26.625秒及其中的26.100–26.625秒，各区间均适用：锁壳整体翻倾仅平移旋转、保持刚性形体及尺寸，双栓、滑板、粗凸舌、压板、杠杆、导向和固定轴座的可见归属和对应稳定。各轮在上述区间内按对应阶段衔接（26.100–26.625秒为末轮换档后的释放回高延伸段）：凸端先到作用位置再触发压板下降及换档，压下、停留、回高及四次滑板横移连续衔接，双栓随共板同步运动；固定粗体不随局部旋转。",
+    "time_scope": "4.286–9.429秒: 首轮换档及中间档保持；11.571–18.000秒: 第二轮换档及收回保持、锁体翻倾；22.029–26.625秒: 后两轮回伸及保持；26.100–26.625秒: 末轮换档后的释放回高延伸段。各轮按到位、压下与停留、横移、释放回高的对应阶段衔接。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.786,
+          "end": 9.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.071,
+          "end": 18.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 21.529,
+          "end": 27.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.429,
+          "end": 6.857,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次滑板横移与双栓同步收至中档",
+          "scope_role": ""
+        },
+        {
+          "start": 12.6,
+          "end": 13.114,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次滑板横移与双栓同步收回",
+          "scope_role": ""
+        },
+        {
+          "start": 22.5,
+          "end": 22.714,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第三次滑板横移与双栓同步伸至中档",
+          "scope_role": ""
+        },
+        {
+          "start": 25.8,
+          "end": 26.1,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第四次滑板横移与双栓同步恢复长伸",
+          "scope_role": ""
+        },
+        {
+          "start": 5.018,
+          "end": 5.268,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次凸端接触与压板下降边界",
+          "scope_role": ""
+        },
+        {
+          "start": 12.343,
+          "end": 12.514,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次凸端接触与压板下降边界",
+          "scope_role": ""
+        },
+        {
+          "start": 22.029,
+          "end": 22.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第三次压板短促下降、接触与停留",
+          "scope_role": ""
+        },
+        {
+          "start": 25.458,
+          "end": 25.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第四次渐压起始至换档前接触边界",
+          "scope_role": ""
+        },
+        {
+          "start": 16.8,
+          "end": 17.229,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短促翻倾中的锁壳刚性与机构身份稳定",
+          "scope_role": ""
+        },
+        {
+          "start": 6.75,
+          "end": 7.2,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次换档后脱开与压板回高边界",
+          "scope_role": ""
+        },
+        {
+          "start": 7.589,
+          "end": 7.958,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次释放阶段凸端转向与脱开回高衔接",
+          "scope_role": ""
+        },
+        {
+          "start": 13.0,
+          "end": 13.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次换档后脱开与压板回高边界",
+          "scope_role": ""
+        },
+        {
+          "start": 14.314,
+          "end": 14.792,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二次绕顶释放阶段起始与压板高态",
+          "scope_role": ""
+        },
+        {
+          "start": 22.714,
+          "end": 23.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第三次换档后脱开与压板回高边界",
+          "scope_role": ""
+        },
+        {
+          "start": 26.1,
+          "end": 26.625,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第四次换档后脱开、压板回高与高态边界",
+          "scope_role": ""
+        },
+        {
+          "start": 14.792,
+          "end": 16.029,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第二轮绕顶回转中凸端脱开与压板回高，逐源帧辨认接触解除及低高状态衔接。",
+          "scope_role": ""
+        },
+        {
+          "start": 23.25,
+          "end": 24.429,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "第三轮继续顺时针回转中的压迫解除与压板回高，逐源帧辨认低高状态衔接。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.286,
+        9.429,
+        11.571,
+        18.0,
+        22.029,
+        26.1,
+        26.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "刚体的移动、开合、转动和机械联动必须实际求值。",
+      "KEY与CAM的整体旋转、PRESS_PLATE先降后回、SLIDER横移和两栓同步必须可观察。",
+      "全片只有两个圆栓进出，TOP_LATCH始终伸出，固定轴座不随CAM转、固定底片和壳体不随局部机构乱动。",
+      "对象在运动、转身、遮挡、出入画及镜头变化前后，应保持规定的身份、数量、归属、形体和状态对应关系；需要保留的外观属性也应稳定，有依据的变化按描述发生。例如，实体无故增减、形体或尺度漂移、附属关系错乱、状态无依据跳变，都是时间一致性失效的部分表现。以当前表示中应保留的属性进行判断，不因采用简单形体、统一材质或省略纹理而要求升级外观。区分对象自身变化与相机运动、透视或正文明确的时间处理造成的画面变化。"
+    ],
+    "observation_limits": "本项只评可见粗体与宏观动作；不评手部施力或精密咬合。",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP35"
+    ]
+  },
+  {
+    "id": "CP35B",
+    "title": "钥匙可见接合与随锁翻倾",
+    "dimension": "实际对象与动画状态",
+    "criterion": "0.000–1.286秒、4.286–6.429秒、16.029–22.029秒及26.100–30.000秒，各段均限KEY显露部分，接合关系及随锁翻倾要求共同适用：KEY保持插入LOCK_CASE中央通道的可见接合关系，并随锁体翻倾。",
+    "time_scope": "0.000–1.286秒、4.286–6.429秒、16.029–22.029秒及26.100–30.000秒：仅检查KEY显露部分与中央通道的接合及随锁翻倾。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.786,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.786,
+          "end": 6.929,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.529,
+          "end": 22.529,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.6,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.743,
+          "end": 6.429,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首段拧动后的短暂停顿及钥匙相对姿态保持",
+          "scope_role": ""
+        },
+        {
+          "start": 16.8,
+          "end": 17.229,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短促倾角调整中钥匙随锁体运动与可见接合关系",
+          "scope_role": ""
+        },
+        {
+          "start": 18.0,
+          "end": 19.457,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两次小幅来回试转中的钥匙可见转向与停顿",
+          "scope_role": ""
+        },
+        {
+          "start": 27.686,
+          "end": 28.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末段反向回拧前的短暂停顿及钥匙相对姿态保持",
+          "scope_role": ""
+        },
+        {
+          "start": 19.457,
+          "end": 19.957,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "两次试转结束后KEY与CAM改为顺时针，逐源帧核对可见钥匙转向与CAM阶段的对应。",
+          "scope_role": ""
+        },
+        {
+          "start": 28.5,
+          "end": 29.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "末段停顿后KEY反向回拧，逐源帧核对可见钥匙的反转起始及与CAM阶段的对应。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.286,
+        4.286,
+        5.743,
+        6.429,
+        16.029,
+        18.0,
+        19.457,
+        21.0,
+        22.029,
+        26.1,
+        28.5,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "| KEY | 1 个粗扁杆，头端用同一连续粗包络表示；已插在中央通道中 | identity/state_event；0.000–30.000 保持插入随整锁翻动，4.286 秒起按各窗拧动并驱动中央凸舌；不建头孔、齿槽或环形分件 |",
+      "刚体的移动、开合、转动和机械联动必须实际求值。",
+      "KEY在背侧缓慢转动，面对开口看CAM逆时针经左侧、左下到下方。约5.143秒多，粗凸端先到PRESS_PLATE靠偏右作用坐标，压板刚体下降；横槽实际可见空间扩大，下沿粗板边露出。SLIDER与双栓仍大致保持原长伸出位置，TOP_LATCH及固定上杆不跟转。",
+      "KEY驱动CAM做两次小幅来回试转：凸端由左下至正左又退回，重复一次。双栓和SLIDER始终收回，TOP_LATCH伸出、其固定上杆不压缩。整锁可有轻微连带晃动，试转不能引起另一档位或隐含开盖。",
+      "面对内侧看，KEY和CAM改为顺时针，凸端经左上、顶部、右上逐渐到右侧偏下。SLIDER仍在右边、双栓保持收回、盒内杆后段保持露出；固定结构只随整锁轻摆，不跟CAM旋转。摄影保持同一近景。",
+      "KEY反向回拧，CAM逆时针经过上方、左上和左侧，片尾到左下附近。双栓始终长伸出，SLIDER靠左且不再换档，LEVER保持长伸出姿态，FIXED_POST在横槽相对右端，TOP_LATCH仍伸出。第720帧到达末态，内腔仍朝镜头、KEY仍插入，整锁继续悬托在同一桌面上方"
+    ],
+    "observation_limits": "只核对KEY显露部分可辨的取向变化及接合关系；背侧遮挡阶段不要求额外露脸，也不由CAM运动推定隐藏的钥匙转动。不评手部动作、牙形咬合或不可见传动内构。",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "单材质辅助色与连续运动明暗",
+    "dimension": "白模表现",
+    "criterion": "4.286–6.857秒与16.029–18.000秒，各段均适用，并比较两段材质及照明稳定性、运动中的明暗与边界连续性：可见实体各用一种稳定中性或低饱和哑光材质：锁壳和滑板浅灰，双栓和短锁舌深灰，压板中灰，CAM与固定轴座可浅黄，钥匙灰黄。前上偏左宽柔光使主墙、粗板、杆和前后层次可读，无景深、柔焦或运动模糊，不用色点恢复制造细部。宽柔光和各实体材质保持稳定，可见体积明暗及阴影边界随粗体朝向、几何深度与遮挡连续变化，粗板面、凸体及宏观接触边界保持可读。",
+    "time_scope": "4.286–6.857秒: 首次CAM动作；16.029–18.000秒: 锁体角度调整阶段。锁体翻倾及CAM转动时，比较两段材质及照明稳定性、运动中的明暗与边界连续性。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.786,
+          "end": 7.357,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 15.529,
+          "end": 18.5,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 5.018,
+          "end": 5.268,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "首次CAM接触压板时宏观接触边界与明暗连续可读",
+          "scope_role": ""
+        },
+        {
+          "start": 6.429,
+          "end": 6.857,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "双栓快速收至中档时粗体及宏观接触边界连续可读",
+          "scope_role": ""
+        },
+        {
+          "start": 16.8,
+          "end": 17.229,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "短时锁体翻倾中体积明暗与可见阴影边界连续变化",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.286,
+        6.857,
+        16.029,
+        18.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "采用简单中性哑光材质，每个粗体一种稳定低饱和辅助色；辅助色必须写入实际用于 Cycles 渲染的材质 Base Color，不能只设置视口显示色。锁壳浅灰，双栓与短锁舌深灰，滑板浅灰，压片中灰，驱动凸舌体与固定轴座可用低饱和浅黄，钥匙灰黄。",
+      "基础灯光从前上方偏左，读清粗板、杆体、真正通道与前后层次，辅助色稳定，无景深、柔焦或运动模糊。",
+      "基础灯光从前上方偏左，读清粗板、杆体、真正通道与前后层次，辅助色稳定，无景深、柔焦或运动模糊。",
+      "正式材质只用中性哑光、宽柔光与可读的接地和遮挡层次。"
+    ],
+    "observation_limits": "只评实际粗体、通道、可见宏观接触、运动和状态；不评手部、弹簧钢丝或精密锁止与牙形咬合。 允许刚体转动、轻微手持晃动和正常遮挡产生的明暗变化；不要求逐像素亮度恒定、源片阴影或高光扫动，不判断被遮住表面的外观。",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP42"
+    ]
+  }
+]

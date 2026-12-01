@@ -1,0 +1,1021 @@
+[
+  {
+    "id": "CP01",
+    "title": "Letterbox and active-picture boundaries",
+    "criterion": "In each listed interval (7.267–8.667 s; 10.733–11.667 s; 13.667–15.567 s; 25.367–26.600 s), the following requirements apply: The 1280×720 video keeps complete approximately 90-pixel top/bottom black bands around an unstretched 1280×540 active picture. Retained foreground person proxies, airplanes and balloons crop at the active-picture boundaries without entering the bands.",
+    "time_scope": "7.267–8.667 s: near-foreground gesture; 10.733–11.667 s: first-stair entrance; 13.667–15.567 s: close airplane passage; 25.367–26.600 s: balloon cushioning. The black-band, active-picture and foreground-cropping requirements apply within each selected view.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.767,
+          "end": 9.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.233,
+          "end": 12.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.167,
+          "end": 16.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.867,
+          "end": 27.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        7.267,
+        8.667,
+        10.733,
+        11.667,
+        13.667,
+        15.567,
+        25.367,
+        26.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP01"
+    ]
+  },
+  {
+    "id": "CP02",
+    "title": "Continuous route, clearance and doorway orbit",
+    "criterion": "Across 0.000–7.267 s and 10.733–27.567 s together: One continuous wide-angle take follows the connected route from shelves through reading/basins, the open sliding-door passage, atrium band, first stairs, high-window platform, second stairs and balloon crowd, with the same P1 proxy identity. The camera generally retreats during 0.000–3.733 s, 4.800–7.267 s and 10.733–27.567 s, with the prescribed event-related lateral/orbit/pitch/slight-roll changes. During the 18.733–21.833 s platform turn, lift, rotation and set-down, its view follows the prescribed turn and close orbit, including the 19.833–20.400 s back-side-to-profile view. In both route windows (0.000–7.267 s and 10.733–27.567 s): Camera travel stays in real open space outside retained opaque frames, person proxies, stairs, coarse rail boundaries and instruments; retained solids keep coherent exterior/front-back placement. During 3.733–4.800 s: The camera orbits P1.",
+    "time_scope": "0.000–7.267 s: early connected route; 10.733–27.567 s: later connected route. General retreat with prescribed event-related lateral/orbit/pitch/slight-roll changes applies during 0.000–3.733 s, 4.800–7.267 s and 10.733–27.567 s. During 18.733–21.833 s, the platform turn and close orbit follow the lift, rotation and set-down, including the back-side-to-profile view during 19.833–20.400 s. During 3.733–4.800 s, the camera orbits P1. Continuous route, P1 identity, open-space travel and coherent solid placement apply across both route windows.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 7.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.233,
+          "end": 28.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.267,
+          "end": 10.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补足未决子条件指出的短暂动作/姿态连接所缺源帧。",
+          "scope_role": "unresolved_transition"
+        },
+        {
+          "start": 11.708333,
+          "end": 11.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补足未决子条件指出的短暂动作/姿态连接所缺源帧。",
+          "scope_role": "unresolved_transition"
+        },
+        {
+          "start": 16.375,
+          "end": 16.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补足未决子条件指出的短暂动作/姿态连接所缺源帧。",
+          "scope_role": "unresolved_transition"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        3.733,
+        4.8,
+        7.267,
+        10.733,
+        18.733,
+        19.833,
+        20.4,
+        21.833,
+        27.567
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB01",
+    "source_l3_checkpoint_ids": [
+      "CP02"
+    ]
+  },
+  {
+    "id": "CP07",
+    "title": "Reading cubicle boundaries and regions",
+    "criterion": "The right-side reading cubicles opposite the basins are revealed with retained coarse slanted partition boundaries and desk/open-book regions.",
+    "time_scope": "2.233–3.733 s: reveal of the reading cubicles opposite the basins.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.733,
+          "end": 4.233,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.233,
+        3.733
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP07"
+    ]
+  },
+  {
+    "id": "CP08",
+    "title": "Supporting identities and proximity",
+    "criterion": "During 2.233–3.733 s: S3, S4 and S5 retain distinct reading-role identities and positions, with the nearer/farther seated roles and S5’s open-book association. During 10.733–11.667 s: A and B stay separate on opposite sides of P1, with A close from the lower side and B close from the opposite side.",
+    "time_scope": "2.233–3.733 s: reading-role stage; 10.733–11.667 s: companion stage at the first-stair crowd entrance.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.733,
+          "end": 4.233,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.233,
+          "end": 12.167,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.233,
+        3.733,
+        10.733,
+        11.667
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP08"
+    ]
+  },
+  {
+    "id": "CP10",
+    "title": "Retained shelves, book closing and upright turn",
+    "criterion": "In both listed intervals (0.000–0.833 s and 0.833–2.233 s): the book aisle retains thick shelf side boundaries and necessary supporting boards. During 0.000–0.833 s: BK1 begins diagonal before P1 facing the right shelf, closes its front cover, turns upright and moves toward the shelf.",
+    "time_scope": "0.000–0.833 s: BK1 begins diagonal before P1 facing the right shelf, closes its front cover, turns upright and moves toward the shelf. 0.000–0.833 s and 0.833–2.233 s: thick shelf side boundaries and necessary supporting boards remain.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps：检查BK1合拢前封面、立起及移入书架槽的短动作与入槽边界。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.833,
+        2.233
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP10"
+    ]
+  },
+  {
+    "id": "CP12",
+    "title": "Light high-window regions",
+    "criterion": "the high-window platform view reveals light/white window regions within the retained coarse black window divisions.",
+    "time_scope": "18.733–19.833 s: The high-window platform reveal at the end of the first staircase.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.233,
+          "end": 20.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.733,
+        19.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "Window appearance",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP12"
+    ]
+  },
+  {
+    "id": "CP16",
+    "title": "Two functional recessed basins",
+    "criterion": "During 2.233–3.733 seconds, both white coarse washbasins retain real recessed cavities descending below their rims.",
+    "time_scope": "2.233–3.733 s: The washbasin/reading stage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.733,
+          "end": 4.233,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        2.233,
+        3.733
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB05",
+    "source_l3_checkpoint_ids": [
+      "CP16"
+    ]
+  },
+  {
+    "id": "CP18",
+    "title": "Doorway encounter and blue-volume association",
+    "criterion": "M meets P1 at close range, its blue volumes remain associated with M, and the volumes do not drop during P1’s passage.",
+    "time_scope": "3.733–4.800 s: close doorway encounter, blue-volume association with M and no dropping during P1’s passage.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 3.233,
+          "end": 5.3,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 3.733,
+          "end": 4.8,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "M and P1’s brief close-range passage and the associated blue-volume rise without dropping.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.733,
+        4.8
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP18"
+    ]
+  },
+  {
+    "id": "CP21",
+    "title": "Camera transition and proxy sweeps",
+    "criterion": "During 7.267–8.667 s: the retreating camera moves from the band into the mixed crowd. During 8.667–10.733 s: it weaves through separately colored person proxies; close proxies sweep past while parts of P1 remain visible through gaps.",
+    "time_scope": "7.267–8.667 s: retreat from the band into the mixed crowd. 8.667–10.733 s: weaving among separately colored proxies, close proxy sweeps and intervening visibility of P1.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.333,
+          "end": 2.733,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.767,
+          "end": 11.233,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.833,
+          "end": 2.233,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Onset of close foreground proxy occlusion around P1 at the aisle exit.",
+          "scope_role": ""
+        },
+        {
+          "start": 8.667,
+          "end": 10.733,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Close proxy sweeps and brief intervening visibility of P1 during the crowd passage.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.833,
+        2.233,
+        7.267,
+        8.667,
+        10.733
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB09",
+    "source_l3_checkpoint_ids": [
+      "CP21"
+    ]
+  },
+  {
+    "id": "CP23",
+    "title": "First-stair participants and proximity",
+    "criterion": "During 10.733–11.667 s, P1 passes between the separate A/B proxies. During 11.667–13.667 s, P1 stays between A/B at close range. During 13.667–15.567 s, P1 remains a separate identity behind the closer crowd and then advances again.",
+    "time_scope": "10.733–11.667 s: first-stair entry passage. 11.667–13.667 s: close-range stay between A/B. 13.667–15.567 s: P1 behind the closer crowd, followed by renewed advance.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.233,
+          "end": 16.067,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.733,
+          "end": 11.667,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Brief first-stair entry passage of P1 between the separate A/B proxies.",
+          "scope_role": ""
+        },
+        {
+          "start": 14.875,
+          "end": 15.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补足未决子条件指出的短暂动作/姿态连接所缺源帧。",
+          "scope_role": "unresolved_transition"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.733,
+        11.667,
+        13.667,
+        15.567
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP23"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "Held-airplane waving and ownership",
+    "criterion": "During 13.667–15.567 s, coarse pointed triangular-wedge airplanes wave along their owning students’ held-object paths. During 13.667–15.567 s, Their noses/wings sweep from above/sides; they remain primarily held and waved rather than freely thrown. During 15.567–21.833 s, only where airplanes are visible, the same airplanes maintain their owning-student associations and held state, without requiring continued waving or close sweeping.",
+    "time_scope": "13.667–15.567 s: held-airplane waving and nose/wing sweeps from above/sides. 15.567–21.833 s: ownership and held-state continuity only where the same airplanes are visible.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 13.167,
+          "end": 22.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 13.667,
+          "end": 15.567,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Held-airplane raising, waving and close nose/wing sweeps that occlude people behind in perspective.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        13.667,
+        15.567,
+        21.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB11",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "High-window platform divisions",
+    "criterion": "During 18.733–21.833 s, at the high-window platform, sparse coarse black horizontal/vertical window divisions remain readable.",
+    "time_scope": "18.733–21.833 s: readable sparse coarse black horizontal/vertical window divisions at the high-window platform.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 10.233,
+          "end": 22.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.733,
+        18.733,
+        21.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP32",
+    "title": "Blue-wall region layout and reveals",
+    "criterion": "Throughout each of 21.833–24.233 s; 24.233–24.800 s; 24.800–25.367 s; 25.367–26.600 s; 26.600–27.567 s; 27.567–29.167 s: The rigid second-stair side wall has the retained large blue color region. It appears during descent/preparation (21.833–24.233 s and 24.233–24.800 s), recedes behind balloon foreground during 25.367–26.600 s, stays behind P1/crowd during 26.600–27.567 s and is repeatedly occluded/revealed during 27.567–29.167 s.",
+    "time_scope": "21.833–24.233 s: descent. 24.233–24.800 s: preparation. 24.800–25.367 s: departure. 25.367–26.600 s: balloon foreground. 26.600–27.567 s: P1/crowd foreground. 27.567–29.167 s: late occlusion/reveal.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 21.333,
+          "end": 29.667,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        21.833,
+        24.233,
+        24.8,
+        25.367,
+        26.6,
+        27.567,
+        29.167
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP32"
+    ]
+  },
+  {
+    "id": "CP34",
+    "title": "Final coarse balloon integrity and overlap",
+    "criterion": "Across 25.367–30.000 s (all listed stage intervals: 25.367–26.600 s; 26.600–27.567 s; 27.567–29.167 s; 29.167–30.000 s): Coarse elliptical balloons retain their own fixed coarse sizes and stable blue/teal-blue/white colors, remain intact and have readable front/back overlap among balloon bodies and person proxies.",
+    "time_scope": "25.367–26.600 s: cushioning; 26.600–27.567 s: upright emergence; 27.567–29.167 s: settling; 29.167–30.000 s: resumed dancing. Fixed coarse sizes, stable colors, intact balloon bodies and readable front/back overlap apply throughout all four stages.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.867,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.367,
+        26.6,
+        27.567,
+        29.167,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB14",
+    "source_l3_checkpoint_ids": [
+      "CP34"
+    ]
+  },
+  {
+    "id": "CP36",
+    "title": "H–P1 position association and continuous lowering",
+    "criterion": "During 19.833–20.400 s and 20.400–21.367 s, H and P1 remain position-associated at close range. During 21.367–21.833 s, P1’s position lowers continuously while associated with H.",
+    "time_scope": "19.833–20.400 s: H–P1 position association. 20.400–21.367 s: H–P1 position association continues in the next phase. 21.367–21.833 s: P1 lowers continuously while associated with H.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 18.233,
+          "end": 22.333,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 19.833,
+          "end": 20.4,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "H触发P1上升并建立稳定后侧位置关联的短阶段",
+          "scope_role": ""
+        },
+        {
+          "start": 21.367,
+          "end": 21.833,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "停转后连续下降至平台支撑高度，再解除位置关联并独立移动",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        18.733,
+        19.833,
+        20.4,
+        21.367,
+        21.833
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP36"
+    ]
+  },
+  {
+    "id": "CP38",
+    "title": "Bilateral assistance participant scope",
+    "criterion": "L and R remain two separate participants on opposite sides of P1 during the short departure assistance.",
+    "time_scope": "24.233–25.367 s: Bilateral assistance participant scope",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.733,
+          "end": 25.867,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.233,
+        25.367
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB15",
+    "source_l3_checkpoint_ids": [
+      "CP38"
+    ]
+  },
+  {
+    "id": "CP40",
+    "title": "Bilateral departure participants and route",
+    "criterion": "During 24.233–24.800 s, P1 is between the separate L/R participants (who remain separate in both listed intervals) on opposite wall sides. During 24.800–25.367 s, P1 moves forward/downward along the departure route, while L/R remain on higher steps.",
+    "time_scope": "24.233–24.800 s: departure preparation; 24.800–25.367 s: P1’s departure and descent, compared with L/R remaining higher.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 23.733,
+          "end": 25.867,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 24.8,
+          "end": 25.367,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "P1短暂向前下方跃离，L/R保持在较高台阶",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        24.233,
+        24.8,
+        25.367
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB16",
+    "source_l3_checkpoint_ids": [
+      "CP40"
+    ]
+  },
+  {
+    "id": "CP43",
+    "title": "Settling contrast and continuing ending",
+    "criterion": "During 27.567–29.167 s, P1 has markedly smaller overall motion; balloons continue moving in depth as the camera slowly retreats with slight sway. During 29.167–30.000 s, dark/white/cyan identities enter at the frame edges as the camera retreats sideways. More blue/white balloons fill the upper view, and P1 and the group continue their allowed overall movement during 29.167–30.000 s.",
+    "time_scope": "27.567–29.167 s: reduced P1 motion, continuing balloon depth motion and slow camera retreat with slight sway. 29.167–30.000 s: dark/white/cyan edge entries, sideways camera retreat, more blue/white balloons above and continuing P1/group movement.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 27.067,
+          "end": 30.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 29.167,
+          "end": 30.0,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Brief edge-entry occlusion and reveal of P1’s upper/lower semantic regions.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        27.567,
+        29.167,
+        30.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB18",
+    "source_l3_checkpoint_ids": [
+      "CP43"
+    ]
+  },
+  {
+    "id": "CP49",
+    "title": "Stable kettle-drum support or carrying",
+    "criterion": "Both coarse kettle-drum bodies retain stable support or carrying relationships.",
+    "time_scope": "4.800–6.500 s: stable support or carrying relationships for both coarse kettle-drum bodies.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 4.3,
+          "end": 7.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 4.8,
+          "end": 6.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补足未决子条件指出的短暂动作/姿态连接所缺源帧。",
+          "scope_role": "unresolved_transition"
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        4.8,
+        6.5
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP49"
+    ]
+  },
+  {
+    "id": "CP53",
+    "title": "Layered balloon entry and upper-region occlusion",
+    "criterion": "Dense balloons enter from below/sides and occlude P1’s upper semantic region.",
+    "time_scope": "25.367–26.600 s: dense balloons enter from below/sides and occlude P1’s upper semantic region.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 24.867,
+          "end": 27.1,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 25.367,
+          "end": 26.6,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Continuous descent through low support/cushioning to upward emergence, with layered balloon entry and upper-region occlusion.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        25.367,
+        26.6
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB17",
+    "source_l3_checkpoint_ids": [
+      "CP53"
+    ]
+  },
+  {
+    "id": "CP55",
+    "title": "Huge-bell foreground passage",
+    "criterion": "K7’s huge bell has a thick rim and real dark recessed cavity; it moves laterally near camera, enlarges by real perspective and occludes neighbors, with rim/cavity turning together.",
+    "time_scope": "6.500–7.267 s: the thick-rimmed recessed bell moves laterally near camera, enlarges by real perspective and occludes neighbors, with rim/cavity turning together.",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 6.0,
+          "end": 7.767,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 6.5,
+          "end": 7.267,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "Short lateral near-camera bell passage with perspective enlargement, neighbor occlusion and coordinated rim/cavity turning.",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        6.5,
+        7.267
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "dimension": "几何、动作与阶段关系",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP55"
+    ]
+  }
+]

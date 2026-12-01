@@ -1,0 +1,450 @@
+[
+  {
+    "id": "CP04",
+    "title": "开片及起身后中层整体修长与最高层较小纤细",
+    "criterion": "后排左侧H02固定体保持修长的整体轮廓。 后排右侧H03固定体整体较H01、H02更小、更纤细。 所述固定体比例及身份连续。",
+    "dimension": "三名运动员的体格区分",
+    "time_scope": "0.000–1.750秒：开片及H02/H03起身为主比例阶段；比例及身份保持连续。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 2.25,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        1.75
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每人一个封闭、宽深不等、前后不对称、无头无肢体；固定网格与尺寸，只有location/yaw，禁止全身水平轴翻转、伸缩、折叠、换形、埋地或隐藏人体。H01、H02相近成人尺度，H01较厚实；H03约前二者0.85–0.90相对尺度。实施起点 H01/H02高1.65m，宽深分别0.48/0.34和0.43/0.30m，H03按0.875比例创建；不是源测量，冻结后全片不改。",
+      "H01初始前景偏右且已在小跳空中，随后向中左；H02初始后方画面左分腿坐，H03后方中右相邻。H02从H01后侧穿向左侧再靠近双腿；H03从右靠近，攀升中由朝画面左、近侧为自身左，转成三分之二背面至背朝镜头。H01前翻发生在自身前后竖直面，不附加半圈yaw；桥撑后右膝画面左、左膝画面右只作人体语义侧别。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB02",
+    "source_l3_checkpoint_ids": [
+      "CP04"
+    ]
+  },
+  {
+    "id": "CP06",
+    "title": "底层开片已离地、略左移后下降",
+    "criterion": "0.000–0.333秒内，H01开片已离地，整体略向画面左移动后下降（0.333–0.458秒为下降转入首次回地的边界延伸段）。",
+    "dimension": "开片全身与手臂路径",
+    "time_scope": "0.000–0.333秒: 开片已离地，约0.125秒近最高后下降；0.333–0.458秒: 下降转入首次回地的边界延伸段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.458,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查开片已离地、约0.125秒近最高后下降的短事件及0.333–0.458秒首次回地边界，仅检查H01整体高度与左移。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 0.4166666666666667,
+          "end": 0.5,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "补查源帧11（0.458333秒）及首次回地前后邻态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每人一个封闭、宽深不等、前后不对称、无头无肢体；固定网格与尺寸，只有location/yaw，禁止全身水平轴翻转、伸缩、折叠、换形、埋地或隐藏人体。H01、H02相近成人尺度，H01较厚实；H03约前二者0.85–0.90相对尺度。实施起点 H01/H02高1.65m，宽深分别0.48/0.34和0.43/0.30m，H03按0.875比例创建；不是源测量，冻结后全片不改。",
+      "**几何执行：** H01开片已离地，location向左略移、0.125附近最高后降，不补起跳；H02后左与H03后中右保持独立占位，分腿坐及H03先起仅语义。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB03",
+    "source_l3_checkpoint_ids": [
+      "CP06"
+    ]
+  },
+  {
+    "id": "CP14",
+    "title": "后排两人先后一次小跳与实际离地",
+    "criterion": "H03先（1.900–2.100秒）、H02后（2.150–2.450秒），各完成一次整体离地的小跳，H03起落（2.100–2.167秒为回地边界延伸段），H02小跳。 这两次先后小跳均有实际整体离地阶段（此要求分别适用于H03的1.900–2.100秒和H02的2.150–2.450秒小跳过程）。",
+    "dimension": "离地落地及跳步衔接",
+    "time_scope": "1.900–2.100秒: H03先起落；2.150–2.450秒: H02随后小跳；2.100–2.167秒: H03回地边界延伸段。两次小跳的先后关系及实际整体离地要求分别适用于H03、H02的主段小跳过程。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 1.4,
+          "end": 2.95,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 1.9,
+          "end": 2.167,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查H03短暂整体离地、起落及回地边界，仅检查固定体高度变化。",
+          "scope_role": "boundary_context"
+        },
+        {
+          "start": 2.15,
+          "end": 2.45,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查H02迟后小跳及2.350–2.450秒整体回地缓冲，并与H03起落比较先后。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        1.9,
+        2.1,
+        2.15,
+        2.45
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每人一个封闭、宽深不等、前后不对称、无头无肢体；固定网格与尺寸，只有location/yaw，禁止全身水平轴翻转、伸缩、折叠、换形、埋地或隐藏人体。H01、H02相近成人尺度，H01较厚实；H03约前二者0.85–0.90相对尺度。实施起点 H01/H02高1.65m，宽深分别0.48/0.34和0.43/0.30m，H03按0.875比例创建；不是源测量，冻结后全片不改。",
+      "**几何执行：** H01到前翻所在小区，不以yaw造半圈翻身；H03仅1.9–2.1真实小跳location起落，H02仍在后左进步准备。",
+      "**几何执行：** H01保持前翻活动小区，竖直面剪腿翻转unobservable；H02约2.15–2.35秒小跳、约2.35–2.45秒回地并缓冲，H03右侧落后调整，跳时不完全同步。"
+    ],
+    "query_ref": "frozen_query.md",
+    "query_time_revision": {
+      "revision": "query_time_revision_20261027",
+      "previous_criterion": "H03先、H02后，各完成一次整体离地的小跳，H03约1.9–2.1秒起落，H02约2.15–2.35秒离地后于2.35–2.45秒下降。 这两次先后小跳均有实际整体离地阶段。",
+      "previous_time_scope": "H03先、H02后，各完成一次整体离地的小跳，H03约1.9–2.1秒起落，H02约2.15–2.35秒离地后于2.35–2.45秒下降。；这两次先后小跳均有实际整体离地阶段。"
+    },
+    "rubric_id": "RB06",
+    "source_l3_checkpoint_ids": [
+      "CP14"
+    ]
+  },
+  {
+    "id": "CP19",
+    "title": "中层从画面左短距离接近底层",
+    "criterion": "H02从画面左沿约两小步所对应的短距离接近H01原双膝侧语义操作位置。",
+    "dimension": "接掌全身准备与左臂伸展",
+    "time_scope": "3.375–4.625秒：检查从开始接近到末端可见站位的过程；靠近过程的短重叠只延续到该末端站位。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 2.875,
+          "end": 5.125,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        3.375,
+        4.625
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每人一个封闭、宽深不等、前后不对称、无头无肢体；固定网格与尺寸，只有location/yaw，禁止全身水平轴翻转、伸缩、折叠、换形、埋地或隐藏人体。H01、H02相近成人尺度，H01较厚实；H03约前二者0.85–0.90相对尺度。实施起点 H01/H02高1.65m，宽深分别0.48/0.34和0.43/0.30m，H03按0.875比例创建；不是源测量，冻结后全片不改。",
+      "**几何执行：** H01整体位置固定；H02从左以约两小步到H01双腿旁，H03右侧等待。相机不为避免人体接触难点改角度。",
+      "H02 从画面左向 H01 腹髋及双膝侧靠近，两足一前一后迈约两小步，最后双足落在 H01 右侧近地面位置；胸转向双膝，骨盆向前，双臂由低位在体前抬起并伸向两条大腿，肘略弯、掌心朝下。上述靠近步的短重叠只补到末端可见站位，不增加横向绕圈。H03 保持双足约髋宽，把右前臂从胸前向自身右侧展开到肩高，右腕仍下垂、指尖下指，左手低位；下颌上抬，胸口略上提，随后右臂向下回收。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB08",
+    "source_l3_checkpoint_ids": [
+      "CP19"
+    ]
+  },
+  {
+    "id": "CP25",
+    "title": "最高层第一登踏接重后的整体攀升",
+    "criterion": "H03整体沿H02附近持续上升；此条件只判原升高过程。",
+    "dimension": "第一登踏接点与推进",
+    "time_scope": "8.000–9.830秒：首次登踏接重后在H02附近持续整体上移的阶段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 7.5,
+          "end": 10.33,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 8.0,
+          "end": 8.125,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查首次登踏接重与随后整体升高的起始衔接；不检查足掌接触几何。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        8.0,
+        9.83
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每人一个封闭、宽深不等、前后不对称、无头无肢体；固定网格与尺寸，只有location/yaw，禁止全身水平轴翻转、伸缩、折叠、换形、埋地或隐藏人体。H01、H02相近成人尺度，H01较厚实；H03约前二者0.85–0.90相对尺度。实施起点 H01/H02高1.65m，宽深分别0.48/0.34和0.43/0.30m，H03按0.875比例创建；不是源测量，冻结后全片不改。",
+      "**几何执行：** H03沿H02附近持续上升，8.75–8.875地面联系语义解除；镜头仰摇使H01逐渐出下缘，不能删除H01或用相机位移代替H03上升。",
+      "H03 右足在 H01 左大腿上逐渐接重，右膝伸展带动骨盆上升，左脚在地面先提踵、再于约 8.75–8.875 秒离地。左手由 H02 腰髋沿竖起的右大腿、小腿外侧向上滑移，到小腿较高处重新贴握；左肘先弯后向上伸。右手保持较低位置扶持，再随身体上移，具体掌面一部分被两人躯干遮挡。胸贴近但不穿入 H02 右腿，头向上看，短髋摆因向上蹬伸短促扬起。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP25"
+    ]
+  },
+  {
+    "id": "CP27",
+    "title": "最高层高踏接重后继续升高",
+    "criterion": "在H03较高肩颈踏位接重的原事件中，H03整体继续向该高位上方移动。",
+    "dimension": "高踏区域及攀高腿身路径",
+    "time_scope": "9.250–10.333秒：到达较高肩颈语义踏位并在接重后继续整体上移的阶段。不把脚踏动作或腿形几何化。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 8.75,
+          "end": 10.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.25,
+          "end": 9.375,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查到达较高踏位与接重后整体继续上移的衔接；不检查实际足面。",
+          "scope_role": ""
+        },
+        {
+          "start": 9.583333333333334,
+          "end": 9.67,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps补充较高踏位接重前后邻态，检查整体升高在接重阶段的连续性。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        9.25,
+        10.333
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每人一个封闭、宽深不等、前后不对称、无头无肢体；固定网格与尺寸，只有location/yaw，禁止全身水平轴翻转、伸缩、折叠、换形、埋地或隐藏人体。H01、H02相近成人尺度，H01较厚实；H03约前二者0.85–0.90相对尺度。实施起点 H01/H02高1.65m，宽深分别0.48/0.34和0.43/0.30m，H03按0.875比例创建；不是源测量，冻结后全片不改。",
+      "**几何执行：** H03继续上移，9.67–9.83撤离底层踏位只语义，H01和H02不被拖随上升；不可用穿透固定体伪造绕腿。",
+      "H03 左足在 H02 近镜头肩颈上背处接重，左膝逐渐伸展，骨盆向这个高踏点上方升。左手稳定握 H02 右踝，左肘弯到脸外侧；右手沿竖腿较低处上移，肩向竖腿靠近。约 9.67–9.83 秒右足从 H01 左大腿卸重、抬离，右膝屈、右脚沿 H02 远镜头的一侧绕上，不能把它留在底层又同时伸直 H03 全身。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB10",
+    "source_l3_checkpoint_ids": [
+      "CP27"
+    ]
+  },
+  {
+    "id": "CP29",
+    "title": "最高层转掌承托事件中的整体升高",
+    "criterion": "10.333–12.250秒内，H03在原转双掌承托并伸臂的升高事件中，整体高度连续增加至脱离肩背的高位（约11.333–11.417秒到达；11.417–12.250秒为到达高位后的延伸段）。",
+    "dimension": "外部接触延续及身体升高",
+    "time_scope": "10.333–12.250秒: 转双掌承托与伸臂语义事件中的连续整体升高及到达高位后的延伸观察；约11.333–11.417秒: 到达脱离肩背高位；11.417–12.250秒: 到达高位后的延伸段。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 9.833,
+          "end": 12.75,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.333,
+          "end": 10.875,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查转双掌承托语义阶段与整体升高的连续衔接；不检查掌缘、手指或真实掌足接口。",
+          "scope_role": ""
+        },
+        {
+          "start": 10.916,
+          "end": 11.25,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查肩侧支撑渐卸语义阶段中H03整体继续升高的相邻状态；不检查局部足面或最后触点。",
+          "scope_role": ""
+        },
+        {
+          "start": 11.333,
+          "end": 11.417,
+          "fps": 24.0,
+          "kind": "dense",
+          "reason": "24fps检查H03到达脱离肩背高位的短事件及升高连续性；不检查双足交叠或膝形。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        10.333,
+        12.25
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "每人一个封闭、宽深不等、前后不对称、无头无肢体；固定网格与尺寸，只有location/yaw，禁止全身水平轴翻转、伸缩、折叠、换形、埋地或隐藏人体。H01、H02相近成人尺度，H01较厚实；H03约前二者0.85–0.90相对尺度。实施起点 H01/H02高1.65m，宽深分别0.48/0.34和0.43/0.30m，H03按0.875比例创建；不是源测量，冻结后全片不改。",
+      "**几何执行：** H03整体高度连续增加至11.333–11.417的脱离肩背位置，保持近接链而不抛起；实际双掌接触仍unobservable。",
+      "**几何执行：** H03高位稳定，H02中层与H01底层持续；仰摇使H02头胸区域靠近下边，禁止随相机同步拖拽整塔。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB12",
+    "source_l3_checkpoint_ids": [
+      "CP29"
+    ]
+  },
+  {
+    "id": "CP50",
+    "title": "开片视角与高位攀升后的连续向上摄影",
+    "criterion": "0.000–0.333秒内，开片摄影位于地面侧前方、约站立人物胸腹高度。 7.700–15.000秒内，高位攀登后同一摄影在约7.7–8.5秒开始持续仰摇向上跟随。 7.700–15.000秒内，持续向上摄影将H03整体重新纳入构图。 7.700–15.000秒内，随着同一摄影仰摇，H01整体逐渐从画面下边界裁掉；这是摄影裁切过程。 12.250–15.000秒内，末段构图保留完整H03固定人物体。 12.250–15.000秒内，末段仍保持高位攀登后同一连续摄影（同一连续摄影要求共同适用于7.700–15.000秒全段及其中的12.250–15.000秒末段）。",
+    "dimension": "连续摄影构图及阶段裁切",
+    "time_scope": "0.000–0.333秒: 开片地面侧前方胸腹高度摄影；7.700–15.000秒: 高位攀登后同一摄影在约7.7–8.5秒开始持续仰摇，重新纳入H03并逐渐将H01裁出下框；12.250–15.000秒: 末段延伸，保持完整H03构图及摄影连续性。同一连续摄影要求共同适用于上跟全段及其中的末段延伸。",
+    "sampling": {
+      "time_unit": "seconds",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.833,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        },
+        {
+          "start": 7.2,
+          "end": 15.0,
+          "fps": 8.0,
+          "kind": "base",
+          "reason": "基础采样提供所列观察阶段及边界前后比较的连续状态。",
+          "scope_role": ""
+        }
+      ],
+      "grid_origin_seconds": 0,
+      "interval_padding_applied": true,
+      "padding_seconds": 0.5,
+      "boundary_times": [
+        0.0,
+        0.333,
+        7.7,
+        8.5,
+        12.25,
+        15.0
+      ],
+      "frame_selection": {
+        "base": "nearest_source_frame_half_up",
+        "dense": "all_source_frames_in_interval",
+        "boundary": "floor_and_ceil_source_frames"
+      },
+      "clip_to_video": true,
+      "deduplicate_source_frames": true
+    },
+    "query_quotes": [
+      "单一连续摄影，地面侧前方、约站立人物胸腹高度，H01在前景较大且初始高举手端被上缘截住。前约1.5秒轻向画面左跟并稍拉宽，随后三人全身构图；前翻足尖短时出上缘。约7.7–8.5秒开始持续仰摇，高举足和H03重新纳入构图，H01脚/身体逐渐由下缘裁掉；约10秒后主要是中层上身/竖腿与顶层，末段只H02部分髋躯干/竖腿和完整H03。无硬切、重复或慢放；裁切不代表人离开。镜头数值未给，按该显露顺序确定并记录为实施选择。",
+      "每人一个封闭、宽深不等、前后不对称、无头无肢体；固定网格与尺寸，只有location/yaw，禁止全身水平轴翻转、伸缩、折叠、换形、埋地或隐藏人体。H01、H02相近成人尺度，H01较厚实；H03约前二者0.85–0.90相对尺度。实施起点 H01/H02高1.65m，宽深分别0.48/0.34和0.43/0.30m，H03按0.875比例创建；不是源测量，冻结后全片不改。"
+    ],
+    "query_ref": "frozen_query.md",
+    "rubric_id": "RB19",
+    "source_l3_checkpoint_ids": [
+      "CP50"
+    ]
+  }
+]
