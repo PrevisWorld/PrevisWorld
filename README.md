@@ -1,7 +1,7 @@
 <h1 align="center"><img src="docs/assets/previsworld-logo.svg" width="38" height="38" alt="" /> PrevisWorld<br />Benchmarking Agentic Video Creation<br />through Multi-Level 3D Previsualization</h1>
 
 <p align="center">
-  <a href="docs/PrevisWorld.pdf"><img src="docs/assets/link-paper.svg" height="28" alt="Paper: PDF" /></a>
+  <a href="https://arxiv.org/abs/2612.02018"><img src="docs/assets/link-paper.svg" height="28" alt="Paper: PDF" /></a>
   <a href="https://previsworld.github.io/"><img src="docs/assets/link-website.svg" height="28" alt="Website: PrevisWorld" /></a>
   <a href="data/README.md"><img src="docs/assets/link-dataset.svg" height="28" alt="Dataset: 615 tasks" /></a>
   <a href="#quickstart"><img src="docs/assets/link-docs.svg" height="28" alt="Docs: Quickstart" /></a>
@@ -48,7 +48,7 @@ The repository includes **all 615 task definitions**, their checkpoints and rubr
 
 [![PrevisWorld benchmark overview from the paper.](docs/assets/paper-overview.png)](docs/assets/paper-overview.png)
 
-Figure 1 from the [paper](docs/PrevisWorld.pdf): multimodal task curation, agentic Blender construction, proxy-conditioned generation, and evaluation across stages.
+Figure 1 from the [paper](https://arxiv.org/abs/2612.02018): multimodal task curation, agentic Blender construction, proxy-conditioned generation, and evaluation across stages.
 
 </details>
 
@@ -98,7 +98,7 @@ Task identifiers follow `previsworld_<modality>_<level>_<number>`; the same numb
 
 [![PrevisWorld task coverage across scene content, object dynamics, and camera design, with representative inputs and Blender reconstructions.](docs/assets/task-coverage.png)](docs/assets/task-coverage.png)
 
-<p align="center"><sub>205 tasks across scene content, object dynamics, and camera design. Representative inputs are paired with Blender reconstructions.<br />Every task has Blockout, Structured, and Detailed versions · Figure from the <a href="docs/PrevisWorld.pdf">paper</a>.</sub></p>
+<p align="center"><sub>205 tasks across scene content, object dynamics, and camera design. Representative inputs are paired with Blender reconstructions.<br />Every task has Blockout, Structured, and Detailed versions · Figure from the <a href="https://arxiv.org/abs/2612.02018">paper</a>.</sub></p>
 
 After local inputs are prepared, `tools/prepare_harbor.py` builds complete tasks with an independent verifier, the evaluator wheel, Blender MCP support, Dockerfiles, and Codex / Claude Code profiles. **Blender 4.5.3 LTS** is the task runtime; the package uses **Harbor 0.23.0**, **Python 3.12+**, Docker, and an NVIDIA GPU. See [Harbor integration](clay/docs/harbor.md).
 
@@ -235,7 +235,7 @@ See [the shared evaluation guide](docs/evaluation.md) for metric names, output f
 
 | Guide | Contents |
 | --- | --- |
-| [Paper](docs/PrevisWorld.pdf) | Benchmark design, proxy hierarchy, experiments, and evaluation protocols |
+| [Paper](https://arxiv.org/abs/2612.02018) | Benchmark design, proxy hierarchy, experiments, and evaluation protocols |
 | [Dataset and source links](data/README.md) | All 615 queries and rubrics, anonymous IDs, source timelines, image crops, and offline preparation |
 | [Data and manifests](docs/data.md) | Portable task definitions, media roles, and evaluation manifests |
 | [Evaluation](docs/evaluation.md) | All evaluation stages, API configuration, metrics, and result handling |
