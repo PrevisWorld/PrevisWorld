@@ -260,3 +260,16 @@ When accessing or using referenced or provided materials, users must independent
 If reproducing the evaluation requires third-party model APIs, users must independently ensure that their use complies with the model providers’ terms of service and usage policies. Users are solely responsible for their own use.
 
 This dataset in licensed under the [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) license.
+
+## 📖 Citation
+```
+@misc{jiang2026previsworldbenchmarkingagenticvideo,
+      title={PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization}, 
+      author={Chenxing Jiang and Zihao Yang and Zhaohai Li and Xinyu Fang and Shifeng Liu and Songtao Jiang and Shuming Liu and Xin Zhou and Zongchuang Zhao and Zichao Nie and Sibo Song and Sirui Zhao and Bang Zhang and Yawen Zeng and Shaofeng Zhang and Dayiheng Liu and Fei Huang and Yu Cheng and Bo Zheng and Xiaoyong Zhu and Houwen Peng and Zhibo Yang},
+      year={2026},
+      eprint={2612.02018},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.02018}, 
+}
+```
